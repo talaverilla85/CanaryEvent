@@ -1,22 +1,22 @@
 {
-  "checked_at": "2026-11-28T14:28:37+00:00",
+  "checked_at": "2026-11-29T14:30:29+00:00",
   "quality_counts": {
-    "publicados": 430,
+    "publicados": 420,
     "recintos_sin_verificar": 26,
     "programas_y_fichas_por_revisar": 6,
-    "precios_sin_confirmar": 302,
-    "distancia_a_centro_municipal": 257,
-    "fuentes_con_error": 3,
+    "precios_sin_confirmar": 299,
+    "distancia_a_centro_municipal": 253,
+    "fuentes_con_error": 2,
     "duplicados_potenciales": 0
   },
   "sources": [
     {
       "source": "Ayuntamiento de Ingenio",
       "estado": "operativa",
-      "publicados": 12,
+      "publicados": 11,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 5,
-      "distancia_al_centro_municipal": 12,
+      "precio_sin_confirmar": 4,
+      "distancia_al_centro_municipal": 11,
       "fichas_leidas_en_esta_ejecucion": 11,
       "error": ""
     },
@@ -33,31 +33,31 @@
     {
       "source": "Juventud Las Palmas de Gran Canaria",
       "estado": "operativa",
-      "publicados": 6,
+      "publicados": 5,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 1,
-      "distancia_al_centro_municipal": 6,
+      "distancia_al_centro_municipal": 5,
       "fichas_leidas_en_esta_ejecucion": 5,
       "error": ""
     },
     {
       "source": "Circuito de Artes Escénicas GC",
       "estado": "operativa",
-      "publicados": 3,
+      "publicados": 1,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 3,
-      "distancia_al_centro_municipal": 3,
-      "fichas_leidas_en_esta_ejecucion": 4,
+      "precio_sin_confirmar": 1,
+      "distancia_al_centro_municipal": 1,
+      "fichas_leidas_en_esta_ejecucion": 1,
       "error": ""
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
       "estado": "operativa",
-      "publicados": 50,
+      "publicados": 48,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 50,
+      "precio_sin_confirmar": 48,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 48,
+      "fichas_leidas_en_esta_ejecucion": 46,
       "error": ""
     },
     {
@@ -93,11 +93,11 @@
     {
       "source": "Centro Comercial Mogán Mall · Agenda de Navidad 2026",
       "estado": "operativa",
-      "publicados": 43,
+      "publicados": 42,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 43,
-      "distancia_al_centro_municipal": 43,
-      "fichas_leidas_en_esta_ejecucion": 43,
+      "precio_sin_confirmar": 42,
+      "distancia_al_centro_municipal": 42,
+      "fichas_leidas_en_esta_ejecucion": 42,
       "error": ""
     },
     {
@@ -123,30 +123,30 @@
     {
       "source": "Teatro Pérez Galdós · programación oficial",
       "estado": "operativa",
-      "publicados": 28,
+      "publicados": 27,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 28,
+      "precio_sin_confirmar": 27,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 28,
+      "fichas_leidas_en_esta_ejecucion": 27,
       "error": ""
     },
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
       "estado": "operativa",
-      "publicados": 18,
+      "publicados": 17,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 18,
+      "precio_sin_confirmar": 17,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 18,
+      "fichas_leidas_en_esta_ejecucion": 8,
       "error": ""
     },
     {
       "source": "Teatro Cuyás · agenda oficial",
       "estado": "operativa",
-      "publicados": 24,
+      "publicados": 25,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 24,
-      "distancia_al_centro_municipal": 24,
+      "precio_sin_confirmar": 25,
+      "distancia_al_centro_municipal": 25,
       "fichas_leidas_en_esta_ejecucion": 26,
       "error": ""
     },
@@ -173,11 +173,11 @@
     {
       "source": "Ayuntamiento de Agüimes · programación de teatros",
       "estado": "operativa",
-      "publicados": 3,
+      "publicados": 2,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 3,
-      "fichas_leidas_en_esta_ejecucion": 3,
+      "distancia_al_centro_municipal": 2,
+      "fichas_leidas_en_esta_ejecucion": 2,
       "error": ""
     },
     {
@@ -197,7 +197,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 1,
       "distancia_al_centro_municipal": 1,
-      "fichas_leidas_en_esta_ejecucion": 3,
+      "fichas_leidas_en_esta_ejecucion": 2,
       "error": ""
     },
     {
@@ -303,11 +303,11 @@
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "estado": "operativa",
-      "publicados": 19,
-      "recinto_sin_verificar": 6,
-      "precio_sin_confirmar": 19,
-      "distancia_al_centro_municipal": 19,
-      "fichas_leidas_en_esta_ejecucion": 25,
+      "publicados": 26,
+      "recinto_sin_verificar": 9,
+      "precio_sin_confirmar": 26,
+      "distancia_al_centro_municipal": 26,
+      "fichas_leidas_en_esta_ejecucion": 33,
       "error": ""
     },
     {
@@ -367,7 +367,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 6,
+      "fichas_leidas_en_esta_ejecucion": 4,
       "error": ""
     },
     {
@@ -432,22 +432,22 @@
     },
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "estado": "error",
-      "publicados": 98,
-      "recinto_sin_verificar": 16,
-      "precio_sin_confirmar": 80,
-      "distancia_al_centro_municipal": 47,
+      "estado": "sin_resultados_en_esta_revision",
+      "publicados": 95,
+      "recinto_sin_verificar": 13,
+      "precio_sin_confirmar": 78,
+      "distancia_al_centro_municipal": 46,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='www.eventosgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.eventosgrancanaria.com', port=443) at 0x788c30c6dcd0>, 'Connection to www.eventosgr"
+      "error": ""
     },
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
       "estado": "operativa",
-      "publicados": 70,
+      "publicados": 66,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 69,
-      "fichas_leidas_en_esta_ejecucion": 98,
+      "distancia_al_centro_municipal": 65,
+      "fichas_leidas_en_esta_ejecucion": 93,
       "error": ""
     },
     {
@@ -517,7 +517,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 15,
+      "fichas_leidas_en_esta_ejecucion": 17,
       "error": ""
     },
     {
@@ -539,20 +539,16 @@
     {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
       "error": "Tejeda: web oficial no disponible; HTTP 301 sin destino de redirección al consultar robots.txt"
-    },
-    {
-      "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "error": "HTTPSConnectionPool(host='www.eventosgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.eventosgrancanaria.com', port=443) at 0x788c30c6dcd0>, 'Connection to www.eventosgr"
     }
   ],
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 16
+      "count": 13
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "count": 6
+      "count": 9
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
@@ -681,38 +677,6 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0005/casa-africa-en-los-encuentros-de-bamako-202627"
     },
     {
-      "id": 327,
-      "title": "10º Encuentro Entre Corderos y Fogones",
-      "start": "2026-11-28",
-      "municipality": "Santa María de Guía",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261128-0000/10-encuentro-entre-corderos-y-fogones"
-    },
-    {
-      "id": 331,
-      "title": "Trofeo Rector - Vóley Playa femenino y masculino",
-      "start": "2026-11-28",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261128-0004/trofeo-rector-voley-playa-femenino-y-masculino"
-    },
-    {
-      "id": 330,
-      "title": "I Congreso Internacional de Formación Sénior",
-      "start": "2026-11-28T18:00:00",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261128-0003/i-congreso-internacional-de-formacion-senior"
-    },
-    {
-      "id": 1000,
-      "title": "‘Libres’, concierto de Mujeres con alma con motivo del 25N",
-      "start": "2026-11-28T19:00:00",
-      "municipality": "Santa Brígida",
-      "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "source_url": "https://eventos.santabrigida.es/eventos/libres-concierto-de-mujeres-con-alma-con-motivo-del-25n/"
-    },
-    {
       "id": 949,
       "title": "GRAN RETO PUZZLERO III",
       "start": "2026-12-05",
@@ -759,6 +723,38 @@
       "municipality": "Firgas",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0007/i-maraton-solidaria-de-envite-a-firgas"
+    },
+    {
+      "id": 1169,
+      "title": "Xente y la Banda en el Centro Cultural",
+      "start": "2026-12-20T07:00:00",
+      "municipality": "Santa Brígida",
+      "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
+      "source_url": "https://eventos.santabrigida.es/eventos/xente-y-la-banda-en-el-centro-cultural/"
+    },
+    {
+      "id": 1170,
+      "title": "La Escuela de Música de Santa Brígida celebrará su Concierto de Navidad",
+      "start": "2026-12-22T18:30:00",
+      "municipality": "Santa Brígida",
+      "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
+      "source_url": "https://eventos.santabrigida.es/eventos/la-escuela-de-musica-de-santa-brigida-celebrara-su-concierto-de-navidad/"
+    },
+    {
+      "id": 1171,
+      "title": "La Orquesta Trikitrá presenta ‘A cantar la Navidad’ en el Centro Cultural",
+      "start": "2026-12-23T18:00:00",
+      "municipality": "Santa Brígida",
+      "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
+      "source_url": "https://eventos.santabrigida.es/eventos/la-orquesta-trikitra-presenta-a-cantar-la-navidad-en-el-centro-cultural/"
+    },
+    {
+      "id": 1173,
+      "title": "Concierto de Navidad de la Banda de Música de Santa Brígida",
+      "start": "2026-12-27T18:00:00",
+      "municipality": "Santa Brígida",
+      "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
+      "source_url": "https://eventos.santabrigida.es/eventos/concierto-de-navidad-de-la-banda-de-musica-de-santa-brigida/"
     }
   ],
   "guidance": [
