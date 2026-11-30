@@ -572,6 +572,13 @@
       "method": "two_independent_visual_passes",
       "confirmed_on": "2026-10-30",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aae3a21013a6268e079cfad"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261015-0023/exposicion-fotografica-barreras-de-la-vision-de-tim-parchikov": {
+      "sha256": "13b343b16fdb7511b4ed015c2326c8697c425a45127e771e7a890d76d1f16607",
+      "title": "Exposición fotográfica: Barreras de la visión de Tim Parchikov",
+      "event_date": "2026-10-15",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6ae31fd7013a6268e07abacb",
+      "status": "reviewed_no_single_venue"
     }
   }
 }

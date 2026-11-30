@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-11-30T22:01:19+00:00",
+  "checked_at": "2026-11-30T22:09:48+00:00",
   "quality_counts": {
-    "publicados": 416,
+    "publicados": 423,
     "recintos_sin_verificar": 25,
     "programas_y_fichas_por_revisar": 6,
-    "precios_sin_confirmar": 296,
+    "precios_sin_confirmar": 303,
     "distancia_a_centro_municipal": 251,
     "fuentes_con_error": 5,
     "duplicados_potenciales": 0
@@ -103,12 +103,12 @@
     {
       "source": "Centro Comercial Alisios · Programación oficial",
       "estado": "error",
-      "publicados": 0,
+      "publicados": 7,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 0,
+      "precio_sin_confirmar": 7,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.vivealisios.com/wp-json/wp/v2/posts?categories=105&per_page=35&orderby=date&order=desc&_fields=id,date,modified,status,link,title,c"
+      "fichas_leidas_en_esta_ejecucion": 7,
+      "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
     },
     {
       "source": "LPA Cultura · agenda municipal oficial",
@@ -512,12 +512,12 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "estado": "sin_resultados_en_esta_revision",
+      "estado": "operativa",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 0,
+      "fichas_leidas_en_esta_ejecucion": 1,
       "error": ""
     },
     {
@@ -548,7 +548,7 @@
     },
     {
       "source": "Centro Comercial Alisios · Programación oficial",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.vivealisios.com/wp-json/wp/v2/posts?categories=105&per_page=35&orderby=date&order=desc&_fields=id,date,modified,status,link,title,c"
+      "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
     },
     {
       "source": "LPA Cultura · agenda municipal oficial",
