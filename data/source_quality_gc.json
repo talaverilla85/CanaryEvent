@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T17:21:53+00:00",
+  "checked_at": "2026-11-30T18:23:01+00:00",
   "quality_counts": {
     "publicados": 416,
     "recintos_sin_verificar": 25,
@@ -108,7 +108,7 @@
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 1,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "RuntimeError"
+      "error": "ValueError"
     },
     {
       "source": "Sociedad Filarmónica de Las Palmas · conciertos",
@@ -538,7 +538,7 @@
     },
     {
       "source": "LPA Cultura · agenda municipal oficial",
-      "error": "RuntimeError"
+      "error": "ValueError"
     },
     {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",

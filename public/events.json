@@ -1054,7 +1054,7 @@
       "image_alt": "SENDERISMO EL RISCO - LA ALDEA ( RUTA DEL CARTERO)",
       "image_origin": "TuReservaOnline",
       "image_status": "official_remote",
-      "organizer_url": ""
+      "organizer_url": "https://www.tureservaonline.es/es/events/senderismo-el-risco-la-aldea-ruta-del-cartero"
     },
     {
       "id": 770,
@@ -3008,7 +3008,7 @@
       "category": "gastronomia",
       "free": null,
       "price": "",
-      "details": "Actividad en Plaza de Santiago y sus alrededores, Gáldar. Consulta los detalles y posibles cambios con la organización.",
+      "details": "El Mercado Agrícola de Gáldar, una iniciativa impulsada por la Concejalía de Desarrollo Socioeconómico del Ayuntamiento de Gáldar, dirigida por Tine Martín Ojeda, regresa este domingo a la Plaza de Santiago. El evento, ofrece un espacio para la venta de los mejores productos de nuestra tierra cada quince días en la Plaza de Santiago y sus alrededores, siempre los domingos. El evento se desarrollará en horario de 9:00 a 13:30 horas y reunirá a",
       "lat": 28.145,
       "lng": -15.654,
       "accuracy": "municipality",
@@ -8796,7 +8796,7 @@
       "image_alt": "EL MONAGUILLO – EFECTIVIWONDER",
       "image_origin": "TuReservaOnline",
       "image_status": "official_remote",
-      "organizer_url": ""
+      "organizer_url": "https://www.tureservaonline.es/es/events/el-monaguillo-efectiviwonder"
     },
     {
       "id": 520,
@@ -9126,7 +9126,7 @@
       "image_alt": "CARNAVAL DE CADIZ \" LAS CHIRIGOTA DEL PELUCA EN INGENIO\"",
       "image_origin": "TuReservaOnline",
       "image_status": "official_remote",
-      "organizer_url": ""
+      "organizer_url": "https://www.tureservaonline.es/es/events/carnaval-de-cadiz-las-chirigota-del-peluca-en-ingenio"
     },
     {
       "id": 1142,
@@ -9261,7 +9261,7 @@
       "organizer_url": ""
     }
   ],
-  "generated_at": "2026-11-30T17:21:53+00:00",
+  "generated_at": "2026-11-30T18:23:01+00:00",
   "timezone": "Atlantic/Canary",
   "verified_sources": 48
 }
