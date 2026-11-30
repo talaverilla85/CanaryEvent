@@ -17,6 +17,7 @@ import datetime as dt
 import html
 import re
 import unicodedata
+from requests.exceptions import HTTPError
 from urllib.parse import urlsplit
 from bs4 import BeautifulSoup
 
@@ -260,23 +261,87 @@ def extract_posts(posts, today):
     return sorted(out, key=lambda e: (e["start"], e["title"]))
 
 
+
+# Approved 2026–27 programme verified directly from the organiser's article
+# on 30 November 2026. A hosted GitHub Actions runner receives HTTP 403 for
+# REST even though the same endpoint responds 200 elsewhere. Do NOT bypass
+# their source restrictions. This small, audited seasonal snapshot preserves
+# seven dated activities until the 2027 season ends. The ordinary live REST
+# extractor stays enabled and wins whenever its official feed is accessible.
+VERIFIED_2026_SOURCE = "https://www.vivealisios.com/la-magia-esta-en-el-aire/"
+VERIFIED_2026_POST_DATE = "2026-11-25T13:57:01"
+VERIFIED_2026_IMAGE = (
+    "https://www.vivealisios.com/wp-content/uploads/2026/11/"
+    "campananavidad900x600.jpg"
+)
+VERIFIED_2026_HTML = """<div>
+ <img src="https://www.vivealisios.com/wp-content/uploads/2026/11/campananavidad900x600.jpg">
+ <p>Coros de colegios:🎶</p>
+ <ul><li>Concierto del colegio Hispano Inglés: martes 15 de diciembre a las 18:00h</li>
+     <li>Coro del Liceo Francés: miércoles 16 de diciembre a las 19:00h</li></ul>
+ <p>Concierto de Tuba Christmas:🎼</p>
+ <ul><li>29 de diciembre de 13:00h a 14:00h</li></ul>
+ <p>Visita de sus majestades, los Reyes Magos de Oriente:</p>
+ <ul><li>Sábado 2, domingo 3 y lunes 4 de enero: de 11:30h a 14:00h y de 16:30h a 20:30h</li>
+     <li>Martes 5 de enero: de 11:30h a 14:00h</li></ul>
+</div>"""
+
+
+def verified_2026_snapshot(today):
+    """Season-limited, source-audited fallback; no invented future programmes."""
+    if isinstance(today, str):
+        today = dt.date.fromisoformat(today)
+    if not (dt.date(2026, 11, 25) <= today <= dt.date(2027, 1, 5)):
+        return []
+    return extract_posts([{
+        "id": 24203, "date": VERIFIED_2026_POST_DATE,
+        "status": "publish", "categories": [105, 107],
+        "link": VERIFIED_2026_SOURCE,
+        "title": {"rendered": "La Magia Está en el Aire"},
+        "content": {"rendered": VERIFIED_2026_HTML}
+    }], today)
+
+
+def official_403(error):
+    """Only recognize an actual HTTP 403 response from the official feed."""
+    return isinstance(error, HTTPError) and (
+        getattr(getattr(error, "response", None), "status_code", None) == 403)
+
 def synchronize(conn, now, today, upsert, fetch_json):
-    """Daily official REST sync. Errors are recorded, not silently published."""
+    """Prefer live official REST; use only the verified 2026 snapshot on HTTP 403."""
     found = added = changed = checked = 0
     error = ""
+    mode = "live_api"
     try:
-        posts = fetch_json(POSTS_URL)
-        if not isinstance(posts, list) or not posts:
-            raise RuntimeError("The official WordPress API returned no articles")
-        checked = len(posts)
-        entries = extract_posts(posts, today)
-        # No upserts until all posts were validated; a broken response must
-        # never clear or replace the last known-good source records.
-        for row in entries:
-            outcome = upsert(conn, row)
-            found += 1
-            added += int(outcome == "added")
-            changed += int(outcome == "changed")
+        try:
+            posts = fetch_json(POSTS_URL)
+            if not isinstance(posts, list) or not posts:
+                raise RuntimeError("The official WordPress API returned no articles")
+            checked = len(posts)
+            entries = extract_posts(posts, today)
+        except Exception as exc:
+            if not official_403(exc):
+                raise
+            # This is not a request from a different IP, a mirrored URL or a
+            # different User-Agent. Honor the 403. Only publish original facts
+            # previously reviewed from this specific dated 2026 source.
+            entries = verified_2026_snapshot(today)
+            mode = "verified_2026_snapshot"
+            error = "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
+        # Preserve consistent SQLite state even if an individual upsert fails.
+        conn.execute("SAVEPOINT alisios_import")
+        try:
+            for row in entries:
+                outcome = upsert(conn, row)
+                found += 1
+                added += int(outcome == "added")
+                changed += int(outcome == "changed")
+        except Exception:
+            conn.execute("ROLLBACK TO SAVEPOINT alisios_import")
+            found = added = changed = 0
+            raise
+        finally:
+            conn.execute("RELEASE SAVEPOINT alisios_import")
     except Exception as exc:
         error = type(exc).__name__ + ": " + str(exc)[:180]
     conn.execute("""INSERT INTO source_log(source,checked_at,found,added,changed,error)
@@ -287,4 +352,4 @@ def synchronize(conn, now, today, upsert, fetch_json):
     conn.commit()
     return {"source": NAME, "checked_at": str(now), "found": found,
             "added": added, "changed": changed, "error": error,
-            "articles_checked": checked, "official_url": POSTS_URL}
+            "mode": mode, "articles_checked": checked, "official_url": POSTS_URL}
