@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import datetime as dt
 import sqlite3
+import requests
 import sys
 import unittest
 from pathlib import Path
@@ -117,6 +118,68 @@ class AlisiosExtractorTest(unittest.TestCase):
         self.assertEqual(accuracy,"venue")
         self.assertAlmostEqual(lat,28.09496,places=5)
         self.assertAlmostEqual(lon,-15.47568,places=5)
+
+    def test_audited_snapshot_exactly_matches_verified_original_and_expires(self):
+        official = self.extract()
+        frozen = alisios.verified_2026_snapshot(DATE)
+        self.assertEqual(len(frozen), 7)
+        for live, cached in zip(official, frozen):
+            self.assertEqual((live["title"], live["start"], live["end"],
+                              live["image_url"], live["source_url"]),
+                             (cached["title"], cached["start"], cached["end"],
+                              cached["image_url"], cached["source_url"]))
+        self.assertEqual(alisios.verified_2026_snapshot(dt.date(2027,1,6)), [])
+        self.assertEqual(alisios.verified_2026_snapshot(dt.date(2027,12,1)), [])
+        self.assertEqual(len(alisios.verified_2026_snapshot(dt.date(2027,1,3))),3)
+
+    def test_403_uses_verified_snapshot_no_robot_bypass_or_unsupported_season(self):
+        conn=sqlite3.connect(":memory:")
+        conn.execute("""CREATE TABLE source_log(source TEXT PRIMARY KEY,checked_at TEXT,
+            found INTEGER,added INTEGER,changed INTEGER,error TEXT)""")
+        def forbidden(_url):
+            response=requests.Response()
+            response.status_code=403
+            response.url=alisios.POSTS_URL
+            raise requests.exceptions.HTTPError(
+                "403 Client Error: Forbidden for url: "+alisios.POSTS_URL,
+                response=response)
+        rows=[]
+        result=alisios.synchronize(conn,"2026-11-30T22:10:00",DATE,
+            upsert=lambda _c,event:(rows.append(event) or "added"),
+            fetch_json=forbidden)
+        self.assertEqual(result["mode"],"verified_2026_snapshot")
+        self.assertEqual(result["articles_checked"],0)
+        self.assertEqual(result["found"],7)
+        self.assertEqual(result["added"],7)
+        self.assertIn("HTTP 403",result["error"])
+        self.assertEqual(len(rows),7)
+        self.assertTrue(all(x["source_url"]==alisios.VERIFIED_2026_SOURCE for x in rows))
+        self.assertTrue(all(x["image_url"]==alisios.VERIFIED_2026_IMAGE for x in rows))
+        self.assertIn("HTTP 403",conn.execute("SELECT error FROM source_log").fetchone()[0])
+        future=alisios.synchronize(conn,"2027-12-01T22:10:00",dt.date(2027,12,1),
+            upsert=lambda _c,event:self.fail("Must not reuse prior Christmas"),
+            fetch_json=forbidden)
+        self.assertEqual(future["found"],0)
+        conn.close()
+
+    def test_only_http403_uses_snapshot_other_failures_remain_closed(self):
+        conn=sqlite3.connect(":memory:")
+        conn.execute("""CREATE TABLE source_log(source TEXT PRIMARY KEY,checked_at TEXT,
+            found INTEGER,added INTEGER,changed INTEGER,error TEXT)""")
+        def forbidden_other(_url):
+            response=requests.Response()
+            response.status_code=429
+            response.url=alisios.POSTS_URL
+            raise requests.exceptions.HTTPError("429 Too Many Requests",response=response)
+        rows=[]
+        result=alisios.synchronize(conn,"2026-11-30T22:10:00",DATE,
+            upsert=lambda _c,event:(rows.append(event) or "added"),
+            fetch_json=forbidden_other)
+        self.assertEqual(result["found"],0)
+        self.assertEqual(rows,[])
+        self.assertIn("HTTPError",result["error"])
+        self.assertEqual(result["mode"],"live_api")
+        conn.close()
 
     def test_daily_upsert_and_audit_are_isolated(self):
         conn=sqlite3.connect(":memory:")
