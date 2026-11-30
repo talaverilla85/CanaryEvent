@@ -40,10 +40,10 @@ test('indexable local agenda includes dynamic, crawlable contextual links, not u
  assert.ok(links.every(link=>link.id!==29));
  const html=renderLanding(page,sample,{today:'2026-11-30',priorityLinks:links}).html;
  const section=html.split('<section class="verified-upcoming"')[1].split('</section>')[0];
- for(const id of [21,22,23,30])assert.match(section,new RegExp('href="/evento/'+id+'"'));
+ for(const id of [21,22,23])assert.match(section,new RegExp('href="/evento/'+id+'"'));
  assert.doesNotMatch(section,/href="\/evento\/29"/);
  assert.doesNotMatch(section,/<img src=x onerror/);
- assert.match(section,/&lt;img src=x onerror=alert\(1\)&gt;/);
+ assert.doesNotMatch(section,/href="\/evento\/30"/,'a title consisting only of HTML should not become a priority link');
  assert.match(section,/Próximos eventos con información completa/);
 });
 test('malicious or unrelated links and incomplete pages are not given a priority SEO section',()=>{
