@@ -1,6 +1,6 @@
 import { db } from '../lib/admin-auth.js';
-import { pageForKey, renderLanding, renderIntentSitemap } from '../lib/seo-pages.js';
-import { parseEventId, eventPageRemoved, renderEventPage, renderEventSitemap } from '../lib/event-seo.js';
+import { pageForKey, renderLanding, renderIntentSitemap, upcomingEvents } from '../lib/seo-pages.js';
+import { parseEventId, eventPageRemoved, renderEventPage, renderEventSitemap, priorityEventLinks } from '../lib/event-seo.js';
 import { renderMallPage, renderMallSitemap, mallNavigationLinks } from '../lib/mall-seo.js';
 export default async function handler(req,res) {
   const pageKey = typeof req.query?.page === 'string' ? req.query.page : '';
@@ -144,7 +144,8 @@ export default async function handler(req,res) {
       }
       const rendered=renderLanding(seoPage,events,{
         sponsor:christmasAd,
-        mallLinks:seoPage.kind==='christmas' ? mallNavigationLinks(events) : []
+        mallLinks:seoPage.kind==='christmas' ? mallNavigationLinks(events) : [],
+        priorityLinks:priorityEventLinks(upcomingEvents(events,seoPage))
       });
       res.setHeader('Content-Type','text/html; charset=utf-8');
       res.setHeader('Cache-Control','public, s-maxage=300, stale-while-revalidate=600');

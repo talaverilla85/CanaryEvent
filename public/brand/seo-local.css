@@ -158,3 +158,16 @@ h2{font:800 clamp(24px,3.4vw,36px)/1.15 'Outfit',sans-serif;letter-spacing:-.9px
  .christmas-sponsored-copy small{font-size:11px}
  .christmas-sponsored-cta{padding:8px 12px;font-size:11px}
 }
+
+/* Crawlable, useful links to detailed upcoming event pages from contextual agendas. */
+.verified-upcoming{margin:0 0 24px;padding:22px 24px;border:1px solid #dce8e7;background:#f8fcfb;border-radius:18px}
+.verified-upcoming h2{font-size:clamp(20px,2.4vw,25px);color:#10364d;margin:0 0 6px}
+.verified-upcoming>p{font-size:13px;color:#52727b;margin:0 0 14px}
+.verified-upcoming ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.verified-upcoming li{min-width:0}
+.verified-upcoming li a{display:flex;flex-direction:column;gap:5px;height:100%;border:1px solid #dce8e7;background:#fff;border-radius:11px;padding:12px 14px;text-decoration:none;color:#104b64}
+.verified-upcoming li a:hover{border-color:#08859a;background:#f3fbfc}
+.verified-upcoming li a:focus-visible{outline:3px solid #0783a3;outline-offset:2px}
+.verified-upcoming li strong{font-size:13px;line-height:1.35}
+.verified-upcoming li span{font-size:11px;color:#5a757e;line-height:1.4}
+@media(max-width:620px){.verified-upcoming{padding:16px}.verified-upcoming ul{grid-template-columns:1fr}}
