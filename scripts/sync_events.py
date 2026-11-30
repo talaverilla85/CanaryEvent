@@ -70,6 +70,7 @@ import ingenio_juvenil_program
 import event_enrichment
 import shopping_centres_gc
 import mogan_mall_official
+import alisios_official
 from event_images import listing_image,image_fields
 from catalog_changes import compare_public_catalogs, read_published
 
@@ -160,6 +161,18 @@ def get_html(url):
     r.raise_for_status()
     if len(r.content)>2_500_000:raise ValueError("document too big")
     return BeautifulSoup(r.content,"html.parser")
+
+def get_json(url):
+    """Strict robots-aware fetch for public official JSON feeds, no bypass."""
+    allowed(url)
+    headers = dict(HEADERS, Accept="application/json")
+    r = requests.get(url, headers=headers, timeout=23, allow_redirects=False)
+    r.raise_for_status()
+    if len(r.content) > 2_500_000:
+        raise ValueError("JSON feed too big")
+    if "application/json" not in r.headers.get("Content-Type", "").lower():
+        raise ValueError("Expected official JSON response")
+    return r.json()
 
 def clean(text,maxchars=250):
     return " ".join(str(text or "").split())[:maxchars]
@@ -563,9 +576,15 @@ def run():
         mogan_result = mogan_mall_official.synchronize(
             conn, NOW, TODAY, upsert=upsert)
         results.append(mogan_result)
+        # Alisios WordPress REST has the recent posts missing from its cached
+        # Novedades archive. Only exact dated official activities are published;
+        # embedded official JPEGs stay remote, never archived to Drive.
+        alisios_result = alisios_official.synchronize(
+            conn, NOW, TODAY, upsert=upsert, fetch_json=get_json)
+        results.append(alisios_result)
         print("Shopping centre official events:",
               mall_result, eci_result, eci_shows_result,
-              siete_palmas_result, mogan_result)
+              siete_palmas_result, mogan_result, alisios_result)
 
         # Original organizers publish precise hours and hall names. These
         # cultural sources bring concert, theatre and musical sessions missing
