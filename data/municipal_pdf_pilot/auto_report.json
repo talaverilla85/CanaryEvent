@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T14:30:06.418668+00:00",
+  "checked_at": "2026-11-30T17:21:42.071980+00:00",
   "mode": "api",
   "model": "gpt-6-luna",
   "api_calls": 0,
@@ -7,8 +7,8 @@
   "documents": [],
   "errors": [],
   "deferred": [],
-  "archived_this_run": 4,
-  "pending_review_count": 6,
+  "archived_this_run": 6,
+  "pending_review_count": 0,
   "auto_verified_count": 0,
-  "archived_count": 84
+  "archived_count": 90
 }

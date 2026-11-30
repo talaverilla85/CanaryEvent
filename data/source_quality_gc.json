@@ -1,22 +1,22 @@
 {
-  "checked_at": "2026-11-29T14:30:29+00:00",
+  "checked_at": "2026-11-30T17:21:53+00:00",
   "quality_counts": {
-    "publicados": 420,
-    "recintos_sin_verificar": 26,
+    "publicados": 416,
+    "recintos_sin_verificar": 25,
     "programas_y_fichas_por_revisar": 6,
-    "precios_sin_confirmar": 299,
-    "distancia_a_centro_municipal": 253,
-    "fuentes_con_error": 2,
+    "precios_sin_confirmar": 296,
+    "distancia_a_centro_municipal": 251,
+    "fuentes_con_error": 4,
     "duplicados_potenciales": 0
   },
   "sources": [
     {
       "source": "Ayuntamiento de Ingenio",
       "estado": "operativa",
-      "publicados": 11,
+      "publicados": 10,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 4,
-      "distancia_al_centro_municipal": 11,
+      "distancia_al_centro_municipal": 10,
       "fichas_leidas_en_esta_ejecucion": 11,
       "error": ""
     },
@@ -42,22 +42,22 @@
     },
     {
       "source": "Circuito de Artes Escénicas GC",
-      "estado": "operativa",
-      "publicados": 1,
+      "estado": "error",
+      "publicados": 0,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 1,
-      "distancia_al_centro_municipal": 1,
-      "fichas_leidas_en_esta_ejecucion": 1,
-      "error": ""
+      "precio_sin_confirmar": 0,
+      "distancia_al_centro_municipal": 0,
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "No verified entries; parser or page may have changed"
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
       "estado": "operativa",
-      "publicados": 48,
+      "publicados": 46,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 48,
+      "precio_sin_confirmar": 46,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 46,
+      "fichas_leidas_en_esta_ejecucion": 44,
       "error": ""
     },
     {
@@ -93,22 +93,22 @@
     {
       "source": "Centro Comercial Mogán Mall · Agenda de Navidad 2026",
       "estado": "operativa",
-      "publicados": 42,
+      "publicados": 41,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 42,
-      "distancia_al_centro_municipal": 42,
-      "fichas_leidas_en_esta_ejecucion": 42,
+      "precio_sin_confirmar": 41,
+      "distancia_al_centro_municipal": 41,
+      "fichas_leidas_en_esta_ejecucion": 41,
       "error": ""
     },
     {
       "source": "LPA Cultura · agenda municipal oficial",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 1,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 1,
-      "fichas_leidas_en_esta_ejecucion": 1,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "RuntimeError"
     },
     {
       "source": "Sociedad Filarmónica de Las Palmas · conciertos",
@@ -137,17 +137,17 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 17,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 8,
+      "fichas_leidas_en_esta_ejecucion": 17,
       "error": ""
     },
     {
       "source": "Teatro Cuyás · agenda oficial",
       "estado": "operativa",
-      "publicados": 25,
+      "publicados": 26,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 25,
-      "distancia_al_centro_municipal": 25,
-      "fichas_leidas_en_esta_ejecucion": 26,
+      "precio_sin_confirmar": 26,
+      "distancia_al_centro_municipal": 26,
+      "fichas_leidas_en_esta_ejecucion": 27,
       "error": ""
     },
     {
@@ -303,11 +303,11 @@
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "estado": "operativa",
-      "publicados": 26,
-      "recinto_sin_verificar": 9,
-      "precio_sin_confirmar": 26,
-      "distancia_al_centro_municipal": 26,
-      "fichas_leidas_en_esta_ejecucion": 33,
+      "publicados": 28,
+      "recinto_sin_verificar": 8,
+      "precio_sin_confirmar": 28,
+      "distancia_al_centro_municipal": 28,
+      "fichas_leidas_en_esta_ejecucion": 35,
       "error": ""
     },
     {
@@ -367,7 +367,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 4,
+      "fichas_leidas_en_esta_ejecucion": 3,
       "error": ""
     },
     {
@@ -433,10 +433,10 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "sin_resultados_en_esta_revision",
-      "publicados": 95,
+      "publicados": 94,
       "recinto_sin_verificar": 13,
-      "precio_sin_confirmar": 78,
-      "distancia_al_centro_municipal": 46,
+      "precio_sin_confirmar": 77,
+      "distancia_al_centro_municipal": 45,
       "fichas_leidas_en_esta_ejecucion": 0,
       "error": ""
     },
@@ -447,7 +447,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 65,
-      "fichas_leidas_en_esta_ejecucion": 93,
+      "fichas_leidas_en_esta_ejecucion": 91,
       "error": ""
     },
     {
@@ -517,7 +517,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 17,
+      "fichas_leidas_en_esta_ejecucion": 18,
       "error": ""
     },
     {
@@ -532,6 +532,14 @@
     }
   ],
   "reported_errors": [
+    {
+      "source": "Circuito de Artes Escénicas GC",
+      "error": "No verified entries; parser or page may have changed"
+    },
+    {
+      "source": "LPA Cultura · agenda municipal oficial",
+      "error": "RuntimeError"
+    },
     {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",
       "error": "Galdar calendar returned no future structured events"
@@ -548,7 +556,7 @@
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "count": 9
+      "count": 8
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
@@ -643,14 +651,6 @@
       "municipality": "Arucas",
       "source_name": "Ayuntamiento de Arucas · agenda municipal",
       "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=T1RrNE5nPT0="
-    },
-    {
-      "id": 795,
-      "title": "Santa Brígida con Vinos 2026 (programa)",
-      "start": "2026-11-01",
-      "municipality": "Santa Brígida",
-      "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "source_url": "https://eventos.santabrigida.es/eventos/santa-brigida-con-vinos-2026-programa/"
     },
     {
       "id": 968,
@@ -755,6 +755,14 @@
       "municipality": "Santa Brígida",
       "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "source_url": "https://eventos.santabrigida.es/eventos/concierto-de-navidad-de-la-banda-de-musica-de-santa-brigida/"
+    },
+    {
+      "id": 420,
+      "title": "Exposición \\\"CONFLUENCIA\\\"",
+      "start": "2027-01-08T20:00:00",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270108-0001/exposicion-confluencia"
     }
   ],
   "guidance": [

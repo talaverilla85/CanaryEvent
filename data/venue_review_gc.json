@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T14:30:29+00:00",
-  "not_published": 26,
+  "updated_at": "2026-11-30T17:21:53+00:00",
+  "not_published": 25,
   "note": "Actividades sin recinto verificado: guardadas en SQLite para revisar el organizador; no se publican como planes completos.",
   "events": [
     {
@@ -132,18 +132,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Ayuntamiento de Arucas · agenda municipal",
       "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=T1RrNE5nPT0=",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 795,
-      "title": "Santa Brígida con Vinos 2026 (programa)",
-      "start": "2026-11-01",
-      "end": "2026-11-29",
-      "municipality": "Santa Brígida",
-      "venue": "Santa Brígida",
-      "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "source_url": "https://eventos.santabrigida.es/eventos/santa-brigida-con-vinos-2026-programa/",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
