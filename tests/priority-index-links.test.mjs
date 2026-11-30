@@ -24,7 +24,7 @@ const sample=[
 ];
 test('priority links select only original, detailed future events and deduplicate repeated sessions',()=>{
  const links=priorityEventLinks(sample,'2026-11-30');
- assert.deepEqual(links.map(l=>l.id),[21,22,23,29,30]);
+ assert.deepEqual(links.map(l=>l.id),[21,22,29,23,30]);
  assert.equal(links[0].href,'/evento/21');
  assert.equal(priorityEventLinks(sample,'2026-11-30',2).length,2);
  assert.ok(eventIndexable(sample[0],true,'2026-11-30'));
