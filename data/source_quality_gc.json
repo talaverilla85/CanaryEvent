@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T07:19:26+00:00",
+  "checked_at": "2026-12-01T07:39:28+00:00",
   "quality_counts": {
     "publicados": 545,
     "recintos_sin_verificar": 24,
@@ -522,6 +522,16 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
+      "estado": "sin_resultados_en_esta_revision",
+      "publicados": 0,
+      "recinto_sin_verificar": 0,
+      "precio_sin_confirmar": 0,
+      "distancia_al_centro_municipal": 0,
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": ""
+    },
+    {
+      "source": "IA · recuperación de extractores oficiales",
       "estado": "sin_resultados_en_esta_revision",
       "publicados": 0,
       "recinto_sin_verificar": 0,

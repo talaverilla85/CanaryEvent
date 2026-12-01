@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-01T07:19:26+00:00",
+  "checked_at": "2026-12-01T07:39:28+00:00",
   "active_events": 614,
-  "pending": 498,
+  "pending": 470,
   "checked": 28,
   "verified": 2,
   "restored": 29,
   "newly_eligible": 0,
-  "one_seo_gap": 248,
+  "one_seo_gap": 249,
   "two_seo_gaps": 270,
-  "near_ready": 518,
+  "near_ready": 519,
   "checked_by_priority": {
     "one": 14,
     "two": 7,
@@ -16,19 +16,19 @@
     "polish": 3
   },
   "requests": 16,
-  "cooldown_skipped": 116,
+  "cooldown_skipped": 144,
   "missing_by_field": {
-    "hora": 121,
+    "hora": 120,
     "recinto": 24,
     "ubicacion": 412,
-    "descripcion": 356,
-    "cartel": 127,
+    "descripcion": 355,
+    "cartel": 126,
     "precio": 484
   },
   "outcomes": {
     "verified": 2,
-    "no_matching_evidence": 18,
+    "no_matching_evidence": 16,
     "source_failed": 0,
-    "no_eligible_source": 8
+    "no_eligible_source": 10
   }
 }
