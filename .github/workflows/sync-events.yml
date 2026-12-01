@@ -10,6 +10,8 @@ on:
       - "scripts/sync_events.py"
       - "scripts/event_copy_quality.py"
       - "scripts/event_enrichment.py"
+      - "scripts/event_schema_facts.py"
+      - "data/event_schema_facts.json"
       - "scripts/shopping_centres_gc.py"
       - "scripts/mogan_mall_official.py"
       - "scripts/catalog_changes.py"

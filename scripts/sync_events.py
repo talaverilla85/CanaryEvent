@@ -70,6 +70,7 @@ import venue_quality
 import organizer_venues
 import ingenio_juvenil_program
 import event_enrichment
+import event_schema_facts
 import shopping_centres_gc
 import mogan_mall_official
 import alisios_official
@@ -1335,6 +1336,17 @@ def run():
     print(f"Verified direct event source links restored: {link_fixed}")
     media_filled=curated_official_images.apply(events)
     print(f"Audited event-specific original images restored: {media_filled}")
+    # Optional Search Console Event properties: reuse reviewed season facts
+    # and bounded exact-source evidence, without changing original catalogue rows.
+    try:
+        with sqlite3.connect(DB) as schema_conn:
+            schema_report=event_schema_facts.collect(schema_conn,events,NOW,fetch_html=get_html)
+        results.append({"source":"SEO · datos estructurados de eventos","checked_at":NOW,
+                        "found":schema_report["matched"]+schema_report["reviewed"],
+                        "added":0,"changed":schema_report["matched"],"error":"",**schema_report})
+        print("Event structured data enrichment:",schema_report)
+    except Exception as exc:
+        print("WARN Event structured data enrichment:",type(exc).__name__,file=sys.stderr)
     previous_public=read_published(PUBLIC/"events.json")
     public_changes=compare_public_catalogs(previous_public,events)
     print(f"Public catalog changes: {public_changes}")

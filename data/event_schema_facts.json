@@ -1,0 +1,1107 @@
+{
+  "reviewed_on": "2026-12-01",
+  "note": "Individual session identities and publicly verified facts. Never use a venue as organizer without original programme evidence. Restricted school group activity is not a public Event rich result. Prices reflect published ticket options, not live ticket inventory.",
+  "items": [
+    {
+      "id": 342,
+      "title": "El tiempo contigo",
+      "start": "2026-12-04T19:00:00",
+      "venue": "Teatro Guiniguada",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261201-0000/el-tiempo-contigo",
+      "evidence_url": "https://cultura.icdcultural.org/programacion-guiniguada/el-tiempo-contigo-tenki-no-ko",
+      "end": "2026-12-04T20:52:00",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Filmoteca Canaria",
+        "url": "https://cultura.icdcultural.org/"
+      },
+      "price": 0,
+      "price_label": "Entrada gratuita, previa retirada en taquilla o web",
+      "ticket_url": "https://cultura.icdcultural.org/programacion-guiniguada/el-tiempo-contigo-tenki-no-ko"
+    },
+    {
+      "id": 345,
+      "title": "La Tuerta",
+      "start": "2026-12-03T20:00:00",
+      "venue": "Teatro Guiniguada",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261203-0000/la-tuerta",
+      "evidence_url": "https://cultura.icdcultural.org/programacion-guiniguada/la-tuerta",
+      "end": "2026-12-03T21:40:00",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Teatro Guiniguada",
+        "url": "https://cultura.icdcultural.org/teatro-guiniguada/programacion"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "Aranza Coello"
+        },
+        {
+          "@type": "Person",
+          "name": "Eduardo Feria"
+        },
+        {
+          "@type": "Person",
+          "name": "Cristina Hernández Cruz"
+        },
+        {
+          "@type": "Person",
+          "name": "Sigrid Ojel"
+        }
+      ],
+      "price": 4,
+      "price_label": "4–10 € (tarifa especial de 4 € sujeta a requisitos)",
+      "ticket_url": "https://entradas.elteatroguiniguada.com/es/la-tuerta-20261203-2000"
+    },
+    {
+      "id": 354,
+      "title": "El cuchillo canario a través de la historia. Demostraciones en vivo",
+      "start": "2026-12-05T12:00:00",
+      "venue": "Museo Elder",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261205-0002/el-cuchillo-canario-a-traves-de-la-historia-demostraciones-en-vivo",
+      "evidence_url": "https://wptpv.museoelder.es/evento/el-cuchillo-canario-a-traves-de-la-historia-demostraciones-en-vivo-6/",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Museo Elder de la Ciencia y la Tecnología",
+        "url": "https://www.museoelder.es/"
+      },
+      "performer": {
+        "@type": "Person",
+        "name": "Manuel González Perera"
+      }
+    },
+    {
+      "id": 375,
+      "title": "Liberté, el despertar del ser",
+      "start": "2026-12-12T20:00:00",
+      "venue": "Teatro Guiniguada",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261212-0010/liberte-el-despertar-del-ser",
+      "evidence_url": "https://cultura.icdcultural.org/programacion-guiniguada/liberte-el-despertar-del-ser",
+      "end": "2026-12-12T21:35:00",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Teatro Guiniguada",
+        "url": "https://cultura.icdcultural.org/teatro-guiniguada/programacion"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Compañía Flamenca Rocío Pozo"
+      },
+      "price": 15,
+      "price_label": "15 € (descuentos y tarifa especial sujetos a requisitos y disponibilidad)",
+      "ticket_url": "https://entradas.elteatroguiniguada.com/es/liberte-el-despertar-del-ser-20261212-2000"
+    },
+    {
+      "id": 447,
+      "title": "Mujeres que investigan: ciencia, tecnología y futuro. Actividad para centros Educativos",
+      "start": "2027-02-11T10:00:00",
+      "venue": "Museo Elder",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270211-0000/mujeres-que-investigan-ciencia-tecnologia-y-futuro-actividad-para-centros-educativos",
+      "evidence_url": "https://wptpv.museoelder.es/evento/mujeres-que-investigan-ciencia-tecnologia-y-futuro-actividad-para-centros-educativos/",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Museo Elder de la Ciencia y la Tecnología",
+        "url": "https://www.museoelder.es/"
+      },
+      "restricted": true
+    },
+    {
+      "id": 657,
+      "title": "Abián Díaz",
+      "start": "2026-12-04T19:00:00",
+      "venue": "Teatro Pérez Galdós",
+      "source_url": "https://teatroperezgaldos.es/evento/abian-diaz",
+      "evidence_url": "https://teatroperezgaldos.es/evento/abian-diaz",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Teatro Pérez Galdós",
+        "url": "https://teatroperezgaldos.es/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "Abián Díaz"
+        }
+      ],
+      "ticket_url": "https://teatroperezgaldos.es/evento/abian-diaz",
+      "end": "2026-12-04T20:20:00",
+      "end_estimated": true,
+      "sessions": [
+        "19:00",
+        "21:30"
+      ]
+    },
+    {
+      "id": 659,
+      "title": "Memoria de pez",
+      "start": "2026-12-12T18:00:00",
+      "venue": "Teatro Pérez Galdós",
+      "source_url": "https://teatroperezgaldos.es/evento/memoria-de-pez",
+      "evidence_url": "https://teatroperezgaldos.es/evento/memoria-de-pez",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Teatro Pérez Galdós",
+        "url": "https://teatroperezgaldos.es/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "José Luis Massó"
+        },
+        {
+          "@type": "Person",
+          "name": "Abel Goya"
+        },
+        {
+          "@type": "Person",
+          "name": "Gracia Flores"
+        },
+        {
+          "@type": "Person",
+          "name": "Mararía González"
+        }
+      ],
+      "ticket_url": "https://teatroperezgaldos.es/evento/memoria-de-pez"
+    },
+    {
+      "id": 660,
+      "title": "Memoria de pez",
+      "start": "2026-12-13T12:00:00",
+      "venue": "Teatro Pérez Galdós",
+      "source_url": "https://teatroperezgaldos.es/evento/memoria-de-pez",
+      "evidence_url": "https://teatroperezgaldos.es/evento/memoria-de-pez",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Teatro Pérez Galdós",
+        "url": "https://teatroperezgaldos.es/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "José Luis Massó"
+        },
+        {
+          "@type": "Person",
+          "name": "Abel Goya"
+        },
+        {
+          "@type": "Person",
+          "name": "Gracia Flores"
+        },
+        {
+          "@type": "Person",
+          "name": "Mararía González"
+        }
+      ],
+      "ticket_url": "https://teatroperezgaldos.es/evento/memoria-de-pez"
+    },
+    {
+      "id": 661,
+      "title": "Mímesis. La familia",
+      "start": "2026-12-18T20:00:00",
+      "venue": "Teatro Pérez Galdós",
+      "source_url": "https://teatroperezgaldos.es/evento/mimesis-la-familia",
+      "evidence_url": "https://teatroperezgaldos.es/evento/mimesis-la-familia",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Teatro Pérez Galdós",
+        "url": "https://teatroperezgaldos.es/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "María Quintana"
+        },
+        {
+          "@type": "Person",
+          "name": "María Filomena"
+        },
+        {
+          "@type": "Person",
+          "name": "Paloma Fuentes"
+        },
+        {
+          "@type": "Person",
+          "name": "Saulo Trujillo"
+        },
+        {
+          "@type": "Person",
+          "name": "Hiram Vega"
+        },
+        {
+          "@type": "Person",
+          "name": "Fer Delgado"
+        }
+      ],
+      "ticket_url": "https://teatroperezgaldos.es/evento/mimesis-la-familia",
+      "end": "2026-12-18T21:00:00",
+      "end_estimated": true
+    },
+    {
+      "id": 662,
+      "title": "Carta a Santa Claus",
+      "start": "2026-12-19T17:00:00",
+      "venue": "Teatro Pérez Galdós",
+      "source_url": "https://teatroperezgaldos.es/evento/carta-a-santa-claus",
+      "evidence_url": "https://teatroperezgaldos.es/evento/carta-a-santa-claus",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Teatro Pérez Galdós",
+        "url": "https://teatroperezgaldos.es/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "Ada Rapisarda Santana"
+        },
+        {
+          "@type": "Person",
+          "name": "Pablo Ojeda"
+        },
+        {
+          "@type": "Person",
+          "name": "Gustavo Mendoza"
+        }
+      ],
+      "ticket_url": "https://teatroperezgaldos.es/evento/carta-a-santa-claus",
+      "end": "2026-12-19T18:15:00",
+      "end_estimated": true,
+      "sessions": [
+        "17:00",
+        "19:30"
+      ]
+    },
+    {
+      "id": 663,
+      "title": "Carta a Santa Claus",
+      "start": "2026-12-20T12:00:00",
+      "venue": "Teatro Pérez Galdós",
+      "source_url": "https://teatroperezgaldos.es/evento/carta-a-santa-claus",
+      "evidence_url": "https://teatroperezgaldos.es/evento/carta-a-santa-claus",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Teatro Pérez Galdós",
+        "url": "https://teatroperezgaldos.es/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "Ada Rapisarda Santana"
+        },
+        {
+          "@type": "Person",
+          "name": "Pablo Ojeda"
+        },
+        {
+          "@type": "Person",
+          "name": "Gustavo Mendoza"
+        }
+      ],
+      "ticket_url": "https://teatroperezgaldos.es/evento/carta-a-santa-claus",
+      "end": "2026-12-20T13:15:00",
+      "end_estimated": true,
+      "sessions": [
+        "12:00",
+        "17:00",
+        "19:30"
+      ]
+    },
+    {
+      "id": 664,
+      "title": "Carta a Santa Claus",
+      "start": "2026-12-21T17:00:00",
+      "venue": "Teatro Pérez Galdós",
+      "source_url": "https://teatroperezgaldos.es/evento/carta-a-santa-claus",
+      "evidence_url": "https://teatroperezgaldos.es/evento/carta-a-santa-claus",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Teatro Pérez Galdós",
+        "url": "https://teatroperezgaldos.es/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "Ada Rapisarda Santana"
+        },
+        {
+          "@type": "Person",
+          "name": "Pablo Ojeda"
+        },
+        {
+          "@type": "Person",
+          "name": "Gustavo Mendoza"
+        }
+      ],
+      "ticket_url": "https://teatroperezgaldos.es/evento/carta-a-santa-claus",
+      "end": "2026-12-21T18:15:00",
+      "end_estimated": true
+    },
+    {
+      "id": 665,
+      "title": "Carta a Santa Claus",
+      "start": "2026-12-22T17:00:00",
+      "venue": "Teatro Pérez Galdós",
+      "source_url": "https://teatroperezgaldos.es/evento/carta-a-santa-claus",
+      "evidence_url": "https://teatroperezgaldos.es/evento/carta-a-santa-claus",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Teatro Pérez Galdós",
+        "url": "https://teatroperezgaldos.es/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "Ada Rapisarda Santana"
+        },
+        {
+          "@type": "Person",
+          "name": "Pablo Ojeda"
+        },
+        {
+          "@type": "Person",
+          "name": "Gustavo Mendoza"
+        }
+      ],
+      "ticket_url": "https://teatroperezgaldos.es/evento/carta-a-santa-claus",
+      "end": "2026-12-22T18:15:00",
+      "end_estimated": true,
+      "sessions": [
+        "17:00",
+        "19:30"
+      ]
+    },
+    {
+      "id": 666,
+      "title": "ZENICIENTA by Zalakadula",
+      "start": "2026-12-26T17:00:00",
+      "venue": "Teatro Pérez Galdós",
+      "source_url": "https://teatroperezgaldos.es/evento/zenicienta-by-zalakadula",
+      "evidence_url": "https://teatroperezgaldos.es/evento/zenicienta-by-zalakadula",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Teatro Pérez Galdós",
+        "url": "https://teatroperezgaldos.es/"
+      },
+      "performer": [
+        {
+          "@type": "PerformingGroup",
+          "name": "Zalakadula"
+        }
+      ],
+      "ticket_url": "https://teatroperezgaldos.es/evento/zenicienta-by-zalakadula",
+      "end": "2026-12-26T18:15:00",
+      "end_estimated": true,
+      "sessions": [
+        "17:00",
+        "19:30"
+      ]
+    },
+    {
+      "id": 667,
+      "title": "ZENICIENTA by Zalakadula",
+      "start": "2026-12-27T17:00:00",
+      "venue": "Teatro Pérez Galdós",
+      "source_url": "https://teatroperezgaldos.es/evento/zenicienta-by-zalakadula",
+      "evidence_url": "https://teatroperezgaldos.es/evento/zenicienta-by-zalakadula",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Teatro Pérez Galdós",
+        "url": "https://teatroperezgaldos.es/"
+      },
+      "performer": [
+        {
+          "@type": "PerformingGroup",
+          "name": "Zalakadula"
+        }
+      ],
+      "ticket_url": "https://teatroperezgaldos.es/evento/zenicienta-by-zalakadula",
+      "end": "2026-12-27T18:15:00",
+      "end_estimated": true,
+      "sessions": [
+        "17:00",
+        "19:30"
+      ]
+    },
+    {
+      "id": 668,
+      "title": "ZENICIENTA by Zalakadula",
+      "start": "2026-12-28T17:00:00",
+      "venue": "Teatro Pérez Galdós",
+      "source_url": "https://teatroperezgaldos.es/evento/zenicienta-by-zalakadula",
+      "evidence_url": "https://teatroperezgaldos.es/evento/zenicienta-by-zalakadula",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Teatro Pérez Galdós",
+        "url": "https://teatroperezgaldos.es/"
+      },
+      "performer": [
+        {
+          "@type": "PerformingGroup",
+          "name": "Zalakadula"
+        }
+      ],
+      "ticket_url": "https://teatroperezgaldos.es/evento/zenicienta-by-zalakadula",
+      "end": "2026-12-28T18:15:00",
+      "end_estimated": true,
+      "sessions": [
+        "17:00",
+        "19:30"
+      ]
+    },
+    {
+      "id": 669,
+      "title": "El Fantasma de la Ópera",
+      "start": "2027-01-09T17:00:00",
+      "venue": "Teatro Pérez Galdós",
+      "source_url": "https://teatroperezgaldos.es/evento/el-fantasma-de-la-opera",
+      "evidence_url": "https://teatroperezgaldos.es/evento/el-fantasma-de-la-opera",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Teatro Pérez Galdós",
+        "url": "https://teatroperezgaldos.es/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "Daniel Diges"
+        },
+        {
+          "@type": "Person",
+          "name": "Guillermo Pareja"
+        },
+        {
+          "@type": "Person",
+          "name": "Marta Pineda"
+        },
+        {
+          "@type": "Person",
+          "name": "Enrique R. del Portal"
+        },
+        {
+          "@type": "Person",
+          "name": "Eduardo Santamaría"
+        },
+        {
+          "@type": "Person",
+          "name": "Fran Ortiz"
+        },
+        {
+          "@type": "Person",
+          "name": "Isabel Malavia"
+        },
+        {
+          "@type": "Person",
+          "name": "Inés Mantero"
+        }
+      ],
+      "ticket_url": "https://teatroperezgaldos.es/evento/el-fantasma-de-la-opera",
+      "end": "2027-01-09T19:30:00",
+      "end_estimated": true,
+      "sessions": [
+        "17:00",
+        "21:00"
+      ]
+    },
+    {
+      "id": 670,
+      "title": "El Fantasma de la Ópera",
+      "start": "2027-01-10T16:30:00",
+      "venue": "Teatro Pérez Galdós",
+      "source_url": "https://teatroperezgaldos.es/evento/el-fantasma-de-la-opera",
+      "evidence_url": "https://teatroperezgaldos.es/evento/el-fantasma-de-la-opera",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Teatro Pérez Galdós",
+        "url": "https://teatroperezgaldos.es/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "Daniel Diges"
+        },
+        {
+          "@type": "Person",
+          "name": "Guillermo Pareja"
+        },
+        {
+          "@type": "Person",
+          "name": "Marta Pineda"
+        },
+        {
+          "@type": "Person",
+          "name": "Enrique R. del Portal"
+        },
+        {
+          "@type": "Person",
+          "name": "Eduardo Santamaría"
+        },
+        {
+          "@type": "Person",
+          "name": "Fran Ortiz"
+        },
+        {
+          "@type": "Person",
+          "name": "Isabel Malavia"
+        },
+        {
+          "@type": "Person",
+          "name": "Inés Mantero"
+        }
+      ],
+      "ticket_url": "https://teatroperezgaldos.es/evento/el-fantasma-de-la-opera",
+      "end": "2027-01-10T19:00:00",
+      "end_estimated": true,
+      "sessions": [
+        "16:30",
+        "20:30"
+      ]
+    },
+    {
+      "id": 671,
+      "title": "El Fantasma de la Ópera",
+      "start": "2027-01-13T17:00:00",
+      "venue": "Teatro Pérez Galdós",
+      "source_url": "https://teatroperezgaldos.es/evento/el-fantasma-de-la-opera",
+      "evidence_url": "https://teatroperezgaldos.es/evento/el-fantasma-de-la-opera",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Teatro Pérez Galdós",
+        "url": "https://teatroperezgaldos.es/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "Daniel Diges"
+        },
+        {
+          "@type": "Person",
+          "name": "Guillermo Pareja"
+        },
+        {
+          "@type": "Person",
+          "name": "Marta Pineda"
+        },
+        {
+          "@type": "Person",
+          "name": "Enrique R. del Portal"
+        },
+        {
+          "@type": "Person",
+          "name": "Eduardo Santamaría"
+        },
+        {
+          "@type": "Person",
+          "name": "Fran Ortiz"
+        },
+        {
+          "@type": "Person",
+          "name": "Isabel Malavia"
+        },
+        {
+          "@type": "Person",
+          "name": "Inés Mantero"
+        }
+      ],
+      "ticket_url": "https://teatroperezgaldos.es/evento/el-fantasma-de-la-opera",
+      "end": "2027-01-13T19:30:00",
+      "end_estimated": true,
+      "sessions": [
+        "17:00",
+        "21:00"
+      ]
+    },
+    {
+      "id": 672,
+      "title": "El Fantasma de la Ópera",
+      "start": "2027-01-14T20:30:00",
+      "venue": "Teatro Pérez Galdós",
+      "source_url": "https://teatroperezgaldos.es/evento/el-fantasma-de-la-opera",
+      "evidence_url": "https://teatroperezgaldos.es/evento/el-fantasma-de-la-opera",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Teatro Pérez Galdós",
+        "url": "https://teatroperezgaldos.es/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "Daniel Diges"
+        },
+        {
+          "@type": "Person",
+          "name": "Guillermo Pareja"
+        },
+        {
+          "@type": "Person",
+          "name": "Marta Pineda"
+        },
+        {
+          "@type": "Person",
+          "name": "Enrique R. del Portal"
+        },
+        {
+          "@type": "Person",
+          "name": "Eduardo Santamaría"
+        },
+        {
+          "@type": "Person",
+          "name": "Fran Ortiz"
+        },
+        {
+          "@type": "Person",
+          "name": "Isabel Malavia"
+        },
+        {
+          "@type": "Person",
+          "name": "Inés Mantero"
+        }
+      ],
+      "ticket_url": "https://teatroperezgaldos.es/evento/el-fantasma-de-la-opera",
+      "end": "2027-01-14T23:00:00",
+      "end_estimated": true
+    },
+    {
+      "id": 673,
+      "title": "El Fantasma de la Ópera",
+      "start": "2027-01-15T17:00:00",
+      "venue": "Teatro Pérez Galdós",
+      "source_url": "https://teatroperezgaldos.es/evento/el-fantasma-de-la-opera",
+      "evidence_url": "https://teatroperezgaldos.es/evento/el-fantasma-de-la-opera",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Teatro Pérez Galdós",
+        "url": "https://teatroperezgaldos.es/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "Daniel Diges"
+        },
+        {
+          "@type": "Person",
+          "name": "Guillermo Pareja"
+        },
+        {
+          "@type": "Person",
+          "name": "Marta Pineda"
+        },
+        {
+          "@type": "Person",
+          "name": "Enrique R. del Portal"
+        },
+        {
+          "@type": "Person",
+          "name": "Eduardo Santamaría"
+        },
+        {
+          "@type": "Person",
+          "name": "Fran Ortiz"
+        },
+        {
+          "@type": "Person",
+          "name": "Isabel Malavia"
+        },
+        {
+          "@type": "Person",
+          "name": "Inés Mantero"
+        }
+      ],
+      "ticket_url": "https://teatroperezgaldos.es/evento/el-fantasma-de-la-opera",
+      "end": "2027-01-15T19:30:00",
+      "end_estimated": true,
+      "sessions": [
+        "17:00",
+        "21:00"
+      ]
+    },
+    {
+      "id": 674,
+      "title": "El Fantasma de la Ópera",
+      "start": "2027-01-16T17:00:00",
+      "venue": "Teatro Pérez Galdós",
+      "source_url": "https://teatroperezgaldos.es/evento/el-fantasma-de-la-opera",
+      "evidence_url": "https://teatroperezgaldos.es/evento/el-fantasma-de-la-opera",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Teatro Pérez Galdós",
+        "url": "https://teatroperezgaldos.es/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "Daniel Diges"
+        },
+        {
+          "@type": "Person",
+          "name": "Guillermo Pareja"
+        },
+        {
+          "@type": "Person",
+          "name": "Marta Pineda"
+        },
+        {
+          "@type": "Person",
+          "name": "Enrique R. del Portal"
+        },
+        {
+          "@type": "Person",
+          "name": "Eduardo Santamaría"
+        },
+        {
+          "@type": "Person",
+          "name": "Fran Ortiz"
+        },
+        {
+          "@type": "Person",
+          "name": "Isabel Malavia"
+        },
+        {
+          "@type": "Person",
+          "name": "Inés Mantero"
+        }
+      ],
+      "ticket_url": "https://teatroperezgaldos.es/evento/el-fantasma-de-la-opera",
+      "end": "2027-01-16T19:30:00",
+      "end_estimated": true,
+      "sessions": [
+        "17:00",
+        "21:00"
+      ]
+    },
+    {
+      "id": 675,
+      "title": "El Fantasma de la Ópera",
+      "start": "2027-01-17T16:30:00",
+      "venue": "Teatro Pérez Galdós",
+      "source_url": "https://teatroperezgaldos.es/evento/el-fantasma-de-la-opera",
+      "evidence_url": "https://teatroperezgaldos.es/evento/el-fantasma-de-la-opera",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Teatro Pérez Galdós",
+        "url": "https://teatroperezgaldos.es/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "Daniel Diges"
+        },
+        {
+          "@type": "Person",
+          "name": "Guillermo Pareja"
+        },
+        {
+          "@type": "Person",
+          "name": "Marta Pineda"
+        },
+        {
+          "@type": "Person",
+          "name": "Enrique R. del Portal"
+        },
+        {
+          "@type": "Person",
+          "name": "Eduardo Santamaría"
+        },
+        {
+          "@type": "Person",
+          "name": "Fran Ortiz"
+        },
+        {
+          "@type": "Person",
+          "name": "Isabel Malavia"
+        },
+        {
+          "@type": "Person",
+          "name": "Inés Mantero"
+        }
+      ],
+      "ticket_url": "https://teatroperezgaldos.es/evento/el-fantasma-de-la-opera",
+      "end": "2027-01-17T19:00:00",
+      "end_estimated": true,
+      "sessions": [
+        "16:30",
+        "20:30"
+      ]
+    },
+    {
+      "id": 676,
+      "title": "Mujeres y Hombres del 27",
+      "start": "2027-01-30T20:00:00",
+      "venue": "Teatro Pérez Galdós",
+      "source_url": "https://teatroperezgaldos.es/evento/mujeres-y-hombres-del-27",
+      "evidence_url": "https://teatroperezgaldos.es/evento/mujeres-y-hombres-del-27",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Teatro Pérez Galdós",
+        "url": "https://teatroperezgaldos.es/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "Juan Echanove"
+        },
+        {
+          "@type": "Person",
+          "name": "Luis Santana"
+        },
+        {
+          "@type": "Person",
+          "name": "Víctor Carbajo"
+        }
+      ],
+      "ticket_url": "https://teatroperezgaldos.es/evento/mujeres-y-hombres-del-27",
+      "end": "2027-01-30T21:15:00",
+      "end_estimated": true
+    },
+    {
+      "id": 704,
+      "title": "RESIDENCIAS SIT2 - LA GRIETA de CÍA. ABIÁN HERNÁNDEZ",
+      "start": "2026-12-04T19:30:00",
+      "venue": "Sala Insular de Teatro",
+      "source_url": "https://artesescenicasgrancanaria.com/evento-819-residencias-sit2.html",
+      "evidence_url": "https://salainsulardeteatro.com/evento-819-residencias-sit2.html",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Sala Insular de Teatro",
+        "url": "https://salainsulardeteatro.com/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "Andrea Pérez"
+        },
+        {
+          "@type": "Person",
+          "name": "Emiliana Battista"
+        },
+        {
+          "@type": "Person",
+          "name": "Abián Hernández"
+        }
+      ],
+      "end": "2026-12-04T20:10:00",
+      "end_estimated": true,
+      "price": 10,
+      "price_label": "10 € (precio general anunciado)",
+      "ticket_url": "https://salainsulardeteatro.com/evento-819-residencias-sit2.html"
+    },
+    {
+      "id": 705,
+      "title": "RESIDENCIAS SIT2 - LA GRIETA de CÍA. ABIÁN HERNÁNDEZ",
+      "start": "2026-12-05T19:30:00",
+      "venue": "Sala Insular de Teatro",
+      "source_url": "https://artesescenicasgrancanaria.com/evento-819-residencias-sit2.html",
+      "evidence_url": "https://salainsulardeteatro.com/evento-819-residencias-sit2.html",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Sala Insular de Teatro",
+        "url": "https://salainsulardeteatro.com/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "Andrea Pérez"
+        },
+        {
+          "@type": "Person",
+          "name": "Emiliana Battista"
+        },
+        {
+          "@type": "Person",
+          "name": "Abián Hernández"
+        }
+      ],
+      "end": "2026-12-05T20:10:00",
+      "end_estimated": true,
+      "price": 10,
+      "price_label": "10 € (precio general anunciado)",
+      "ticket_url": "https://salainsulardeteatro.com/evento-819-residencias-sit2.html"
+    },
+    {
+      "id": 706,
+      "title": "RESIDENCIAS SIT3 - RAVE-N de Guaxara Baldassarre",
+      "start": "2026-12-18T19:30:00",
+      "venue": "Sala Insular de Teatro",
+      "source_url": "https://artesescenicasgrancanaria.com/evento-820-residencias-sit3.html",
+      "evidence_url": "https://salainsulardeteatro.com/evento-820-residencias-sit3.html",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Sala Insular de Teatro",
+        "url": "https://salainsulardeteatro.com/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "Guaxara Baldassarre"
+        }
+      ],
+      "end": "2026-12-18T20:30:00",
+      "end_estimated": true
+    },
+    {
+      "id": 707,
+      "title": "RESIDENCIAS SIT3 - RAVE-N de Guaxara Baldassarre",
+      "start": "2026-12-19T19:30:00",
+      "venue": "Sala Insular de Teatro",
+      "source_url": "https://artesescenicasgrancanaria.com/evento-820-residencias-sit3.html",
+      "evidence_url": "https://salainsulardeteatro.com/evento-820-residencias-sit3.html",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Sala Insular de Teatro",
+        "url": "https://salainsulardeteatro.com/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "Guaxara Baldassarre"
+        }
+      ],
+      "end": "2026-12-19T20:30:00",
+      "end_estimated": true
+    },
+    {
+      "id": 708,
+      "title": "NAVIDAD1 - THE GREAT MAGO MANU & XULIO MERINO SHOW",
+      "start": "2026-12-22T19:30:00",
+      "venue": "Sala Insular de Teatro",
+      "source_url": "https://artesescenicasgrancanaria.com/evento-821-navidad1-the.html",
+      "evidence_url": "https://salainsulardeteatro.com/evento-821-navidad1-the.html",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Sala Insular de Teatro",
+        "url": "https://salainsulardeteatro.com/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "Manu Jiménez"
+        },
+        {
+          "@type": "Person",
+          "name": "Xulio Merino"
+        }
+      ],
+      "end": "2026-12-22T20:30:00",
+      "end_estimated": true,
+      "price": 10,
+      "price_label": "10 € (precio general anunciado)",
+      "ticket_url": "https://salainsulardeteatro.com/evento-821-navidad1-the.html"
+    },
+    {
+      "id": 709,
+      "title": "NAVIDAD1 - THE GREAT MAGO MANU & XULIO MERINO SHOW",
+      "start": "2026-12-23T19:30:00",
+      "venue": "Sala Insular de Teatro",
+      "source_url": "https://artesescenicasgrancanaria.com/evento-821-navidad1-the.html",
+      "evidence_url": "https://salainsulardeteatro.com/evento-821-navidad1-the.html",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Sala Insular de Teatro",
+        "url": "https://salainsulardeteatro.com/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "Manu Jiménez"
+        },
+        {
+          "@type": "Person",
+          "name": "Xulio Merino"
+        }
+      ],
+      "end": "2026-12-23T20:30:00",
+      "end_estimated": true,
+      "price": 10,
+      "price_label": "10 € (precio general anunciado)",
+      "ticket_url": "https://salainsulardeteatro.com/evento-821-navidad1-the.html"
+    },
+    {
+      "id": 710,
+      "title": "NAVIDAD2- LOS VIAJES DE FLIP",
+      "start": "2026-12-29T17:00:00",
+      "venue": "Sala Insular de Teatro",
+      "source_url": "https://artesescenicasgrancanaria.com/evento-822-navidad2-los.html",
+      "evidence_url": "https://salainsulardeteatro.com/evento-822-navidad2-los.html",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Sala Insular de Teatro",
+        "url": "https://salainsulardeteatro.com/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "Sara Santana"
+        },
+        {
+          "@type": "Person",
+          "name": "Pedro Pérez"
+        },
+        {
+          "@type": "Person",
+          "name": "Estefanía Mba"
+        },
+        {
+          "@type": "Person",
+          "name": "Gustavo Déniz"
+        }
+      ],
+      "price": 5,
+      "price_label": "5 € (sin descuento)",
+      "ticket_url": "https://salainsulardeteatro.com/evento-822-navidad2-los.html",
+      "sessions": [
+        "16:00",
+        "17:00",
+        "18:00"
+      ],
+      "end": "2026-12-29T17:35:00",
+      "end_estimated": true
+    },
+    {
+      "id": 1182,
+      "title": "Concierto del colegio Hispano Inglés · Navidad en Alisios",
+      "start": "2026-12-15T18:00:00",
+      "venue": "Centro Comercial Alisios",
+      "source_url": "https://www.vivealisios.com/la-magia-esta-en-el-aire/",
+      "evidence_url": "https://www.vivealisios.com/la-magia-esta-en-el-aire/",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Centro Comercial Alisios",
+        "url": "https://www.vivealisios.com/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Colegio Hispano Inglés"
+      }
+    },
+    {
+      "id": 1183,
+      "title": "Coro del Liceo Francés · Navidad en Alisios",
+      "start": "2026-12-16T19:00:00",
+      "venue": "Centro Comercial Alisios",
+      "source_url": "https://www.vivealisios.com/la-magia-esta-en-el-aire/",
+      "evidence_url": "https://www.vivealisios.com/la-magia-esta-en-el-aire/",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Centro Comercial Alisios",
+        "url": "https://www.vivealisios.com/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Coro del Liceo Francés"
+      }
+    },
+    {
+      "id": 1184,
+      "title": "Concierto Tuba Christmas · Navidad en Alisios",
+      "start": "2026-12-29T13:00:00",
+      "venue": "Centro Comercial Alisios",
+      "source_url": "https://www.vivealisios.com/la-magia-esta-en-el-aire/",
+      "evidence_url": "https://www.vivealisios.com/la-magia-esta-en-el-aire/",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Centro Comercial Alisios",
+        "url": "https://www.vivealisios.com/"
+      }
+    }
+  ]
+}
