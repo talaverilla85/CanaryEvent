@@ -532,7 +532,7 @@
       "changed": 0,
       "error": "",
       "poster_readings": 0,
-      "vision_usd": 0.0,
+      "vision_usd": 0,
       "posters_deferred": 0
     },
     {
@@ -552,15 +552,14 @@
         {
           "source": "Ayuntamiento de Gáldar · agenda de Cultura",
           "trigger": "Galdar calendar returned no future structured events",
-          "status": "pdf_visual_review_needed",
+          "status": "no_readable_text",
           "recovered": 0,
           "added": 0,
           "changed": 0,
           "rejected": 0,
           "url": "https://www.galdar.es/event-organizer/concejalia-de-cultura-del-ayuntamiento-de-galdar/",
-          "official_pdf_links": [
-            "https://www.galdar.es/wp-content/uploads/2019/02/Manual-de-Carga-de-Factura-Electrónica-Sede-Electrónica-de-Gáldar.pdf"
-          ]
+          "official_pdf_links": [],
+          "review_note": "Se descartó un manual administrativo de 2019; no corresponde a la agenda cultural."
         },
         {
           "source": "Ayuntamiento de Tejeda · agenda oficial",
