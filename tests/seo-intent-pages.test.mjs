@@ -13,11 +13,11 @@ const official=(id,title,start,extra={})=>({
  ...extra
 });
 
-test('five evergreen intent pages have unique readable URL, title and metadata',()=>{
- const types=['weekend','today','kids','christmas','free'];
- assert.equal(SEO_PAGES.filter(p=>p.kind).length,5);
+test('six evergreen intent pages have unique readable URL, title and metadata',()=>{
+ const types=['weekend','today','kids','christmas','christmas-markets','free'];
+ assert.equal(SEO_PAGES.filter(p=>p.kind).length,6);
  assert.deepEqual(SEO_PAGES.filter(p=>p.kind).map(p=>p.kind),types);
- assert.equal(new Set(SEO_PAGES.map(p=>p.path)).size,10);
+ assert.equal(new Set(SEO_PAGES.map(p=>p.path)).size,11);
  for(const page of SEO_PAGES.filter(p=>p.kind)){
    assert.equal(pageForKey(page.key),page);
    assert.match(page.path,/^\/[a-z-]+$/);

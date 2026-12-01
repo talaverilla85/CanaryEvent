@@ -26,6 +26,7 @@ import official_venue_confirmations
 import ulpgc_cinema_venues
 import official_culture_calendars
 import christmas_markets_verified
+import ai_source_recovery
 import fimc_island_agenda
 import island_eventon_agendas
 import official_stage_agendas
@@ -174,6 +175,25 @@ def get_json(url):
     if "application/json" not in r.headers.get("Content-Type", "").lower():
         raise ValueError("Expected official JSON response")
     return r.json()
+
+def fetch_recovery_document(url,*,pdf=False):
+    # The recovery path fails closed on redirects and unexpected MIME types.
+    allowed(url)
+    headers=dict(HEADERS,Accept="application/pdf" if pdf else "text/html,application/xhtml+xml")
+    limit=8_000_000 if pdf else 2_500_000
+    with requests.get(url,headers=headers,timeout=25,allow_redirects=False,stream=True) as response:
+        if response.status_code!=200:raise RuntimeError("Official source HTTP "+str(response.status_code))
+        mime=response.headers.get("Content-Type","").lower()
+        if (pdf and "pdf" not in mime) or (not pdf and "html" not in mime):raise ValueError("Unexpected official document type")
+        data=bytearray()
+        for chunk in response.iter_content(64*1024):
+            data.extend(chunk)
+            if len(data)>limit:raise ValueError("Official document too big")
+    if pdf and not data.startswith(b"%PDF-"):raise ValueError("Invalid official PDF")
+    return bytes(data)
+
+def fetch_recovery_html(url):return BeautifulSoup(fetch_recovery_document(url),"html.parser")
+def fetch_recovery_pdf(url):return fetch_recovery_document(url,pdf=True)
 
 def clean(text,maxchars=250):
     return " ".join(str(text or "").split())[:maxchars]
@@ -527,6 +547,7 @@ def run():
     with sqlite3.connect(DB) as conn:
         conn.row_factory=sqlite3.Row
         init(conn)
+        prior_source_counts={r['source']:r['found'] for r in conn.execute('SELECT source,found FROM source_log')}
         for src in SOURCES:
             found=added=changed=0; error=""
             try:
@@ -1205,6 +1226,22 @@ def run():
                         "posters_deferred":poster_result["deferred"]})
         conn.commit()
         print("Official event poster venues:",poster_result)
+        # If an official parser genuinely fails (or suffers a suspicious drop),
+        # use the existing IA API as a bounded, evidence-checked backup. This
+        # worker never deletes existing events, bypasses access restrictions,
+        # accepts invented facts, or calls the model during public page views.
+        try:
+            recovery=ai_source_recovery.recover(conn,NOW,TODAY,results,
+                fetch_html=fetch_recovery_html,fetch_pdf=fetch_recovery_pdf,fetch_json=get_json,upsert=upsert,
+                places=PLACES,categorize=category,previous_counts=prior_source_counts)
+            write_json(ROOT/"data"/"ai_source_recovery_gc.json",recovery)
+            results.append(recovery)
+            print("AI_SOURCE_RECOVERY",json.dumps(recovery,ensure_ascii=False))
+        except Exception as exc:
+            conn.rollback()
+            results.append({"source":ai_source_recovery.NAME,"checked_at":NOW,
+                "found":0,"added":0,"changed":0,"error":type(exc).__name__})
+            print("WARN AI source recovery unavailable:",type(exc).__name__,file=sys.stderr)
         # Detect incomplete event facts and revisit the original linked page.
         # Only exact title/date matches in Event JSON-LD can update fields.
         # Searches are bounded to the existing daily worker (never on pageviews).

@@ -164,6 +164,10 @@
       "destination": "/api/catalog?page=navidad"
     },
     {
+      "source": "/mercadillos-navidenos-gran-canaria",
+      "destination": "/api/catalog?page=mercadillos-navidenos"
+    },
+    {
       "source": "/planes-gratis-gran-canaria",
       "destination": "/api/catalog?page=gratis"
     },
