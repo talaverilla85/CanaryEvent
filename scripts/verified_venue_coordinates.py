@@ -17,6 +17,10 @@ import unicodedata
 # In addition to name-matched OSM points, a small number of original
 # event-venue websites publish their exact map pin alongside the address.
 VENUES = (
+    ("San Bartolomé de Tirajana", "Campo n.º 1 de la Ciudad Deportiva Maspalomas",
+     27.76478195, -15.59337616,
+     "https://www.siguetuliga.com/campo/ciudad-deportiva-de-maspalomas-no-1/ruta",
+     "https://www.maspalomas.com/dep-estadios"),
     ("La Aldea de San Nicol\u00e1s", "Centro Municipal de Cultura la Aldea",
      27.98475800, -15.78012000,
      "https://www.google.com/maps?q=27.98475800,-15.78012000",

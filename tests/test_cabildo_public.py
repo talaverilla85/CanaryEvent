@@ -70,4 +70,50 @@ class OfficialCatalogTests(unittest.TestCase):
         self.assertEqual(report["queued_remaining"],0)
         self.assertEqual(report["error"],"")
 
+
+class ShellMetadataTests(unittest.TestCase):
+    def shell(self,url,**changes):
+        import json
+        node={"@type":"Event","url":url,"name":"Navidades del Mundo: Encendido de Navidad y Concierto de The Jacksons",
+            "startDate":"2026-12-06","endDate":"2026-12-06","eventStatus":"https://schema.org/EventScheduled",
+            "location":{"name":"San Bartolomé de Tirajana","address":{"addressLocality":"San Bartolomé de Tirajana"}},
+            "image":[cabildo.BASE+"/controlpanel/files/gridfs/6b0945c81f545e370d384e09"]}
+        node.update(changes)
+        return '<script type="application/ld+json">'+json.dumps(node)+'</script>'
+
+    def extract(self,html,url=cabildo.JACKSON_URL):
+        return cabildo.extract_factual_event(html,url,dt.date(2026,12,1),app.PLACES,app.norm,app.category)
+
+    def test_shell_keeps_unresolved_candidate_without_inventing_clock_or_place(self):
+        e=self.extract(self.shell(cabildo.JACKSON_URL))
+        self.assertEqual(e["start"],"2026-12-06")
+        self.assertFalse(cabildo.venue_quality.named_venue(e))
+        self.assertEqual(e["image_status"],"official_remote")
+        self.assertIsNone(self.extract(self.shell("https://another.example/")))
+        self.assertIsNone(self.extract(self.shell(cabildo.JACKSON_URL,startDate="2026-02-31")))
+        self.assertEqual(self.extract(self.shell(cabildo.JACKSON_URL,eventStatus="https://schema.org/EventCancelled"))["status"],"cancelled")
+
+    def test_corroborated_concert_has_real_hour_place_price_and_not_lighting_time(self):
+        from bs4 import BeautifulSoup
+        html=self.shell(cabildo.JACKSON_URL); e=self.extract(html)
+        announcement=BeautifulSoup("<p>Respecto a las Navidades del Mundo 2026 el próximo 6 de diciembre, el encendido a las 19:00 horas tendrá a Los Jackson, que ofrecerán un concierto gratuito en el Campo n.º 1 de la Ciudad Deportiva Maspalomas a partir de las 21:00 horas.</p>","html.parser")
+        result=cabildo.corroborate_jacksons(e,BeautifulSoup(html,"html.parser"),cabildo.JACKSON_URL,dt.date(2026,12,1),lambda u:announcement,app.norm)
+        self.assertEqual(result["start"],"2026-12-06T21:00:00")
+        self.assertEqual(result["venue"],cabildo.JACKSON_VENUE)
+        self.assertEqual(result["free"],1)
+        self.assertIsNone(result["end"])
+        self.assertEqual(result["organizer_url"],cabildo.JACKSON_ARTICLE)
+        self.assertEqual(app.verified_venue_coordinates.resolve(result["municipality"],result["venue"],app.PLACES)[2],"venue")
+        invalid=cabildo.corroborate_jacksons(self.extract(html),BeautifulSoup(html,"html.parser"),cabildo.JACKSON_URL,dt.date(2026,12,1),lambda u:BeautifulSoup("<p>Otro anuncio a las 21:00 horas</p>","html.parser"),app.norm)
+        self.assertEqual(invalid["start"],"2026-12-06")
+
+    def test_shell_does_not_erase_precise_facts_from_previous_visible_page(self):
+        import sqlite3
+        conn=sqlite3.connect(":memory:");conn.row_factory=sqlite3.Row;app.init(conn)
+        e=self.extract(self.shell(cabildo.JACKSON_URL));e.update(start="2026-12-06T19:00:00",venue="Auditorio Parque del Sur",details="Programa oficial completo con horario, entrada y ubicación concretos para asistir al concierto, actividades familiares y encendido de la Navidad.",free=1,price="Gratis")
+        app.upsert(conn,e)
+        incomplete=self.extract(self.shell(cabildo.JACKSON_URL))
+        new=cabildo.preserve_shell_facts(conn,incomplete,app.norm)
+        self.assertEqual(new["start"],e["start"]);self.assertEqual(new["venue"],e["venue"]);self.assertEqual(new["price"],"Gratis");self.assertEqual(new["details"],e["details"])
+
 if __name__=="__main__":unittest.main()

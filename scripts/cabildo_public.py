@@ -10,9 +10,10 @@ import sqlite3
 import time
 import xml.etree.ElementTree as ET
 from urllib.parse import urlparse
+from zoneinfo import ZoneInfo
 import requests
 from bs4 import BeautifulSoup
-from event_images import official_page_image,image_fields
+from event_images import official_page_image,image_fields,image_url
 import source_facts
 import venue_quality
 import ulpgc_venue_facts
@@ -57,10 +58,111 @@ def list_public_events():
         urls.append((u,date))
     return urls
 
+# Official programme clarification, independently reviewed 2026-12-01.
+JACKSON_URL=BASE+"/event/E-20261206-0004/navidades-del-mundo-encendido-de-navidad-y-concierto-de-the-jacksons"
+JACKSON_ARTICLE="https://www.maspalomas.com/mnunotprensa/3099-sbt-enciende-este-sabado-con-cultura-la-navidad-de-2026"
+JACKSON_VENUE="Campo n.º 1 de la Ciudad Deportiva Maspalomas"
+JACKSON_DATE=dt.date(2026,12,6)
+JACKSON_TITLE="The Jacksons en Maspalomas · concierto de Navidad"
+
+def schema_stamp(value):
+    """Use only the official clock, converted to Canary local time."""
+    raw=str(value or "")
+    if not re.fullmatch(r"20\d{2}-\d{2}-\d{2}(?:T\d{2}:\d{2}(?::\d{2})?(?:Z|[+-]\d{2}:\d{2})?)?",raw):
+        return ""
+    try:
+        if len(raw)==10:return dt.date.fromisoformat(raw).isoformat()
+        stamp=dt.datetime.fromisoformat(raw.replace("Z","+00:00"))
+        if stamp.tzinfo:stamp=stamp.astimezone(ZoneInfo("Atlantic/Canary")).replace(tzinfo=None)
+        if stamp.time()==dt.time(0,0):return stamp.date().isoformat()
+        return stamp.isoformat(timespec="seconds")
+    except ValueError:return ""
+
+def schema_only_event(soup,url,today,places,norm,category):
+    """CSR shell fallback: keep real public metadata for venue enrichment.
+
+    Match the exact official Event URL, never Website or another card.
+    Generic municipalities remain in the venue review queue, not public cards.
+    """
+    schema=source_facts.event_schema(soup)
+    if schema.get("url")!=url:return None
+    title=source_facts.display_text(schema.get("name"),175)
+    if len(title)<6:return None
+    place=schema.get("location")
+    if not isinstance(place,dict):return None
+    address=place.get("address")
+    if not isinstance(address,dict):return None
+    muni=next((m for m in places if norm(m)==norm(address.get("addressLocality"))),None)
+    if not muni:return None
+    start=schema_stamp(schema.get("startDate"))
+    end=schema_stamp(schema.get("endDate"))
+    if not start:return None
+    if end and end<=start:end=""
+    first=dt.date.fromisoformat(start[:10]);last=dt.date.fromisoformat((end or start)[:10])
+    if last<today or first>today+dt.timedelta(days=MAX_LOOKAHEAD_DAYS) or first<today-dt.timedelta(days=90):return None
+    state=str(schema.get("eventStatus") or "").split("/")[-1]
+    if state not in ("EventScheduled","EventRescheduled","EventCancelled",""):return None
+    multi=last>first
+    if multi:start=start[:10];end=last.isoformat()
+    facts=source_facts.enhance(soup,muni,norm,multi)
+    venue=facts["venue"] or "Consultar el recinto en la ficha oficial"
+    raw=schema.get("image")
+    if isinstance(raw,list):raw=raw[0] if raw else ""
+    if isinstance(raw,dict):raw=raw.get("url") or raw.get("contentUrl")
+    picture=image_url(raw,url) or official_page_image(soup,url)
+    return ulpgc_venue_facts.enhance(dict(**image_fields(picture,title,SOURCE_NAME),
+        title=title,start=start,end=end or None,municipality=muni,venue=venue,category=category(title),
+        free=facts["free"],price=facts["price"],details=facts["details"],
+        organizer_url=facts["organizer_url"],source_name=SOURCE_NAME,source_url=url,
+        status="cancelled" if state=="EventCancelled" else "approved",_schema_only=True))
+
+def corroborate_jacksons(event,soup,url,today,fetch_html,norm):
+    """Refine the exact Cabildo umbrella event with the municipal announcement."""
+    if url!=JACKSON_URL or today>JACKSON_DATE or not event or not fetch_html:return event
+    if event.get("status")!="approved" or event.get("start","")[:10]!=JACKSON_DATE.isoformat() or event.get("municipality")!="San Bartolomé de Tirajana":return event
+    schema=source_facts.event_schema(soup)
+    if schema.get("url")!=url or "jacksons" not in norm(schema.get("name")):return event
+    article=fetch_html(JACKSON_ARTICLE)
+    # Match the relevant paragraph, not a time from the unrelated Jay Wheeler
+    # or Faro activities also mentioned in the same news article.
+    paragraphs=[norm(el.get_text(" ",strip=True)) for el in article.select("p")]
+    if not any(all(norm(token) in p for token in (
+        "Navidades del Mundo 2026","6 de diciembre","Los Jackson","concierto gratuito",
+        "Campo n.º 1 de la Ciudad Deportiva Maspalomas","21:00 horas","19:00 horas")) for p in paragraphs):
+        return event
+    event.update(title=JACKSON_TITLE,start="2026-12-06T21:00:00",end=None,
+        venue=JACKSON_VENUE,category="musica",free=1,price="Gratis",
+        organizer_url=JACKSON_ARTICLE,
+        details="Concierto gratuito de The Jacksons en la apertura de Navidades del Mundo de Maspalomas, organizado por el Ayuntamiento de San Bartolomé de Tirajana con DN7 Music y presentado por Tony Aguilar. El programa comienza a las 17:00 con actividades infantiles y pasacalles en Parque del Sur; a las 19:00 se enciende la iluminación con invitados de la banda. A las 21:00 actúan en el Campo n.º 1 de la Ciudad Deportiva, con entrada libre hasta completar aforo. El Ayuntamiento no ha anunciado hora de finalización.")
+    event["_schema_only"]=False
+    if event.get("image_url"):
+        event["image_alt"]="Cartel oficial de Navidades del Mundo con The Jacksons"
+    return event
+
+def preserve_shell_facts(conn,event,norm):
+    """An incomplete client-rendered response must not erase known facts."""
+    if not event.get("_schema_only"):return event
+    keys=("title","start","end","venue","details","price","free","organizer_url","image_url","image_alt","image_origin","image_status")
+    old=conn.execute("SELECT title,start,\"end\",venue,details,price,free,organizer_url,image_url,image_alt,image_origin,image_status FROM events WHERE source_url=? AND status='approved' ORDER BY id LIMIT 1",(event["source_url"],)).fetchone()
+    if not old:return event
+    prior=dict(zip(keys,old))
+    if (norm(prior["title"])!=norm(event["title"]) or prior["start"][:10]!=event["start"][:10]):return event
+    old_clock="T" in prior["start"]
+    if len(event["start"])==10 and old_clock:event["start"]=prior["start"]
+    if prior["start"]!=event["start"]:return event
+    if not event["end"]:event["end"]=prior["end"]
+    if venue_quality.named_venue({"venue":prior["venue"],"municipality":event["municipality"]}) and not venue_quality.named_venue(event):event["venue"]=prior["venue"]
+    if len(str(prior["details"] or ""))>len(str(event.get("details") or "")):event["details"]=prior["details"]
+    if event.get("free") is None and not event.get("price"):event.update(free=prior["free"],price=prior["price"])
+    if not event.get("organizer_url"):event["organizer_url"]=prior["organizer_url"]
+    if not event.get("image_url"):
+        event.update({k:prior[k] for k in ("image_url","image_alt","image_origin","image_status")})
+    return event
+
 def extract_factual_event(html,url,today,places,norm,category):
     soup=BeautifulSoup(html,"html.parser")
     title_el=soup.select_one("h1.event-detail__title")
-    if not title_el:return None
+    if not title_el:return schema_only_event(soup,url,today,places,norm,category)
     title=" ".join(title_el.get_text(" ",strip=True).split())[:175]
     if len(title)<6 or title.lower() in ("event not found","evento no encontrado"):return None
 
@@ -72,7 +174,7 @@ def extract_factual_event(html,url,today,places,norm,category):
         if k in muni_by_norm:
             muni=muni_by_norm[k]
             break
-    if not muni:return None
+    if not muni:return schema_only_event(soup,url,today,places,norm,category)
 
     # Use actual visible date and time; JSON-LD often omits the start hour.
     start_day=None
@@ -91,7 +193,7 @@ def extract_factual_event(html,url,today,places,norm,category):
         mt=re.fullmatch(r"([0-2]\d:[0-5]\d)\s*-\s*([0-2]\d:[0-5]\d)",t)
         if mt:start_time,end_time=mt.groups()
 
-    if not start_day:return None
+    if not start_day:return schema_only_event(soup,url,today,places,norm,category)
     final_day=end_day or start_day
     if final_day<today or start_day>today+dt.timedelta(days=MAX_LOOKAHEAD_DAYS):
         return None
@@ -137,7 +239,7 @@ def extract_factual_event(html,url,today,places,norm,category):
 
 import cinema_policy
 
-def synchronize(conn, now, today, places, norm, category, upsert, max_pages=MAX_PAGES_PER_RUN):
+def synchronize(conn, now, today, places, norm, category, upsert, max_pages=MAX_PAGES_PER_RUN,fetch_html=None):
     scan_allowed()
     sitemap=list_public_events()
     if len(sitemap)<25:
@@ -175,7 +277,7 @@ def synchronize(conn, now, today, places, norm, category, upsert, max_pages=MAX_
     candidates=[(u,d) for u,d in sitemap if
                 today-dt.timedelta(days=45)<=d<=today+dt.timedelta(days=MAX_LOOKAHEAD_DAYS)
                 or (u in missing_venue_urls and today-dt.timedelta(days=270)<=d<today)]
-    candidates.sort(key=lambda el:(el[0] not in pending_full_text,
+    candidates.sort(key=lambda el:(el[0]!=JACKSON_URL,el[0] not in pending_full_text,
                                    el[0] not in pending_venues,
                                    el[0] not in pending_facts and el[0] not in pending_images,
                                    abs((el[1]-today).days),el[0] in existing,el[0]))
@@ -189,7 +291,7 @@ def synchronize(conn, now, today, places, norm, category, upsert, max_pages=MAX_
         if last:
             try:age=(dt.datetime.fromisoformat(now)-dt.datetime.fromisoformat(last[0])).total_seconds()
             except (TypeError,ValueError):age=9999999
-            if (age<2*86400 and url not in pending_images and url not in pending_facts
+            if (age<2*86400 and not (url==JACKSON_URL and today<=JACKSON_DATE and last[1]=="incomplete_or_out_of_window") and url not in pending_images and url not in pending_facts
                 and url not in pending_venues and url not in pending_full_text):
                 skipped_recent+=1
                 continue
@@ -207,6 +309,13 @@ def synchronize(conn, now, today, places, norm, category, upsert, max_pages=MAX_
             if len(r.content)>400_000 or "text/html" not in r.headers.get("content-type",""):
                 raise ValueError("Unexpected response")
             e=extract_factual_event(r.content,url,today,places,norm,category)
+            if url==JACKSON_URL and e and e.get("status")=="approved" and fetch_html:
+                try:
+                    e=corroborate_jacksons(e,BeautifulSoup(r.content,"html.parser"),url,today,fetch_html,norm)
+                    if e.get("title")!=JACKSON_TITLE:e=None # preserve reviewed concert on source change
+                except Exception as exc:
+                    errors.append("Jacksons official corroboration: "+type(exc).__name__);e=None
+            if e:e=preserve_shell_facts(conn,e,norm)
             if e and cinema_policy.is_commercial_screening(e):
                 # Never insert routine multiplex listings into the public feed.
                 outcome="commercial_cinema_excluded"

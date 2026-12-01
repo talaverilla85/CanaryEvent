@@ -13,6 +13,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 import event_enrichment as en
 import official_culture_calendars as stage
+import cabildo_public as cabildo
 
 ROOT = Path(__file__).resolve().parents[1]
 REVIEWED = ROOT / "data" / "event_schema_facts.json"
@@ -191,6 +192,16 @@ def collect(conn,events,now,fetch_html,max_requests=MAX_FETCHES,reviewed_path=RE
     fetch_cache={}
     report={"reviewed":0,"requests":0,"matched":0,"cached":0,"failed":0}
     for event in events:
+        # The exact municipal corroboration already ran during this sync.
+        if (event.get("source_url")==cabildo.JACKSON_URL and event.get("title")==cabildo.JACKSON_TITLE
+                and event.get("start")=="2026-12-06T21:00:00" and event.get("venue")==cabildo.JACKSON_VENUE
+                and event.get("organizer_url")==cabildo.JACKSON_ARTICLE):
+            event["schema_facts"]={**identity(event),"evidence_url":cabildo.JACKSON_ARTICLE,
+                "organizer":{"@type":"Organization","name":"Ayuntamiento de San Bartolomé de Tirajana","url":"https://www.maspalomas.com/"},
+                "performer":{"@type":"PerformingGroup","name":"The Jacksons"},
+                "price":0,"price_label":"Entrada gratuita hasta completar aforo"}
+            report["reviewed"]+=1
+            continue
         manual=reviewed.get(event.get("id"))
         if same_identity(event,manual):report["reviewed"]+=1;continue
         if not eligible(event):continue

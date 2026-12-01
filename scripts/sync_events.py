@@ -1131,7 +1131,7 @@ def run():
         print(f"Juventud Ingenio individual events: found={youth_found} added={youth_added} error={youth_error[:100]}")
         # Public official event metadata: incremental polite scan, no photos or source descriptions.
         try:
-            cabildo=cabildo_public.synchronize(conn,NOW,TODAY,PLACES,norm,category,upsert)
+            cabildo=cabildo_public.synchronize(conn,NOW,TODAY,PLACES,norm,category,upsert,fetch_html=get_html)
         except Exception as exc:
             cabildo={"source":cabildo_public.SOURCE_NAME,"checked_at":NOW,"found":0,
                 "added":0,"changed":0,"scanned":0,"error":str(exc)[:300]}
