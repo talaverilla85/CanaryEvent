@@ -1,16 +1,16 @@
 {
-  "checked_on": "2026-12-01T07:43:00.409807+00:00",
-  "total_events": 545,
-  "known_price_or_free": 123,
+  "checked_on": "2026-12-01T08:46:46.283286+00:00",
+  "total_events": 546,
+  "known_price_or_free": 124,
   "classification": {
     "minimum_zero_ambiguous": 5,
     "contradictory_free": 14,
     "free": 11,
-    "minimum_positive": 89,
+    "minimum_positive": 90,
     "fixed_positive": 4
   },
   "known_by_source": {
-    "TuReservaOnline · agenda de Gran Canaria": 65,
+    "TuReservaOnline · agenda de Gran Canaria": 66,
     "El Corte Inglés Mesa y López · Mercado de Navidad": 1,
     "Inner Market / Agencia Guapos · programa difundido por Local Guide": 1,
     "Ayuntamiento de Agüimes": 3,

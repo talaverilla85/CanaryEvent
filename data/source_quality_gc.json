@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-01T07:39:28+00:00",
+  "checked_at": "2026-12-01T08:42:10+00:00",
   "quality_counts": {
-    "publicados": 545,
+    "publicados": 546,
     "recintos_sin_verificar": 24,
     "programas_y_fichas_por_revisar": 5,
     "precios_sin_confirmar": 422,
-    "distancia_a_centro_municipal": 372,
-    "fuentes_con_error": 3,
+    "distancia_a_centro_municipal": 373,
+    "fuentes_con_error": 5,
     "duplicados_potenciales": 0
   },
   "sources": [
@@ -222,13 +222,13 @@
     },
     {
       "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
-      "estado": "sin_resultados_en_esta_revision",
+      "estado": "error",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": ""
+      "error": "HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'"
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
@@ -382,13 +382,13 @@
     },
     {
       "source": "Ayuntamientos · actos individualmente contrastados",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 3,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "Santa Lucía de Tirajana: SSLError"
     },
     {
       "source": "EcoEntradas · Centro Municipal de Cultura de La Aldea",
@@ -452,7 +452,7 @@
     },
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "estado": "sin_resultados_en_esta_revision",
+      "estado": "al_dia_sin_fichas_pendientes",
       "publicados": 88,
       "recinto_sin_verificar": 13,
       "precio_sin_confirmar": 71,
@@ -463,11 +463,11 @@
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
       "estado": "operativa",
-      "publicados": 65,
+      "publicados": 66,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 64,
-      "fichas_leidas_en_esta_ejecucion": 91,
+      "distancia_al_centro_municipal": 65,
+      "fichas_leidas_en_esta_ejecucion": 92,
       "error": ""
     },
     {
@@ -547,7 +547,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 28,
+      "fichas_leidas_en_esta_ejecucion": 24,
       "error": ""
     },
     {
@@ -559,6 +559,16 @@
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
       "error": ""
+    },
+    {
+      "source": "SEO · datos estructurados de eventos",
+      "estado": "operativa",
+      "publicados": 0,
+      "recinto_sin_verificar": 0,
+      "precio_sin_confirmar": 0,
+      "distancia_al_centro_municipal": 0,
+      "fichas_leidas_en_esta_ejecucion": 42,
+      "error": ""
     }
   ],
   "reported_errors": [
@@ -567,12 +577,20 @@
       "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
     },
     {
+      "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
+      "error": "HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'"
+    },
+    {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",
       "error": "Galdar calendar returned no future structured events"
     },
     {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
       "error": "Tejeda: web oficial no disponible; HTTP 301 sin destino de redirección al consultar robots.txt"
+    },
+    {
+      "source": "Ayuntamientos · actos individualmente contrastados",
+      "error": "Santa Lucía de Tirajana: SSLError"
     }
   ],
   "missing_venue_by_source": [

@@ -408,9 +408,9 @@
       "original_connector_state": "agenda_localizada_por_validar_datos",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "agenda_localizada_por_validar_datos",
-      "catalog_cards_total": 6,
+      "catalog_cards_total": 7,
       "municipal_cards_total": 0,
-      "other_sources_cards_total": 6,
+      "other_sources_cards_total": 7,
       "source_health": [],
       "full_coverage_claim": false
     },

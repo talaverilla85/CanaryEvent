@@ -1,6 +1,6 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-01T07:39:28+00:00",
+  "checked_at": "2026-12-01T08:42:10+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
@@ -21,8 +21,7 @@
       "changed": 0,
       "rejected": 0,
       "url": "https://www.galdar.es/event-organizer/concejalia-de-cultura-del-ayuntamiento-de-galdar/",
-      "official_pdf_links": [],
-      "review_note": "Se descartó un manual administrativo de 2019; no corresponde a la agenda cultural."
+      "official_pdf_links": []
     },
     {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
@@ -43,6 +42,24 @@
       "changed": 0,
       "rejected": 0,
       "url": "https://www.vivealisios.com/wp-json/wp/v2/posts?categories=105&per_page=35&orderby=date&order=desc&_fields=id,date,modified,status,link,title,content,categories,featured_media"
+    },
+    {
+      "source": "Ayuntamientos · actos individualmente contrastados",
+      "trigger": "Santa Lucía de Tirajana: SSLError",
+      "status": "source_requires_configuration",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0
+    },
+    {
+      "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
+      "trigger": "HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'",
+      "status": "source_requires_configuration",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0
     }
   ]
 }
