@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-11-30T22:09:48+00:00",
+  "checked_at": "2026-12-01T07:19:26+00:00",
   "quality_counts": {
-    "publicados": 423,
-    "recintos_sin_verificar": 25,
-    "programas_y_fichas_por_revisar": 6,
-    "precios_sin_confirmar": 303,
-    "distancia_a_centro_municipal": 251,
-    "fuentes_con_error": 5,
+    "publicados": 545,
+    "recintos_sin_verificar": 24,
+    "programas_y_fichas_por_revisar": 5,
+    "precios_sin_confirmar": 422,
+    "distancia_a_centro_municipal": 372,
+    "fuentes_con_error": 3,
     "duplicados_potenciales": 0
   },
   "sources": [
@@ -37,18 +37,18 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 1,
       "distancia_al_centro_municipal": 5,
-      "fichas_leidas_en_esta_ejecucion": 5,
+      "fichas_leidas_en_esta_ejecucion": 1,
       "error": ""
     },
     {
       "source": "Circuito de Artes Escénicas GC",
-      "estado": "error",
-      "publicados": 0,
+      "estado": "operativa",
+      "publicados": 48,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "No verified entries; parser or page may have changed"
+      "precio_sin_confirmar": 47,
+      "distancia_al_centro_municipal": 41,
+      "fichas_leidas_en_esta_ejecucion": 58,
+      "error": ""
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
@@ -112,13 +112,13 @@
     },
     {
       "source": "LPA Cultura · agenda municipal oficial",
-      "estado": "error",
-      "publicados": 1,
+      "estado": "operativa",
+      "publicados": 68,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 1,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "ValueError"
+      "precio_sin_confirmar": 67,
+      "distancia_al_centro_municipal": 68,
+      "fichas_leidas_en_esta_ejecucion": 68,
+      "error": ""
     },
     {
       "source": "Sociedad Filarmónica de Las Palmas · conciertos",
@@ -151,23 +151,33 @@
       "error": ""
     },
     {
+      "source": "Mercados navideños · programación documentada 2026–2027",
+      "estado": "operativa",
+      "publicados": 0,
+      "recinto_sin_verificar": 0,
+      "precio_sin_confirmar": 0,
+      "distancia_al_centro_municipal": 0,
+      "fichas_leidas_en_esta_ejecucion": 15,
+      "error": ""
+    },
+    {
       "source": "Teatro Cuyás · agenda oficial",
       "estado": "operativa",
-      "publicados": 26,
+      "publicados": 24,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 26,
-      "distancia_al_centro_municipal": 26,
+      "precio_sin_confirmar": 24,
+      "distancia_al_centro_municipal": 24,
       "fichas_leidas_en_esta_ejecucion": 27,
       "error": ""
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
       "estado": "operativa",
-      "publicados": 11,
+      "publicados": 7,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 11,
+      "precio_sin_confirmar": 7,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 11,
+      "fichas_leidas_en_esta_ejecucion": 14,
       "error": ""
     },
     {
@@ -313,11 +323,11 @@
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "estado": "operativa",
-      "publicados": 28,
-      "recinto_sin_verificar": 8,
-      "precio_sin_confirmar": 28,
-      "distancia_al_centro_municipal": 28,
-      "fichas_leidas_en_esta_ejecucion": 35,
+      "publicados": 27,
+      "recinto_sin_verificar": 7,
+      "precio_sin_confirmar": 27,
+      "distancia_al_centro_municipal": 27,
+      "fichas_leidas_en_esta_ejecucion": 33,
       "error": ""
     },
     {
@@ -443,20 +453,20 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "sin_resultados_en_esta_revision",
-      "publicados": 94,
+      "publicados": 88,
       "recinto_sin_verificar": 13,
-      "precio_sin_confirmar": 77,
-      "distancia_al_centro_municipal": 45,
+      "precio_sin_confirmar": 71,
+      "distancia_al_centro_municipal": 42,
       "fichas_leidas_en_esta_ejecucion": 0,
       "error": ""
     },
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
       "estado": "operativa",
-      "publicados": 66,
+      "publicados": 65,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 65,
+      "distancia_al_centro_municipal": 64,
       "fichas_leidas_en_esta_ejecucion": 91,
       "error": ""
     },
@@ -512,12 +522,12 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "estado": "operativa",
+      "estado": "sin_resultados_en_esta_revision",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 1,
+      "fichas_leidas_en_esta_ejecucion": 0,
       "error": ""
     },
     {
@@ -527,7 +537,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 17,
+      "fichas_leidas_en_esta_ejecucion": 28,
       "error": ""
     },
     {
@@ -543,16 +553,8 @@
   ],
   "reported_errors": [
     {
-      "source": "Circuito de Artes Escénicas GC",
-      "error": "No verified entries; parser or page may have changed"
-    },
-    {
       "source": "Centro Comercial Alisios · Programación oficial",
       "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
-    },
-    {
-      "source": "LPA Cultura · agenda municipal oficial",
-      "error": "ValueError"
     },
     {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",
@@ -570,7 +572,7 @@
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "count": 8
+      "count": 7
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
@@ -578,14 +580,6 @@
     }
   ],
   "upcoming_venue_review": [
-    {
-      "id": 539,
-      "title": "Yoga Terapéutico para mujeres",
-      "start": "2026-02-25T05:00:00",
-      "municipality": "Santa Brígida",
-      "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "source_url": "https://eventos.santabrigida.es/eventos/yoga-terapeutico-para-mujeres/"
-    },
     {
       "id": 309,
       "title": "Laboratorio de Innovación Social Feminista",
