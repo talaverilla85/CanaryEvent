@@ -62,6 +62,8 @@ on:
       - "scripts/mogan_confirmed_news.py"
       - "scripts/firgas_local_confirmed.py"
       - "scripts/official_culture_calendars.py"
+      - "scripts/lpa_districts.py"
+      - "scripts/christmas_markets_verified.py"
       - "scripts/coverage_gc.py"
       - "scripts/gc_source_radar.py"
       - "scripts/official_venue_confirmations.py"

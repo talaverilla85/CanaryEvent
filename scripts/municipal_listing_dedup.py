@@ -213,6 +213,23 @@ def reconcile(events,norm):
                 and ("shostakovich" in title and "mussorgs" in title)
                 and ("shostakovich" in second and "mussorgs" in second)):
                 eliminated.add(other["id"])
+    # This specific 2026 municipal performance is published by the original
+    # organizer in its current programme; the Cabildo has a conflicting
+    # title/artist listing at precisely the same hall and time. Keep that
+    # original source row for review, but do not expose both public cards.
+    current_lpa=any(e.get("source_url")=="https://lpacultura.com/events/sonidos-de-medio-mundo"
+        and e.get("source_name")=="LPA Cultura · agenda municipal oficial"
+        and e.get("start")=="2026-12-12T20:30:00" and e.get("end")=="2026-12-12T22:00:00"
+        and norm(e.get("municipality"))==norm("Las Palmas de Gran Canaria")
+        and norm(e.get("venue"))==norm("Auditorio José Antonio Ramos") for e in events)
+    if current_lpa:
+        for e in events:
+            if (e.get("source_url")=="https://www.eventosgrancanaria.com/event/E-20261212-0002/navidad-canaria"
+                and str(e.get("source_name", "")).startswith(CABILDO_PREFIX)
+                and e.get("start")=="2026-12-12T20:30:00" and e.get("end")=="2026-12-12T22:00:00"
+                and norm(e.get("municipality"))==norm("Las Palmas de Gran Canaria")
+                and norm(e.get("venue")) in {norm("Auditorio José Antonio Ramos"),norm("Auditorio José Antonio Ramos El Auditorio José Antonio Ramos")}):
+                eliminated.add(e["id"])
     # The Cuyás website migrated from /evento-... to /espectaculo/ in 2026.
     # The official Circuito feed and former Cuyás feed may retain longer
     # titles for exactly the same show. Match ONLY verified origins, identical
