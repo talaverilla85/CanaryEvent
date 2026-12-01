@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-01T08:42:10+00:00",
+  "checked_at": "2026-12-01T21:27:25+00:00",
   "quality_counts": {
-    "publicados": 546,
-    "recintos_sin_verificar": 24,
+    "publicados": 550,
+    "recintos_sin_verificar": 55,
     "programas_y_fichas_por_revisar": 5,
     "precios_sin_confirmar": 422,
-    "distancia_a_centro_municipal": 373,
-    "fuentes_con_error": 5,
-    "duplicados_potenciales": 0
+    "distancia_a_centro_municipal": 376,
+    "fuentes_con_error": 6,
+    "duplicados_potenciales": 1
   },
   "sources": [
     {
@@ -37,7 +37,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 1,
       "distancia_al_centro_municipal": 5,
-      "fichas_leidas_en_esta_ejecucion": 1,
+      "fichas_leidas_en_esta_ejecucion": 5,
       "error": ""
     },
     {
@@ -117,7 +117,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 67,
       "distancia_al_centro_municipal": 68,
-      "fichas_leidas_en_esta_ejecucion": 68,
+      "fichas_leidas_en_esta_ejecucion": 44,
       "error": ""
     },
     {
@@ -335,7 +335,7 @@
       "estado": "operativa",
       "publicados": 7,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 1,
+      "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 7,
       "fichas_leidas_en_esta_ejecucion": 7,
       "error": ""
@@ -452,22 +452,22 @@
     },
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "estado": "al_dia_sin_fichas_pendientes",
-      "publicados": 88,
-      "recinto_sin_verificar": 13,
-      "precio_sin_confirmar": 71,
-      "distancia_al_centro_municipal": 42,
-      "fichas_leidas_en_esta_ejecucion": 0,
+      "estado": "operativa",
+      "publicados": 91,
+      "recinto_sin_verificar": 44,
+      "precio_sin_confirmar": 72,
+      "distancia_al_centro_municipal": 44,
+      "fichas_leidas_en_esta_ejecucion": 65,
       "error": ""
     },
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
       "estado": "operativa",
-      "publicados": 66,
+      "publicados": 67,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 65,
-      "fichas_leidas_en_esta_ejecucion": 92,
+      "distancia_al_centro_municipal": 66,
+      "fichas_leidas_en_esta_ejecucion": 94,
       "error": ""
     },
     {
@@ -522,13 +522,13 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "estado": "sin_resultados_en_esta_revision",
+      "estado": "error",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 8,
+      "error": "ValueError; ValueError"
     },
     {
       "source": "IA · recuperación de extractores oficiales",
@@ -547,7 +547,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 24,
+      "fichas_leidas_en_esta_ejecucion": 17,
       "error": ""
     },
     {
@@ -591,12 +591,16 @@
     {
       "source": "Ayuntamientos · actos individualmente contrastados",
       "error": "Santa Lucía de Tirajana: SSLError"
+    },
+    {
+      "source": "Recintos · carteles oficiales comprobados",
+      "error": "ValueError; ValueError"
     }
   ],
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 13
+      "count": 44
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
@@ -689,12 +693,76 @@
       "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=T1RrNE5nPT0="
     },
     {
+      "id": 1369,
+      "title": "Exposición | Nyeleni. Seis perspectivas fotográficas femeninas",
+      "start": "2026-11-05",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261105-0007/exposicion-nyeleni-seis-perspectivas-fotograficas-femeninas"
+    },
+    {
+      "id": 1370,
+      "title": "Exposición | La danza de los espíritus",
+      "start": "2026-11-05",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261105-0009/exposicion-la-danza-de-los-espiritus"
+    },
+    {
+      "id": 1371,
+      "title": "Las Casas Consistoriales de Telde acogen la exposición «Agua y sal» del artista visual Peter Faalstich",
+      "start": "2026-11-05",
+      "municipality": "Telde",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261105-0019/las-casas-consistoriales-de-telde-acogen-la-exposicion-agua-y-sal-del-artista-visual-peter-faalstich"
+    },
+    {
+      "id": 1367,
+      "title": "Ruega por nosotras",
+      "start": "2026-11-06",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261106-0051/ruega-por-nosotras"
+    },
+    {
+      "id": 1368,
+      "title": "Ruega por nosotras",
+      "start": "2026-11-06",
+      "municipality": "Santa Lucía de Tirajana",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261106-0061/ruega-por-nosotras"
+    },
+    {
+      "id": 1347,
+      "title": "Wild Horse Nine",
+      "start": "2026-11-13",
+      "municipality": "Santa Lucía de Tirajana",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261113-0071/wild-horse-nine"
+    },
+    {
       "id": 968,
       "title": "CAMPAÑA DE REYES - UN JUGUETE, UNA SONRISA, UNA ILUSIÓN",
       "start": "2026-11-16",
       "municipality": "Arucas",
       "source_name": "Ayuntamiento de Arucas · agenda municipal",
       "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd01qUT0="
+    },
+    {
+      "id": 1366,
+      "title": "Ruega por nosotras",
+      "start": "2026-11-17",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261106-0036/ruega-por-nosotras"
+    },
+    {
+      "id": 1337,
+      "title": "El director",
+      "start": "2026-11-20",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261120-0048/el-director"
     },
     {
       "id": 307,
@@ -705,6 +773,30 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261123-0001/exposicion-y-charla-conocer-para-conservar"
     },
     {
+      "id": 1333,
+      "title": "Retazos y curiosidades de la historia del sureste. Ingenio-Agüimes 1791-1942",
+      "start": "2026-11-23",
+      "municipality": "Agüimes",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261123-0009/retazos-y-curiosidades-de-la-historia-del-sureste-ingenio-aguimes-1791-1942"
+    },
+    {
+      "id": 1334,
+      "title": "Día Internacional de la Eliminación de la Violencia contra las Mujeres",
+      "start": "2026-11-23",
+      "municipality": "Artenara",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261123-0010/dia-internacional-de-la-eliminacion-de-la-violencia-contra-las-mujeres"
+    },
+    {
+      "id": 1331,
+      "title": "Circus King Kong + Bumblebee",
+      "start": "2026-11-25",
+      "municipality": "San Bartolomé de Tirajana",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261125-0006/circus-king-kong-bumblebee"
+    },
+    {
       "id": 319,
       "title": "Casa África en los Encuentros de Bamako 2026/27",
       "start": "2026-11-26",
@@ -713,92 +805,12 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0005/casa-africa-en-los-encuentros-de-bamako-202627"
     },
     {
-      "id": 949,
-      "title": "GRAN RETO PUZZLERO III",
-      "start": "2026-12-05",
-      "municipality": "Arucas",
-      "source_name": "Ayuntamiento de Arucas · agenda municipal",
-      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd01Uaz0="
-    },
-    {
-      "id": 1153,
-      "title": "Bridget Bazile y New Orleans Gospel Stars llegan a Santa Brígida",
-      "start": "2026-12-05T20:00:00",
-      "municipality": "Santa Brígida",
-      "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "source_url": "https://eventos.santabrigida.es/eventos/bridget-bazile-y-new-orleans-gospel-stars-llegan-a-santa-brigida/"
-    },
-    {
-      "id": 969,
-      "title": "UN POZO, DOS RELATOS",
-      "start": "2026-12-10",
-      "municipality": "Arucas",
-      "source_name": "Ayuntamiento de Arucas · agenda municipal",
-      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd01qTT0="
-    },
-    {
-      "id": 1154,
-      "title": "La Joven Canarijazz Big Band lleva su Concierto de Navidad al Centro Cultural",
-      "start": "2026-12-10T19:30:00",
-      "municipality": "Santa Brígida",
-      "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "source_url": "https://eventos.santabrigida.es/eventos/la-joven-canarijazz-big-band-lleva-su-concierto-de-navidad-al-centro-cultural/"
-    },
-    {
-      "id": 366,
-      "title": "Teror Patea por GC: Artenara - Juncalillo - Fagajesto",
-      "start": "2026-12-12T09:00:00",
-      "municipality": "Teror",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261212-0000/teror-patea-por-gc-artenara-juncalillo-fagajesto"
-    },
-    {
-      "id": 402,
-      "title": "I Maratón Solidaria de Envite a Firgas",
-      "start": "2026-12-19T09:00:00",
-      "municipality": "Firgas",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0007/i-maraton-solidaria-de-envite-a-firgas"
-    },
-    {
-      "id": 1169,
-      "title": "Xente y la Banda en el Centro Cultural",
-      "start": "2026-12-20T07:00:00",
-      "municipality": "Santa Brígida",
-      "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "source_url": "https://eventos.santabrigida.es/eventos/xente-y-la-banda-en-el-centro-cultural/"
-    },
-    {
-      "id": 1170,
-      "title": "La Escuela de Música de Santa Brígida celebrará su Concierto de Navidad",
-      "start": "2026-12-22T18:30:00",
-      "municipality": "Santa Brígida",
-      "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "source_url": "https://eventos.santabrigida.es/eventos/la-escuela-de-musica-de-santa-brigida-celebrara-su-concierto-de-navidad/"
-    },
-    {
-      "id": 1171,
-      "title": "La Orquesta Trikitrá presenta ‘A cantar la Navidad’ en el Centro Cultural",
-      "start": "2026-12-23T18:00:00",
-      "municipality": "Santa Brígida",
-      "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "source_url": "https://eventos.santabrigida.es/eventos/la-orquesta-trikitra-presenta-a-cantar-la-navidad-en-el-centro-cultural/"
-    },
-    {
-      "id": 1173,
-      "title": "Concierto de Navidad de la Banda de Música de Santa Brígida",
-      "start": "2026-12-27T18:00:00",
-      "municipality": "Santa Brígida",
-      "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "source_url": "https://eventos.santabrigida.es/eventos/concierto-de-navidad-de-la-banda-de-musica-de-santa-brigida/"
-    },
-    {
-      "id": 420,
-      "title": "Exposición \\\"CONFLUENCIA\\\"",
-      "start": "2027-01-08T20:00:00",
+      "id": 1327,
+      "title": "Los juegos del hambre: Amanecer en la cosecha (ATMOS) (VOSE)",
+      "start": "2026-11-26",
       "municipality": "Las Palmas de Gran Canaria",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270108-0001/exposicion-confluencia"
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0012/los-juegos-del-hambre-amanecer-en-la-cosecha-atmos-vose"
     }
   ],
   "guidance": [

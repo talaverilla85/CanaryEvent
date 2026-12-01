@@ -579,6 +579,78 @@
       "event_date": "2026-10-15",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6ae31fd7013a6268e07abacb",
       "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261201-0005/curso-20262027-emm-candidito": {
+      "sha256": "5d1c2c22aa1bc09a0f0de9963061358682021cd602cd1659028a025592f17ed3",
+      "title": "Curso 2026/2027 EMM Candidito",
+      "event_date": "2026-12-01",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b093ffa1f545e370d384daa",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261202-0002/butaca-24-cinema-la-voz-de-hind": {
+      "sha256": "45c63086470b4af498d5034a45e65654aa022e2156fb52a5914784352e061816",
+      "title": "Butaca 24 Cinema: La voz de Hind",
+      "event_date": "2026-12-02",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b093fc91f545e370d384ce5",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261202-0003/sendero-plantado": {
+      "sha256": "ed36497ea097a3b29001b1efc313e33c3037d71c6e11042f37b56c00f1c8b610",
+      "title": "Sendero Plantado",
+      "event_date": "2026-12-02",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b093fce1f545e370d384cf3",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261203-0007/campana-de-hemodonacion": {
+      "sha256": "89c47cb13a294aa915c16a17faf8faf8b0d43a50098b1431c76a0e8de644fe9b",
+      "title": "Campaña de Hemodonación",
+      "event_date": "2026-12-03",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b093fd41f545e370d384d01",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261204-0025/alfombra-navidena-de-la-cerera": {
+      "sha256": "919f3b888680b007e15597eab7948eef006856a852c4e1c97a2e6a75753f984a",
+      "title": "Alfombra navideña de La Cerera",
+      "event_date": "2026-12-04",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0989ac1f545e370d384f58",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261204-0026/teror-es-navidad-2026-2027": {
+      "sha256": "ff591dcc5dfe843d1cd2f133e75e5e6689826dfd8ecafdc3c1557fc930ac8797",
+      "title": "Teror es Navidad 2026-2027",
+      "event_date": "2026-12-04",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b098df51f545e370d384f8b",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261127-0027/hechizo-bienvenidos-a-hexe-atmos": {
+      "sha256": "12335e4619f60e96f4b493e0563d709267939b6d473d542f114cb5670053cc0b",
+      "title": "Hechizo: Bienvenidos a Hexe (ATMOS)",
+      "event_date": "2026-11-27",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6af66f39de2adc3ebc3fa427",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261127-0028/hechizo-bienvenidos-a-hexe-kids": {
+      "sha256": "3b3901b1199cf65276d8d198d470c51c9f25d276d25464fee0462ebdff321cce",
+      "title": "Hechizo: Bienvenidos a Hexe (KIDS)",
+      "event_date": "2026-11-27",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6af66f3bde2adc3ebc3fa42b",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261126-0012/los-juegos-del-hambre-amanecer-en-la-cosecha-atmos-vose": {
+      "event_date": "2026-11-26",
+      "title": "Los juegos del hambre: Amanecer en la cosecha (ATMOS) (VOSE)",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aed34c653caa8798568e82c",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-03"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261126-0036/recuperando-memorias-en-los-letreros-de-balos": {
+      "event_date": "2026-11-26",
+      "title": "Recuperando memorias en Los Letreros de Balos",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b06eb894e7e510d405e9a6b",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-03"
     }
   }
 }

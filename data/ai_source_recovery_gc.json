@@ -1,6 +1,6 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-01T08:42:10+00:00",
+  "checked_at": "2026-12-01T21:27:25+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
@@ -46,6 +46,15 @@
     {
       "source": "Ayuntamientos · actos individualmente contrastados",
       "trigger": "Santa Lucía de Tirajana: SSLError",
+      "status": "source_requires_configuration",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0
+    },
+    {
+      "source": "Recintos · carteles oficiales comprobados",
+      "trigger": "ValueError; ValueError",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,

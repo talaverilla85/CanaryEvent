@@ -21,7 +21,7 @@
     {
       "municipality": "Gáldar",
       "outcome": "ok",
-      "links": 6
+      "links": 8
     },
     {
       "municipality": "La Aldea de San Nicolás",
@@ -114,7 +114,7 @@
       "outcome": "ok"
     }
   },
-  "candidate_count": 78,
+  "candidate_count": 80,
   "leads": [
     {
       "url": "https://vegadesanmateo.es/areas/patrimonio-cultural-e-historico",
@@ -261,11 +261,29 @@
       "publication_status": "not_an_event"
     },
     {
+      "url": "https://www.galdar.es/la-banda-de-musica-virgen-de-la-encarnacion-ofrecera-un-concierto-en-el-templo-de-santiago-apostol-el-5-de-diciembre/",
+      "label": "Cultura y Fiestas 1 de diciembre de 2026 La Banda de Música Virgen de la Encarnación ofrecerá un concierto en el Templo de Santiago Apóstol el 5 de diciembre",
+      "kind": "unverified_official_link",
+      "municipality": "Gáldar",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "publication_status": "not_an_event"
+    },
+    {
       "url": "https://www.galdar.es/galdar-ya-brilla-como-ciudad-navidad/",
       "label": "Cultura y Fiestas 27 de noviembre de 2026 Gáldar ya brilla como Ciudad Navidad",
       "kind": "unverified_official_link",
       "municipality": "Gáldar",
       "first_seen": "2026-11-28",
+      "last_seen": "2026-12-01",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.galdar.es/galdar-conmemora-el-dia-mundial-del-vih-sida-con-un-manifiesto-y-un-minuto-de-silencio/",
+      "label": "Prevención de Adicciones 1 de diciembre de 2026 Gáldar conmemora el Día Mundial del VIH/SIDA con un manifiesto y un minuto de silencio",
+      "kind": "unverified_official_link",
+      "municipality": "Gáldar",
+      "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
       "publication_status": "not_an_event"
     },
