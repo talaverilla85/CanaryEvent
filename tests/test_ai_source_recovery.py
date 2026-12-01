@@ -75,6 +75,9 @@ class RecoveryTests(unittest.TestCase):
         b=recovery.wp_blocks(data,URL)
         self.assertEqual(len(b),1);self.assertEqual(b[0]['url'],DETAIL)
         self.assertEqual(b[0]['text'],QUOTE)
+    def test_only_event_pdf_links_not_administrative_manuals(self):
+        doc=soup('<main><a href="/2019/Manual-de-Carga-de-Factura-Electronica.pdf">Manual de factura</a><a href="/2026/Programa-Navidad.pdf">Programa Navidad</a><a href="/2026/documento.pdf">Documento</a></main>')
+        self.assertEqual(recovery.document_links(doc,URL),['https://www.galdar.es/2026/Programa-Navidad.pdf'])
     def test_model_failure_preserves_existing_catalogue(self):
         old=dict(title='Festival anterior',start='2026-12-08T19:00:00',end=None,municipality='Gáldar',venue='Centro Cultural Guaires',category='musica',free=1,price='Gratis',details='',source_name=SOURCE,source_url=DETAIL,status='approved')
         sync.upsert(self.conn,old)

@@ -15,7 +15,7 @@ import json
 import os
 import re
 import unicodedata
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import urljoin, urlsplit, unquote
 
 import requests
 import telde_pdf_vision as vision
@@ -181,12 +181,16 @@ def wp_blocks(data,url):
 
 
 def document_links(soup,url):
-    # Only actual links already present on a permitted first-party page.
+    # Only event/programme PDFs; generic municipal footers often link old
+    # invoice manuals, regulations and application forms.
     links=[]
     for a in soup.select('a[href]'):
         path=urljoin(url,a.get('href',''))
-        if same_host(path,url) and urlsplit(path).path.lower().endswith('.pdf') and len(path)<=600 and path not in links:
-            links.append(path)
+        if not (same_host(path,url) and urlsplit(path).path.lower().endswith('.pdf') and len(path)<=600 and path not in links):continue
+        label=norm(unquote(urlsplit(path).path.rsplit('/',1)[-1])+' '+a.get_text(' ',strip=True))
+        label=re.sub(r'[-_]+',' ',label)
+        if re.search(r'\b(?:manual|factura|facturacion|licitacion|contrato|ordenanza|solicitud|instancia|memoria|presupuesto|acta|subvencion|bases reguladoras)\b',label):continue
+        if re.search(r'\b(?:program\w*|agenda|cartel|fiestas?|festival|cultura|cultural|concierto|navidad|naviden\w*|eventos?|mercad\w*|feria|carnaval|actividades|espectaculos?)\b',label):links.append(path)
     return links[:6]
 
 
