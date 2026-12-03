@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:27:25+00:00",
+  "updated_at": "2026-12-03T07:09:01+00:00",
   "note": "Fichas pendientes de desglose o sin un evento identificable; no publicarlas como planes.",
   "pending_programs": [
     {
@@ -23,16 +23,6 @@
       "reason": "Programa con varias actividades: desglosar por fecha, hora y recinto"
     },
     {
-      "id": 343,
-      "title": "El Ayuntamiento de Agaete pone en marcha el programa de talleres Cuida de tu Bienestar",
-      "start": "2026-12-01",
-      "end": null,
-      "municipality": "Agaete",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261201-0002/el-ayuntamiento-de-agaete-pone-en-marcha-el-programa-de-talleres-cuida-de-tu-bienestar",
-      "reason": "Programa con varias actividades: desglosar por fecha, hora y recinto"
-    },
-    {
       "id": 1011,
       "title": "«TALLER DE CORONAS DE ADVIENTO Y CENTROS NAVIDEÑOS.»",
       "start": "2026-12-01T09:30:00",
@@ -41,6 +31,16 @@
       "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "source_url": "https://eventos.santabrigida.es/eventos/taller-de-coronas-de-adviento-y-centros-navidenos/",
       "reason": "Acceso al público general condicionado a plazas para socios, sin disponibilidad confirmada"
+    },
+    {
+      "id": 1432,
+      "title": "Programación de Navidad 2026-2027: Nimbo y los sueños de la Villa de Moya",
+      "start": "2026-12-05",
+      "end": "2026-12-08",
+      "municipality": "Moya",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261205-0030/programacion-de-navidad-2026-2027-nimbo-y-los-suenos-de-la-villa-de-moya",
+      "reason": "Programa con varias actividades: desglosar por fecha, hora y recinto"
     }
   ],
   "source_venue_conflicts": [

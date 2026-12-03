@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-01T21:27:25+00:00",
+  "checked_at": "2026-12-03T07:09:01+00:00",
   "quality_counts": {
-    "publicados": 550,
-    "recintos_sin_verificar": 55,
+    "publicados": 555,
+    "recintos_sin_verificar": 90,
     "programas_y_fichas_por_revisar": 5,
     "precios_sin_confirmar": 422,
-    "distancia_a_centro_municipal": 376,
-    "fuentes_con_error": 6,
+    "distancia_a_centro_municipal": 381,
+    "fuentes_con_error": 5,
     "duplicados_potenciales": 1
   },
   "sources": [
@@ -43,11 +43,11 @@
     {
       "source": "Circuito de Artes Escénicas GC",
       "estado": "operativa",
-      "publicados": 48,
+      "publicados": 47,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 47,
-      "distancia_al_centro_municipal": 41,
-      "fichas_leidas_en_esta_ejecucion": 58,
+      "precio_sin_confirmar": 45,
+      "distancia_al_centro_municipal": 40,
+      "fichas_leidas_en_esta_ejecucion": 57,
       "error": ""
     },
     {
@@ -233,11 +233,11 @@
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
       "estado": "operativa",
-      "publicados": 0,
-      "recinto_sin_verificar": 4,
-      "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 5,
+      "publicados": 1,
+      "recinto_sin_verificar": 6,
+      "precio_sin_confirmar": 1,
+      "distancia_al_centro_municipal": 1,
+      "fichas_leidas_en_esta_ejecucion": 8,
       "error": ""
     },
     {
@@ -324,10 +324,10 @@
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "estado": "operativa",
       "publicados": 27,
-      "recinto_sin_verificar": 7,
+      "recinto_sin_verificar": 6,
       "precio_sin_confirmar": 27,
       "distancia_al_centro_municipal": 27,
-      "fichas_leidas_en_esta_ejecucion": 33,
+      "fichas_leidas_en_esta_ejecucion": 32,
       "error": ""
     },
     {
@@ -453,21 +453,21 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
-      "publicados": 91,
-      "recinto_sin_verificar": 44,
-      "precio_sin_confirmar": 72,
-      "distancia_al_centro_municipal": 44,
-      "fichas_leidas_en_esta_ejecucion": 65,
+      "publicados": 93,
+      "recinto_sin_verificar": 78,
+      "precio_sin_confirmar": 73,
+      "distancia_al_centro_municipal": 46,
+      "fichas_leidas_en_esta_ejecucion": 71,
       "error": ""
     },
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
       "estado": "operativa",
-      "publicados": 67,
+      "publicados": 70,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 66,
-      "fichas_leidas_en_esta_ejecucion": 94,
+      "distancia_al_centro_municipal": 69,
+      "fichas_leidas_en_esta_ejecucion": 98,
       "error": ""
     },
     {
@@ -522,13 +522,13 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "estado": "error",
+      "estado": "operativa",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 8,
-      "error": "ValueError; ValueError"
+      "fichas_leidas_en_esta_ejecucion": 10,
+      "error": ""
     },
     {
       "source": "IA · recuperación de extractores oficiales",
@@ -547,7 +547,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 17,
+      "fichas_leidas_en_esta_ejecucion": 14,
       "error": ""
     },
     {
@@ -567,7 +567,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 42,
+      "fichas_leidas_en_esta_ejecucion": 44,
       "error": ""
     }
   ],
@@ -591,24 +591,20 @@
     {
       "source": "Ayuntamientos · actos individualmente contrastados",
       "error": "Santa Lucía de Tirajana: SSLError"
-    },
-    {
-      "source": "Recintos · carteles oficiales comprobados",
-      "error": "ValueError; ValueError"
     }
   ],
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 44
+      "count": 78
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "count": 7
+      "count": 6
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
-      "count": 4
+      "count": 6
     }
   ],
   "upcoming_venue_review": [
@@ -661,14 +657,6 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261006-0005/cursos-de-formacion-especializada"
     },
     {
-      "id": 544,
-      "title": "«TALLER DE SOMBRERERÍA ARTESANAL EN FIELTRO»",
-      "start": "2026-10-14T11:00:00",
-      "municipality": "Santa Brígida",
-      "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "source_url": "https://eventos.santabrigida.es/eventos/taller-de-sombrereria-artesanal-en-fieltro/"
-    },
-    {
       "id": 134,
       "title": "Exposición fotográfica: Barreras de la visión de Tim Parchikov",
       "start": "2026-10-15",
@@ -709,38 +697,6 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261105-0009/exposicion-la-danza-de-los-espiritus"
     },
     {
-      "id": 1371,
-      "title": "Las Casas Consistoriales de Telde acogen la exposición «Agua y sal» del artista visual Peter Faalstich",
-      "start": "2026-11-05",
-      "municipality": "Telde",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261105-0019/las-casas-consistoriales-de-telde-acogen-la-exposicion-agua-y-sal-del-artista-visual-peter-faalstich"
-    },
-    {
-      "id": 1367,
-      "title": "Ruega por nosotras",
-      "start": "2026-11-06",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261106-0051/ruega-por-nosotras"
-    },
-    {
-      "id": 1368,
-      "title": "Ruega por nosotras",
-      "start": "2026-11-06",
-      "municipality": "Santa Lucía de Tirajana",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261106-0061/ruega-por-nosotras"
-    },
-    {
-      "id": 1347,
-      "title": "Wild Horse Nine",
-      "start": "2026-11-13",
-      "municipality": "Santa Lucía de Tirajana",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261113-0071/wild-horse-nine"
-    },
-    {
       "id": 968,
       "title": "CAMPAÑA DE REYES - UN JUGUETE, UNA SONRISA, UNA ILUSIÓN",
       "start": "2026-11-16",
@@ -755,14 +711,6 @@
       "municipality": "Las Palmas de Gran Canaria",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261106-0036/ruega-por-nosotras"
-    },
-    {
-      "id": 1337,
-      "title": "El director",
-      "start": "2026-11-20",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261120-0048/el-director"
     },
     {
       "id": 307,
@@ -811,6 +759,54 @@
       "municipality": "Las Palmas de Gran Canaria",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0012/los-juegos-del-hambre-amanecer-en-la-cosecha-atmos-vose"
+    },
+    {
+      "id": 1329,
+      "title": "Recuperando memorias en Los Letreros de Balos",
+      "start": "2026-11-26",
+      "municipality": "Agüimes",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0036/recuperando-memorias-en-los-letreros-de-balos"
+    },
+    {
+      "id": 1324,
+      "title": "Hechizo: Bienvenidos a Hexe (ATMOS)",
+      "start": "2026-11-27",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0027/hechizo-bienvenidos-a-hexe-atmos"
+    },
+    {
+      "id": 1325,
+      "title": "Hechizo: Bienvenidos a Hexe (KIDS)",
+      "start": "2026-11-27",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0028/hechizo-bienvenidos-a-hexe-kids"
+    },
+    {
+      "id": 1434,
+      "title": "Filtros Fuera: Talleres terapéuticos sobre redes sociales",
+      "start": "2026-11-30",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261130-0001/filtros-fuera-talleres-terapeuticos-sobre-redes-sociales"
+    },
+    {
+      "id": 1387,
+      "title": "Talleres de alimentación saludable 'Descubre la salud en tu plato'",
+      "start": "2026-12-02",
+      "municipality": "Teror",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261202-0008/talleres-de-alimentacion-saludable-descubre-la-salud-en-tu-plato"
+    },
+    {
+      "id": 1320,
+      "title": "Campaña de Hemodonación",
+      "start": "2026-12-03",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261203-0007/campana-de-hemodonacion"
     }
   ],
   "guidance": [

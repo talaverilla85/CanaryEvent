@@ -651,6 +651,80 @@
       "status": "image_error",
       "error_type": "ValueError",
       "retry_on": "2026-12-03"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261203-0009/abrimos-plazas-para-el-club-de-lectura-de-fantasia-y-ciencia-ficcion-de-las-bibliotecas-municipales-de-telde": {
+      "sha256": "85644831838be0bb28be62e31a2b0cfb5dcc4e2841b2cd0e24930ffa1d964618",
+      "title": "¡Abrimos plazas para el Club de lectura de Fantasía y Ciencia Ficción de las Bibliotecas Municipales de Telde!",
+      "event_date": "2026-12-03",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0e38551f545e370d386257",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261203-0011/presentacion-del-manual-de-buenas-practicas-de-arboricultura-de-gran-canaria": {
+      "sha256": "acc6edf8b469304e83b2b1b22ccbfc6ab98c601d9c407a09115128fb4d3ecb7a",
+      "title": "Presentación del Manual de Buenas Prácticas de Arboricultura de Gran Canaria",
+      "event_date": "2026-12-03",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0e85bd1f545e370d3863e9",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261203-0013/tapiz-navideno": {
+      "sha256": "c24c163885b289f0149a11b3f405247a659e636e433b921653a64379e9c2a35d",
+      "title": "Tapiz navideño",
+      "event_date": "2026-12-03",
+      "status": "verified",
+      "verified": true,
+      "venue": "Espacio Cultural Jesús Arencibia (Tamaraceite)",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-03",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f63111f545e370d386876"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261203-0014/jornada-sobre-los-aspectos-biopsicosociales-de-la-fibromialgia": {
+      "sha256": "3ad6c61f406cd0a0b784f52833ba6c9a898ae8a314389930751b63886fc78cb3",
+      "title": "Jornada sobre los aspectos biopsicosociales de la fibromialgia",
+      "event_date": "2026-12-03",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0fd72c1f545e370d386c19",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261203-0015/actividades-infantiles-en-la-biblioteca": {
+      "sha256": "a57fa30147311c04c3ffac0e8a2d0d51b1203a02a1edeb796f8ab0d1eb65a691",
+      "title": "Actividades infantiles en la biblioteca",
+      "event_date": "2026-12-03",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0fd73b1f545e370d386c44",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261203-0001/el-arte-de-edificarse-taller-de-desarrollo-personal": {
+      "sha256": "4c25c0226581374d0ce4f3a3752570155ffbf490cf62dbf63a25280ae7a8a9a6",
+      "title": "'El arte de edificarse': taller de desarrollo personal",
+      "event_date": "2026-12-03",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aee7f26de2adc3ebc3f7ddb",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261203-0002/la-pantalla-inversa-te-doy-mis-ojos": {
+      "sha256": "a73786a541708fe15368ca335e33dae32c153c76b7dd45d41138ac16370b9fb6",
+      "title": "La Pantalla Inversa: Te doy mis ojos",
+      "event_date": "2026-12-03",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6af427b9de2adc3ebc3f986e",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261203-0004/visita-presencial-a-empresa-del-sector-de-alimentacion-y-distribucion-mayorista": {
+      "sha256": "b2cc7fab8599c5bca663531117c4f29482c54b165f729f4162e85cf225867924",
+      "title": "Visita presencial a empresa del sector de alimentación y distribución mayorista",
+      "event_date": "2026-12-03",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b000541de2adc3ebc3fcc9b",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261203-0005/proyeccion-de-te-doy-mis-ojos-la-pantalla-inversa": {
+      "sha256": "442df35ddd151ae04af35f61116a86f9dcfc679cd0b6a9160967cb83d4117833",
+      "title": "Proyección de Te doy mis ojos - La Pantalla Inversa",
+      "event_date": "2026-12-03",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b03f9acde2adc3ebc3fddb5",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261203-0006/la-pantalla-inversa-te-doy-mis-ojos": {
+      "sha256": "7e16c31f1f46aa03f43d2538c9e4b7ee853d40eea968549dce7b181c6b7b9071",
+      "title": "La Pantalla Inversa: Te doy mis ojos",
+      "event_date": "2026-12-03",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b07ee464e7e510d405e9e90",
+      "status": "reviewed_no_single_venue"
     }
   }
 }

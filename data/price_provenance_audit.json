@@ -1,28 +1,28 @@
 {
-  "checked_on": "2026-12-01T21:33:47.341228+00:00",
-  "total_events": 550,
-  "known_price_or_free": 128,
+  "checked_on": "2026-12-03T07:14:57.153899+00:00",
+  "total_events": 555,
+  "known_price_or_free": 133,
   "classification": {
     "minimum_zero_ambiguous": 5,
     "contradictory_free": 14,
-    "free": 12,
-    "minimum_positive": 93,
+    "free": 13,
+    "minimum_positive": 97,
     "fixed_positive": 4
   },
   "known_by_source": {
-    "TuReservaOnline · agenda de Gran Canaria": 67,
+    "TuReservaOnline · agenda de Gran Canaria": 70,
     "El Corte Inglés Mesa y López · Mercado de Navidad": 1,
     "Inner Market / Agencia Guapos · programa difundido por Local Guide": 1,
     "Ayuntamiento de Agüimes": 3,
     "El Corte Inglés Mesa y López · Espectáculos de Navidad": 13,
-    "Portal oficial de Eventos Gran Canaria (Cabildo)": 19,
+    "Portal oficial de Eventos Gran Canaria (Cabildo)": 20,
     "Ayuntamiento de Ingenio": 6,
     "Ayuntamiento de Teror · programación del Auditorio": 7,
     "Juventud Las Palmas de Gran Canaria": 4,
     "La Casa de las Semillas · anuncio difundido por Calendario Eventos": 2,
     "LPA Cultura · agenda municipal oficial": 1,
     "Ayuntamiento de Agüimes · programación de teatros": 2,
-    "Circuito de Artes Escénicas GC": 1,
+    "Circuito de Artes Escénicas GC": 2,
     "Ayuntamiento de Agüimes · Teatro Cruce de Culturas": 1
   },
   "issues": [
