@@ -43,11 +43,12 @@ class VerifiedSourceLinks(unittest.TestCase):
         self.assertEqual(set(curated),additions)
         for id,media in curated.items():
             self.assertTrue(curated_official_images.validated(media),id)
-            published=self.events.get(id)
-            if published is None:continue
-            self.assertEqual(published["source_url"],media["source_url"])
-            self.assertEqual(published["image_url"],media["image_url"])
-            self.assertEqual(published["image_status"],"official_remote")
+            # Test the audited fallback on its exact identity, independent
+            # of later legitimate image or source changes in the live export.
+            candidate={"id":id,"title":media["title"],"source_url":media["source_url"],"image_url":""}
+            self.assertEqual(curated_official_images.apply([candidate]),1)
+            self.assertEqual(candidate["image_url"],media["image_url"])
+            self.assertEqual(candidate["image_status"],"official_remote")
 
     def test_no_website_social_logo_as_event_photo(self):
         for media in self.images:

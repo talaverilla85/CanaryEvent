@@ -7,6 +7,9 @@ git config user.name 'github-actions[bot]'
 git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
 
 for attempt in 1 2 3; do
+  # Validate the freshly generated catalogue (also after rebuilding on rebase).
+  # The initial workflow check only validates the previous published snapshot.
+  python -m unittest discover -s tests -q
   # Review records contain no raw PDFs, image data, or credentials.
   for file in data/telde_pdf_pilot/pending_review.json data/telde_pdf_pilot/expired_archive.json data/telde_pdf_pilot/vision_cache.json data/telde_pdf_pilot/scan_state.json data/telde_pdf_pilot/auto_report.json data/telde_pdf_pilot/verified_events.json; do
     if [[ -f "$file" ]]; then git add "$file"; fi
