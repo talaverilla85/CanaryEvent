@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-03T07:09:01+00:00",
+  "checked_at": "2026-12-04T06:16:42+00:00",
   "quality_counts": {
-    "publicados": 555,
-    "recintos_sin_verificar": 90,
+    "publicados": 564,
+    "recintos_sin_verificar": 109,
     "programas_y_fichas_por_revisar": 5,
-    "precios_sin_confirmar": 422,
-    "distancia_a_centro_municipal": 381,
-    "fuentes_con_error": 5,
+    "precios_sin_confirmar": 431,
+    "distancia_a_centro_municipal": 391,
+    "fuentes_con_error": 7,
     "duplicados_potenciales": 1
   },
   "sources": [
@@ -33,31 +33,31 @@
     {
       "source": "Juventud Las Palmas de Gran Canaria",
       "estado": "operativa",
-      "publicados": 5,
+      "publicados": 6,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 1,
-      "distancia_al_centro_municipal": 5,
-      "fichas_leidas_en_esta_ejecucion": 5,
+      "distancia_al_centro_municipal": 6,
+      "fichas_leidas_en_esta_ejecucion": 6,
       "error": ""
     },
     {
       "source": "Circuito de Artes Escénicas GC",
       "estado": "operativa",
-      "publicados": 47,
+      "publicados": 46,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 45,
-      "distancia_al_centro_municipal": 40,
-      "fichas_leidas_en_esta_ejecucion": 57,
+      "precio_sin_confirmar": 44,
+      "distancia_al_centro_municipal": 39,
+      "fichas_leidas_en_esta_ejecucion": 56,
       "error": ""
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
       "estado": "operativa",
-      "publicados": 46,
+      "publicados": 45,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 46,
+      "precio_sin_confirmar": 45,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 44,
+      "fichas_leidas_en_esta_ejecucion": 43,
       "error": ""
     },
     {
@@ -143,9 +143,9 @@
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
       "estado": "operativa",
-      "publicados": 17,
+      "publicados": 18,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 17,
+      "precio_sin_confirmar": 18,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 17,
       "error": ""
@@ -205,7 +205,7 @@
       "estado": "operativa",
       "publicados": 1,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 0,
+      "precio_sin_confirmar": 1,
       "distancia_al_centro_municipal": 1,
       "fichas_leidas_en_esta_ejecucion": 1,
       "error": ""
@@ -234,10 +234,10 @@
       "source": "Ayuntamiento de Arucas · agenda municipal",
       "estado": "operativa",
       "publicados": 1,
-      "recinto_sin_verificar": 6,
+      "recinto_sin_verificar": 11,
       "precio_sin_confirmar": 1,
       "distancia_al_centro_municipal": 1,
-      "fichas_leidas_en_esta_ejecucion": 8,
+      "fichas_leidas_en_esta_ejecucion": 11,
       "error": ""
     },
     {
@@ -282,13 +282,13 @@
     },
     {
       "source": "Municipio · descubrimiento oficial · Vega de San Mateo",
-      "estado": "sin_resultados_en_esta_revision",
+      "estado": "error",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": ""
+      "error": "HTTPSConnectionPool(host='www.vegadesanmateo.es', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='www.vegadesanmateo.es', port=443): Failed to establish a new connection: [Errno 111] Connecti"
     },
     {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
@@ -323,11 +323,11 @@
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "estado": "operativa",
-      "publicados": 27,
+      "publicados": 36,
       "recinto_sin_verificar": 6,
-      "precio_sin_confirmar": 27,
-      "distancia_al_centro_municipal": 27,
-      "fichas_leidas_en_esta_ejecucion": 32,
+      "precio_sin_confirmar": 36,
+      "distancia_al_centro_municipal": 36,
+      "fichas_leidas_en_esta_ejecucion": 41,
       "error": ""
     },
     {
@@ -454,10 +454,10 @@
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
       "publicados": 93,
-      "recinto_sin_verificar": 78,
+      "recinto_sin_verificar": 92,
       "precio_sin_confirmar": 73,
-      "distancia_al_centro_municipal": 46,
-      "fichas_leidas_en_esta_ejecucion": 71,
+      "distancia_al_centro_municipal": 47,
+      "fichas_leidas_en_esta_ejecucion": 47,
       "error": ""
     },
     {
@@ -467,7 +467,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 69,
-      "fichas_leidas_en_esta_ejecucion": 98,
+      "fichas_leidas_en_esta_ejecucion": 96,
       "error": ""
     },
     {
@@ -522,13 +522,13 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 10,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 9,
+      "error": "ValueError"
     },
     {
       "source": "IA · recuperación de extractores oficiales",
@@ -547,7 +547,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 14,
+      "fichas_leidas_en_esta_ejecucion": 13,
       "error": ""
     },
     {
@@ -567,7 +567,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 44,
+      "fichas_leidas_en_esta_ejecucion": 36,
       "error": ""
     }
   ],
@@ -585,25 +585,33 @@
       "error": "Galdar calendar returned no future structured events"
     },
     {
+      "source": "Municipio · descubrimiento oficial · Vega de San Mateo",
+      "error": "HTTPSConnectionPool(host='www.vegadesanmateo.es', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='www.vegadesanmateo.es', port=443): Failed to establish a new connection: [Errno 111] Connecti"
+    },
+    {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
       "error": "Tejeda: web oficial no disponible; HTTP 301 sin destino de redirección al consultar robots.txt"
     },
     {
       "source": "Ayuntamientos · actos individualmente contrastados",
       "error": "Santa Lucía de Tirajana: SSLError"
+    },
+    {
+      "source": "Recintos · carteles oficiales comprobados",
+      "error": "ValueError"
     }
   ],
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 78
-    },
-    {
-      "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "count": 6
+      "count": 92
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
+      "count": 11
+    },
+    {
+      "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "count": 6
     }
   ],
@@ -705,14 +713,6 @@
       "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd01qUT0="
     },
     {
-      "id": 1366,
-      "title": "Ruega por nosotras",
-      "start": "2026-11-17",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261106-0036/ruega-por-nosotras"
-    },
-    {
       "id": 307,
       "title": "Exposición y charla 'Conocer para Conservar'",
       "start": "2026-11-23",
@@ -727,14 +727,6 @@
       "municipality": "Agüimes",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261123-0009/retazos-y-curiosidades-de-la-historia-del-sureste-ingenio-aguimes-1791-1942"
-    },
-    {
-      "id": 1334,
-      "title": "Día Internacional de la Eliminación de la Violencia contra las Mujeres",
-      "start": "2026-11-23",
-      "municipality": "Artenara",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261123-0010/dia-internacional-de-la-eliminacion-de-la-violencia-contra-las-mujeres"
     },
     {
       "id": 1331,
@@ -753,14 +745,6 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0005/casa-africa-en-los-encuentros-de-bamako-202627"
     },
     {
-      "id": 1327,
-      "title": "Los juegos del hambre: Amanecer en la cosecha (ATMOS) (VOSE)",
-      "start": "2026-11-26",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0012/los-juegos-del-hambre-amanecer-en-la-cosecha-atmos-vose"
-    },
-    {
       "id": 1329,
       "title": "Recuperando memorias en Los Letreros de Balos",
       "start": "2026-11-26",
@@ -769,28 +753,12 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0036/recuperando-memorias-en-los-letreros-de-balos"
     },
     {
-      "id": 1324,
-      "title": "Hechizo: Bienvenidos a Hexe (ATMOS)",
-      "start": "2026-11-27",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0027/hechizo-bienvenidos-a-hexe-atmos"
-    },
-    {
-      "id": 1325,
-      "title": "Hechizo: Bienvenidos a Hexe (KIDS)",
-      "start": "2026-11-27",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0028/hechizo-bienvenidos-a-hexe-kids"
-    },
-    {
-      "id": 1434,
-      "title": "Filtros Fuera: Talleres terapéuticos sobre redes sociales",
+      "id": 1472,
+      "title": "La Casa de La Navidad",
       "start": "2026-11-30",
-      "municipality": "Las Palmas de Gran Canaria",
+      "municipality": "Mogán",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261130-0001/filtros-fuera-talleres-terapeuticos-sobre-redes-sociales"
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261130-0002/la-casa-de-la-navidad"
     },
     {
       "id": 1387,
@@ -801,12 +769,52 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261202-0008/talleres-de-alimentacion-saludable-descubre-la-salud-en-tu-plato"
     },
     {
-      "id": 1320,
-      "title": "Campaña de Hemodonación",
-      "start": "2026-12-03",
-      "municipality": "Las Palmas de Gran Canaria",
+      "id": 1464,
+      "title": "Talleres familiares en las Escuelas Infantiles Municipales",
+      "start": "2026-12-02",
+      "municipality": "Mogán",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261203-0007/campana-de-hemodonacion"
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261202-0004/talleres-familiares-en-las-escuelas-infantiles-municipales"
+    },
+    {
+      "id": 1376,
+      "title": "¡Abrimos plazas para el Club de lectura de Fantasía y Ciencia Ficción de las Bibliotecas Municipales de Telde!",
+      "start": "2026-12-03",
+      "municipality": "Telde",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261203-0009/abrimos-plazas-para-el-club-de-lectura-de-fantasia-y-ciencia-ficcion-de-las-bibliotecas-municipales-de-telde"
+    },
+    {
+      "id": 1321,
+      "title": "Alfombra navideña de La Cerera",
+      "start": "2026-12-04",
+      "municipality": "Arucas",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0025/alfombra-navidena-de-la-cerera"
+    },
+    {
+      "id": 1322,
+      "title": "Teror es Navidad 2026-2027",
+      "start": "2026-12-04",
+      "municipality": "Teror",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0026/teror-es-navidad-2026-2027"
+    },
+    {
+      "id": 1374,
+      "title": "ÚLTIMA LLAVE Y AMIGOS",
+      "start": "2026-12-04",
+      "municipality": "Arucas",
+      "source_name": "Ayuntamiento de Arucas · agenda municipal",
+      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd05EST0="
+    },
+    {
+      "id": 1388,
+      "title": "Taller «Una habitación para soñar»",
+      "start": "2026-12-04",
+      "municipality": "Telde",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0030/taller-una-habitacion-para-sonar"
     }
   ],
   "guidance": [

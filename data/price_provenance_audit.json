@@ -1,12 +1,12 @@
 {
-  "checked_on": "2026-12-03T07:14:57.153899+00:00",
-  "total_events": 555,
+  "checked_on": "2026-12-04T06:23:13.520018+00:00",
+  "total_events": 564,
   "known_price_or_free": 133,
   "classification": {
     "minimum_zero_ambiguous": 5,
     "contradictory_free": 14,
-    "free": 13,
-    "minimum_positive": 97,
+    "free": 14,
+    "minimum_positive": 96,
     "fixed_positive": 4
   },
   "known_by_source": {
@@ -18,12 +18,11 @@
     "Portal oficial de Eventos Gran Canaria (Cabildo)": 20,
     "Ayuntamiento de Ingenio": 6,
     "Ayuntamiento de Teror · programación del Auditorio": 7,
-    "Juventud Las Palmas de Gran Canaria": 4,
+    "Juventud Las Palmas de Gran Canaria": 5,
     "La Casa de las Semillas · anuncio difundido por Calendario Eventos": 2,
     "LPA Cultura · agenda municipal oficial": 1,
     "Ayuntamiento de Agüimes · programación de teatros": 2,
-    "Circuito de Artes Escénicas GC": 2,
-    "Ayuntamiento de Agüimes · Teatro Cruce de Culturas": 1
+    "Circuito de Artes Escénicas GC": 2
   },
   "issues": [
     {

@@ -1,6 +1,6 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-03T07:09:01+00:00",
+  "checked_at": "2026-12-04T06:16:42+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
@@ -53,8 +53,26 @@
       "rejected": 0
     },
     {
+      "source": "Recintos · carteles oficiales comprobados",
+      "trigger": "ValueError",
+      "status": "source_requires_configuration",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0
+    },
+    {
       "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
       "trigger": "HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'",
+      "status": "source_requires_configuration",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0
+    },
+    {
+      "source": "Municipio · descubrimiento oficial · Vega de San Mateo",
+      "trigger": "HTTPSConnectionPool(host='www.vegadesanmateo.es', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='www.vegadesanmateo.es', port=443): Failed to establish a new connection: [Errno 111] Connecti",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,

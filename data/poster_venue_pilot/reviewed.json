@@ -725,6 +725,81 @@
       "event_date": "2026-12-03",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b07ee464e7e510d405e9e90",
       "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261204-0030/taller-una-habitacion-para-sonar": {
+      "sha256": "6a5b9c606784dc96e75347ccd3d3ae0c2ff55c28cd866c49568a983cab6ebb44",
+      "title": "Taller «Una habitación para soñar»",
+      "event_date": "2026-12-04",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0e85af1f545e370d3863bd",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261204-0032/mercado-navideno-ciudad-de-la-navidad": {
+      "sha256": "2ddc8a56ff4b475f6e18fe5570229cedb2b868bf601cdf912f07726f980ddfc6",
+      "title": "Mercado navideño \"Ciudad de la Navidad\"",
+      "event_date": "2026-12-04",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f63131f545e370d38687c",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261204-0034/adornos-de-navidad": {
+      "sha256": "e3ccc550e940cdbfec3904812d84c389b1a9eaec347535eec2be23fc58fc4327",
+      "title": "Adornos de Navidad",
+      "event_date": "2026-12-04",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f63161f545e370d386884",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261204-0035/desposados": {
+      "sha256": "3750cdbab5cf1e009aef9b1691228373ccb3f29b587df1ce988d5c01053c8d98",
+      "title": "Desposados",
+      "event_date": "2026-12-04",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f7bb31f545e370d386aa6",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261204-0037/hechizo-bienvenidos-a-hexe": {
+      "sha256": "9c7ac6a433beafe6717bbc603ebb837e6e07a7247731886bb0340a3d2d6488aa",
+      "title": "Hechizo: Bienvenidos a Hexe",
+      "event_date": "2026-12-04",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f7bbc1f545e370d386aae",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261204-0038/noche-de-paz-2": {
+      "sha256": "89f75e85ad27479f32dadcd8af1a21177335a1ed6ee551b4c89824b31ff5e77b",
+      "title": "Noche de paz 2",
+      "event_date": "2026-12-04",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f7bc61f545e370d386ab2",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261204-0040/spider-man-brand-new-day-screen-x": {
+      "sha256": "7d8fb5ecd7bbfa6d37dd6332a9e6f8134e7a9a58eab38aaea677837c692def76",
+      "title": "Spider-man: Brand New Day (Screen X)",
+      "event_date": "2026-12-04",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f7bcf1f545e370d386aba",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261204-0041/arucas-navidad-para-compartir-2026-2027": {
+      "event_date": "2026-12-04",
+      "title": "ARUCAS NAVIDAD PARA COMPARTIR 2026 - 2027",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f944b1f545e370d386b36",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-06"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261204-0042/concierto-versiones": {
+      "sha256": "f77b1566fc8e2058ca9ab7b7a324005821efac18b7921e9cddf991addf337dc4",
+      "title": "Concierto «VERSIONES»",
+      "event_date": "2026-12-04",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0fd7391f545e370d386c3d",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261204-0043/belen-napolitano": {
+      "sha256": "4ef8b5807498a2555e9f1e753fc9a6ab1c67756fbf6b4fc5bfbb5fe37b5a9a52",
+      "title": "Belén Napolitano",
+      "event_date": "2026-12-04",
+      "status": "verified",
+      "verified": true,
+      "venue": "C/ Matías Vega nº 1 (Escaparate)",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-04",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0fd73e1f545e370d386c4c"
     }
   }
 }
