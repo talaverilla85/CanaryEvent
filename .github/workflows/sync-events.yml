@@ -39,6 +39,8 @@ on:
       - "scripts/santabrigida_agenda.py"
       - "scripts/teror_auditorio.py"
       - "scripts/telde_fiestas.py"
+      - "scripts/teldelandia_2026.py"
+      - "data/teldelandia_2026.json"
       - "scripts/municipal_listing_dedup.py"
       - "scripts/cinema_policy.py"
       - "scripts/event_occurrences.py"

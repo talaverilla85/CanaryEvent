@@ -5,6 +5,8 @@ on:
     paths:
       - "api/catalog.js"
       - "lib/event-seo.js"
+      - "lib/seo-pages.js"
+      - "data/teldelandia_2026.json"
       - "lib/event-schema.js"
       - "data/event_schema_facts.json"
       - "public/**"
@@ -21,6 +23,8 @@ on:
     paths:
       - "api/catalog.js"
       - "lib/event-seo.js"
+      - "lib/seo-pages.js"
+      - "data/teldelandia_2026.json"
       - "lib/event-schema.js"
       - "data/event_schema_facts.json"
       - "api/advertise-interest.js"
@@ -102,7 +106,7 @@ jobs:
       - name: Verificar imágenes, SEO y fichas de Mogán Mall
         run: node --test tests/mogan-mall-seo.test.mjs
       - name: Verificar enlaces SEO hacia eventos próximos y completos
-        run: node --test tests/priority-index-links.test.mjs
+        run: node --test tests/priority-index-links.test.mjs tests/teldelandia-page.test.mjs
       - name: Verificar datos estructurados opcionales de eventos
         run: node --test tests/event-seo.test.mjs tests/event-schema.test.mjs
       - name: Validar limpieza de descripciones y seguridad de las ubicaciones

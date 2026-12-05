@@ -49,6 +49,7 @@ import telde_barrio_programs
 import telde_pdf_verified
 import telde_pdf_integrity
 import telde_pdf_auto
+import teldelandia_2026
 import municipal_pdf_sources
 import municipal_pdf_auto
 import gc_documented_events
@@ -1276,6 +1277,25 @@ def run():
         if municipal_images["changed"] or municipal_images["error"]:
             print("Municipal official posters:",municipal_images)
         conn.commit()
+        # Reviewed official Teldelandia programme complements the daily feeds.
+        try:
+            teldelandia_result=teldelandia_2026.synchronize(
+                conn,NOW,TODAY,upsert=upsert,fetch_pdf=fetch_recovery_pdf)
+            conn.commit()
+        except Exception as exc:
+            conn.rollback()
+            teldelandia_result={"source":teldelandia_2026.SOURCE,"checked_at":NOW,
+                                "found":0,"added":0,"changed":0,"error":type(exc).__name__,
+                                "excluded_ids":[]}
+        results.append(teldelandia_result)
+        conn.execute("""INSERT INTO source_log(source,checked_at,found,added,changed,error)
+            VALUES(?,?,?,?,?,?) ON CONFLICT(source) DO UPDATE SET
+            checked_at=excluded.checked_at,found=excluded.found,added=excluded.added,
+            changed=excluded.changed,error=excluded.error""",tuple(
+            teldelandia_result[k] for k in ("source","checked_at","found","added","changed","error")))
+        conn.commit()
+        teldelandia_excluded=set(teldelandia_result["excluded_ids"])
+        print("Teldelandia verified programme:",teldelandia_result)
         location_changes=verified_venue_coordinates.backfill(conn,PLACES)
         conn.commit()
         print(f"Verified venue coordinates refreshed for {location_changes} events")
@@ -1284,6 +1304,7 @@ def run():
         events=[]
         invalid_guia_legacy=0
         for row in rows:
+            if row["id"] in teldelandia_excluded:continue
             e={k:row[k] for k in ("id","title","start","end","municipality","venue","category",
                                   "free","price","details","lat","lng","accuracy","source_name","source_url",
                                   "image_url","image_alt","image_origin","image_status","organizer_url")}
