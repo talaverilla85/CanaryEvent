@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-04T06:16:42+00:00",
+  "checked_at": "2026-12-05T14:40:43+00:00",
   "checked": 9,
   "manual_verified": 0,
   "vision_verified": 1,
   "rejected": 8,
   "api_calls": 18,
-  "usage_usd": 0.0041443,
-  "deferred": 62,
+  "usage_usd": 0.0051807,
+  "deferred": 65,
   "errors": [
     {
-      "event_id": 1395,
+      "event_id": 1430,
       "error_type": "ValueError"
     }
   ]

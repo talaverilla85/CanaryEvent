@@ -1,10 +1,10 @@
 {
-  "updated_on": "2026-12-04",
+  "updated_on": "2026-12-05",
   "scope": "21 municipios de Gran Canaria",
   "municipalities_total": 21,
   "municipalities_with_any_catalog_cards": 19,
-  "municipalities_with_official_municipal_cards": 12,
-  "municipalities_without_municipal_cards": 9,
+  "municipalities_with_official_municipal_cards": 11,
+  "municipalities_without_municipal_cards": 10,
   "full_coverage_confirmed": false,
   "important": "Municipal coverage is NOT the same as having third-party events near that town. Partial official connectors do not guarantee every local event.",
   "municipalities": [
@@ -35,12 +35,12 @@
       "coverage_level": "conector_automatico_parcial",
       "data_status": "conector_activo",
       "catalog_cards_total": 8,
-      "municipal_cards_total": 6,
-      "other_sources_cards_total": 2,
+      "municipal_cards_total": 5,
+      "other_sources_cards_total": 3,
       "source_health": [
         {
           "source": "Ayuntamiento de Agüimes",
-          "found": 3,
+          "found": 2,
           "error": ""
         },
         {
@@ -82,13 +82,13 @@
       "original_connector_state": "conector_activo",
       "coverage_level": "conector_automatico_parcial",
       "data_status": "conector_activo",
-      "catalog_cards_total": 7,
-      "municipal_cards_total": 1,
+      "catalog_cards_total": 6,
+      "municipal_cards_total": 0,
       "other_sources_cards_total": 6,
       "source_health": [
         {
           "source": "Ayuntamiento de Arucas · agenda municipal",
-          "found": 11,
+          "found": 8,
           "error": ""
         }
       ],
@@ -125,9 +125,9 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 15,
+      "catalog_cards_total": 16,
       "municipal_cards_total": 2,
-      "other_sources_cards_total": 13,
+      "other_sources_cards_total": 14,
       "source_health": [
         {
           "source": "Ayuntamiento de Gáldar · Centro Cultural Guaires",
@@ -150,8 +150,8 @@
       "coverage_level": "conector_automatico_parcial",
       "data_status": "conector_activo",
       "catalog_cards_total": 25,
-      "municipal_cards_total": 10,
-      "other_sources_cards_total": 15,
+      "municipal_cards_total": 11,
+      "other_sources_cards_total": 14,
       "source_health": [
         {
           "source": "Ayuntamiento de Ingenio",
@@ -186,13 +186,13 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 301,
-      "municipal_cards_total": 7,
-      "other_sources_cards_total": 294,
+      "catalog_cards_total": 286,
+      "municipal_cards_total": 6,
+      "other_sources_cards_total": 280,
       "source_health": [
         {
           "source": "Juventud Las Palmas de Gran Canaria",
-          "found": 6,
+          "found": 4,
           "error": ""
         }
       ],
@@ -205,13 +205,13 @@
       "original_connector_state": "conector_parcial_noticia_2026_revisada",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial_noticia_2026_revisada",
-      "catalog_cards_total": 52,
+      "catalog_cards_total": 49,
       "municipal_cards_total": 2,
-      "other_sources_cards_total": 50,
+      "other_sources_cards_total": 47,
       "source_health": [
         {
           "source": "Centro Comercial Mogán Mall · Agenda de Navidad 2026",
-          "found": 41,
+          "found": 38,
           "error": ""
         },
         {
@@ -261,13 +261,13 @@
       "original_connector_state": "conector_activo",
       "coverage_level": "conector_automatico_parcial",
       "data_status": "conector_activo",
-      "catalog_cards_total": 38,
-      "municipal_cards_total": 36,
+      "catalog_cards_total": 39,
+      "municipal_cards_total": 37,
       "other_sources_cards_total": 2,
       "source_health": [
         {
           "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
-          "found": 41,
+          "found": 42,
           "error": ""
         }
       ],
@@ -280,9 +280,9 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 28,
+      "catalog_cards_total": 27,
       "municipal_cards_total": 4,
-      "other_sources_cards_total": 24,
+      "other_sources_cards_total": 23,
       "source_health": [],
       "full_coverage_claim": false
     },
@@ -293,9 +293,9 @@
       "original_connector_state": "conector_parcial_articulos_verificados",
       "coverage_level": "sin_extraccion_municipal_automatizada",
       "data_status": "fuente_oficial_contrastada_sin_actos_futuros",
-      "catalog_cards_total": 4,
+      "catalog_cards_total": 3,
       "municipal_cards_total": 0,
-      "other_sources_cards_total": 4,
+      "other_sources_cards_total": 3,
       "source_health": [
         {
           "source": "Municipio · descubrimiento oficial · Santa María de Guía",
@@ -331,9 +331,9 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 21,
+      "catalog_cards_total": 22,
       "municipal_cards_total": 3,
-      "other_sources_cards_total": 18,
+      "other_sources_cards_total": 19,
       "source_health": [
         {
           "source": "Ayuntamiento de Telde · fiestas y cultura 2026",
@@ -365,13 +365,13 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 13,
-      "municipal_cards_total": 7,
-      "other_sources_cards_total": 6,
+      "catalog_cards_total": 10,
+      "municipal_cards_total": 6,
+      "other_sources_cards_total": 4,
       "source_health": [
         {
           "source": "Ayuntamiento de Teror · programación del Auditorio",
-          "found": 7,
+          "found": 6,
           "error": ""
         }
       ],
@@ -428,7 +428,7 @@
         {
           "source": "Municipio · descubrimiento oficial · Vega de San Mateo",
           "found": 0,
-          "error": "HTTPSConnectionPool(host='www.vegadesanmateo.es', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='www.vegadesanmateo.es', port=443): Failed to establish a new connection: [Errno 111] Connecti"
+          "error": ""
         }
       ],
       "full_coverage_claim": false

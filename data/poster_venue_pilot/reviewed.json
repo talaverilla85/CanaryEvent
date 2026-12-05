@@ -800,6 +800,81 @@
       "method": "two_independent_visual_passes",
       "confirmed_on": "2026-12-04",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0fd73e1f545e370d386c4c"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261205-0012/gran-canaria-bestial-race": {
+      "sha256": "7f87921bb93596347d2cfb44c76d9c6675765b2a7f33ecfc11b74def2421c1e1",
+      "title": "Gran Canaria Bestial Race",
+      "event_date": "2026-12-05",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6af6ec7bde2adc3ebc3fa811",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261205-0013/concierto-de-navidad-de-andre-rieu-2026-let-it-snow": {
+      "sha256": "87429bffff4d717dd0ba3934059cd521174752a0f628892e046b4164736e3472",
+      "title": "Concierto de Navidad de André Rieu 2026: \"Let It Snow\"",
+      "event_date": "2026-12-05",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aed34b553caa8798568e828",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261205-0015/dune-parte-dos-atmos": {
+      "sha256": "6f5b8655740f34b15d304d8798907ca11f765533777063b9fcf95d6f1c6b0b94",
+      "title": "Dune: Parte Dos (ATMOS)",
+      "event_date": "2026-12-05",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6af27ab4de2adc3ebc3f9016",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261205-0018/gran-reto-puzzlero-iii": {
+      "sha256": "16715ff91ae3324717cdccffaf22c3f0612307d18b218657aa0399fa1588457d",
+      "title": "GRAN RETO PUZZLERO III",
+      "event_date": "2026-12-05",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6af92ad0de2adc3ebc3fb154",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261205-0020/iii-travesia-a-nado-la-aldea": {
+      "sha256": "9aa9f176bf2d8a94b5c69614d152c35d98e8ca31ddfd258c7ee2705f2c573fbc",
+      "title": "III Travesía a Nado La Aldea",
+      "event_date": "2026-12-05",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6afd65adde2adc3ebc3fc3df",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261205-0025/la-casa-de-los-enigmas-y-the-ninja-games": {
+      "sha256": "34dcf18aad26e2a3aa9edaf241a47781aa721dba2ee3d85e35b8987e7cf19768",
+      "title": "La Casa de los Enigmas y The Ninja Games",
+      "event_date": "2026-12-05",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b069cba4e7e510d405e930a",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261205-0026/visita-parque-santa-catalina-las-palmas-de-gran-canaria": {
+      "sha256": "c54bd8cca3fc360471daef69c1546eab7a56ff864c857060c4ad4b918a7d22eb",
+      "title": "Visita Parque Santa Catalina · Las Palmas de Gran Canaria",
+      "event_date": "2026-12-05",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b069cbe4e7e510d405e9314",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261205-0027/gran-canaria-bike-week-etapa-galdar": {
+      "event_date": "2026-12-05",
+      "title": "Gran Canaria Bike Week - Etapa Gáldar",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b095f591f545e370d384e9a",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-07"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261205-0030/programacion-de-navidad-2026-2027-nimbo-y-los-suenos-de-la-villa-de-moya": {
+      "sha256": "a16f365452320972c8c8521f31dfabe9dd559e61554754b1b388babf78760a48",
+      "title": "Programación de Navidad 2026-2027: Nimbo y los sueños de la Villa de Moya",
+      "event_date": "2026-12-05",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b07ee604e7e510d405e9eef",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261205-0009/vivefest-special-edition-2026-bresh": {
+      "sha256": "b30993f2ab89a1a39dfec6fd62df324b03a4db809d80673259d3bced9641763f",
+      "title": "ViveFest Special Edition 2026: Bresh",
+      "event_date": "2026-12-05",
+      "status": "verified",
+      "verified": true,
+      "venue": "Plaza de la Música",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-05",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0d34381f545e370d385dd0"
     }
   }
 }

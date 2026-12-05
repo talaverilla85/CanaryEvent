@@ -1,84 +1,84 @@
 {
-  "checked_at": "2026-12-04T06:16:42+00:00",
+  "checked_at": "2026-12-05T14:40:43+00:00",
   "quality_counts": {
-    "publicados": 564,
-    "recintos_sin_verificar": 109,
+    "publicados": 543,
+    "recintos_sin_verificar": 121,
     "programas_y_fichas_por_revisar": 5,
-    "precios_sin_confirmar": 431,
-    "distancia_a_centro_municipal": 391,
-    "fuentes_con_error": 7,
-    "duplicados_potenciales": 1
+    "precios_sin_confirmar": 414,
+    "distancia_a_centro_municipal": 377,
+    "fuentes_con_error": 8,
+    "duplicados_potenciales": 2
   },
   "sources": [
     {
       "source": "Ayuntamiento de Ingenio",
       "estado": "operativa",
-      "publicados": 10,
+      "publicados": 11,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 4,
-      "distancia_al_centro_municipal": 10,
+      "precio_sin_confirmar": 5,
+      "distancia_al_centro_municipal": 11,
       "fichas_leidas_en_esta_ejecucion": 11,
       "error": ""
     },
     {
       "source": "Ayuntamiento de Agüimes",
       "estado": "operativa",
-      "publicados": 3,
+      "publicados": 2,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 3,
-      "fichas_leidas_en_esta_ejecucion": 3,
+      "distancia_al_centro_municipal": 2,
+      "fichas_leidas_en_esta_ejecucion": 2,
       "error": ""
     },
     {
       "source": "Juventud Las Palmas de Gran Canaria",
       "estado": "operativa",
-      "publicados": 6,
+      "publicados": 5,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 1,
-      "distancia_al_centro_municipal": 6,
-      "fichas_leidas_en_esta_ejecucion": 6,
+      "precio_sin_confirmar": 0,
+      "distancia_al_centro_municipal": 5,
+      "fichas_leidas_en_esta_ejecucion": 4,
       "error": ""
     },
     {
       "source": "Circuito de Artes Escénicas GC",
       "estado": "operativa",
-      "publicados": 46,
+      "publicados": 44,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 44,
-      "distancia_al_centro_municipal": 39,
-      "fichas_leidas_en_esta_ejecucion": 56,
+      "precio_sin_confirmar": 42,
+      "distancia_al_centro_municipal": 38,
+      "fichas_leidas_en_esta_ejecucion": 54,
       "error": ""
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
       "estado": "operativa",
-      "publicados": 45,
+      "publicados": 43,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 45,
+      "precio_sin_confirmar": 43,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 43,
+      "fichas_leidas_en_esta_ejecucion": 41,
       "error": ""
     },
     {
       "source": "El Corte Inglés Mesa y López · Mercado de Navidad",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 1,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 1,
-      "fichas_leidas_en_esta_ejecucion": 1,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "ValueError: No current, dated official market programme"
     },
     {
       "source": "El Corte Inglés Mesa y López · Espectáculos de Navidad",
-      "estado": "operativa",
-      "publicados": 13,
+      "estado": "error",
+      "publicados": 12,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 13,
-      "fichas_leidas_en_esta_ejecucion": 13,
-      "error": ""
+      "distancia_al_centro_municipal": 12,
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "ValueError: Cannot verify December programme season"
     },
     {
       "source": "Centro Comercial Siete Palmas · agenda oficial",
@@ -93,11 +93,11 @@
     {
       "source": "Centro Comercial Mogán Mall · Agenda de Navidad 2026",
       "estado": "operativa",
-      "publicados": 41,
+      "publicados": 38,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 41,
-      "distancia_al_centro_municipal": 41,
-      "fichas_leidas_en_esta_ejecucion": 41,
+      "precio_sin_confirmar": 38,
+      "distancia_al_centro_municipal": 38,
+      "fichas_leidas_en_esta_ejecucion": 38,
       "error": ""
     },
     {
@@ -113,11 +113,11 @@
     {
       "source": "LPA Cultura · agenda municipal oficial",
       "estado": "operativa",
-      "publicados": 68,
+      "publicados": 61,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 67,
-      "distancia_al_centro_municipal": 68,
-      "fichas_leidas_en_esta_ejecucion": 44,
+      "precio_sin_confirmar": 60,
+      "distancia_al_centro_municipal": 61,
+      "fichas_leidas_en_esta_ejecucion": 39,
       "error": ""
     },
     {
@@ -133,11 +133,11 @@
     {
       "source": "Teatro Pérez Galdós · programación oficial",
       "estado": "operativa",
-      "publicados": 27,
+      "publicados": 26,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 27,
+      "precio_sin_confirmar": 26,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 27,
+      "fichas_leidas_en_esta_ejecucion": 26,
       "error": ""
     },
     {
@@ -177,7 +177,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 7,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 14,
+      "fichas_leidas_en_esta_ejecucion": 13,
       "error": ""
     },
     {
@@ -205,7 +205,7 @@
       "estado": "operativa",
       "publicados": 1,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 1,
+      "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 1,
       "fichas_leidas_en_esta_ejecucion": 1,
       "error": ""
@@ -233,11 +233,11 @@
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
       "estado": "operativa",
-      "publicados": 1,
-      "recinto_sin_verificar": 11,
-      "precio_sin_confirmar": 1,
-      "distancia_al_centro_municipal": 1,
-      "fichas_leidas_en_esta_ejecucion": 11,
+      "publicados": 0,
+      "recinto_sin_verificar": 10,
+      "precio_sin_confirmar": 0,
+      "distancia_al_centro_municipal": 0,
+      "fichas_leidas_en_esta_ejecucion": 8,
       "error": ""
     },
     {
@@ -282,13 +282,13 @@
     },
     {
       "source": "Municipio · descubrimiento oficial · Vega de San Mateo",
-      "estado": "error",
+      "estado": "sin_resultados_en_esta_revision",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='www.vegadesanmateo.es', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='www.vegadesanmateo.es', port=443): Failed to establish a new connection: [Errno 111] Connecti"
+      "error": ""
     },
     {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
@@ -323,21 +323,21 @@
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "estado": "operativa",
-      "publicados": 36,
+      "publicados": 37,
       "recinto_sin_verificar": 6,
-      "precio_sin_confirmar": 36,
-      "distancia_al_centro_municipal": 36,
-      "fichas_leidas_en_esta_ejecucion": 41,
+      "precio_sin_confirmar": 37,
+      "distancia_al_centro_municipal": 37,
+      "fichas_leidas_en_esta_ejecucion": 42,
       "error": ""
     },
     {
       "source": "Ayuntamiento de Teror · programación del Auditorio",
       "estado": "operativa",
-      "publicados": 7,
+      "publicados": 6,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 7,
-      "fichas_leidas_en_esta_ejecucion": 7,
+      "distancia_al_centro_municipal": 6,
+      "fichas_leidas_en_esta_ejecucion": 6,
       "error": ""
     },
     {
@@ -453,11 +453,11 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
-      "publicados": 93,
-      "recinto_sin_verificar": 92,
-      "precio_sin_confirmar": 73,
-      "distancia_al_centro_municipal": 47,
-      "fichas_leidas_en_esta_ejecucion": 47,
+      "publicados": 90,
+      "recinto_sin_verificar": 105,
+      "precio_sin_confirmar": 72,
+      "distancia_al_centro_municipal": 46,
+      "fichas_leidas_en_esta_ejecucion": 72,
       "error": ""
     },
     {
@@ -466,7 +466,7 @@
       "publicados": 70,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 69,
+      "distancia_al_centro_municipal": 70,
       "fichas_leidas_en_esta_ejecucion": 96,
       "error": ""
     },
@@ -547,7 +547,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 13,
+      "fichas_leidas_en_esta_ejecucion": 14,
       "error": ""
     },
     {
@@ -567,11 +567,19 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 36,
+      "fichas_leidas_en_esta_ejecucion": 39,
       "error": ""
     }
   ],
   "reported_errors": [
+    {
+      "source": "El Corte Inglés Mesa y López · Mercado de Navidad",
+      "error": "ValueError: No current, dated official market programme"
+    },
+    {
+      "source": "El Corte Inglés Mesa y López · Espectáculos de Navidad",
+      "error": "ValueError: Cannot verify December programme season"
+    },
     {
       "source": "Centro Comercial Alisios · Programación oficial",
       "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
@@ -583,10 +591,6 @@
     {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",
       "error": "Galdar calendar returned no future structured events"
-    },
-    {
-      "source": "Municipio · descubrimiento oficial · Vega de San Mateo",
-      "error": "HTTPSConnectionPool(host='www.vegadesanmateo.es', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='www.vegadesanmateo.es', port=443): Failed to establish a new connection: [Errno 111] Connecti"
     },
     {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
@@ -604,11 +608,11 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 92
+      "count": 105
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
-      "count": 11
+      "count": 10
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
@@ -785,14 +789,6 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261203-0009/abrimos-plazas-para-el-club-de-lectura-de-fantasia-y-ciencia-ficcion-de-las-bibliotecas-municipales-de-telde"
     },
     {
-      "id": 1321,
-      "title": "Alfombra navideña de La Cerera",
-      "start": "2026-12-04",
-      "municipality": "Arucas",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0025/alfombra-navidena-de-la-cerera"
-    },
-    {
       "id": 1322,
       "title": "Teror es Navidad 2026-2027",
       "start": "2026-12-04",
@@ -801,20 +797,28 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0026/teror-es-navidad-2026-2027"
     },
     {
-      "id": 1374,
-      "title": "ÚLTIMA LLAVE Y AMIGOS",
+      "id": 1389,
+      "title": "Mercado navideño \"Ciudad de la Navidad\"",
       "start": "2026-12-04",
-      "municipality": "Arucas",
-      "source_name": "Ayuntamiento de Arucas · agenda municipal",
-      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd05EST0="
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0032/mercado-navideno-ciudad-de-la-navidad"
     },
     {
-      "id": 1388,
-      "title": "Taller «Una habitación para soñar»",
+      "id": 1391,
+      "title": "Desposados",
       "start": "2026-12-04",
-      "municipality": "Telde",
+      "municipality": "Las Palmas de Gran Canaria",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0030/taller-una-habitacion-para-sonar"
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0035/desposados"
+    },
+    {
+      "id": 1392,
+      "title": "Hechizo: Bienvenidos a Hexe",
+      "start": "2026-12-04",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0037/hechizo-bienvenidos-a-hexe"
     }
   ],
   "guidance": [
