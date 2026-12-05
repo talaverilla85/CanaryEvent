@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T14:40:08.251169+00:00",
+  "checked_at": "2026-12-05T23:35:53.856893+00:00",
   "year": 2026,
   "scope": [
     "Santa Lucía de Tirajana",
@@ -7,8 +7,7 @@
     "Gáldar"
   ],
   "errors": {
-    "Santa Lucía de Tirajana": "SSLError: HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificati",
-    "Gáldar": "ReadTimeout: HTTPSConnectionPool(host='www.galdar.es', port=443): Read timed out. (read timeout=15)"
+    "Santa Lucía de Tirajana": "SSLError: HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificati"
   },
   "program_count": 7,
   "events_imported": 0,

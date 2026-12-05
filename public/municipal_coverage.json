@@ -34,9 +34,9 @@
       "original_connector_state": "conector_activo",
       "coverage_level": "conector_automatico_parcial",
       "data_status": "conector_activo",
-      "catalog_cards_total": 8,
+      "catalog_cards_total": 9,
       "municipal_cards_total": 5,
-      "other_sources_cards_total": 3,
+      "other_sources_cards_total": 4,
       "source_health": [
         {
           "source": "Ayuntamiento de Agüimes",
@@ -101,9 +101,9 @@
       "original_connector_state": "agenda_localizada_sin_programacion_futura_verificada",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "agenda_localizada_sin_programacion_futura_verificada",
-      "catalog_cards_total": 1,
+      "catalog_cards_total": 2,
       "municipal_cards_total": 0,
-      "other_sources_cards_total": 1,
+      "other_sources_cards_total": 2,
       "source_health": [
         {
           "source": "Municipio · descubrimiento oficial · Firgas",
@@ -186,9 +186,9 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 286,
+      "catalog_cards_total": 287,
       "municipal_cards_total": 6,
-      "other_sources_cards_total": 280,
+      "other_sources_cards_total": 281,
       "source_health": [
         {
           "source": "Juventud Las Palmas de Gran Canaria",
@@ -300,7 +300,7 @@
         {
           "source": "Municipio · descubrimiento oficial · Santa María de Guía",
           "found": 0,
-          "error": ""
+          "error": "robots.txt unavailable (HTTP 202)"
         }
       ],
       "full_coverage_claim": false
@@ -331,9 +331,9 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 22,
-      "municipal_cards_total": 3,
-      "other_sources_cards_total": 19,
+      "catalog_cards_total": 56,
+      "municipal_cards_total": 38,
+      "other_sources_cards_total": 18,
       "source_health": [
         {
           "source": "Ayuntamiento de Telde · fiestas y cultura 2026",
@@ -354,6 +354,11 @@
           "source": "Telde Cultura · funciones vinculadas a recintos oficiales",
           "found": 0,
           "error": ""
+        },
+        {
+          "source": "Ayuntamiento de Telde · Teldelandia 2026",
+          "found": 43,
+          "error": ""
         }
       ],
       "full_coverage_claim": false
@@ -366,8 +371,8 @@
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
       "catalog_cards_total": 10,
-      "municipal_cards_total": 6,
-      "other_sources_cards_total": 4,
+      "municipal_cards_total": 5,
+      "other_sources_cards_total": 5,
       "source_health": [
         {
           "source": "Ayuntamiento de Teror · programación del Auditorio",

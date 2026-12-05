@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-05T14:40:43+00:00",
+  "checked_at": "2026-12-05T23:36:04+00:00",
   "quality_counts": {
-    "publicados": 543,
-    "recintos_sin_verificar": 121,
+    "publicados": 580,
+    "recintos_sin_verificar": 150,
     "programas_y_fichas_por_revisar": 5,
-    "precios_sin_confirmar": 414,
-    "distancia_a_centro_municipal": 377,
-    "fuentes_con_error": 8,
+    "precios_sin_confirmar": 450,
+    "distancia_a_centro_municipal": 414,
+    "fuentes_con_error": 9,
     "duplicados_potenciales": 2
   },
   "sources": [
@@ -43,10 +43,10 @@
     {
       "source": "Circuito de Artes Escénicas GC",
       "estado": "operativa",
-      "publicados": 44,
+      "publicados": 43,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 42,
-      "distancia_al_centro_municipal": 38,
+      "precio_sin_confirmar": 41,
+      "distancia_al_centro_municipal": 37,
       "fichas_leidas_en_esta_ejecucion": 54,
       "error": ""
     },
@@ -262,13 +262,13 @@
     },
     {
       "source": "Municipio · descubrimiento oficial · Santa María de Guía",
-      "estado": "sin_resultados_en_esta_revision",
+      "estado": "error",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": ""
+      "error": "robots.txt unavailable (HTTP 202)"
     },
     {
       "source": "Municipio · descubrimiento oficial · Agaete",
@@ -333,10 +333,10 @@
     {
       "source": "Ayuntamiento de Teror · programación del Auditorio",
       "estado": "operativa",
-      "publicados": 6,
+      "publicados": 5,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 6,
+      "distancia_al_centro_municipal": 5,
       "fichas_leidas_en_esta_ejecucion": 6,
       "error": ""
     },
@@ -453,21 +453,21 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
-      "publicados": 90,
-      "recinto_sin_verificar": 105,
-      "precio_sin_confirmar": 72,
-      "distancia_al_centro_municipal": 46,
-      "fichas_leidas_en_esta_ejecucion": 72,
+      "publicados": 96,
+      "recinto_sin_verificar": 134,
+      "precio_sin_confirmar": 75,
+      "distancia_al_centro_municipal": 52,
+      "fichas_leidas_en_esta_ejecucion": 68,
       "error": ""
     },
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
       "estado": "operativa",
-      "publicados": 70,
+      "publicados": 68,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 70,
-      "fichas_leidas_en_esta_ejecucion": 96,
+      "distancia_al_centro_municipal": 68,
+      "fichas_leidas_en_esta_ejecucion": 92,
       "error": ""
     },
     {
@@ -547,7 +547,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 14,
+      "fichas_leidas_en_esta_ejecucion": 22,
       "error": ""
     },
     {
@@ -561,13 +561,23 @@
       "error": ""
     },
     {
+      "source": "Ayuntamiento de Telde · Teldelandia 2026",
+      "estado": "operativa",
+      "publicados": 38,
+      "recinto_sin_verificar": 0,
+      "precio_sin_confirmar": 37,
+      "distancia_al_centro_municipal": 38,
+      "fichas_leidas_en_esta_ejecucion": 43,
+      "error": ""
+    },
+    {
       "source": "SEO · datos estructurados de eventos",
       "estado": "operativa",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 39,
+      "fichas_leidas_en_esta_ejecucion": 38,
       "error": ""
     }
   ],
@@ -593,6 +603,10 @@
       "error": "Galdar calendar returned no future structured events"
     },
     {
+      "source": "Municipio · descubrimiento oficial · Santa María de Guía",
+      "error": "robots.txt unavailable (HTTP 202)"
+    },
+    {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
       "error": "Tejeda: web oficial no disponible; HTTP 301 sin destino de redirección al consultar robots.txt"
     },
@@ -608,7 +622,7 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 105
+      "count": 134
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
@@ -749,6 +763,14 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0005/casa-africa-en-los-encuentros-de-bamako-202627"
     },
     {
+      "id": 1327,
+      "title": "Los juegos del hambre: Amanecer en la cosecha (ATMOS) (VOSE)",
+      "start": "2026-11-26",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0012/los-juegos-del-hambre-amanecer-en-la-cosecha-atmos-vose"
+    },
+    {
       "id": 1329,
       "title": "Recuperando memorias en Los Letreros de Balos",
       "start": "2026-11-26",
@@ -757,68 +779,60 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0036/recuperando-memorias-en-los-letreros-de-balos"
     },
     {
-      "id": 1472,
-      "title": "La Casa de La Navidad",
-      "start": "2026-11-30",
-      "municipality": "Mogán",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261130-0002/la-casa-de-la-navidad"
-    },
-    {
-      "id": 1387,
-      "title": "Talleres de alimentación saludable 'Descubre la salud en tu plato'",
-      "start": "2026-12-02",
-      "municipality": "Teror",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261202-0008/talleres-de-alimentacion-saludable-descubre-la-salud-en-tu-plato"
-    },
-    {
-      "id": 1464,
-      "title": "Talleres familiares en las Escuelas Infantiles Municipales",
-      "start": "2026-12-02",
-      "municipality": "Mogán",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261202-0004/talleres-familiares-en-las-escuelas-infantiles-municipales"
-    },
-    {
-      "id": 1376,
-      "title": "¡Abrimos plazas para el Club de lectura de Fantasía y Ciencia Ficción de las Bibliotecas Municipales de Telde!",
-      "start": "2026-12-03",
+      "id": 1565,
+      "title": "Club de lectura de Fantasía y Ciencia Ficción",
+      "start": "2026-11-26",
       "municipality": "Telde",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261203-0009/abrimos-plazas-para-el-club-de-lectura-de-fantasia-y-ciencia-ficcion-de-las-bibliotecas-municipales-de-telde"
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0023/club-de-lectura-de-fantasia-y-ciencia-ficcion"
     },
     {
-      "id": 1322,
-      "title": "Teror es Navidad 2026-2027",
-      "start": "2026-12-04",
-      "municipality": "Teror",
+      "id": 1566,
+      "title": "Belén Solidario de HiperDino",
+      "start": "2026-11-26",
+      "municipality": "Arucas",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0026/teror-es-navidad-2026-2027"
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0041/belen-solidario-de-hiperdino"
     },
     {
-      "id": 1389,
-      "title": "Mercado navideño \"Ciudad de la Navidad\"",
-      "start": "2026-12-04",
+      "id": 1324,
+      "title": "Hechizo: Bienvenidos a Hexe (ATMOS)",
+      "start": "2026-11-27",
       "municipality": "Las Palmas de Gran Canaria",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0032/mercado-navideno-ciudad-de-la-navidad"
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0027/hechizo-bienvenidos-a-hexe-atmos"
     },
     {
-      "id": 1391,
-      "title": "Desposados",
-      "start": "2026-12-04",
+      "id": 1325,
+      "title": "Hechizo: Bienvenidos a Hexe (KIDS)",
+      "start": "2026-11-27",
       "municipality": "Las Palmas de Gran Canaria",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0035/desposados"
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0028/hechizo-bienvenidos-a-hexe-kids"
     },
     {
-      "id": 1392,
+      "id": 1552,
+      "title": "Ahora los suegros son ellos",
+      "start": "2026-11-27",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0034/ahora-los-suegros-son-ellos"
+    },
+    {
+      "id": 1553,
+      "title": "Madoka Magica",
+      "start": "2026-11-27",
+      "municipality": "Santa Lucía de Tirajana",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0051/madoka-magica"
+    },
+    {
+      "id": 1554,
       "title": "Hechizo: Bienvenidos a Hexe",
-      "start": "2026-12-04",
-      "municipality": "Las Palmas de Gran Canaria",
+      "start": "2026-11-27",
+      "municipality": "Santa Lucía de Tirajana",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0037/hechizo-bienvenidos-a-hexe"
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0052/hechizo-bienvenidos-a-hexe"
     }
   ],
   "guidance": [

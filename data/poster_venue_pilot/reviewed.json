@@ -875,6 +875,81 @@
       "method": "two_independent_visual_passes",
       "confirmed_on": "2026-12-05",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0d34381f545e370d385dd0"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261205-0036/navidad-gastronomica-sabores-de-gran-canaria": {
+      "sha256": "c110df63186109bc4e033675a3734ef85d674292e01bd27dcc3f5dd985f29f18",
+      "title": "Navidad Gastronómica: Sabores de Gran Canaria",
+      "event_date": "2026-12-05",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0d343f1f545e370d385de9",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261205-0037/encendido-de-la-iluminacion-navidena-y-espectaculo-audiovisual-nimbo-y-los-suenos-de-la-villa-de-moya": {
+      "sha256": "773b1a44664d19467e93c4a5782b301b65706963b3fd7476e3c622f8ea5fc19d",
+      "title": "Encendido de la Iluminación Navideña y Espectáculo Audiovisual 'Nimbo y los sueños de la Villa de Moya'",
+      "event_date": "2026-12-05",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0d34451f545e370d385dfc",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261205-0038/senderismo": {
+      "sha256": "170a8b88983080ab192f1f496b27a7065bcac826cd145612aef5a09a22ccaf86",
+      "title": "Senderismo",
+      "event_date": "2026-12-05",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0e26aa1f545e370d3861d0",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261205-0039/la-navidad-llega-a-la-majadilla": {
+      "sha256": "7bbb1dab49b03601d383e3d70d47fab95a3a4369626e59c9e01842fcfa05b1b7",
+      "title": "¡La Navidad llega a La Majadilla!",
+      "event_date": "2026-12-05",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0e38581f545e370d38625d",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261205-0047/conciertos-navidades-del-mundo-jay-wheeler-y-the-jacksons": {
+      "sha256": "79203cf9fac65963e71e20d7802a3fa78b2648d512e794cf2a567df72bcddafd",
+      "title": "Conciertos Navidades del Mundo: Jay Wheeler y The Jacksons",
+      "event_date": "2026-12-05",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b127a631f545e370d387bf5",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261205-0048/tributo-a-tina-turner-festival-aguita-del-noroeste": {
+      "sha256": "464772a01f30953e44c865f910cf5bec53628a6acdc9aae11c5d6f36771db931",
+      "title": "Tributo a Tina Turner - Festival Agüita del Noroeste",
+      "event_date": "2026-12-05",
+      "status": "verified",
+      "verified": true,
+      "venue": "Plaza de San Roque",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-05",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b127a811f545e370d387c46"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261205-0051/programa-de-navidad-navidad-con-ilusion": {
+      "sha256": "da04a80f808324fa3952b2ecca603820fff705fc897feaa43dbb357467468daa",
+      "title": "Programa de Navidad 'Navidad con Ilusión'",
+      "event_date": "2026-12-05",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b127b5d1f545e370d387fc7",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261205-0054/desposados-kids": {
+      "sha256": "31234c82f03813d66b9e51a1d7674b0b7e5722f280af1e1c52115870b6e86db2",
+      "title": "Desposados (KIDS)",
+      "event_date": "2026-12-05",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f7bb51f545e370d386aaa",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261205-0055/noche-de-paz-2-atmos": {
+      "sha256": "7039f8b9919d052e2992b769e1c429b1ec0f3ed89faefe7dbd73cecba5310695",
+      "title": "Noche de paz 2 (ATMOS)",
+      "event_date": "2026-12-05",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f7bc81f545e370d386ab6",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261205-0056/samson-et-dalila-saint-saens-met-live-26-27": {
+      "event_date": "2026-12-05",
+      "title": "SAMSON ET DALILA (Saint-Saëns) - MET LIVE 26-27",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1373f01f545e370d3883ab",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-07"
     }
   }
 }
