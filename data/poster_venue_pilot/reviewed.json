@@ -950,6 +950,81 @@
       "status": "image_error",
       "error_type": "ValueError",
       "retry_on": "2026-12-07"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261206-0009/encendido-navidades-del-mundo-2026": {
+      "sha256": "ea73e14308fb2fc5b6265616488c9eeb0e7c15d00442b49d0f0c14ec30ee1d63",
+      "title": "Encendido Navidades del Mundo 2026",
+      "event_date": "2026-12-06",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0e85b41f545e370d3863ce",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261206-0001/mercado-navideno": {
+      "sha256": "6f7ba44b4b3aec667ef9a56428bbb5d5199eb77c56481ef2110ac16dcbf0196f",
+      "title": "Mercado Navideño",
+      "event_date": "2026-12-06",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6af184c3de2adc3ebc3f89fd",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261206-0003/xi-feria-del-aguacate-de-mogan": {
+      "sha256": "1ccf3c430563736cb3e0b230df9dee28f5951ed50e378c7d7a9541be9538027d",
+      "title": "XI Feria del Aguacate de Mogán",
+      "event_date": "2026-12-06",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b069cce4e7e510d405e9343",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261206-0005/funcion-de-invierno-viii-estampas": {
+      "sha256": "350a90c752264bb6f19d2b8980d741dc277f71fd2febdac9ba128bcaec204122",
+      "title": "FUNCIÓN DE INVIERNO VIII: ESTAMPAS",
+      "event_date": "2026-12-06",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b07ee4c4e7e510d405e9ea3",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261206-0008/inauguracion-del-belen-municipal": {
+      "sha256": "ba5c3216f420f8321a439a2d1256560de60f1f259e5c77a79bcc78c87d5f2444",
+      "title": "Inauguración del Belén Municipal",
+      "event_date": "2026-12-06",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0d344a1f545e370d385e0a",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261206-0011/viajando-con-la-imaginacion-rafaellillo-clown": {
+      "sha256": "fdda7289b23fb42d29eabbb865fa1359812f83b7cc9fa75cff4fb382d990176f",
+      "title": "Viajando con la imaginación - Rafaellillo Clown",
+      "event_date": "2026-12-06",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b127ae71f545e370d387e08",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261206-0012/concierto-swinging-christmas-gran-canaria-big-band": {
+      "sha256": "934c52e6d4c674b9673c3c6baa8e31acb1fda74633ea069404288a903a07b51d",
+      "title": "Concierto Swinging Christmas - Gran Canaria Big Band",
+      "event_date": "2026-12-06",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b12daf11f545e370d38819c",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261206-0013/folk-canarias": {
+      "sha256": "0f57f9de6ad6e4bea1597ff924dca4f1dceb8d214b7dc77031372d735bd8be4f",
+      "title": "FOLK CANARIAS",
+      "event_date": "2026-12-06",
+      "status": "verified",
+      "verified": true,
+      "venue": "Plaza de San Juan",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-06",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1388cd1f545e370d38841a"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261206-0015/yamilei-cruz-en-concierto": {
+      "sha256": "f7bb0614c926c8a6a805375946b12ff79b34e530439bbad2559c58e3dd8ce9e7",
+      "title": "YAMILEI CRUZ EN CONCIERTO",
+      "event_date": "2026-12-06",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1388d11f545e370d388426",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261206-0016/concierto-navidad-de-andre-rieu-2026-let-it-snow": {
+      "event_date": "2026-12-06",
+      "title": "Concierto Navidad de André Rieu 2026: Let It Snow",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b14c6351f545e370d3888b4",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-08"
     }
   }
 }

@@ -1,25 +1,25 @@
 {
-  "checked_on": "2026-12-05T23:42:58.529543+00:00",
-  "total_events": 580,
-  "known_price_or_free": 130,
+  "checked_on": "2026-12-06T14:45:52.120594+00:00",
+  "total_events": 550,
+  "known_price_or_free": 121,
   "classification": {
     "minimum_zero_ambiguous": 5,
-    "contradictory_free": 13,
-    "free": 14,
-    "minimum_positive": 86,
+    "contradictory_free": 12,
+    "free": 12,
+    "minimum_positive": 80,
     "fixed_positive": 12
   },
   "known_by_source": {
-    "TuReservaOnline · agenda de Gran Canaria": 68,
+    "TuReservaOnline · agenda de Gran Canaria": 63,
     "El Corte Inglés Mesa y López · Mercado de Navidad": 1,
     "Inner Market / Agencia Guapos · programa difundido por Local Guide": 1,
-    "Juventud Las Palmas de Gran Canaria": 5,
-    "La Casa de las Semillas · anuncio difundido por Calendario Eventos": 2,
-    "El Corte Inglés Mesa y López · Espectáculos de Navidad": 12,
-    "Portal oficial de Eventos Gran Canaria (Cabildo)": 21,
+    "La Casa de las Semillas · anuncio difundido por Calendario Eventos": 1,
     "Ayuntamiento de Ingenio": 6,
+    "Portal oficial de Eventos Gran Canaria (Cabildo)": 20,
+    "Juventud Las Palmas de Gran Canaria": 4,
     "LPA Cultura · agenda municipal oficial": 1,
     "Ayuntamiento de Agüimes": 2,
+    "El Corte Inglés Mesa y López · Espectáculos de Navidad": 11,
     "Ayuntamiento de Teror · programación del Auditorio": 5,
     "Ayuntamiento de Agüimes · programación de teatros": 2,
     "Circuito de Artes Escénicas GC": 2,
@@ -44,15 +44,6 @@
       "free": 1,
       "category": "contradictory_free",
       "url": "https://www.centroscomerciales.elcorteingles.es/centroscomerciales/es/eci/centros/centro-comercial-jose-mesa-y-lopez/eventos/mercado-navideno-las-palmas"
-    },
-    {
-      "id": 1065,
-      "title": "Mago Aníbal · Navidad en Mesa y López",
-      "source": "El Corte Inglés Mesa y López · Espectáculos de Navidad",
-      "label": "Entrada libre",
-      "free": 1,
-      "category": "contradictory_free",
-      "url": "https://www.centroscomerciales.elcorteingles.es/centroscomerciales/es/eci/centros/centro-comercial-jose-mesa-y-lopez/eventos/una-navidad-llena-de-magia-risas-y-diversion-para-toda-la-familia"
     },
     {
       "id": 1066,

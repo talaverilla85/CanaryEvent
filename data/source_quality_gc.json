@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-05T23:36:04+00:00",
+  "checked_at": "2026-12-06T14:40:03+00:00",
   "quality_counts": {
-    "publicados": 580,
-    "recintos_sin_verificar": 150,
+    "publicados": 550,
+    "recintos_sin_verificar": 143,
     "programas_y_fichas_por_revisar": 5,
-    "precios_sin_confirmar": 450,
-    "distancia_a_centro_municipal": 414,
+    "precios_sin_confirmar": 429,
+    "distancia_a_centro_municipal": 389,
     "fuentes_con_error": 9,
     "duplicados_potenciales": 2
   },
@@ -33,31 +33,31 @@
     {
       "source": "Juventud Las Palmas de Gran Canaria",
       "estado": "operativa",
-      "publicados": 5,
+      "publicados": 4,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 5,
+      "distancia_al_centro_municipal": 4,
       "fichas_leidas_en_esta_ejecucion": 4,
       "error": ""
     },
     {
       "source": "Circuito de Artes Escénicas GC",
       "estado": "operativa",
-      "publicados": 43,
+      "publicados": 37,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 41,
-      "distancia_al_centro_municipal": 37,
-      "fichas_leidas_en_esta_ejecucion": 54,
+      "precio_sin_confirmar": 35,
+      "distancia_al_centro_municipal": 32,
+      "fichas_leidas_en_esta_ejecucion": 47,
       "error": ""
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
       "estado": "operativa",
-      "publicados": 43,
+      "publicados": 41,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 43,
+      "precio_sin_confirmar": 41,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 41,
+      "fichas_leidas_en_esta_ejecucion": 39,
       "error": ""
     },
     {
@@ -73,10 +73,10 @@
     {
       "source": "El Corte Inglés Mesa y López · Espectáculos de Navidad",
       "estado": "error",
-      "publicados": 12,
+      "publicados": 11,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 12,
+      "distancia_al_centro_municipal": 11,
       "fichas_leidas_en_esta_ejecucion": 0,
       "error": "ValueError: Cannot verify December programme season"
     },
@@ -93,11 +93,11 @@
     {
       "source": "Centro Comercial Mogán Mall · Agenda de Navidad 2026",
       "estado": "operativa",
-      "publicados": 38,
+      "publicados": 33,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 38,
-      "distancia_al_centro_municipal": 38,
-      "fichas_leidas_en_esta_ejecucion": 38,
+      "precio_sin_confirmar": 33,
+      "distancia_al_centro_municipal": 33,
+      "fichas_leidas_en_esta_ejecucion": 33,
       "error": ""
     },
     {
@@ -113,11 +113,11 @@
     {
       "source": "LPA Cultura · agenda municipal oficial",
       "estado": "operativa",
-      "publicados": 61,
+      "publicados": 57,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 60,
-      "distancia_al_centro_municipal": 61,
-      "fichas_leidas_en_esta_ejecucion": 39,
+      "precio_sin_confirmar": 56,
+      "distancia_al_centro_municipal": 57,
+      "fichas_leidas_en_esta_ejecucion": 37,
       "error": ""
     },
     {
@@ -133,11 +133,11 @@
     {
       "source": "Teatro Pérez Galdós · programación oficial",
       "estado": "operativa",
-      "publicados": 26,
+      "publicados": 25,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 26,
+      "precio_sin_confirmar": 25,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 26,
+      "fichas_leidas_en_esta_ejecucion": 25,
       "error": ""
     },
     {
@@ -147,7 +147,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 18,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 17,
+      "fichas_leidas_en_esta_ejecucion": 16,
       "error": ""
     },
     {
@@ -157,17 +157,17 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 15,
+      "fichas_leidas_en_esta_ejecucion": 14,
       "error": ""
     },
     {
       "source": "Teatro Cuyás · agenda oficial",
       "estado": "operativa",
-      "publicados": 24,
+      "publicados": 25,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 24,
-      "distancia_al_centro_municipal": 24,
-      "fichas_leidas_en_esta_ejecucion": 27,
+      "precio_sin_confirmar": 25,
+      "distancia_al_centro_municipal": 25,
+      "fichas_leidas_en_esta_ejecucion": 28,
       "error": ""
     },
     {
@@ -177,7 +177,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 7,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 13,
+      "fichas_leidas_en_esta_ejecucion": 12,
       "error": ""
     },
     {
@@ -234,10 +234,10 @@
       "source": "Ayuntamiento de Arucas · agenda municipal",
       "estado": "operativa",
       "publicados": 0,
-      "recinto_sin_verificar": 10,
+      "recinto_sin_verificar": 7,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 8,
+      "fichas_leidas_en_esta_ejecucion": 5,
       "error": ""
     },
     {
@@ -323,11 +323,11 @@
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "estado": "operativa",
-      "publicados": 37,
-      "recinto_sin_verificar": 6,
-      "precio_sin_confirmar": 37,
-      "distancia_al_centro_municipal": 37,
-      "fichas_leidas_en_esta_ejecucion": 42,
+      "publicados": 36,
+      "recinto_sin_verificar": 5,
+      "precio_sin_confirmar": 36,
+      "distancia_al_centro_municipal": 36,
+      "fichas_leidas_en_esta_ejecucion": 40,
       "error": ""
     },
     {
@@ -337,7 +337,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 5,
-      "fichas_leidas_en_esta_ejecucion": 6,
+      "fichas_leidas_en_esta_ejecucion": 5,
       "error": ""
     },
     {
@@ -453,21 +453,21 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
-      "publicados": 96,
-      "recinto_sin_verificar": 134,
-      "precio_sin_confirmar": 75,
-      "distancia_al_centro_municipal": 52,
-      "fichas_leidas_en_esta_ejecucion": 68,
+      "publicados": 92,
+      "recinto_sin_verificar": 131,
+      "precio_sin_confirmar": 72,
+      "distancia_al_centro_municipal": 49,
+      "fichas_leidas_en_esta_ejecucion": 60,
       "error": ""
     },
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
       "estado": "operativa",
-      "publicados": 68,
+      "publicados": 63,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 68,
-      "fichas_leidas_en_esta_ejecucion": 92,
+      "distancia_al_centro_municipal": 63,
+      "fichas_leidas_en_esta_ejecucion": 91,
       "error": ""
     },
     {
@@ -547,7 +547,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 22,
+      "fichas_leidas_en_esta_ejecucion": 20,
       "error": ""
     },
     {
@@ -577,7 +577,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 38,
+      "fichas_leidas_en_esta_ejecucion": 37,
       "error": ""
     }
   ],
@@ -622,15 +622,15 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 134
+      "count": 131
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
-      "count": 10
+      "count": 7
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "count": 6
+      "count": 5
     }
   ],
   "upcoming_venue_review": [
@@ -819,20 +819,20 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0034/ahora-los-suegros-son-ellos"
     },
     {
-      "id": 1553,
-      "title": "Madoka Magica",
+      "id": 1558,
+      "title": "¡Llega TeldeLandia 2026, donde los sueños se hacen realidad!",
       "start": "2026-11-27",
-      "municipality": "Santa Lucía de Tirajana",
+      "municipality": "Telde",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0051/madoka-magica"
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0057/llega-teldelandia-2026-donde-los-suenos-se-hacen-realidad"
     },
     {
-      "id": 1554,
-      "title": "Hechizo: Bienvenidos a Hexe",
-      "start": "2026-11-27",
-      "municipality": "Santa Lucía de Tirajana",
+      "id": 1472,
+      "title": "La Casa de La Navidad",
+      "start": "2026-11-30",
+      "municipality": "Mogán",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0052/hechizo-bienvenidos-a-hexe"
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261130-0002/la-casa-de-la-navidad"
     }
   ],
   "guidance": [
