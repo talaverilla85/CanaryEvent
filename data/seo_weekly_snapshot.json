@@ -1,13 +1,9 @@
 {
-  "active_candidates": 410,
-  "checked_at": "2026-11-29T18:41:39.952698+00:00",
+  "active_candidates": 530,
+  "checked_at": "2026-12-06T18:43:28.998815+00:00",
   "eligible_ids": [
-    342,
-    345,
-    354,
     375,
     447,
-    657,
     659,
     660,
     661,
@@ -26,19 +22,21 @@
     674,
     675,
     676,
-    704,
-    705,
     706,
     707,
     708,
     709,
-    710
+    710,
+    1182,
+    1183,
+    1184,
+    1316
   ],
-  "newly_eligible": 5,
-  "no_longer_eligible": 4,
-  "pending_candidates": 379,
-  "previous_eligible_count": 30,
+  "newly_eligible": 4,
+  "no_longer_eligible": 6,
+  "pending_candidates": 501,
+  "previous_eligible_count": 31,
   "schema_version": 1,
-  "verified_events_last_7d": 38,
-  "week_ending": "2026-11-29"
+  "verified_events_last_7d": 14,
+  "week_ending": "2026-12-06"
 }
