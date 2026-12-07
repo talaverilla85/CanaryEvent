@@ -1025,6 +1025,81 @@
       "status": "image_error",
       "error_type": "ValueError",
       "retry_on": "2026-12-08"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261207-0001/dj-steven-hack-los-lola": {
+      "sha256": "16e81d88a746a3780da99bf6403616ea79d6d750a245f1449a83173ecf43bd5c",
+      "title": "DJ Steven Hack | Los Lola",
+      "event_date": "2026-12-07",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f63191f545e370d38688e",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261207-0002/talleres-gastronomicos-navidenos": {
+      "sha256": "78a44dc615d5319fc60055b8b191c392b2b0e530729affa20970b19f00d60cea",
+      "title": "Talleres Gastronómicos Navideños",
+      "event_date": "2026-12-07",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b166acd1f545e370d388dfb",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261207-0003/concierto-de-yamilei-cruz-quiero-puedo-y-me-lo-merezco": {
+      "sha256": "965a9270868f07f1f4be5f3a58068a5dad88439547d9832579a69bcd72174a7c",
+      "title": "Concierto de Yamilei Cruz: «Quiero, puedo y me lo merezco»",
+      "event_date": "2026-12-07",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b127b0e1f545e370d387e7e",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261207-0004/magical-christmas-musica-a-la-luz-de-las-velas": {
+      "sha256": "c9d373137a083727eaaf695523ed9f8260a0d74c3a7030fe7e68f93926877f21",
+      "title": "Magical Christmas: Música a la luz de las velas",
+      "event_date": "2026-12-07",
+      "status": "verified",
+      "verified": true,
+      "venue": "Plaza del Pilar, El Tablero",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-07",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b127b1d1f545e370d387e9a"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261208-0001/peli-y-palomitas-te-animas": {
+      "event_date": "2026-12-08",
+      "title": "Peli y palomitas, ¿te animas?",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b069d694e7e510d405e9657",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-09"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261209-0002/taller-de-velas-de-miel-de-navidad": {
+      "sha256": "be302d08fe7c0ee68778f13ecde3be16a698aa8e90d94a1c49b9b769a10b3ada",
+      "title": "Taller de velas de miel de Navidad",
+      "event_date": "2026-12-09",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0e85b61f545e370d3863d6",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261209-0003/jornadas-de-patrimonio-historico-el-espacio-heredado-y-el-mestizaje-canario": {
+      "sha256": "023cd2974c64603dc9bff2fe5d1bc5821608b7e589cb71a4bbb4144c96c01b15",
+      "title": "Jornadas de Patrimonio Histórico ‘El espacio heredado y el mestizaje canario’",
+      "event_date": "2026-12-09",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0e85ba1f545e370d3863df",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261209-0004/taller-pornografia-y-personas-jovenes-entre-imaginarios-panicos-morales-y-educacion-sexual": {
+      "sha256": "c1a999b6923a2ef5a8209f9093d577317dc05fdf30ad7c78830ba2b344d86a0b",
+      "title": "Taller 'Pornografía y personas jóvenes: entre imaginarios, pánicos morales y educación sexual'",
+      "event_date": "2026-12-09",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0e85f21f545e370d3864cc",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261209-0006/navidad-circense": {
+      "sha256": "36614c893d40fcc938c39ff3ddb870abd9d352fe43af8bc53e3564aa43b33f14",
+      "title": "Navidad circense",
+      "event_date": "2026-12-09",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f631b1f545e370d386892",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261209-0007/erua-day": {
+      "sha256": "bd8b29d54e5e5d1e82b87ff8093ced4e5939ef49dfe540e6acad1a92381e6d50",
+      "title": "ERUA DAY",
+      "event_date": "2026-12-09",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f8d5d1f545e370d386b0f",
+      "status": "reviewed_no_single_venue"
     }
   }
 }

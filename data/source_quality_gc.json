@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-06T14:40:03+00:00",
+  "checked_at": "2026-12-07T17:28:44+00:00",
   "quality_counts": {
-    "publicados": 550,
-    "recintos_sin_verificar": 143,
+    "publicados": 542,
+    "recintos_sin_verificar": 126,
     "programas_y_fichas_por_revisar": 5,
-    "precios_sin_confirmar": 429,
-    "distancia_a_centro_municipal": 389,
-    "fuentes_con_error": 9,
+    "precios_sin_confirmar": 423,
+    "distancia_a_centro_municipal": 384,
+    "fuentes_con_error": 10,
     "duplicados_potenciales": 2
   },
   "sources": [
@@ -15,7 +15,7 @@
       "estado": "operativa",
       "publicados": 11,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 5,
+      "precio_sin_confirmar": 6,
       "distancia_al_centro_municipal": 11,
       "fichas_leidas_en_esta_ejecucion": 11,
       "error": ""
@@ -43,21 +43,21 @@
     {
       "source": "Circuito de Artes Escénicas GC",
       "estado": "operativa",
-      "publicados": 37,
+      "publicados": 36,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 35,
-      "distancia_al_centro_municipal": 32,
-      "fichas_leidas_en_esta_ejecucion": 47,
+      "precio_sin_confirmar": 34,
+      "distancia_al_centro_municipal": 31,
+      "fichas_leidas_en_esta_ejecucion": 46,
       "error": ""
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
       "estado": "operativa",
-      "publicados": 41,
+      "publicados": 39,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 41,
+      "precio_sin_confirmar": 39,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 39,
+      "fichas_leidas_en_esta_ejecucion": 37,
       "error": ""
     },
     {
@@ -93,11 +93,11 @@
     {
       "source": "Centro Comercial Mogán Mall · Agenda de Navidad 2026",
       "estado": "operativa",
-      "publicados": 33,
+      "publicados": 32,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 33,
-      "distancia_al_centro_municipal": 33,
-      "fichas_leidas_en_esta_ejecucion": 33,
+      "precio_sin_confirmar": 32,
+      "distancia_al_centro_municipal": 32,
+      "fichas_leidas_en_esta_ejecucion": 32,
       "error": ""
     },
     {
@@ -112,13 +112,13 @@
     },
     {
       "source": "LPA Cultura · agenda municipal oficial",
-      "estado": "operativa",
-      "publicados": 57,
+      "estado": "error",
+      "publicados": 53,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 56,
-      "distancia_al_centro_municipal": 57,
-      "fichas_leidas_en_esta_ejecucion": 37,
-      "error": ""
+      "precio_sin_confirmar": 52,
+      "distancia_al_centro_municipal": 53,
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "Nuevo PDF de distritos requiere revisión"
     },
     {
       "source": "Sociedad Filarmónica de Las Palmas · conciertos",
@@ -143,11 +143,11 @@
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
       "estado": "operativa",
-      "publicados": 18,
+      "publicados": 20,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 18,
+      "precio_sin_confirmar": 20,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 16,
+      "fichas_leidas_en_esta_ejecucion": 19,
       "error": ""
     },
     {
@@ -157,17 +157,17 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 14,
+      "fichas_leidas_en_esta_ejecucion": 13,
       "error": ""
     },
     {
       "source": "Teatro Cuyás · agenda oficial",
       "estado": "operativa",
-      "publicados": 25,
+      "publicados": 26,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 25,
-      "distancia_al_centro_municipal": 25,
-      "fichas_leidas_en_esta_ejecucion": 28,
+      "precio_sin_confirmar": 26,
+      "distancia_al_centro_municipal": 26,
+      "fichas_leidas_en_esta_ejecucion": 29,
       "error": ""
     },
     {
@@ -234,7 +234,7 @@
       "source": "Ayuntamiento de Arucas · agenda municipal",
       "estado": "operativa",
       "publicados": 0,
-      "recinto_sin_verificar": 7,
+      "recinto_sin_verificar": 4,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 5,
@@ -323,11 +323,11 @@
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "estado": "operativa",
-      "publicados": 36,
+      "publicados": 35,
       "recinto_sin_verificar": 5,
-      "precio_sin_confirmar": 36,
-      "distancia_al_centro_municipal": 36,
-      "fichas_leidas_en_esta_ejecucion": 40,
+      "precio_sin_confirmar": 35,
+      "distancia_al_centro_municipal": 35,
+      "fichas_leidas_en_esta_ejecucion": 39,
       "error": ""
     },
     {
@@ -453,20 +453,20 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
-      "publicados": 92,
-      "recinto_sin_verificar": 131,
-      "precio_sin_confirmar": 72,
-      "distancia_al_centro_municipal": 49,
-      "fichas_leidas_en_esta_ejecucion": 60,
+      "publicados": 90,
+      "recinto_sin_verificar": 117,
+      "precio_sin_confirmar": 71,
+      "distancia_al_centro_municipal": 50,
+      "fichas_leidas_en_esta_ejecucion": 65,
       "error": ""
     },
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
       "estado": "operativa",
-      "publicados": 63,
+      "publicados": 64,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 63,
+      "distancia_al_centro_municipal": 64,
       "fichas_leidas_en_esta_ejecucion": 91,
       "error": ""
     },
@@ -547,7 +547,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 20,
+      "fichas_leidas_en_esta_ejecucion": 22,
       "error": ""
     },
     {
@@ -577,7 +577,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 37,
+      "fichas_leidas_en_esta_ejecucion": 31,
       "error": ""
     }
   ],
@@ -593,6 +593,10 @@
     {
       "source": "Centro Comercial Alisios · Programación oficial",
       "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
+    },
+    {
+      "source": "LPA Cultura · agenda municipal oficial",
+      "error": "Nuevo PDF de distritos requiere revisión"
     },
     {
       "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
@@ -622,15 +626,15 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 131
-    },
-    {
-      "source": "Ayuntamiento de Arucas · agenda municipal",
-      "count": 7
+      "count": 117
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "count": 5
+    },
+    {
+      "source": "Ayuntamiento de Arucas · agenda municipal",
+      "count": 4
     }
   ],
   "upcoming_venue_review": [
@@ -731,28 +735,12 @@
       "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd01qUT0="
     },
     {
-      "id": 307,
-      "title": "Exposición y charla 'Conocer para Conservar'",
-      "start": "2026-11-23",
-      "municipality": "Mogán",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261123-0001/exposicion-y-charla-conocer-para-conservar"
-    },
-    {
       "id": 1333,
       "title": "Retazos y curiosidades de la historia del sureste. Ingenio-Agüimes 1791-1942",
       "start": "2026-11-23",
       "municipality": "Agüimes",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261123-0009/retazos-y-curiosidades-de-la-historia-del-sureste-ingenio-aguimes-1791-1942"
-    },
-    {
-      "id": 1331,
-      "title": "Circus King Kong + Bumblebee",
-      "start": "2026-11-25",
-      "municipality": "San Bartolomé de Tirajana",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261125-0006/circus-king-kong-bumblebee"
     },
     {
       "id": 319,
@@ -833,6 +821,22 @@
       "municipality": "Mogán",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261130-0002/la-casa-de-la-navidad"
+    },
+    {
+      "id": 1387,
+      "title": "Talleres de alimentación saludable 'Descubre la salud en tu plato'",
+      "start": "2026-12-02",
+      "municipality": "Teror",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261202-0008/talleres-de-alimentacion-saludable-descubre-la-salud-en-tu-plato"
+    },
+    {
+      "id": 1464,
+      "title": "Talleres familiares en las Escuelas Infantiles Municipales",
+      "start": "2026-12-02",
+      "municipality": "Mogán",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261202-0004/talleres-familiares-en-las-escuelas-infantiles-municipales"
     }
   ],
   "guidance": [

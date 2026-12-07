@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-06",
+  "updated_on": "2026-12-07",
   "scope": "21 municipios de Gran Canaria",
   "municipalities_total": 21,
   "municipalities_with_any_catalog_cards": 18,
@@ -82,9 +82,9 @@
       "original_connector_state": "conector_activo",
       "coverage_level": "conector_automatico_parcial",
       "data_status": "conector_activo",
-      "catalog_cards_total": 7,
+      "catalog_cards_total": 6,
       "municipal_cards_total": 0,
-      "other_sources_cards_total": 7,
+      "other_sources_cards_total": 6,
       "source_health": [
         {
           "source": "Ayuntamiento de Arucas · agenda municipal",
@@ -125,9 +125,9 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 15,
+      "catalog_cards_total": 16,
       "municipal_cards_total": 2,
-      "other_sources_cards_total": 13,
+      "other_sources_cards_total": 14,
       "source_health": [
         {
           "source": "Ayuntamiento de Gáldar · Centro Cultural Guaires",
@@ -186,9 +186,9 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 275,
+      "catalog_cards_total": 269,
       "municipal_cards_total": 5,
-      "other_sources_cards_total": 270,
+      "other_sources_cards_total": 264,
       "source_health": [
         {
           "source": "Juventud Las Palmas de Gran Canaria",
@@ -205,13 +205,13 @@
       "original_connector_state": "conector_parcial_noticia_2026_revisada",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial_noticia_2026_revisada",
-      "catalog_cards_total": 44,
+      "catalog_cards_total": 43,
       "municipal_cards_total": 2,
-      "other_sources_cards_total": 42,
+      "other_sources_cards_total": 41,
       "source_health": [
         {
           "source": "Centro Comercial Mogán Mall · Agenda de Navidad 2026",
-          "found": 33,
+          "found": 32,
           "error": ""
         },
         {
@@ -229,9 +229,9 @@
       "original_connector_state": "conector_parcial_folleto_2026_revisado",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial_folleto_2026_revisado",
-      "catalog_cards_total": 9,
+      "catalog_cards_total": 8,
       "municipal_cards_total": 2,
-      "other_sources_cards_total": 7,
+      "other_sources_cards_total": 6,
       "source_health": [
         {
           "source": "Ayuntamiento de Moya · Otoño es Cultura 2026",
@@ -261,13 +261,13 @@
       "original_connector_state": "conector_activo",
       "coverage_level": "conector_automatico_parcial",
       "data_status": "conector_activo",
-      "catalog_cards_total": 38,
-      "municipal_cards_total": 36,
+      "catalog_cards_total": 37,
+      "municipal_cards_total": 35,
       "other_sources_cards_total": 2,
       "source_health": [
         {
           "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
-          "found": 40,
+          "found": 39,
           "error": ""
         }
       ],
@@ -331,9 +331,9 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 56,
+      "catalog_cards_total": 57,
       "municipal_cards_total": 38,
-      "other_sources_cards_total": 18,
+      "other_sources_cards_total": 19,
       "source_health": [
         {
           "source": "Ayuntamiento de Telde · fiestas y cultura 2026",
