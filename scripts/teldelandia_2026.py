@@ -107,13 +107,14 @@ def synchronize(conn, now, today, *, upsert, fetch_pdf=None):
             if outcome in ("added", "changed"):
                 result[outcome] += 1
         seen_titles.add(norm(row["title"]))
-    # The circuit's stale copy places Vocal Siete at the same theatre/time
+    # The circuit and Cabildo stale copies place Vocal Siete at the same theatre/day
     # as Christmas & Soul. The theatre/ticket programme confirms 12 December.
     # Preserve the source record for audit; never suppress unrelated shows.
     if current_day <= "2026-12-18" and ("vs radio vocal siete" in seen_titles or current_day > "2026-12-12"):
         for r in conn.execute("""SELECT id,title,start,venue FROM events WHERE municipality='Telde'
-            AND status='approved' AND source_url=? AND start LIKE '2026-12-18%'""",
-            ("https://artesescenicasgrancanaria.com/evento-889-vs-radio-vocal.html",)):
+            AND status='approved' AND source_url IN (?,?) AND start LIKE '2026-12-18%'""",
+            ("https://artesescenicasgrancanaria.com/evento-889-vs-radio-vocal.html",
+             "https://www.eventosgrancanaria.com/event/E-20261218-0012/vs-radio-vocal-siete")):
             if norm(r["title"]) == "vs radio vocal siete" and norm(r["venue"]) == "teatro municipal juan ramon jimenez":
                 excluded.add(r["id"])
     result["excluded_ids"] = sorted(excluded)
