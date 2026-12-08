@@ -1100,6 +1100,85 @@
       "event_date": "2026-12-09",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f8d5d1f545e370d386b0f",
       "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261208-0003/dj-ernesto-dj-fano-sanchez-daniel-calero": {
+      "sha256": "c6c61d21a203fa123f23f915cbc868ec7e65f035af29004e95e5a04dffdca300",
+      "title": "DJ Ernesto | DJ Fano Sánchez | Daniel Calero",
+      "event_date": "2026-12-08",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b174c111f545e370d38916e",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261210-0012/espectaculos-de-navidad-de-mogan": {
+      "sha256": "5093596dd0c7dce85e908d0ca70f752dbf47943458f02bb3bc509528c26e7f6b",
+      "title": "Espectáculos de Navidad de Mogán",
+      "event_date": "2026-12-10",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0e85c81f545e370d386405",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261210-0013/cajitas-de-reyes-magos": {
+      "sha256": "df1cb86aebf225cf729500b607f63a74d8c707df19c3c092ad6d5bfe2dc85140",
+      "title": "Cajitas de Reyes Magos",
+      "event_date": "2026-12-10",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f631d1f545e370d386898",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261210-0014/susurro-a-la-navidad": {
+      "sha256": "4cdc60868a7072de8174c4e9992b42a982abc2c821d71a79d41ce49c2b010167",
+      "title": "Susurro a la Navidad",
+      "event_date": "2026-12-10",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f631e1f545e370d38689c",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261210-0015/navidad-circense": {
+      "sha256": "3ba4afa8699fd07500c460d2d51c23b5279f6092e98adf2e87a6baf9f4479a2c",
+      "title": "Navidad circense",
+      "event_date": "2026-12-10",
+      "status": "verified",
+      "verified": true,
+      "venue": "Dolores Campos-Herrero",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-08",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f63201f545e370d3868a6"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261210-0016/un-paseo-imaginario": {
+      "sha256": "45a5e43287b1c898a801efdc7953f193efb17714d11f50d1567804c359f7f8ca",
+      "title": "Un paseo imaginario",
+      "event_date": "2026-12-10",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f63221f545e370d3868ac",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261210-0017/movida-en-el-bar-navidad": {
+      "sha256": "e74a0ffa928e0ae1d660834ce66487dec1c5987c9d61f0ee8e3d9959ba74ddaa",
+      "title": "Movida en el Bar Navidad",
+      "event_date": "2026-12-10",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0fd7331f545e370d386c2b",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261210-0003/las-mil-caras-de-la-luna": {
+      "event_date": "2026-12-10",
+      "title": "Las mil caras de la luna",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6ae31c30013a6268e07aba8a",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-10"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261210-0005/un-pozo-dos-relatos": {
+      "sha256": "be41d3b940b6a043195c73b04bb2e5da4346c3dff9272808cceeff83786827c9",
+      "title": "UN POZO, DOS RELATOS",
+      "event_date": "2026-12-10",
+      "status": "verified",
+      "verified": true,
+      "venue": "Biblioteca Municipal de Arucas",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-08",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6afd204ade2adc3ebc3fc297"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261210-0009/jornada-de-convivencia-y-autocuidado-la-voz-del-que-cuida": {
+      "sha256": "76c4539a37431ad6cb443d9bf9eb6cad07147cd2c98e8afc7c3484d3c24fa709",
+      "title": "Jornada de convivencia y autocuidado La voz del que Cuida",
+      "event_date": "2026-12-10",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b07ee564e7e510d405e9ec6",
+      "status": "reviewed_no_single_venue"
     }
   }
 }

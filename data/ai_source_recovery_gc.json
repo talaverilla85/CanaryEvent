@@ -1,12 +1,12 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-07T17:28:44+00:00",
+  "checked_at": "2026-12-08T17:06:39+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
   "error": "",
   "api_calls": 1,
-  "estimated_cost_usd": 0.0001171,
+  "estimated_cost_usd": 0.0001021,
   "max_calls": 3,
   "max_cost_usd": 0.05,
   "fetches": 2,
@@ -34,8 +34,8 @@
       "url": "https://lpacultura.com/programs",
       "official_pdf_links": [],
       "cache": "new",
-      "diagnosis": "not_calendar",
-      "explanation": "El bloque solo contiene navegación del sitio y recuentos de eventos; no incluye actos individuales con datos de celebración."
+      "diagnosis": "changed_structure",
+      "explanation": "El bloque contiene elementos de navegación y contadores de eventos, pero no información de actos individuales. No hay citas con título, fecha completa, hora inicial y recinto."
     },
     {
       "source": "Ayuntamiento de Tejeda · agenda oficial",

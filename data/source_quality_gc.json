@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-07T17:28:44+00:00",
+  "checked_at": "2026-12-08T17:06:39+00:00",
   "quality_counts": {
-    "publicados": 542,
-    "recintos_sin_verificar": 126,
+    "publicados": 537,
+    "recintos_sin_verificar": 139,
     "programas_y_fichas_por_revisar": 5,
-    "precios_sin_confirmar": 423,
-    "distancia_a_centro_municipal": 384,
+    "precios_sin_confirmar": 417,
+    "distancia_a_centro_municipal": 382,
     "fuentes_con_error": 10,
     "duplicados_potenciales": 2
   },
@@ -53,11 +53,11 @@
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
       "estado": "operativa",
-      "publicados": 39,
+      "publicados": 37,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 39,
+      "precio_sin_confirmar": 37,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 37,
+      "fichas_leidas_en_esta_ejecucion": 35,
       "error": ""
     },
     {
@@ -93,11 +93,11 @@
     {
       "source": "Centro Comercial Mogán Mall · Agenda de Navidad 2026",
       "estado": "operativa",
-      "publicados": 32,
+      "publicados": 31,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 32,
-      "distancia_al_centro_municipal": 32,
-      "fichas_leidas_en_esta_ejecucion": 32,
+      "precio_sin_confirmar": 31,
+      "distancia_al_centro_municipal": 31,
+      "fichas_leidas_en_esta_ejecucion": 31,
       "error": ""
     },
     {
@@ -113,10 +113,10 @@
     {
       "source": "LPA Cultura · agenda municipal oficial",
       "estado": "error",
-      "publicados": 53,
+      "publicados": 51,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 52,
-      "distancia_al_centro_municipal": 53,
+      "precio_sin_confirmar": 50,
+      "distancia_al_centro_municipal": 51,
       "fichas_leidas_en_esta_ejecucion": 0,
       "error": "Nuevo PDF de distritos requiere revisión"
     },
@@ -143,11 +143,11 @@
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
       "estado": "operativa",
-      "publicados": 20,
+      "publicados": 19,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 20,
+      "precio_sin_confirmar": 19,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 19,
+      "fichas_leidas_en_esta_ejecucion": 18,
       "error": ""
     },
     {
@@ -234,10 +234,10 @@
       "source": "Ayuntamiento de Arucas · agenda municipal",
       "estado": "operativa",
       "publicados": 0,
-      "recinto_sin_verificar": 4,
+      "recinto_sin_verificar": 10,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 5,
+      "fichas_leidas_en_esta_ejecucion": 11,
       "error": ""
     },
     {
@@ -454,20 +454,20 @@
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
       "publicados": 90,
-      "recinto_sin_verificar": 117,
+      "recinto_sin_verificar": 124,
       "precio_sin_confirmar": 71,
       "distancia_al_centro_municipal": 50,
-      "fichas_leidas_en_esta_ejecucion": 65,
+      "fichas_leidas_en_esta_ejecucion": 62,
       "error": ""
     },
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
       "estado": "operativa",
-      "publicados": 64,
+      "publicados": 65,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 64,
-      "fichas_leidas_en_esta_ejecucion": 91,
+      "distancia_al_centro_municipal": 65,
+      "fichas_leidas_en_esta_ejecucion": 92,
       "error": ""
     },
     {
@@ -547,7 +547,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 22,
+      "fichas_leidas_en_esta_ejecucion": 18,
       "error": ""
     },
     {
@@ -577,7 +577,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 31,
+      "fichas_leidas_en_esta_ejecucion": 33,
       "error": ""
     }
   ],
@@ -626,15 +626,15 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 117
+      "count": 124
+    },
+    {
+      "source": "Ayuntamiento de Arucas · agenda municipal",
+      "count": 10
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "count": 5
-    },
-    {
-      "source": "Ayuntamiento de Arucas · agenda municipal",
-      "count": 4
     }
   ],
   "upcoming_venue_review": [
