@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:06:39+00:00",
+  "updated_at": "2026-12-09T19:20:42+00:00",
   "note": "Fichas pendientes de desglose o sin un evento identificable; no publicarlas como planes.",
   "pending_programs": [
     {
@@ -31,16 +31,6 @@
       "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "source_url": "https://eventos.santabrigida.es/eventos/taller-de-coronas-de-adviento-y-centros-navidenos/",
       "reason": "Acceso al público general condicionado a plazas para socios, sin disponibilidad confirmada"
-    },
-    {
-      "id": 1432,
-      "title": "Programación de Navidad 2026-2027: Nimbo y los sueños de la Villa de Moya",
-      "start": "2026-12-05",
-      "end": "2026-12-08",
-      "municipality": "Moya",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261205-0030/programacion-de-navidad-2026-2027-nimbo-y-los-suenos-de-la-villa-de-moya",
-      "reason": "Programa con varias actividades: desglosar por fecha, hora y recinto"
     }
   ],
   "source_venue_conflicts": [],

@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-08T17:06:39+00:00",
+  "checked_at": "2026-12-09T19:20:42+00:00",
   "quality_counts": {
-    "publicados": 537,
-    "recintos_sin_verificar": 139,
-    "programas_y_fichas_por_revisar": 5,
-    "precios_sin_confirmar": 417,
-    "distancia_a_centro_municipal": 382,
-    "fuentes_con_error": 10,
+    "publicados": 531,
+    "recintos_sin_verificar": 128,
+    "programas_y_fichas_por_revisar": 4,
+    "precios_sin_confirmar": 412,
+    "distancia_a_centro_municipal": 378,
+    "fuentes_con_error": 12,
     "duplicados_potenciales": 2
   },
   "sources": [
@@ -47,17 +47,17 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 34,
       "distancia_al_centro_municipal": 31,
-      "fichas_leidas_en_esta_ejecucion": 46,
+      "fichas_leidas_en_esta_ejecucion": 43,
       "error": ""
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
       "estado": "operativa",
-      "publicados": 37,
+      "publicados": 35,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 37,
+      "precio_sin_confirmar": 35,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 35,
+      "fichas_leidas_en_esta_ejecucion": 33,
       "error": ""
     },
     {
@@ -113,10 +113,10 @@
     {
       "source": "LPA Cultura · agenda municipal oficial",
       "estado": "error",
-      "publicados": 51,
+      "publicados": 48,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 50,
-      "distancia_al_centro_municipal": 51,
+      "precio_sin_confirmar": 47,
+      "distancia_al_centro_municipal": 48,
       "fichas_leidas_en_esta_ejecucion": 0,
       "error": "Nuevo PDF de distritos requiere revisión"
     },
@@ -133,22 +133,22 @@
     {
       "source": "Teatro Pérez Galdós · programación oficial",
       "estado": "operativa",
-      "publicados": 25,
+      "publicados": 27,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 25,
+      "precio_sin_confirmar": 27,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 25,
+      "fichas_leidas_en_esta_ejecucion": 27,
       "error": ""
     },
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
-      "estado": "operativa",
-      "publicados": 19,
+      "estado": "error",
+      "publicados": 18,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 19,
+      "precio_sin_confirmar": 18,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 18,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "RuntimeError"
     },
     {
       "source": "Mercados navideños · programación documentada 2026–2027",
@@ -157,7 +157,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 13,
+      "fichas_leidas_en_esta_ejecucion": 11,
       "error": ""
     },
     {
@@ -172,13 +172,13 @@
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 7,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 7,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 12,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "RuntimeError"
     },
     {
       "source": "Festival Internacional de Música de Canarias · agenda oficial",
@@ -232,13 +232,13 @@
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 0,
       "recinto_sin_verificar": 10,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 11,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "Arucas detail robots unavailable: 502"
     },
     {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",
@@ -323,11 +323,11 @@
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "estado": "operativa",
-      "publicados": 35,
+      "publicados": 36,
       "recinto_sin_verificar": 5,
-      "precio_sin_confirmar": 35,
-      "distancia_al_centro_municipal": 35,
-      "fichas_leidas_en_esta_ejecucion": 39,
+      "precio_sin_confirmar": 36,
+      "distancia_al_centro_municipal": 36,
+      "fichas_leidas_en_esta_ejecucion": 38,
       "error": ""
     },
     {
@@ -453,11 +453,11 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
-      "publicados": 90,
-      "recinto_sin_verificar": 124,
-      "precio_sin_confirmar": 71,
+      "publicados": 89,
+      "recinto_sin_verificar": 113,
+      "precio_sin_confirmar": 70,
       "distancia_al_centro_municipal": 50,
-      "fichas_leidas_en_esta_ejecucion": 62,
+      "fichas_leidas_en_esta_ejecucion": 68,
       "error": ""
     },
     {
@@ -522,13 +522,13 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "estado": "error",
+      "estado": "operativa",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 9,
-      "error": "ValueError"
+      "fichas_leidas_en_esta_ejecucion": 10,
+      "error": ""
     },
     {
       "source": "IA · recuperación de extractores oficiales",
@@ -547,7 +547,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 18,
+      "fichas_leidas_en_esta_ejecucion": 20,
       "error": ""
     },
     {
@@ -577,7 +577,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 33,
+      "fichas_leidas_en_esta_ejecucion": 36,
       "error": ""
     }
   ],
@@ -599,8 +599,20 @@
       "error": "Nuevo PDF de distritos requiere revisión"
     },
     {
+      "source": "Auditorio Alfredo Kraus · programación oficial",
+      "error": "RuntimeError"
+    },
+    {
+      "source": "Sala Insular de Teatro · agenda oficial",
+      "error": "RuntimeError"
+    },
+    {
       "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
       "error": "HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'"
+    },
+    {
+      "source": "Ayuntamiento de Arucas · agenda municipal",
+      "error": "Arucas detail robots unavailable: 502"
     },
     {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",
@@ -617,16 +629,12 @@
     {
       "source": "Ayuntamientos · actos individualmente contrastados",
       "error": "Santa Lucía de Tirajana: SSLError"
-    },
-    {
-      "source": "Recintos · carteles oficiales comprobados",
-      "error": "ValueError"
     }
   ],
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 124
+      "count": 113
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",

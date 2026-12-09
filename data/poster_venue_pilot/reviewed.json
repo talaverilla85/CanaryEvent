@@ -1179,6 +1179,84 @@
       "event_date": "2026-12-10",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b07ee564e7e510d405e9ec6",
       "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261210-0024/ruta-de-belenes": {
+      "sha256": "43613b775abad4bdfb6aeea20ecd8e04dbbaf2d128ea299febf9e1333ade29c4",
+      "title": "Ruta de Belenes",
+      "event_date": "2026-12-10",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b127a501f545e370d387bbb",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261211-0016/dj-fano-sanchez-grupo-miss-music-band": {
+      "sha256": "07b81a928996cc716a865c5d5e28df216968a67e22141612bf8ed441ea077ddd",
+      "title": "DJ Fano Sánchez | Grupo Miss Music Band",
+      "event_date": "2026-12-11",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f63241f545e370d3868b2",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261211-0017/parrandeo-navideno-para-mayores": {
+      "sha256": "a1f6aa6eb4006960b47dbd7dde5fac606daaf9c78acdede4bf98040655af3f2c",
+      "title": "Parrandeo Navideño para Mayores",
+      "event_date": "2026-12-11",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1672221f545e370d388e3e",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261211-0020/gran-final-de-la-liga-nacional-de-grafiti-2026": {
+      "sha256": "e4fb50b3b21881366e2978d154f69e4c3f90f54b4fec0333ae136c73df951f51",
+      "title": "Gran Final de la Liga Nacional de Grafiti 2026",
+      "event_date": "2026-12-11",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b127a551f545e370d387bc8",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261211-0007/45-rallye-villa-de-teror": {
+      "sha256": "0c7ca04ecae1ea86ff0ec492c1e6e73a4326d209b96722016613cdf46b1c5985",
+      "title": "45º Rallye Villa de Teror",
+      "event_date": "2026-12-11",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6ae31986013a6268e07aba5f",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261211-0011/lettering-navideno": {
+      "sha256": "92cfc544cb1272a65ad713e53075f4eead644fae5e0c54abdc64125b656e50f0",
+      "title": "Lettering Navideño",
+      "event_date": "2026-12-11",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aec78c153caa8798568e084",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261211-0021/arucas-light-night-noche-joven": {
+      "sha256": "4a1a432f001c8cb960a408a2fea967990efc219ab7b76ada92647da7df299529",
+      "title": "ARUCAS LIGHT NIGHT - NOCHE JOVEN",
+      "event_date": "2026-12-11",
+      "status": "verified",
+      "verified": true,
+      "venue": "Plaza de San Juan",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-09",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b18cecb1f545e370d38973d"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261212-0024/iii-encuentro-de-mujeres-por-la-reserva-de-la-biosfera-de-gran-canaria": {
+      "sha256": "b19b80844303aa72ac19c4e43963bbc88e8f82c4b59f7a5567f2de700bcde5e7",
+      "title": "III Encuentro de Mujeres por la Reserva de la Biosfera de Gran Canaria",
+      "event_date": "2026-12-12",
+      "status": "verified",
+      "verified": true,
+      "venue": "Centro de Visitantes Degollada de Becerra · GC-150",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-09",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b093fde1f545e370d384d1f"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261212-0030/iii-encuentro-de-mujeres-por-la-reserva-de-la-biosfera-de-gran-canaria": {
+      "sha256": "94634c2a37a44cbb552317e054c7aac687a09eb4197662132a2af2bcef50d5ff",
+      "title": "III Encuentro de Mujeres por la Reserva de la Biosfera de Gran Canaria",
+      "event_date": "2026-12-12",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0e85c41f545e370d3863fd",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261212-0031/musica-en-el-corazon-de-vegueta": {
+      "sha256": "21c9631f3ba12e81fb149049004d27345d872733a667a076ccedde54f9191388",
+      "title": "Música en el corazón de Vegueta",
+      "event_date": "2026-12-12",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f63251f545e370d3868b6",
+      "status": "reviewed_no_single_venue"
     }
   }
 }

@@ -1,18 +1,17 @@
 {
-  "checked_on": "2026-12-08T17:12:18.414204+00:00",
-  "total_events": 537,
-  "known_price_or_free": 120,
+  "checked_on": "2026-12-09T19:26:52.437850+00:00",
+  "total_events": 531,
+  "known_price_or_free": 119,
   "classification": {
     "minimum_zero_ambiguous": 5,
     "contradictory_free": 12,
-    "free": 10,
+    "free": 9,
     "minimum_positive": 81,
     "fixed_positive": 12
   },
   "known_by_source": {
     "TuReservaOnline · agenda de Gran Canaria": 65,
     "El Corte Inglés Mesa y López · Mercado de Navidad": 1,
-    "Inner Market / Agencia Guapos · programa difundido por Local Guide": 1,
     "Juventud Las Palmas de Gran Canaria": 4,
     "LPA Cultura · agenda municipal oficial": 1,
     "Ayuntamiento de Ingenio": 5,

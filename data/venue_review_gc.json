@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T17:06:39+00:00",
-  "not_published": 139,
+  "updated_at": "2026-12-09T19:20:42+00:00",
+  "not_published": 128,
   "note": "Actividades sin recinto verificado: guardadas en SQLite para revisar el organizador; no se publican como planes completos.",
   "events": [
     {
@@ -400,30 +400,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1400,
-      "title": "Beefeater Xmas Market 2026",
-      "start": "2026-12-04",
-      "end": "2026-12-08",
-      "municipality": "San Bartolomé de Tirajana",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0047/beefeater-xmas-market-2026",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1404,
-      "title": "42ª Feria de Artesanía de Canarias",
-      "start": "2026-12-04",
-      "end": "2026-12-08",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0011/42-feria-de-artesania-de-canarias",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1407,
       "title": "Dune: Parte Uno (ATMOS)",
       "start": "2026-12-04",
@@ -460,134 +436,38 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1603,
-      "title": "Burundanga",
+      "id": 1664,
+      "title": "Dune: Parte Dos",
       "start": "2026-12-04",
-      "end": "2026-12-08",
+      "end": "2026-12-09",
       "municipality": "Santa Lucía de Tirajana",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0057/burundanga",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0084/dune-parte-dos",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1604,
-      "title": "Noche de paz 2",
+      "id": 1665,
+      "title": "Dune: Parte Dos",
       "start": "2026-12-04",
-      "end": "2026-12-08",
-      "municipality": "Santa Lucía de Tirajana",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0058/noche-de-paz-2",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1605,
-      "title": "Spider-Man: Brand New Brand New Day",
-      "start": "2026-12-04",
-      "end": "2026-12-08",
-      "municipality": "Santa Lucía de Tirajana",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0060/spider-man-brand-new-brand-new-day",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1606,
-      "title": "Desposados",
-      "start": "2026-12-04",
-      "end": "2026-12-08",
-      "municipality": "Santa Lucía de Tirajana",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0061/desposados",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1607,
-      "title": "Spider-Man: Brand New Brand New Day",
-      "start": "2026-12-04",
-      "end": "2026-12-08",
+      "end": "2026-12-09",
       "municipality": "Las Palmas de Gran Canaria",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0063/spider-man-brand-new-brand-new-day",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0085/dune-parte-dos",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1608,
-      "title": "Desposados",
+      "id": 1666,
+      "title": "Dune: Parte Dos",
       "start": "2026-12-04",
-      "end": "2026-12-08",
+      "end": "2026-12-09",
       "municipality": "Las Palmas de Gran Canaria",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0064/desposados",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1609,
-      "title": "Burundanga",
-      "start": "2026-12-04",
-      "end": "2026-12-08",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0065/burundanga",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1610,
-      "title": "Noche de paz 2",
-      "start": "2026-12-04",
-      "end": "2026-12-08",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0066/noche-de-paz-2",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1611,
-      "title": "Spider-Man: Brand New Brand New Day",
-      "start": "2026-12-04",
-      "end": "2026-12-08",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0068/spider-man-brand-new-brand-new-day",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1612,
-      "title": "Burundanga",
-      "start": "2026-12-04",
-      "end": "2026-12-08",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0069/burundanga",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1613,
-      "title": "Desposados",
-      "start": "2026-12-04",
-      "end": "2026-12-08",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0071/desposados",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0086/dune-parte-dos",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -660,30 +540,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261207-0002/talleres-gastronomicos-navidenos",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1473,
-      "title": "Peli y palomitas, ¿te animas?",
-      "start": "2026-12-08",
-      "end": null,
-      "municipality": "La Aldea de San Nicolás",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261208-0001/peli-y-palomitas-te-animas",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1655,
-      "title": "DJ Ernesto | DJ Fano Sánchez | Daniel Calero",
-      "start": "2026-12-08",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261208-0003/dj-ernesto-dj-fano-sanchez-daniel-calero",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -964,18 +820,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1338,
-      "title": "III Encuentro de Mujeres por la Reserva de la Biosfera de Gran Canaria",
-      "start": "2026-12-12",
-      "end": null,
-      "municipality": "Tejeda",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261212-0024/iii-encuentro-de-mujeres-por-la-reserva-de-la-biosfera-de-gran-canaria",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1535,
       "title": "III Encuentro de Mujeres por la Reserva de la Biosfera de Gran Canaria",
       "start": "2026-12-12",
@@ -1108,6 +952,18 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
+      "id": 1662,
+      "title": "MIGUEL RÍOS . EL ÚLTIMO VALS",
+      "start": "2026-12-12",
+      "end": null,
+      "municipality": "Arucas",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261212-0036/miguel-rios-el-ultimo-vals",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
       "id": 366,
       "title": "Teror Patea por GC: Artenara - Juncalillo - Fagajesto",
       "start": "2026-12-12T09:00:00",
@@ -1200,6 +1056,18 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Ayuntamiento de Arucas · agenda municipal",
       "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd05qTT0=",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1663,
+      "title": "BLANCANIEVES - MÁS ALLÁ DEL ESPEJO",
+      "start": "2026-12-13",
+      "end": null,
+      "municipality": "Arucas",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261213-0015/blancanieves-mas-alla-del-espejo",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
