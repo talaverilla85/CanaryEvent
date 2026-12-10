@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-09T19:20:42+00:00",
+  "checked_at": "2026-12-10T21:16:00+00:00",
   "quality_counts": {
-    "publicados": 531,
-    "recintos_sin_verificar": 128,
-    "programas_y_fichas_por_revisar": 4,
+    "publicados": 533,
+    "recintos_sin_verificar": 139,
+    "programas_y_fichas_por_revisar": 5,
     "precios_sin_confirmar": 412,
-    "distancia_a_centro_municipal": 378,
-    "fuentes_con_error": 12,
-    "duplicados_potenciales": 2
+    "distancia_a_centro_municipal": 380,
+    "fuentes_con_error": 13,
+    "duplicados_potenciales": 1
   },
   "sources": [
     {
@@ -33,11 +33,11 @@
     {
       "source": "Juventud Las Palmas de Gran Canaria",
       "estado": "operativa",
-      "publicados": 4,
+      "publicados": 3,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 4,
-      "fichas_leidas_en_esta_ejecucion": 4,
+      "distancia_al_centro_municipal": 3,
+      "fichas_leidas_en_esta_ejecucion": 3,
       "error": ""
     },
     {
@@ -113,10 +113,10 @@
     {
       "source": "LPA Cultura · agenda municipal oficial",
       "estado": "error",
-      "publicados": 48,
+      "publicados": 46,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 47,
-      "distancia_al_centro_municipal": 48,
+      "precio_sin_confirmar": 46,
+      "distancia_al_centro_municipal": 46,
       "fichas_leidas_en_esta_ejecucion": 0,
       "error": "Nuevo PDF de distritos requiere revisión"
     },
@@ -142,13 +142,13 @@
     },
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
-      "estado": "error",
-      "publicados": 18,
+      "estado": "operativa",
+      "publicados": 17,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 18,
+      "precio_sin_confirmar": 17,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "RuntimeError"
+      "fichas_leidas_en_esta_ejecucion": 5,
+      "error": ""
     },
     {
       "source": "Mercados navideños · programación documentada 2026–2027",
@@ -163,11 +163,11 @@
     {
       "source": "Teatro Cuyás · agenda oficial",
       "estado": "operativa",
-      "publicados": 26,
+      "publicados": 27,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 26,
-      "distancia_al_centro_municipal": 26,
-      "fichas_leidas_en_esta_ejecucion": 29,
+      "precio_sin_confirmar": 27,
+      "distancia_al_centro_municipal": 27,
+      "fichas_leidas_en_esta_ejecucion": 30,
       "error": ""
     },
     {
@@ -232,13 +232,13 @@
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
-      "estado": "error",
+      "estado": "operativa",
       "publicados": 0,
-      "recinto_sin_verificar": 10,
+      "recinto_sin_verificar": 13,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "Arucas detail robots unavailable: 502"
+      "fichas_leidas_en_esta_ejecucion": 14,
+      "error": ""
     },
     {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",
@@ -323,11 +323,11 @@
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "estado": "operativa",
-      "publicados": 36,
+      "publicados": 35,
       "recinto_sin_verificar": 5,
-      "precio_sin_confirmar": 36,
-      "distancia_al_centro_municipal": 36,
-      "fichas_leidas_en_esta_ejecucion": 38,
+      "precio_sin_confirmar": 35,
+      "distancia_al_centro_municipal": 35,
+      "fichas_leidas_en_esta_ejecucion": 37,
       "error": ""
     },
     {
@@ -392,13 +392,13 @@
     },
     {
       "source": "EcoEntradas · Centro Municipal de Cultura de La Aldea",
-      "estado": "sin_resultados_en_esta_revision",
+      "estado": "error",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": ""
+      "error": "ValueError: EcoEntradas listing has wrong town or island"
     },
     {
       "source": "Ayuntamiento de Moya · Otoño es Cultura 2026",
@@ -453,21 +453,21 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
-      "publicados": 89,
-      "recinto_sin_verificar": 113,
-      "precio_sin_confirmar": 70,
-      "distancia_al_centro_municipal": 50,
-      "fichas_leidas_en_esta_ejecucion": 68,
+      "publicados": 91,
+      "recinto_sin_verificar": 121,
+      "precio_sin_confirmar": 72,
+      "distancia_al_centro_municipal": 51,
+      "fichas_leidas_en_esta_ejecucion": 65,
       "error": ""
     },
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
       "estado": "operativa",
-      "publicados": 65,
+      "publicados": 69,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 65,
-      "fichas_leidas_en_esta_ejecucion": 92,
+      "distancia_al_centro_municipal": 69,
+      "fichas_leidas_en_esta_ejecucion": 94,
       "error": ""
     },
     {
@@ -522,13 +522,13 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 10,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 8,
+      "error": "ValueError; ValueError"
     },
     {
       "source": "IA · recuperación de extractores oficiales",
@@ -547,7 +547,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 20,
+      "fichas_leidas_en_esta_ejecucion": 22,
       "error": ""
     },
     {
@@ -562,13 +562,13 @@
     },
     {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 38,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 37,
       "distancia_al_centro_municipal": 38,
       "fichas_leidas_en_esta_ejecucion": 43,
-      "error": ""
+      "error": "No se pudo comprobar el PDF oficial: RuntimeError"
     },
     {
       "source": "SEO · datos estructurados de eventos",
@@ -577,7 +577,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 36,
+      "fichas_leidas_en_esta_ejecucion": 37,
       "error": ""
     }
   ],
@@ -599,20 +599,12 @@
       "error": "Nuevo PDF de distritos requiere revisión"
     },
     {
-      "source": "Auditorio Alfredo Kraus · programación oficial",
-      "error": "RuntimeError"
-    },
-    {
       "source": "Sala Insular de Teatro · agenda oficial",
       "error": "RuntimeError"
     },
     {
       "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
       "error": "HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'"
-    },
-    {
-      "source": "Ayuntamiento de Arucas · agenda municipal",
-      "error": "Arucas detail robots unavailable: 502"
     },
     {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",
@@ -629,16 +621,28 @@
     {
       "source": "Ayuntamientos · actos individualmente contrastados",
       "error": "Santa Lucía de Tirajana: SSLError"
+    },
+    {
+      "source": "EcoEntradas · Centro Municipal de Cultura de La Aldea",
+      "error": "ValueError: EcoEntradas listing has wrong town or island"
+    },
+    {
+      "source": "Recintos · carteles oficiales comprobados",
+      "error": "ValueError; ValueError"
+    },
+    {
+      "source": "Ayuntamiento de Telde · Teldelandia 2026",
+      "error": "No se pudo comprobar el PDF oficial: RuntimeError"
     }
   ],
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 113
+      "count": 121
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
-      "count": 10
+      "count": 13
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
@@ -646,14 +650,6 @@
     }
   ],
   "upcoming_venue_review": [
-    {
-      "id": 309,
-      "title": "Laboratorio de Innovación Social Feminista",
-      "start": "2026-09-23",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20260923-0012/laboratorio-de-innovacion-social-feminista"
-    },
     {
       "id": 298,
       "title": "II Campeonato de Envite Pal’ Pie Villa de Firgas",
@@ -845,6 +841,14 @@
       "municipality": "Mogán",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261202-0004/talleres-familiares-en-las-escuelas-infantiles-municipales"
+    },
+    {
+      "id": 1376,
+      "title": "¡Abrimos plazas para el Club de lectura de Fantasía y Ciencia Ficción de las Bibliotecas Municipales de Telde!",
+      "start": "2026-12-03",
+      "municipality": "Telde",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261203-0009/abrimos-plazas-para-el-club-de-lectura-de-fantasia-y-ciencia-ficcion-de-las-bibliotecas-municipales-de-telde"
     }
   ],
   "guidance": [

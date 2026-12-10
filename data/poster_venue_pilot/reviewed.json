@@ -1160,7 +1160,7 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6ae31c30013a6268e07aba8a",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-10"
+      "retry_on": "2026-12-12"
     },
     "https://www.eventosgrancanaria.com/event/E-20261210-0005/un-pozo-dos-relatos": {
       "sha256": "be41d3b940b6a043195c73b04bb2e5da4346c3dff9272808cceeff83786827c9",
@@ -1256,6 +1256,74 @@
       "title": "Música en el corazón de Vegueta",
       "event_date": "2026-12-12",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f63251f545e370d3868b6",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261211-0022/jornada-el-espacio-heredado-y-el-mestizaje-canario-los-linajes-semidan-chambeneguer": {
+      "sha256": "1910af1bfd3fa01a38d1000cc55ce56e423d81399ce018b3c44823dfdcdf066d",
+      "title": "Jornada 'El espacio heredado y el mestizaje canario': Los linajes Semidán Chambeneguer",
+      "event_date": "2026-12-11",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1976631f545e370d3899ff",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261211-0023/navidad-en-artenara-2026-2027": {
+      "sha256": "acee1fb8934af56286ffa824f73b5a8a05d88f495dcc682a60cc0ee8590141d0",
+      "title": "Navidad en Artenara 2026-2027",
+      "event_date": "2026-12-11",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1976671f545e370d389a0b",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261211-0027/xxviii-semana-de-las-flores": {
+      "sha256": "dea817511a22dc547d7532e7b25b693b15bba76e169c0ad16e28d70889f49b6e",
+      "title": "XXVIII Semana de las Flores",
+      "event_date": "2026-12-11",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1976f11f545e370d389cf9",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261211-0029/charlie-el-superperro": {
+      "event_date": "2026-12-11",
+      "title": "Charlie el superperro",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1a07b11f545e370d38a457",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-12"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261211-0031/spider-man-brand-new-day-screen-x": {
+      "sha256": "d15b8cb4d9e4165da232e814b583e27b2b56ccc754b08ba44ec2c02a596727ed",
+      "title": "Spider-man: Brand New Day (Screen X)",
+      "event_date": "2026-12-11",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1a07d01f545e370d38a45b",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261211-0032/the-holiday": {
+      "sha256": "c91152384f63cfef63f0eaaba3794b0a060b65edbad343ff0d6c2981d6106112",
+      "title": "The holiday",
+      "event_date": "2026-12-11",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1a07d21f545e370d38a45f",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261212-0032/dj-ruyman-melian-los-600": {
+      "sha256": "890031f79589abfce43b6c53301a515443769ef76c019993cd7feea3c4fa0b8d",
+      "title": "DJ Ruymán Melián | Los 600",
+      "event_date": "2026-12-12",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f63271f545e370d3868ba",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261212-0034/contemporanea-el-tiempo-habitado-cinco-siglos-de-guia-de-gran-canaria": {
+      "sha256": "adc07f991ac609bb4eaa3ce4d4b1dffb0907932d17a93f1805d2a1702b6a0cf0",
+      "title": "Contemporánea. El Tiempo Habitado: Cinco siglos de Guía de Gran Canaria",
+      "event_date": "2026-12-12",
+      "status": "verified",
+      "verified": true,
+      "venue": "Casa de la Cultura de Santa María de Guía",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-10",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b127aae1f545e370d387cff"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261212-0013/posesa-misma-de-piedra-pomez": {
+      "sha256": "79a784cc9bb3c055dba23718cd4a554aeb6a1c895270df2fae374921f45928f7",
+      "title": "POSESA MISMA de PIEDRA PÓMEZ",
+      "event_date": "2026-12-12",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aa72220013a6268e079a997",
       "status": "reviewed_no_single_venue"
     }
   }

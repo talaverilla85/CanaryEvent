@@ -1,20 +1,8 @@
 {
-  "updated_at": "2026-12-09T19:20:42+00:00",
-  "not_published": 128,
+  "updated_at": "2026-12-10T21:16:00+00:00",
+  "not_published": 139,
   "note": "Actividades sin recinto verificado: guardadas en SQLite para revisar el organizador; no se publican como planes completos.",
   "events": [
-    {
-      "id": 309,
-      "title": "Laboratorio de Innovación Social Feminista",
-      "start": "2026-09-23",
-      "end": "2026-12-09",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20260923-0012/laboratorio-de-innovacion-social-feminista",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
     {
       "id": 298,
       "title": "II Campeonato de Envite Pal’ Pie Villa de Firgas",
@@ -352,18 +340,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1392,
-      "title": "Hechizo: Bienvenidos a Hexe",
-      "start": "2026-12-04",
-      "end": "2026-12-09",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0037/hechizo-bienvenidos-a-hexe",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1393,
       "title": "Noche de paz 2",
       "start": "2026-12-04",
@@ -400,18 +376,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1407,
-      "title": "Dune: Parte Uno (ATMOS)",
-      "start": "2026-12-04",
-      "end": "2026-12-09",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0015/dune-parte-uno-atmos",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1413,
       "title": "El Pelete 2026 - Actividades de Diciembre",
       "start": "2026-12-04",
@@ -436,38 +400,50 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1664,
-      "title": "Dune: Parte Dos",
+      "id": 1603,
+      "title": "Burundanga",
       "start": "2026-12-04",
-      "end": "2026-12-09",
+      "end": "2026-12-10",
       "municipality": "Santa Lucía de Tirajana",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0084/dune-parte-dos",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0057/burundanga",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1665,
-      "title": "Dune: Parte Dos",
+      "id": 1604,
+      "title": "Noche de paz 2",
       "start": "2026-12-04",
-      "end": "2026-12-09",
-      "municipality": "Las Palmas de Gran Canaria",
+      "end": "2026-12-10",
+      "municipality": "Santa Lucía de Tirajana",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0085/dune-parte-dos",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0058/noche-de-paz-2",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1666,
-      "title": "Dune: Parte Dos",
+      "id": 1605,
+      "title": "Spider-Man: Brand New Brand New Day",
       "start": "2026-12-04",
-      "end": "2026-12-09",
-      "municipality": "Las Palmas de Gran Canaria",
+      "end": "2026-12-10",
+      "municipality": "Santa Lucía de Tirajana",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0086/dune-parte-dos",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0060/spider-man-brand-new-brand-new-day",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1606,
+      "title": "Desposados",
+      "start": "2026-12-04",
+      "end": "2026-12-10",
+      "municipality": "Santa Lucía de Tirajana",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0061/desposados",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -508,6 +484,18 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
+      "id": 1506,
+      "title": "Desposados (KIDS)",
+      "start": "2026-12-05",
+      "end": "2026-12-17",
+      "municipality": "Las Palmas de Gran Canaria",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261205-0054/desposados-kids",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
       "id": 1507,
       "title": "Noche de paz 2 (ATMOS)",
       "start": "2026-12-05",
@@ -544,6 +532,18 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
+      "id": 1687,
+      "title": "Talleres gastronómicos navideños",
+      "start": "2026-12-07",
+      "end": "2026-12-16",
+      "municipality": "Mogán",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261207-0007/talleres-gastronomicos-navidenos",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
       "id": 1474,
       "title": "Taller de velas de miel de Navidad",
       "start": "2026-12-09",
@@ -552,66 +552,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261209-0002/taller-de-velas-de-miel-de-navidad",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1475,
-      "title": "Jornadas de Patrimonio Histórico ‘El espacio heredado y el mestizaje canario’",
-      "start": "2026-12-09",
-      "end": null,
-      "municipality": "Gáldar",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261209-0003/jornadas-de-patrimonio-historico-el-espacio-heredado-y-el-mestizaje-canario",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1476,
-      "title": "Taller 'Pornografía y personas jóvenes: entre imaginarios, pánicos morales y educación sexual'",
-      "start": "2026-12-09",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261209-0004/taller-pornografia-y-personas-jovenes-entre-imaginarios-panicos-morales-y-educacion-sexual",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1478,
-      "title": "Navidad circense",
-      "start": "2026-12-09",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261209-0006/navidad-circense",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1479,
-      "title": "ERUA DAY",
-      "start": "2026-12-09",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261209-0007/erua-day",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1480,
-      "title": "Navegando por el Mar",
-      "start": "2026-12-09",
-      "end": null,
-      "municipality": "Artenara",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261209-0001/navegando-por-el-mar",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -736,6 +676,30 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
+      "id": 1673,
+      "title": "Cuentos con mazapán",
+      "start": "2026-12-10",
+      "end": null,
+      "municipality": "Santa María de Guía",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261210-0030/cuentos-con-mazapan",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1675,
+      "title": "Conciertos navideños \"Ecos de una época\" de la Banda de Mogán",
+      "start": "2026-12-10",
+      "end": "2026-12-11",
+      "municipality": "Mogán",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261210-0033/conciertos-navidenos-ecos-de-una-epoca-de-la-banda-de-mogan",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
       "id": 1154,
       "title": "La Joven Canarijazz Big Band lleva su Concierto de Navidad al Centro Cultural",
       "start": "2026-12-10T19:30:00",
@@ -808,14 +772,98 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1649,
-      "title": "ARUCAS LIGHT NIGHT - NOCHE JOVEN",
+      "id": 1676,
+      "title": "Jornada 'El espacio heredado y el mestizaje canario': Los linajes Semidán Chambeneguer",
       "start": "2026-12-11",
       "end": null,
-      "municipality": "Arucas",
+      "municipality": "Agüimes",
       "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Ayuntamiento de Arucas · agenda municipal",
-      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd05qRT0=",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261211-0022/jornada-el-espacio-heredado-y-el-mestizaje-canario-los-linajes-semidan-chambeneguer",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1677,
+      "title": "Navidad en Artenara 2026-2027",
+      "start": "2026-12-11",
+      "end": "2027-01-05",
+      "municipality": "Artenara",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261211-0023/navidad-en-artenara-2026-2027",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1678,
+      "title": "Castillo en Clave de Mar",
+      "start": "2026-12-11",
+      "end": null,
+      "municipality": "San Bartolomé de Tirajana",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261211-0026/castillo-en-clave-de-mar",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1679,
+      "title": "XXVIII Semana de las Flores",
+      "start": "2026-12-11",
+      "end": "2027-01-03",
+      "municipality": "Gáldar",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261211-0027/xxviii-semana-de-las-flores",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1680,
+      "title": "Concierto de Ibaute",
+      "start": "2026-12-11",
+      "end": null,
+      "municipality": "Santa María de Guía",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261211-0028/concierto-de-ibaute",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1681,
+      "title": "Charlie el superperro",
+      "start": "2026-12-11",
+      "end": "2026-12-17",
+      "municipality": "Las Palmas de Gran Canaria",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261211-0029/charlie-el-superperro",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1682,
+      "title": "Spider-man: Brand New Day (Screen X)",
+      "start": "2026-12-11",
+      "end": "2026-12-16",
+      "municipality": "Las Palmas de Gran Canaria",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261211-0031/spider-man-brand-new-day-screen-x",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1683,
+      "title": "The holiday",
+      "start": "2026-12-11",
+      "end": "2026-12-17",
+      "municipality": "Las Palmas de Gran Canaria",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261211-0032/the-holiday",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -852,18 +900,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261212-0032/dj-ruyman-melian-los-600",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1538,
-      "title": "Contemporánea. El Tiempo Habitado: Cinco siglos de Guía de Gran Canaria",
-      "start": "2026-12-12",
-      "end": "2027-01-16",
-      "municipality": "Santa María de Guía",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261212-0034/contemporanea-el-tiempo-habitado-cinco-siglos-de-guia-de-gran-canaria",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -960,6 +996,42 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261212-0036/miguel-rios-el-ultimo-vals",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1684,
+      "title": "Homenaje a Juan Carlos Valerón y denominación del Estadio Municipal",
+      "start": "2026-12-12",
+      "end": null,
+      "municipality": "Mogán",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261212-0039/homenaje-a-juan-carlos-valeron-y-denominacion-del-estadio-municipal",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1685,
+      "title": "Navidad en Santa María de Guía: Nuevos actos y modificaciones",
+      "start": "2026-12-12",
+      "end": "2026-12-26",
+      "municipality": "Santa María de Guía",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261212-0040/navidad-en-santa-maria-de-guia-nuevos-actos-y-modificaciones",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1686,
+      "title": "Ballet of Lights: La Bella Durmiente",
+      "start": "2026-12-12",
+      "end": null,
+      "municipality": "Las Palmas de Gran Canaria",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261212-0042/ballet-of-lights-la-bella-durmiente",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -1068,6 +1140,18 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261213-0015/blancanieves-mas-alla-del-espejo",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1688,
+      "title": "Concierto SwingStar: Con alma",
+      "start": "2026-12-13",
+      "end": null,
+      "municipality": "Arucas",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261213-0016/concierto-swingstar-con-alma",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -1224,6 +1308,18 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Ayuntamiento de Arucas · agenda municipal",
       "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd05qVT0=",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1668,
+      "title": "MUESTRA - PROYECCIÓN DE FOTOGRAFÍAS. ARUCAS EN LA SENDA Y SENDEROS EN FAMILIA 2026",
+      "start": "2026-12-17",
+      "end": null,
+      "municipality": "Arucas",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Ayuntamiento de Arucas · agenda municipal",
+      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd05qZz0=",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -1444,6 +1540,30 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
+      "id": 1669,
+      "title": "TALLERES INFANTILES",
+      "start": "2026-12-19",
+      "end": null,
+      "municipality": "Arucas",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Ayuntamiento de Arucas · agenda municipal",
+      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd056RT0=",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1671,
+      "title": "ANIMAL DE COMPAÑÍA",
+      "start": "2026-12-19",
+      "end": null,
+      "municipality": "Arucas",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Ayuntamiento de Arucas · agenda municipal",
+      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd056ST0=",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
       "id": 402,
       "title": "I Maratón Solidaria de Envite a Firgas",
       "start": "2026-12-19T09:00:00",
@@ -1500,6 +1620,18 @@
       "venue": "CENTRO CULTURAL",
       "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "source_url": "https://eventos.santabrigida.es/eventos/la-escuela-de-musica-de-santa-brigida-celebrara-su-concierto-de-navidad/",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1670,
+      "title": "VISITAS DE PAPÁ NOEL",
+      "start": "2026-12-23",
+      "end": null,
+      "municipality": "Arucas",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Ayuntamiento de Arucas · agenda municipal",
+      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd056QT0=",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },

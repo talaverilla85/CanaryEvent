@@ -1,31 +1,17 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-09T19:20:42+00:00",
+  "checked_at": "2026-12-10T21:16:00+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
   "error": "",
   "api_calls": 2,
-  "estimated_cost_usd": 0.0004169,
+  "estimated_cost_usd": 0.0001745,
   "max_calls": 3,
   "max_cost_usd": 0.05,
   "fetches": 4,
   "model": "gpt-6-luna",
   "sources": [
-    {
-      "source": "Auditorio Alfredo Kraus · programación oficial",
-      "trigger": "RuntimeError",
-      "status": "checked",
-      "recovered": 0,
-      "added": 0,
-      "changed": 0,
-      "rejected": 0,
-      "url": "https://auditorioalfredokraus.es/",
-      "official_pdf_links": [],
-      "cache": "new",
-      "diagnosis": "needs_detail",
-      "explanation": "Los bloques de programación muestran títulos y fechas, pero no incluyen una hora inicial ni un recinto concreto en la misma cita literal. El bloque 16 sí menciona recinto y horas, pero las fechas de celebración no indican el año; la fecha de publicación no permite deducirlo. No se puede extraer ning"
-    },
     {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",
       "trigger": "Galdar calendar returned no future structured events",
@@ -36,6 +22,20 @@
       "rejected": 0,
       "url": "https://www.galdar.es/event-organizer/concejalia-de-cultura-del-ayuntamiento-de-galdar/",
       "official_pdf_links": []
+    },
+    {
+      "source": "EcoEntradas · Centro Municipal de Cultura de La Aldea",
+      "trigger": "ValueError: EcoEntradas listing has wrong town or island",
+      "status": "checked",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0,
+      "url": "https://ecoentradas.com/recintos/centro-municipal-de-cultura-la-aldea",
+      "official_pdf_links": [],
+      "cache": "new",
+      "diagnosis": "no_events",
+      "explanation": "La página del recinto indica explícitamente que ahora mismo no hay eventos disponibles."
     },
     {
       "source": "LPA Cultura · agenda municipal oficial",
@@ -49,7 +49,7 @@
       "official_pdf_links": [],
       "cache": "new",
       "diagnosis": "no_events",
-      "explanation": "El bloque solo contiene navegación y recuentos de eventos; no hay actos individuales con título, fecha, hora y recinto en una cita contigua."
+      "explanation": "El bloque contiene navegación y datos generales del sitio, pero no presenta actos individuales con título, fecha, hora y recinto en una misma cita."
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
@@ -61,16 +61,6 @@
       "rejected": 0,
       "url": "https://salainsulardeteatro.com/agenda.html",
       "error_type": "RuntimeError"
-    },
-    {
-      "source": "Ayuntamiento de Arucas · agenda municipal",
-      "trigger": "Arucas detail robots unavailable: 502",
-      "status": "access_unavailable_no_bypass",
-      "recovered": 0,
-      "added": 0,
-      "changed": 0,
-      "rejected": 0,
-      "url": "https://www.arucas.org/modules.php?file=eventos&mod=portal"
     },
     {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
@@ -113,6 +103,15 @@
     {
       "source": "El Corte Inglés Mesa y López · Mercado de Navidad",
       "trigger": "ValueError: No current, dated official market programme",
+      "status": "source_requires_configuration",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0
+    },
+    {
+      "source": "Recintos · carteles oficiales comprobados",
+      "trigger": "ValueError; ValueError",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,
