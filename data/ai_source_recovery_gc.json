@@ -1,15 +1,15 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-10T21:16:00+00:00",
+  "checked_at": "2026-12-11T22:19:26+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
   "error": "",
-  "api_calls": 2,
-  "estimated_cost_usd": 0.0001745,
+  "api_calls": 1,
+  "estimated_cost_usd": 0.0001422,
   "max_calls": 3,
   "max_cost_usd": 0.05,
-  "fetches": 4,
+  "fetches": 3,
   "model": "gpt-6-luna",
   "sources": [
     {
@@ -24,20 +24,6 @@
       "official_pdf_links": []
     },
     {
-      "source": "EcoEntradas · Centro Municipal de Cultura de La Aldea",
-      "trigger": "ValueError: EcoEntradas listing has wrong town or island",
-      "status": "checked",
-      "recovered": 0,
-      "added": 0,
-      "changed": 0,
-      "rejected": 0,
-      "url": "https://ecoentradas.com/recintos/centro-municipal-de-cultura-la-aldea",
-      "official_pdf_links": [],
-      "cache": "new",
-      "diagnosis": "no_events",
-      "explanation": "La página del recinto indica explícitamente que ahora mismo no hay eventos disponibles."
-    },
-    {
       "source": "LPA Cultura · agenda municipal oficial",
       "trigger": "Nuevo PDF de distritos requiere revisión",
       "status": "checked",
@@ -49,7 +35,7 @@
       "official_pdf_links": [],
       "cache": "new",
       "diagnosis": "no_events",
-      "explanation": "El bloque contiene navegación y datos generales del sitio, pero no presenta actos individuales con título, fecha, hora y recinto en una misma cita."
+      "explanation": "El bloque solo contiene navegación y contadores de eventos; no presenta actos individuales con fecha, hora y recinto."
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
@@ -111,7 +97,7 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "trigger": "ValueError; ValueError",
+      "trigger": "ValueError; ValueError; ValueError; ValueError; ValueError; ValueError",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,
@@ -121,15 +107,6 @@
     {
       "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
       "trigger": "HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'",
-      "status": "source_requires_configuration",
-      "recovered": 0,
-      "added": 0,
-      "changed": 0,
-      "rejected": 0
-    },
-    {
-      "source": "Municipio · descubrimiento oficial · Santa María de Guía",
-      "trigger": "robots.txt unavailable (HTTP 202)",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,

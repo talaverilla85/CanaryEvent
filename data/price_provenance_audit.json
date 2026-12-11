@@ -1,18 +1,18 @@
 {
-  "checked_on": "2026-12-10T21:21:46.387120+00:00",
-  "total_events": 533,
-  "known_price_or_free": 121,
+  "checked_on": "2026-12-11T22:25:10.430887+00:00",
+  "total_events": 527,
+  "known_price_or_free": 123,
   "classification": {
     "minimum_zero_ambiguous": 5,
     "contradictory_free": 12,
-    "minimum_positive": 84,
+    "minimum_positive": 86,
     "free": 8,
     "fixed_positive": 12
   },
   "known_by_source": {
     "TuReservaOnline · agenda de Gran Canaria": 69,
     "El Corte Inglés Mesa y López · Mercado de Navidad": 1,
-    "Ayuntamiento de Ingenio": 5,
+    "Ayuntamiento de Ingenio": 6,
     "Ayuntamiento de Agüimes": 2,
     "El Corte Inglés Mesa y López · Espectáculos de Navidad": 11,
     "Portal oficial de Eventos Gran Canaria (Cabildo)": 19,
@@ -21,6 +21,7 @@
     "Ayuntamiento de Agüimes · programación de teatros": 2,
     "Circuito de Artes Escénicas GC": 2,
     "Ayuntamiento de Telde · Teldelandia 2026": 1,
+    "EcoEntradas · Centro Municipal de Cultura de La Aldea": 1,
     "Ayuntamiento de Agüimes · Teatro Cruce de Culturas": 1
   },
   "issues": [

@@ -1,51 +1,51 @@
 {
-  "checked_on": "2026-12-10",
+  "checked_on": "2026-12-11",
   "scope": "Gran Canaria (official candidate links only)",
   "no_auto_publication": true,
   "inspected": [
     {
-      "municipality": "Agaete",
+      "municipality": "San Bartolomé de Tirajana",
       "outcome": "ok",
       "links": 0
     },
     {
-      "municipality": "Artenara",
+      "municipality": "Santa Lucía de Tirajana",
+      "outcome": "needs_review",
+      "error_type": "SSLError",
+      "links": 0
+    },
+    {
+      "municipality": "Santa María de Guía",
+      "outcome": "needs_review",
+      "error_type": "RuntimeError",
+      "links": 0
+    },
+    {
+      "municipality": "Telde",
+      "outcome": "ok",
+      "links": 12
+    },
+    {
+      "municipality": "Teror",
+      "outcome": "needs_review",
+      "error_type": "RuntimeError",
+      "links": 0
+    },
+    {
+      "municipality": "Valleseco",
       "outcome": "ok",
       "links": 0
     },
     {
-      "municipality": "Firgas",
+      "municipality": "Valsequillo",
+      "outcome": "needs_review",
+      "error_type": "RuntimeError",
+      "links": 0
+    },
+    {
+      "municipality": "Vega de San Mateo",
       "outcome": "ok",
       "links": 3
-    },
-    {
-      "municipality": "Gáldar",
-      "outcome": "ok",
-      "links": 5
-    },
-    {
-      "municipality": "La Aldea de San Nicolás",
-      "outcome": "needs_review",
-      "error_type": "ConnectTimeout",
-      "links": 0
-    },
-    {
-      "municipality": "Las Palmas de Gran Canaria",
-      "outcome": "needs_review",
-      "error_type": "RuntimeError",
-      "links": 0
-    },
-    {
-      "municipality": "Mogán",
-      "outcome": "needs_review",
-      "error_type": "RuntimeError",
-      "links": 0
-    },
-    {
-      "municipality": "Moya",
-      "outcome": "needs_review",
-      "error_type": "PermissionError",
-      "links": 0
     }
   ],
   "scan_state": {
@@ -82,40 +82,175 @@
       "outcome": "needs_review"
     },
     "San Bartolomé de Tirajana": {
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-11",
       "outcome": "ok"
     },
     "Santa Lucía de Tirajana": {
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-11",
       "outcome": "needs_review"
     },
     "Santa María de Guía": {
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-11",
       "outcome": "needs_review"
     },
     "Telde": {
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-11",
       "outcome": "ok"
     },
     "Teror": {
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-11",
       "outcome": "needs_review"
     },
     "Valleseco": {
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-11",
       "outcome": "ok"
     },
     "Valsequillo": {
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-11",
       "outcome": "needs_review"
     },
     "Vega de San Mateo": {
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-11",
       "outcome": "ok"
     }
   },
-  "candidate_count": 89,
+  "candidate_count": 91,
   "leads": [
+    {
+      "url": "https://vegadesanmateo.es/areas/patrimonio-cultural-e-historico",
+      "label": "Patrimonio Cultural e Histórico",
+      "kind": "unverified_official_link",
+      "municipality": "Vega de San Mateo",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-11",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://vegadesanmateo.es/areas/mercado-municipal",
+      "label": "Mercado Municipal",
+      "kind": "unverified_official_link",
+      "municipality": "Vega de San Mateo",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-11",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://vegadesanmateo.es/areas/ferias-y-eventos",
+      "label": "Ferias y Eventos",
+      "kind": "unverified_official_link",
+      "municipality": "Vega de San Mateo",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-11",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.telde.es/tramites-presenciales/mercados/",
+      "label": "Mercados",
+      "kind": "unverified_official_link",
+      "municipality": "Telde",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-11",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.telde.es/telde-somete-a-examen-sus-mejores-naranjas-a-las-puertas-de-la-xvi-feria-de-la-naranja/",
+      "label": "Telde somete a examen sus mejores naranjas a las puertas de la XVI Feria de la Naranja",
+      "kind": "unverified_official_link",
+      "municipality": "Telde",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.telde.es/los-villancicos-y-el-folclore-canario-ponen-musica-a-la-navidad-en-telde/",
+      "label": "Los villancicos y el folclore canario ponen música a la Navidad en Telde",
+      "kind": "unverified_official_link",
+      "municipality": "Telde",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.telde.es/areas/pymes-comercio-y-consumo/mercados/",
+      "label": "Mercados",
+      "kind": "unverified_official_link",
+      "municipality": "Telde",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-11",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.telde.es/areas/ocio-cultura-y-juventud/juventud/",
+      "label": "Juventud",
+      "kind": "unverified_official_link",
+      "municipality": "Telde",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-11",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.telde.es/areas/ocio-cultura-y-juventud/festejos-y-ferias/",
+      "label": "Festejos y ferias",
+      "kind": "unverified_official_link",
+      "municipality": "Telde",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-11",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.telde.es/areas/ocio-cultura-y-juventud/cultura/teldelandia-donde-los-suenos-se-hacen-realidad/",
+      "label": "Noticias",
+      "kind": "unverified_official_link",
+      "municipality": "Telde",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-11",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.telde.es/areas/ocio-cultura-y-juventud/cultura/programacion-cultural-2/",
+      "label": "Noticias",
+      "kind": "unverified_official_link",
+      "municipality": "Telde",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-11",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.telde.es/areas/ocio-cultura-y-juventud/bibliotecas/",
+      "label": "Bibliotecas",
+      "kind": "unverified_official_link",
+      "municipality": "Telde",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-11",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.telde.es/areas/ocio-cultura-y-juventud/",
+      "label": "Ocio, cultura y juventud",
+      "kind": "unverified_official_link",
+      "municipality": "Telde",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-11",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.telde.es/areas/agricultura-ganaderia-y-pesca/xiv-feria-de-la-naranja/",
+      "label": "Noticias",
+      "kind": "unverified_official_link",
+      "municipality": "Telde",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-11",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.telde.es/areas/agricultura-ganaderia-y-pesca/",
+      "label": "Agricultura, Ganadería y Pesca",
+      "kind": "unverified_official_link",
+      "municipality": "Telde",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-11",
+      "publication_status": "not_an_event"
+    },
     {
       "url": "https://www.galdar.es/mercado/",
       "label": "Mercado Municipal \"La Recova\"",
@@ -189,128 +324,11 @@
       "publication_status": "not_an_event"
     },
     {
-      "url": "https://vegadesanmateo.es/areas/patrimonio-cultural-e-historico",
-      "label": "Patrimonio Cultural e Histórico",
-      "kind": "unverified_official_link",
-      "municipality": "Vega de San Mateo",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-09",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://vegadesanmateo.es/areas/mercado-municipal",
-      "label": "Mercado Municipal",
-      "kind": "unverified_official_link",
-      "municipality": "Vega de San Mateo",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-09",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://vegadesanmateo.es/areas/ferias-y-eventos",
-      "label": "Ferias y Eventos",
-      "kind": "unverified_official_link",
-      "municipality": "Vega de San Mateo",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-09",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.telde.es/tramites-presenciales/mercados/",
-      "label": "Mercados",
-      "kind": "unverified_official_link",
-      "municipality": "Telde",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-09",
-      "publication_status": "not_an_event"
-    },
-    {
       "url": "https://www.telde.es/telde-lleva-la-musica-y-las-tradiciones-navidenas-a-sus-barrios-con-el-proyecto-esta-navidad-abrimos-el-circulo/",
       "label": "Telde lleva la música y las tradiciones navideñas a sus barrios con el proyecto ‘Esta Navidad abrimos el círculo’",
       "kind": "unverified_official_link",
       "municipality": "Telde",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.telde.es/areas/pymes-comercio-y-consumo/mercados/",
-      "label": "Mercados",
-      "kind": "unverified_official_link",
-      "municipality": "Telde",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-09",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.telde.es/areas/ocio-cultura-y-juventud/juventud/",
-      "label": "Juventud",
-      "kind": "unverified_official_link",
-      "municipality": "Telde",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-09",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.telde.es/areas/ocio-cultura-y-juventud/festejos-y-ferias/",
-      "label": "Festejos y ferias",
-      "kind": "unverified_official_link",
-      "municipality": "Telde",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-09",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.telde.es/areas/ocio-cultura-y-juventud/cultura/teldelandia-donde-los-suenos-se-hacen-realidad/",
-      "label": "Noticias",
-      "kind": "unverified_official_link",
-      "municipality": "Telde",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-09",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.telde.es/areas/ocio-cultura-y-juventud/cultura/programacion-cultural-2/",
-      "label": "Noticias",
-      "kind": "unverified_official_link",
-      "municipality": "Telde",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-09",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.telde.es/areas/ocio-cultura-y-juventud/bibliotecas/",
-      "label": "Bibliotecas",
-      "kind": "unverified_official_link",
-      "municipality": "Telde",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-09",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.telde.es/areas/ocio-cultura-y-juventud/",
-      "label": "Ocio, cultura y juventud",
-      "kind": "unverified_official_link",
-      "municipality": "Telde",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-09",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.telde.es/areas/agricultura-ganaderia-y-pesca/xiv-feria-de-la-naranja/",
-      "label": "Noticias",
-      "kind": "unverified_official_link",
-      "municipality": "Telde",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-09",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.telde.es/areas/agricultura-ganaderia-y-pesca/",
-      "label": "Agricultura, Ganadería y Pesca",
-      "kind": "unverified_official_link",
-      "municipality": "Telde",
-      "first_seen": "2026-10-27",
       "last_seen": "2026-12-09",
       "publication_status": "not_an_event"
     },

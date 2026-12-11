@@ -1325,6 +1325,86 @@
       "event_date": "2026-12-12",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aa72220013a6268e079a997",
       "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261211-0033/ud-artenara-vs-cd-lomo-blanco": {
+      "sha256": "f52998ee61647eae9d67e7b6daacc2838df125f5d117964c22f791a211e2ce1a",
+      "title": "UD Artenara vs CD Lomo Blanco",
+      "event_date": "2026-12-11",
+      "status": "verified",
+      "verified": true,
+      "venue": "CAMPO MUNICIPAL DE ARTENARA",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-11",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1a634f1f545e370d38a733"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261211-0034/actividades-infantiles-en-la-biblioteca": {
+      "sha256": "2d9ebb174d773b985b6068f26804aa88c80891a6fe0c159f65e309fb502bf179",
+      "title": "Actividades infantiles en la biblioteca",
+      "event_date": "2026-12-11",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1a6c411f545e370d38abe5",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261211-0035/baile-en-el-club-de-la-3-edad-la-jaca": {
+      "sha256": "a2abfea4bc815f0e1b33b0f7dc85c1bf4ccd75a89732886a2310e7a10b4ac637",
+      "title": "Baile en el Club de la 3º Edad La Jaca",
+      "event_date": "2026-12-11",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1a6caa1f545e370d38abfe",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261211-0040/the-holiday-vacaciones-20-aniversario": {
+      "event_date": "2026-12-11",
+      "title": "The Holiday (Vacaciones) (20 Aniversario)",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1b5cb21f545e370d38aed5",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-13"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261211-0041/charlie-el-superperro": {
+      "event_date": "2026-12-11",
+      "title": "Charlie, el superperro",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1b5cb51f545e370d38aed7",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-13"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261211-0042/charlie-el-superperro": {
+      "event_date": "2026-12-11",
+      "title": "Charlie, el superperro",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1b5cb51f545e370d38aed7",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-13"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261211-0043/the-holiday-vacaciones-20-aniversario": {
+      "event_date": "2026-12-11",
+      "title": "The Holiday (Vacaciones) (20 Aniversario)",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1b5cb21f545e370d38aed5",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-13"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261211-0044/the-holiday-vacaciones-20-aniversario": {
+      "event_date": "2026-12-11",
+      "title": "The Holiday (Vacaciones) (20 Aniversario)",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1b5cb21f545e370d38aed5",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-13"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261211-0045/charlie-el-superperro": {
+      "event_date": "2026-12-11",
+      "title": "Charlie, el superperro",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1b5cb51f545e370d38aed7",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-13"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261212-0017/feria-artesanal-y-comercial-mercado-navideno-2026": {
+      "sha256": "31df89c6dedb89e82285ea3e2ec39957f1796274f075677c3173984db08bb529",
+      "title": "Feria Artesanal y Comercial Mercado Navideño 2026",
+      "event_date": "2026-12-12",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6afabf5dde2adc3ebc3fb813",
+      "status": "reviewed_no_single_venue"
     }
   }
 }

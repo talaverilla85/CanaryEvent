@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T21:16:00+00:00",
+  "updated_at": "2026-12-11T22:19:26+00:00",
   "note": "Fichas pendientes de desglose o sin un evento identificable; no publicarlas como planes.",
   "pending_programs": [
     {
@@ -31,6 +31,16 @@
       "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "source_url": "https://eventos.santabrigida.es/eventos/taller-de-coronas-de-adviento-y-centros-navidenos/",
       "reason": "Acceso al público general condicionado a plazas para socios, sin disponibilidad confirmada"
+    },
+    {
+      "id": 1715,
+      "title": "Programación de Navidad en Agüimes",
+      "start": "2026-12-09",
+      "end": "2027-01-05",
+      "municipality": "Agüimes",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261209-0016/programacion-de-navidad-en-aguimes",
+      "reason": "Programa con varias actividades: desglosar por fecha, hora y recinto"
     },
     {
       "id": 1674,

@@ -1,22 +1,22 @@
 {
-  "checked_at": "2026-12-10T21:16:00+00:00",
+  "checked_at": "2026-12-11T22:19:26+00:00",
   "quality_counts": {
-    "publicados": 533,
-    "recintos_sin_verificar": 139,
-    "programas_y_fichas_por_revisar": 5,
-    "precios_sin_confirmar": 412,
-    "distancia_a_centro_municipal": 380,
-    "fuentes_con_error": 13,
-    "duplicados_potenciales": 1
+    "publicados": 527,
+    "recintos_sin_verificar": 135,
+    "programas_y_fichas_por_revisar": 6,
+    "precios_sin_confirmar": 404,
+    "distancia_a_centro_municipal": 374,
+    "fuentes_con_error": 11,
+    "duplicados_potenciales": 2
   },
   "sources": [
     {
       "source": "Ayuntamiento de Ingenio",
       "estado": "operativa",
-      "publicados": 11,
+      "publicados": 12,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 6,
-      "distancia_al_centro_municipal": 11,
+      "distancia_al_centro_municipal": 12,
       "fichas_leidas_en_esta_ejecucion": 11,
       "error": ""
     },
@@ -43,21 +43,21 @@
     {
       "source": "Circuito de Artes Escénicas GC",
       "estado": "operativa",
-      "publicados": 36,
+      "publicados": 35,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 34,
-      "distancia_al_centro_municipal": 31,
+      "precio_sin_confirmar": 33,
+      "distancia_al_centro_municipal": 30,
       "fichas_leidas_en_esta_ejecucion": 43,
       "error": ""
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
       "estado": "operativa",
-      "publicados": 35,
+      "publicados": 34,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 35,
+      "precio_sin_confirmar": 34,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 33,
+      "fichas_leidas_en_esta_ejecucion": 32,
       "error": ""
     },
     {
@@ -113,10 +113,10 @@
     {
       "source": "LPA Cultura · agenda municipal oficial",
       "estado": "error",
-      "publicados": 46,
+      "publicados": 43,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 46,
-      "distancia_al_centro_municipal": 46,
+      "precio_sin_confirmar": 43,
+      "distancia_al_centro_municipal": 43,
       "fichas_leidas_en_esta_ejecucion": 0,
       "error": "Nuevo PDF de distritos requiere revisión"
     },
@@ -143,11 +143,11 @@
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
       "estado": "operativa",
-      "publicados": 17,
+      "publicados": 18,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 17,
+      "precio_sin_confirmar": 18,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 5,
+      "fichas_leidas_en_esta_ejecucion": 17,
       "error": ""
     },
     {
@@ -234,10 +234,10 @@
       "source": "Ayuntamiento de Arucas · agenda municipal",
       "estado": "operativa",
       "publicados": 0,
-      "recinto_sin_verificar": 13,
+      "recinto_sin_verificar": 16,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 14,
+      "fichas_leidas_en_esta_ejecucion": 17,
       "error": ""
     },
     {
@@ -262,13 +262,13 @@
     },
     {
       "source": "Municipio · descubrimiento oficial · Santa María de Guía",
-      "estado": "error",
+      "estado": "sin_resultados_en_esta_revision",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "robots.txt unavailable (HTTP 202)"
+      "error": ""
     },
     {
       "source": "Municipio · descubrimiento oficial · Agaete",
@@ -323,11 +323,11 @@
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "estado": "operativa",
-      "publicados": 35,
-      "recinto_sin_verificar": 5,
-      "precio_sin_confirmar": 35,
-      "distancia_al_centro_municipal": 35,
-      "fichas_leidas_en_esta_ejecucion": 37,
+      "publicados": 34,
+      "recinto_sin_verificar": 4,
+      "precio_sin_confirmar": 34,
+      "distancia_al_centro_municipal": 34,
+      "fichas_leidas_en_esta_ejecucion": 35,
       "error": ""
     },
     {
@@ -392,13 +392,13 @@
     },
     {
       "source": "EcoEntradas · Centro Municipal de Cultura de La Aldea",
-      "estado": "error",
-      "publicados": 0,
+      "estado": "operativa",
+      "publicados": 1,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "ValueError: EcoEntradas listing has wrong town or island"
+      "fichas_leidas_en_esta_ejecucion": 1,
+      "error": ""
     },
     {
       "source": "Ayuntamiento de Moya · Otoño es Cultura 2026",
@@ -453,11 +453,11 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
-      "publicados": 91,
-      "recinto_sin_verificar": 121,
-      "precio_sin_confirmar": 72,
-      "distancia_al_centro_municipal": 51,
-      "fichas_leidas_en_esta_ejecucion": 65,
+      "publicados": 88,
+      "recinto_sin_verificar": 115,
+      "precio_sin_confirmar": 69,
+      "distancia_al_centro_municipal": 49,
+      "fichas_leidas_en_esta_ejecucion": 68,
       "error": ""
     },
     {
@@ -467,7 +467,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 69,
-      "fichas_leidas_en_esta_ejecucion": 94,
+      "fichas_leidas_en_esta_ejecucion": 93,
       "error": ""
     },
     {
@@ -527,8 +527,8 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 8,
-      "error": "ValueError; ValueError"
+      "fichas_leidas_en_esta_ejecucion": 4,
+      "error": "ValueError; ValueError; ValueError; ValueError; ValueError; ValueError"
     },
     {
       "source": "IA · recuperación de extractores oficiales",
@@ -547,7 +547,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 22,
+      "fichas_leidas_en_esta_ejecucion": 20,
       "error": ""
     },
     {
@@ -577,7 +577,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 37,
+      "fichas_leidas_en_esta_ejecucion": 35,
       "error": ""
     }
   ],
@@ -611,10 +611,6 @@
       "error": "Galdar calendar returned no future structured events"
     },
     {
-      "source": "Municipio · descubrimiento oficial · Santa María de Guía",
-      "error": "robots.txt unavailable (HTTP 202)"
-    },
-    {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
       "error": "Tejeda: web oficial no disponible; HTTP 301 sin destino de redirección al consultar robots.txt"
     },
@@ -623,12 +619,8 @@
       "error": "Santa Lucía de Tirajana: SSLError"
     },
     {
-      "source": "EcoEntradas · Centro Municipal de Cultura de La Aldea",
-      "error": "ValueError: EcoEntradas listing has wrong town or island"
-    },
-    {
       "source": "Recintos · carteles oficiales comprobados",
-      "error": "ValueError; ValueError"
+      "error": "ValueError; ValueError; ValueError; ValueError; ValueError; ValueError"
     },
     {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
@@ -638,15 +630,15 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 121
+      "count": 115
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
-      "count": 13
+      "count": 16
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "count": 5
+      "count": 4
     }
   ],
   "upcoming_venue_review": [
@@ -755,14 +747,6 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0005/casa-africa-en-los-encuentros-de-bamako-202627"
     },
     {
-      "id": 1327,
-      "title": "Los juegos del hambre: Amanecer en la cosecha (ATMOS) (VOSE)",
-      "start": "2026-11-26",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0012/los-juegos-del-hambre-amanecer-en-la-cosecha-atmos-vose"
-    },
-    {
       "id": 1329,
       "title": "Recuperando memorias en Los Letreros de Balos",
       "start": "2026-11-26",
@@ -785,30 +769,6 @@
       "municipality": "Arucas",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0041/belen-solidario-de-hiperdino"
-    },
-    {
-      "id": 1324,
-      "title": "Hechizo: Bienvenidos a Hexe (ATMOS)",
-      "start": "2026-11-27",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0027/hechizo-bienvenidos-a-hexe-atmos"
-    },
-    {
-      "id": 1325,
-      "title": "Hechizo: Bienvenidos a Hexe (KIDS)",
-      "start": "2026-11-27",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0028/hechizo-bienvenidos-a-hexe-kids"
-    },
-    {
-      "id": 1552,
-      "title": "Ahora los suegros son ellos",
-      "start": "2026-11-27",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0034/ahora-los-suegros-son-ellos"
     },
     {
       "id": 1558,
@@ -849,6 +809,38 @@
       "municipality": "Telde",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261203-0009/abrimos-plazas-para-el-club-de-lectura-de-fantasia-y-ciencia-ficcion-de-las-bibliotecas-municipales-de-telde"
+    },
+    {
+      "id": 1322,
+      "title": "Teror es Navidad 2026-2027",
+      "start": "2026-12-04",
+      "municipality": "Teror",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0026/teror-es-navidad-2026-2027"
+    },
+    {
+      "id": 1389,
+      "title": "Mercado navideño \"Ciudad de la Navidad\"",
+      "start": "2026-12-04",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0032/mercado-navideno-ciudad-de-la-navidad"
+    },
+    {
+      "id": 1395,
+      "title": "ARUCAS NAVIDAD PARA COMPARTIR 2026 - 2027",
+      "start": "2026-12-04",
+      "municipality": "Arucas",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0041/arucas-navidad-para-compartir-2026-2027"
+    },
+    {
+      "id": 1413,
+      "title": "El Pelete 2026 - Actividades de Diciembre",
+      "start": "2026-12-04",
+      "municipality": "Agüimes",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0024/el-pelete-2026-actividades-de-diciembre"
     }
   ],
   "guidance": [
