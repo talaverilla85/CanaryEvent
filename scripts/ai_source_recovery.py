@@ -87,7 +87,9 @@ def dates_in(text):
 def same_host(url, parent):
     try:
         a,b=urlsplit(url),urlsplit(parent)
-        return a.scheme=="https" and a.hostname==b.hostname and a.port in (None,443) and not a.username and not a.password and not a.fragment
+        aliases={"lpacultura.com","www.lpacultura.com"}
+        same_origin=a.hostname==b.hostname or (a.hostname in aliases and b.hostname in aliases)
+        return a.scheme=="https" and same_origin and a.port in (None,443) and not a.username and not a.password and not a.fragment
     except (TypeError,ValueError):return False
 
 
@@ -117,6 +119,8 @@ def registry(today):
       c.LPA_NAME:(c.LPA_INDEX,c.MUNI),c.THEATRE_NAME:(c.THEATRE_URL,c.MUNI),
       c.KRAUS_NAME:(c.KRAUS_URL,c.MUNI),c.PHILHARMONIC_NAME:(c.PHILHARMONIC_URL,c.MUNI),
       "Centro Comercial Siete Palmas · agenda oficial":(malls.SP_URL,c.MUNI),
+      malls.ECI_NAME:(malls.ECI_URL,c.MUNI),
+      malls.ECI_SHOWS_NAME:(malls.ECI_SHOWS_URL,c.MUNI),
       # Alisios REST is not converted into an HTML parser. A blocked feed is
       # reported, not bypassed; the existing reviewed programme stays intact.
       alisios.NAME:(alisios.POSTS_URL,alisios.MUNICIPALITY),
@@ -327,7 +331,9 @@ def recover(conn,now,today,results,*,fetch_html,upsert,places,categorize,api_key
             target=item.get('url') or item.get('event_url')
             if not isinstance(target,str) or not same_host(target,url) or urlsplit(target).query:continue
             if urlsplit(target).path.lower().endswith('.pdf') or EVENT_LINK.search(urlsplit(target).path):targets.append(target)
-        if targets:url=targets[0];info['url']=url
+        if targets:
+            # Prioritize the exact failing PDF over a generic event page.
+            url=next((target for target in targets if urlsplit(target).path.lower().endswith(".pdf")),targets[0]);info["url"]=url
         if report['fetches']>=MAX_FETCHES:info['status']='fetch_budget';continue
         try:
             report['fetches']+=1
