@@ -1285,7 +1285,7 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1a07b11f545e370d38a457",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-12"
+      "retry_on": "2026-12-14"
     },
     "https://www.eventosgrancanaria.com/event/E-20261211-0031/spider-man-brand-new-day-screen-x": {
       "sha256": "d15b8cb4d9e4165da232e814b583e27b2b56ccc754b08ba44ec2c02a596727ed",
@@ -1492,6 +1492,77 @@
       "method": "two_independent_visual_passes",
       "confirmed_on": "2026-12-12",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b12376b1f545e370d387a82"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261213-0013/dj-isma-heriquez-barco-a-venus-tributo-a-mecano": {
+      "sha256": "76e013b06913498ba33a177b47c348c0f656a0fc21c1fffd219fc126564c4e93",
+      "title": "DJ Isma Heríquez | Barco a Venus, tributo a Mecano",
+      "event_date": "2026-12-13",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1357931f545e370d38833f",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261213-0006/vivan-los-payasos": {
+      "sha256": "bb7f2db3a1adc326ac0509f484811c97d1c96e8d0485d27941fd352e4f0bd861",
+      "title": "VIVAN LOS PAYASOS",
+      "event_date": "2026-12-13",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6af7cecbde2adc3ebc3fabcd",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261213-0007/tradicional-salida-a-santa-lucia": {
+      "sha256": "4eda27f158e35c3be3330357a1d8972dc28815d8a515e0714e81c28255fb9684",
+      "title": "Tradicional Salida a Santa Lucía",
+      "event_date": "2026-12-13",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b00053bde2adc3ebc3fcc88",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261213-0009/concierto-de-la-smvi-fantasia-canaria": {
+      "sha256": "85720010e2998dbe9bb66902525b12e09aa18691add7f708282b614ec1085945",
+      "title": "Concierto de la SMVI «Fantasía Canaria»",
+      "event_date": "2026-12-13",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b07ee4e4e7e510d405e9ea7",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261213-0015/blancanieves-mas-alla-del-espejo": {
+      "sha256": "f6ad34935161e0b37fa0ea2aa3b67b44d96439260b00da59ec3f924c1402b1db",
+      "title": "BLANCANIEVES - MÁS ALLÁ DEL ESPEJO",
+      "event_date": "2026-12-13",
+      "status": "verified",
+      "verified": true,
+      "venue": "Plaza de San Juan",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-12",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b18ced21f545e370d38974f"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261213-0017/navidad-infantil-en-moya": {
+      "sha256": "c8d9d2b5f564b7640b2bdc82709023ec5854fec59e649d640b375d89c6a5e53f",
+      "title": "Navidad Infantil en Moya",
+      "event_date": "2026-12-13",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1a6cc41f545e370d38ac05",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261213-0018/dia-del-encuentro-vecinal": {
+      "sha256": "de0867987ec22f222172045648e3e16601860f908f6f4035a652b8f71f0b110a",
+      "title": "Día del Encuentro Vecinal",
+      "event_date": "2026-12-13",
+      "status": "verified",
+      "verified": true,
+      "venue": "Plaza de San Roque en Firgas",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-12",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1bb4d81f545e370d38b11b"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261213-0020/carreras-de-caballos": {
+      "sha256": "8fde42194a00245984f2b1277383a8a1070864bb70f948c179bb8d1020dab84d",
+      "title": "Carreras de caballos",
+      "event_date": "2026-12-13",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1ca7291f545e370d38b654",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261214-0001/proyeccion-de-neurotica-anonima": {
+      "sha256": "9aecb2b2c23886bd7e09eefed892337b131489ddfe16fe9b867cabb94b5311c4",
+      "title": "Proyección de Neurótica anónima",
+      "event_date": "2026-12-14",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b127a601f545e370d387bea",
+      "status": "reviewed_no_single_venue"
     }
   }
 }

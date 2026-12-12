@@ -1,42 +1,37 @@
 {
-  "checked_at": "2026-11-29T14:29:57.335847+00:00",
+  "checked_at": "2026-12-12T22:45:05.335599+00:00",
   "mode": "api_fallback",
   "model": "gpt-6-luna",
   "api_key_configured": true,
-  "api_calls": 0,
-  "usage_usd": 0.0,
+  "api_calls": 1,
+  "usage_usd": 0.01,
   "docs": [
     {
-      "name": "Fiestas en honor a San Francisco de Asís, Nuestra Señora del Rosario y San Isidro Labrador en el barrio de Cazadores",
-      "pdf_url": "https://www.telde.es/wp-content/uploads/2026/09/cazadores26.pdf",
-      "sha256": "0f3a936c3b4b736e6e7e2a6afa873e0b7b0fb8af81bef873a2cea01df5b096dd",
-      "pages": 7,
-      "bytes": 1696592,
-      "inspected": []
+      "name": "Fiestas de la Inmaculada Concepción y la Caña Dulce en el barrio de Jinámar",
+      "pdf_url": "https://www.telde.es/wp-content/uploads/2026/11/jinamar26.pdf",
+      "sha256": "6de637208ad2b2f746e0aaa8c23e5a48249a9c937bcb350bfc9d6b02caa927f6",
+      "pages": 1,
+      "bytes": 263759,
+      "inspected": [
+        {
+          "page": 1,
+          "native_text_chars": 0,
+          "route": "ai_vision",
+          "status": "retry_required",
+          "error_type": "ValueError"
+        }
+      ]
     },
     {
-      "name": "Fiestas patronales en honor al Sagrado Corazón de Jesús en el barrio de La Garita",
-      "pdf_url": "https://www.telde.es/wp-content/uploads/2026/09/lagarita26.pdf",
-      "sha256": "ecd40a83e9f845b2bda3522e9b0e87d20cf8047b3d75224d456c5b19b16f25c9",
-      "pages": 8,
-      "bytes": 3779392,
-      "inspected": []
-    }
-  ],
-  "deferred_docs": [
-    {
+      "name": "Fiestas en honor a San Gregorio Taumaturgo",
       "pdf_url": "https://www.telde.es/wp-content/uploads/2026/11/sangregorio26.pdf",
-      "reason": "completed_or_end_verified"
-    },
-    {
-      "pdf_url": "https://www.telde.es/wp-content/uploads/2026/10/caseronesaltos26.pdf",
-      "reason": "completed_or_end_verified"
-    },
-    {
-      "pdf_url": "https://www.telde.es/wp-content/uploads/2026/09/casasnuevas26.pdf",
-      "reason": "completed_or_end_verified"
+      "sha256": "d7ccd179e26c55070583fa428843470e8a1ae2a71e0158388d1a62ad7a4636df",
+      "pages": 16,
+      "bytes": 2979368,
+      "inspected": []
     }
   ],
+  "deferred_docs": [],
   "pending_review_count": 0,
   "auto_verified_count": 0,
   "archived_count": 227,

@@ -1,22 +1,22 @@
 {
-  "checked_at": "2026-12-12T21:00:14+00:00",
+  "checked_at": "2026-12-12T22:45:46+00:00",
   "quality_counts": {
-    "publicados": 502,
-    "recintos_sin_verificar": 135,
+    "publicados": 505,
+    "recintos_sin_verificar": 148,
     "programas_y_fichas_por_revisar": 6,
-    "precios_sin_confirmar": 387,
-    "distancia_a_centro_municipal": 353,
-    "fuentes_con_error": 11,
+    "precios_sin_confirmar": 389,
+    "distancia_a_centro_municipal": 356,
+    "fuentes_con_error": 9,
     "duplicados_potenciales": 2
   },
   "sources": [
     {
       "source": "Ayuntamiento de Ingenio",
       "estado": "operativa",
-      "publicados": 11,
+      "publicados": 10,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 6,
-      "distancia_al_centro_municipal": 11,
+      "distancia_al_centro_municipal": 10,
       "fichas_leidas_en_esta_ejecucion": 11,
       "error": ""
     },
@@ -62,23 +62,23 @@
     },
     {
       "source": "El Corte Inglés Mesa y López · Mercado de Navidad",
-      "estado": "error",
+      "estado": "operativa",
       "publicados": 1,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 1,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "ValueError: No current, dated official market programme"
+      "fichas_leidas_en_esta_ejecucion": 1,
+      "error": ""
     },
     {
       "source": "El Corte Inglés Mesa y López · Espectáculos de Navidad",
-      "estado": "error",
-      "publicados": 10,
+      "estado": "operativa",
+      "publicados": 11,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 10,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "ValueError: Cannot verify December programme season"
+      "distancia_al_centro_municipal": 11,
+      "fichas_leidas_en_esta_ejecucion": 11,
+      "error": ""
     },
     {
       "source": "Centro Comercial Siete Palmas · agenda oficial",
@@ -112,13 +112,13 @@
     },
     {
       "source": "LPA Cultura · agenda municipal oficial",
-      "estado": "error",
+      "estado": "operativa",
       "publicados": 40,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 40,
       "distancia_al_centro_municipal": 40,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "Nuevo PDF de distritos requiere revisión"
+      "fichas_leidas_en_esta_ejecucion": 27,
+      "error": ""
     },
     {
       "source": "Sociedad Filarmónica de Las Palmas · conciertos",
@@ -137,18 +137,18 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 27,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 27,
+      "fichas_leidas_en_esta_ejecucion": 17,
       "error": ""
     },
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 19,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 19,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 18,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "RuntimeError"
     },
     {
       "source": "Mercados navideños · programación documentada 2026–2027",
@@ -178,7 +178,7 @@
       "precio_sin_confirmar": 7,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "RuntimeError"
+      "error": "RuntimeError: Official venue agenda unavailable: HTTP 301"
     },
     {
       "source": "Festival Internacional de Música de Canarias · agenda oficial",
@@ -234,7 +234,7 @@
       "source": "Ayuntamiento de Arucas · agenda municipal",
       "estado": "operativa",
       "publicados": 0,
-      "recinto_sin_verificar": 15,
+      "recinto_sin_verificar": 13,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 16,
@@ -453,11 +453,11 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
-      "publicados": 83,
-      "recinto_sin_verificar": 116,
-      "precio_sin_confirmar": 66,
-      "distancia_al_centro_municipal": 47,
-      "fichas_leidas_en_esta_ejecucion": 63,
+      "publicados": 86,
+      "recinto_sin_verificar": 131,
+      "precio_sin_confirmar": 68,
+      "distancia_al_centro_municipal": 50,
+      "fichas_leidas_en_esta_ejecucion": 70,
       "error": ""
     },
     {
@@ -547,7 +547,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 14,
+      "fichas_leidas_en_esta_ejecucion": 18,
       "error": ""
     },
     {
@@ -577,30 +577,22 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 36,
+      "fichas_leidas_en_esta_ejecucion": 28,
       "error": ""
     }
   ],
   "reported_errors": [
     {
-      "source": "El Corte Inglés Mesa y López · Mercado de Navidad",
-      "error": "ValueError: No current, dated official market programme"
-    },
-    {
-      "source": "El Corte Inglés Mesa y López · Espectáculos de Navidad",
-      "error": "ValueError: Cannot verify December programme season"
-    },
-    {
       "source": "Centro Comercial Alisios · Programación oficial",
       "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
     },
     {
-      "source": "LPA Cultura · agenda municipal oficial",
-      "error": "Nuevo PDF de distritos requiere revisión"
+      "source": "Auditorio Alfredo Kraus · programación oficial",
+      "error": "RuntimeError"
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
-      "error": "RuntimeError"
+      "error": "RuntimeError: Official venue agenda unavailable: HTTP 301"
     },
     {
       "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
@@ -630,11 +622,11 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 116
+      "count": 131
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
-      "count": 15
+      "count": 13
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
@@ -827,20 +819,20 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0032/mercado-navideno-ciudad-de-la-navidad"
     },
     {
+      "id": 1391,
+      "title": "Desposados",
+      "start": "2026-12-04",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0035/desposados"
+    },
+    {
       "id": 1395,
       "title": "ARUCAS NAVIDAD PARA COMPARTIR 2026 - 2027",
       "start": "2026-12-04",
       "municipality": "Arucas",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0041/arucas-navidad-para-compartir-2026-2027"
-    },
-    {
-      "id": 1413,
-      "title": "El Pelete 2026 - Actividades de Diciembre",
-      "start": "2026-12-04",
-      "municipality": "Agüimes",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0024/el-pelete-2026-actividades-de-diciembre"
     }
   ],
   "guidance": [

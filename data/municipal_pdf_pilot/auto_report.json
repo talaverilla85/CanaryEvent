@@ -1,11 +1,27 @@
 {
-  "checked_at": "2026-12-12T20:59:50.221799+00:00",
+  "checked_at": "2026-12-12T22:45:33.640928+00:00",
   "mode": "api",
   "model": "gpt-6-luna",
   "api_calls": 0,
   "usage_usd": 0.0,
   "documents": [],
-  "errors": [],
+  "errors": [
+    {
+      "municipality": "Gáldar",
+      "pdf_url": "https://www.galdar.es/wp-content/uploads/2026/11/Programa-Galdar-Ciudad-Navidad-26-27.pdf",
+      "error_type": "PdfTooLargeError"
+    },
+    {
+      "municipality": "Santa Lucía de Tirajana",
+      "pdf_url": "https://www.santaluciagc.com/wp-content/uploads/2026/11/20261123_PRG_SANTALUCIA_LABRADORES.pdf",
+      "error_type": "SSLError"
+    },
+    {
+      "municipality": "Santa Lucía de Tirajana",
+      "pdf_url": "https://www.santaluciagc.com/wp-content/uploads/2026/11/2026_PRG_Navidad_SantaLucia.pdf",
+      "error_type": "SSLError"
+    }
+  ],
   "deferred": [],
   "archived_this_run": 0,
   "pending_review_count": 0,

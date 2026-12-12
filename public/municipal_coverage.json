@@ -82,9 +82,9 @@
       "original_connector_state": "conector_activo",
       "coverage_level": "conector_automatico_parcial",
       "data_status": "conector_activo",
-      "catalog_cards_total": 9,
+      "catalog_cards_total": 10,
       "municipal_cards_total": 0,
-      "other_sources_cards_total": 9,
+      "other_sources_cards_total": 10,
       "source_health": [
         {
           "source": "Ayuntamiento de Arucas · agenda municipal",
@@ -101,9 +101,9 @@
       "original_connector_state": "agenda_localizada_sin_programacion_futura_verificada",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "agenda_localizada_sin_programacion_futura_verificada",
-      "catalog_cards_total": 1,
+      "catalog_cards_total": 2,
       "municipal_cards_total": 0,
-      "other_sources_cards_total": 1,
+      "other_sources_cards_total": 2,
       "source_health": [
         {
           "source": "Municipio · descubrimiento oficial · Firgas",
@@ -150,8 +150,8 @@
       "coverage_level": "conector_automatico_parcial",
       "data_status": "conector_activo",
       "catalog_cards_total": 25,
-      "municipal_cards_total": 11,
-      "other_sources_cards_total": 14,
+      "municipal_cards_total": 10,
+      "other_sources_cards_total": 15,
       "source_health": [
         {
           "source": "Ayuntamiento de Ingenio",
@@ -186,9 +186,9 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 239,
+      "catalog_cards_total": 240,
       "municipal_cards_total": 4,
-      "other_sources_cards_total": 235,
+      "other_sources_cards_total": 236,
       "source_health": [
         {
           "source": "Juventud Las Palmas de Gran Canaria",
