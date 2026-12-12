@@ -13,7 +13,7 @@ Máximo un frente de implementación principal activo. No abrir otro hasta cerra
 
 | ID | Prioridad | Fecha objetivo | Entregable | Estado inicial |
 |---|---|---|---|---|
-| P0-01 | P0 | 13 dic | Cerrar publicación de seis actos Reyes/Nochevieja; comprobar fichas únicas, sitemap, noindex correcto y solicitar indexación de URL aptas en GSC | En curso; PR 84/85 integradas, sync 49040588264 en ejecución |
+| P0-01 | P0 | 13 dic | Cerrar publicación de seis actos Reyes/Nochevieja; comprobar fichas únicas, sitemap, noindex correcto y solicitar indexación de URL aptas en GSC | En curso; sync completada, 6 fichas públicas y sitemap verificados; solicitudes GSC y duplicado 1833 pendientes |
 | P0-02 | P0 | 14 dic | Revisar las 18 exclusiones por URL, corregir causas propias y solicitar indexación de prioridades, comprobar sitemap | Pendiente |
 | P1-01 | P1 | 15 dic | Atlántico Vecindario: fuente, extractor/monitor, pruebas, producción y página SEO si hay contenido | Pendiente |
 | P1-02 | P1 | 16 dic | El Muelle: mismo criterio | Pendiente |
@@ -40,3 +40,5 @@ Cada domingo: comparar impresiones, clics, CTR, posición, páginas indexadas, c
 
 ## Registro
 - 12 dic: primera fase SEO PR 83 desplegada, agenda Reyes verificada con 17 actividades y sitemap; Nochevieja 7 fichas pero pendiente de calidad. PR 84 añade seis actos oficiales; PR 85 permite indexación ordinaria de sus fichas verificadas. No se ha confirmado aún publicación de los seis ni solicitudes individuales. Sync 49040588264 en curso.
+
+- Actualización P0-01: ejecución 49040588264 finalizada correctamente. Catálogo exportado: 516 registros (antes 505). Verificadas en Opera las fichas públicas /evento/1798, /evento/1799, /evento/1800, /evento/1801, /evento/1802 y /evento/1803, todas presentes en sitemap-eventos.xml con sus títulos SEO específicos. Reyes y Nochevieja presentes en sitemap-planes.xml. Detectada copia 1833 de Gran Cabalgata (Cabildo, sin hora ni recinto concreto), ausente del sitemap; conservar ficha municipal 1802 y resolver duplicación del catálogo tras verificar identidad. Solicitudes GSC individuales no confirmadas: conector Opera permite lectura y navegación, no pulsación de controles. Próxima acción P0-01: resolver duplicado y solicitar indexación por acceso autorizado con controles interactivos, sin repetir solicitudes ni confundir sitemap con indexación efectiva.
