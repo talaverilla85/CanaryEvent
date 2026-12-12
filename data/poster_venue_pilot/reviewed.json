@@ -1563,6 +1563,76 @@
       "event_date": "2026-12-14",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b127a601f545e370d387bea",
       "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261210-0039/belen-del-museo-agaldar": {
+      "sha256": "df1e9f73e5215ef1c1922e006e25b2259b2057497f53aeba7a7b119e402648c7",
+      "title": "Belén del Museo Agáldar",
+      "event_date": "2026-12-10",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1a6f241f545e370d38ac42",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261214-0002/cita-con-el-cine-cubano-canario-neurotica-anonima-y-wc-story": {
+      "sha256": "8fd5715b5e0e9fd1c82fcad079dc10606adb87e8b253c166cceca11d8c3590a4",
+      "title": "Cita con el cine cubano-canario: Neurótica anónima y W.C. Story",
+      "event_date": "2026-12-14",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1bb4d01f545e370d38b0ff",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261215-0005/paisaje-invernal": {
+      "sha256": "33cc59f6ebfef833191b238ed86791c64a6e02835d452bac6befd52fd72b93ea",
+      "title": "Paisaje invernal",
+      "event_date": "2026-12-15",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f63281f545e370d3868be",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261215-0006/muestra-de-cine-experimental-vega-de-agua": {
+      "sha256": "a62b15852f8ef0c7180f362ab45217d074d1f2a41e7774cdadae625afc23e6d5",
+      "title": "Muestra de Cine Experimental Vega de Agua",
+      "event_date": "2026-12-15",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0fd72f1f545e370d386c22",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261215-0008/taller-nuevas-masculinidades-nuevas-respuestas-acompanar-a-jovenes-en-la-era-digital": {
+      "sha256": "5d159e3dc8ebf95bdc3f7cbb8640b5daa3c76afd71fd971b0db42208347feeac",
+      "title": "Taller Nuevas masculinidades, nuevas respuestas: acompañar a jóvenes en la era digital",
+      "event_date": "2026-12-15",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1953a01f545e370d38996b",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261215-0004/olas-de-papel": {
+      "sha256": "4b4732184262e1cf51938922749a89e5335780d08837a673a6a853e6c140ab7c",
+      "title": "Olas de papel",
+      "event_date": "2026-12-15",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0ee2601f545e370d386683",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261209-0016/programacion-de-navidad-en-aguimes": {
+      "sha256": "3c2595a449a824031f2371d37f647b930fb3f8a7258eb9aab541b8f30af7e265",
+      "title": "Programación de Navidad en Agüimes",
+      "event_date": "2026-12-09",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1a634c1f545e370d38a729",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261215-0010/taller-bullying-detectar-prevenir-y-actuar-desde-el-deporte": {
+      "sha256": "0a104b11226191138ae12db2c7268a9983112582fc6caa351f19e2fbd920363a",
+      "title": "Taller Bullying: Detectar, prevenir y actuar desde el deporte",
+      "event_date": "2026-12-15",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1a6c5a1f545e370d38abec",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261216-0004/paisaje-invernal": {
+      "sha256": "cefa4b79cc94e3d691178a50f86406566867dcde4838027ee468c54d12632f62",
+      "title": "Paisaje invernal",
+      "event_date": "2026-12-16",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f632a1f545e370d3868c8",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261216-0000/excursion-tercera-edad": {
+      "sha256": "fd6f7306ca82b40570d83a98c965c0aeaf497d0f87d00c1107a67df7729bef08",
+      "title": "Excursión Tercera Edad",
+      "event_date": "2026-12-16",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6af6f6cade2adc3ebc3fa85c",
+      "status": "reviewed_no_single_venue"
     }
   }
 }

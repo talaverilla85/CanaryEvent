@@ -1,31 +1,17 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-12T22:45:46+00:00",
+  "checked_at": "2026-12-12T23:22:41+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
   "error": "",
-  "api_calls": 1,
-  "estimated_cost_usd": 0.0003945,
+  "api_calls": 0,
+  "estimated_cost_usd": 0,
   "max_calls": 3,
   "max_cost_usd": 0.05,
-  "fetches": 2,
+  "fetches": 1,
   "model": "gpt-6-luna",
   "sources": [
-    {
-      "source": "Auditorio Alfredo Kraus · programación oficial",
-      "trigger": "RuntimeError",
-      "status": "checked",
-      "recovered": 0,
-      "added": 0,
-      "changed": 0,
-      "rejected": 0,
-      "url": "https://auditorioalfredokraus.es/",
-      "official_pdf_links": [],
-      "cache": "new",
-      "diagnosis": "needs_detail",
-      "explanation": "Los bloques de programación muestran actos y fechas, pero no incluyen en una única cita literal contigua el título, la fecha completa con año, la hora inicial y el recinto. El bloque de talleres aporta horas y sala, pero no el año de celebración; no se pueden combinar bloques ni deducirlo de la fech"
-    },
     {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",
       "trigger": "Galdar calendar returned no future structured events",
@@ -70,15 +56,6 @@
     {
       "source": "Ayuntamientos · actos individualmente contrastados",
       "trigger": "Santa Lucía de Tirajana: SSLError",
-      "status": "source_requires_configuration",
-      "recovered": 0,
-      "added": 0,
-      "changed": 0,
-      "rejected": 0
-    },
-    {
-      "source": "Recintos · carteles oficiales comprobados",
-      "trigger": "ValueError",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,

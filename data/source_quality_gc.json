@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-12T22:45:46+00:00",
+  "checked_at": "2026-12-12T23:22:41+00:00",
   "quality_counts": {
     "publicados": 505,
-    "recintos_sin_verificar": 148,
+    "recintos_sin_verificar": 178,
     "programas_y_fichas_por_revisar": 6,
     "precios_sin_confirmar": 389,
-    "distancia_a_centro_municipal": 356,
-    "fuentes_con_error": 9,
+    "distancia_a_centro_municipal": 357,
+    "fuentes_con_error": 7,
     "duplicados_potenciales": 2
   },
   "sources": [
@@ -137,18 +137,18 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 27,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 17,
+      "fichas_leidas_en_esta_ejecucion": 27,
       "error": ""
     },
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
-      "estado": "error",
+      "estado": "operativa",
       "publicados": 19,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 19,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "RuntimeError"
+      "fichas_leidas_en_esta_ejecucion": 8,
+      "error": ""
     },
     {
       "source": "Mercados navideños · programación documentada 2026–2027",
@@ -234,7 +234,7 @@
       "source": "Ayuntamiento de Arucas · agenda municipal",
       "estado": "operativa",
       "publicados": 0,
-      "recinto_sin_verificar": 13,
+      "recinto_sin_verificar": 12,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 16,
@@ -454,10 +454,10 @@
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
       "publicados": 86,
-      "recinto_sin_verificar": 131,
+      "recinto_sin_verificar": 162,
       "precio_sin_confirmar": 68,
-      "distancia_al_centro_municipal": 50,
-      "fichas_leidas_en_esta_ejecucion": 70,
+      "distancia_al_centro_municipal": 51,
+      "fichas_leidas_en_esta_ejecucion": 74,
       "error": ""
     },
     {
@@ -522,13 +522,13 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "estado": "error",
+      "estado": "operativa",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 9,
-      "error": "ValueError"
+      "fichas_leidas_en_esta_ejecucion": 10,
+      "error": ""
     },
     {
       "source": "IA · recuperación de extractores oficiales",
@@ -547,7 +547,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 18,
+      "fichas_leidas_en_esta_ejecucion": 15,
       "error": ""
     },
     {
@@ -587,10 +587,6 @@
       "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
     },
     {
-      "source": "Auditorio Alfredo Kraus · programación oficial",
-      "error": "RuntimeError"
-    },
-    {
       "source": "Sala Insular de Teatro · agenda oficial",
       "error": "RuntimeError: Official venue agenda unavailable: HTTP 301"
     },
@@ -611,10 +607,6 @@
       "error": "Santa Lucía de Tirajana: SSLError"
     },
     {
-      "source": "Recintos · carteles oficiales comprobados",
-      "error": "ValueError"
-    },
-    {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
       "error": "No se pudo comprobar el PDF oficial: RuntimeError"
     }
@@ -622,11 +614,11 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 131
+      "count": 162
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
-      "count": 13
+      "count": 12
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
@@ -763,6 +755,62 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0041/belen-solidario-de-hiperdino"
     },
     {
+      "id": 1324,
+      "title": "Hechizo: Bienvenidos a Hexe (ATMOS)",
+      "start": "2026-11-27",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0027/hechizo-bienvenidos-a-hexe-atmos"
+    },
+    {
+      "id": 1325,
+      "title": "Hechizo: Bienvenidos a Hexe (KIDS)",
+      "start": "2026-11-27",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0028/hechizo-bienvenidos-a-hexe-kids"
+    },
+    {
+      "id": 1552,
+      "title": "Ahora los suegros son ellos",
+      "start": "2026-11-27",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0034/ahora-los-suegros-son-ellos"
+    },
+    {
+      "id": 1554,
+      "title": "Hechizo: Bienvenidos a Hexe",
+      "start": "2026-11-27",
+      "municipality": "Santa Lucía de Tirajana",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0052/hechizo-bienvenidos-a-hexe"
+    },
+    {
+      "id": 1555,
+      "title": "Hechizo: Bienvenidos a Hexe",
+      "start": "2026-11-27",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0054/hechizo-bienvenidos-a-hexe"
+    },
+    {
+      "id": 1556,
+      "title": "Madoka Magica",
+      "start": "2026-11-27",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0055/madoka-magica"
+    },
+    {
+      "id": 1557,
+      "title": "Hechizo: Bienvenidos a Hexe",
+      "start": "2026-11-27",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0056/hechizo-bienvenidos-a-hexe"
+    },
+    {
       "id": 1558,
       "title": "¡Llega TeldeLandia 2026, donde los sueños se hacen realidad!",
       "start": "2026-11-27",
@@ -777,62 +825,6 @@
       "municipality": "Mogán",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261130-0002/la-casa-de-la-navidad"
-    },
-    {
-      "id": 1387,
-      "title": "Talleres de alimentación saludable 'Descubre la salud en tu plato'",
-      "start": "2026-12-02",
-      "municipality": "Teror",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261202-0008/talleres-de-alimentacion-saludable-descubre-la-salud-en-tu-plato"
-    },
-    {
-      "id": 1464,
-      "title": "Talleres familiares en las Escuelas Infantiles Municipales",
-      "start": "2026-12-02",
-      "municipality": "Mogán",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261202-0004/talleres-familiares-en-las-escuelas-infantiles-municipales"
-    },
-    {
-      "id": 1376,
-      "title": "¡Abrimos plazas para el Club de lectura de Fantasía y Ciencia Ficción de las Bibliotecas Municipales de Telde!",
-      "start": "2026-12-03",
-      "municipality": "Telde",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261203-0009/abrimos-plazas-para-el-club-de-lectura-de-fantasia-y-ciencia-ficcion-de-las-bibliotecas-municipales-de-telde"
-    },
-    {
-      "id": 1322,
-      "title": "Teror es Navidad 2026-2027",
-      "start": "2026-12-04",
-      "municipality": "Teror",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0026/teror-es-navidad-2026-2027"
-    },
-    {
-      "id": 1389,
-      "title": "Mercado navideño \"Ciudad de la Navidad\"",
-      "start": "2026-12-04",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0032/mercado-navideno-ciudad-de-la-navidad"
-    },
-    {
-      "id": 1391,
-      "title": "Desposados",
-      "start": "2026-12-04",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0035/desposados"
-    },
-    {
-      "id": 1395,
-      "title": "ARUCAS NAVIDAD PARA COMPARTIR 2026 - 2027",
-      "start": "2026-12-04",
-      "municipality": "Arucas",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0041/arucas-navidad-para-compartir-2026-2027"
     }
   ],
   "guidance": [
