@@ -301,18 +301,27 @@ def run(argv=None, *, session=None, today: dt.date | None = None):
                     info["status"] = "skipped_api_budget"
                     continue
                 else:
-                    if method == "ai_vision":
-                        image, dims = tv.render_page_jpeg(file, i)
-                        decoded, usage = tv.call_openai_vision(
-                            image, int(pick["year"]), pick["title"],
-                            tv.MODEL, key, sess
-                        )
-                        info["render_size"] = list(dims)
-                    else:
-                        decoded, usage = tv.call_openai_text(
-                            native, int(pick["year"]), pick["title"],
-                            tv.MODEL, key, sess
-                        )
+                    try:
+                        if method == "ai_vision":
+                            image, dims = tv.render_page_jpeg(file, i)
+                            decoded, usage = tv.call_openai_vision(
+                                image, int(pick["year"]), pick["title"],
+                                tv.MODEL, key, sess
+                            )
+                            info["render_size"] = list(dims)
+                        else:
+                            decoded, usage = tv.call_openai_text(
+                                native, int(pick["year"]), pick["title"],
+                                tv.MODEL, key, sess
+                            )
+                    except (ValueError, RuntimeError, requests.RequestException) as exc:
+                        # Keep prior pages and retry this page without treating
+                        # a partial API response as verified evidence.
+                        report["api_calls"] += 1
+                        report["usage_usd"] = round(report["usage_usd"] + .01, 7)
+                        info["status"] = "retry_required"
+                        info["error_type"] = type(exc).__name__
+                        continue
                     cost = tv.response_usage_cost(usage)
                     report["api_calls"] += 1
                     report["usage_usd"] = round(report["usage_usd"] + cost, 7)
@@ -353,10 +362,17 @@ def run(argv=None, *, session=None, today: dt.date | None = None):
                     info["verification"]="pending_second_read_budget"
                 else:
                     img,_=tv.render_page_jpeg(file,i)
-                    second,usage=tv.call_openai_vision(
-                        img,int(pick["year"]),pick["title"],tv.MODEL,key,sess,
-                        instructions=SECOND_PROMPT
-                    )
+                    try:
+                        second,usage=tv.call_openai_vision(
+                            img,int(pick["year"]),pick["title"],tv.MODEL,key,sess,
+                            instructions=SECOND_PROMPT
+                        )
+                    except (ValueError, RuntimeError, requests.RequestException) as exc:
+                        report["api_calls"] += 1
+                        report["usage_usd"] = round(report["usage_usd"] + .01, 7)
+                        info["verification"] = "retry_second_read_required"
+                        info["error_type"] = type(exc).__name__
+                        continue
                     cost=tv.response_usage_cost(usage)
                     report["api_calls"]+=1
                     report["usage_usd"]=round(report["usage_usd"]+cost,7)

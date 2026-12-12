@@ -92,6 +92,19 @@ def known_2026():
                         "program_end_hint":spec["known_end"]["2026"],
                         "program_end_evidence_url":url})
     return results
+# Official programme links; inventory only, not publishable event evidence.
+CHRISTMAS_2026 = (
+    ("Gáldar", "Gáldar Ciudad Navidad 2026-2027",
+     "https://www.galdar.es/wp-content/uploads/2026/11/Programa-Galdar-Ciudad-Navidad-26-27.pdf",
+     "https://www.galdar.es/navidad/"),
+    ("Santa Lucía de Tirajana", "Santa Lucía, el hogar de la Navidad 2026",
+     "https://www.santaluciagc.com/wp-content/uploads/2026/11/2026_PRG_Navidad_SantaLucia.pdf",
+     "https://www.santaluciagc.com/santa-lucia-de-tirajana-el-hogar-de-la-navidad/"),
+    ("Santa Lucía de Tirajana", "Fiestas de Santa Lucía y Los Labradores 2026",
+     "https://www.santaluciagc.com/wp-content/uploads/2026/11/20261123_PRG_SANTALUCIA_LABRADORES.pdf",
+     "https://www.santaluciagc.com/las-fiestas-de-santa-lucia-y-los-labradores-comienzan-este-sabado-con-la-iluminacion-navidena/"),
+)
+
 def build_catalog(year: int, session=None, *, existing=None):
     session=session or requests.Session()
     by_url={}
@@ -105,6 +118,11 @@ def build_catalog(year: int, session=None, *, existing=None):
     if year==2026:
         for known in known_2026():
             by_url.setdefault(known["pdf_url"],known)
+        for municipality,title,url,landing in CHRISTMAS_2026:
+            assert verified_pdf(url,municipality,year)
+            by_url.setdefault(url,dict(municipality=municipality,title=title,
+                pdf_url=url,year=year,official_index_url=landing,
+                discovery="official_christmas_pdf_link_2026",event_date_verified=False))
     previous={e.get("pdf_url"):e for e in (existing or {}).get("programs",[])
               if isinstance(e,dict) and e.get("pdf_url")}
     checked=dt.datetime.now(dt.timezone.utc).isoformat()

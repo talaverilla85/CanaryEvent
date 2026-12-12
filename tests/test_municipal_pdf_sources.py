@@ -140,5 +140,13 @@ class MultiMunicipalPdfTests(unittest.TestCase):
         result=auto.page_scores(Doc(),2026,DAY)
         self.assertEqual([x[0] for x in result[:2]],[1,3])
 
+    def test_christmas_links_are_inventory_not_published_events(self):
+        cat=sources.build_catalog(2026,FakeHttp("<main></main>"))
+        rows=[e for e in cat["programs"] if e["discovery"]=="official_christmas_pdf_link_2026"]
+        self.assertEqual(len(rows),3)
+        self.assertTrue(all(not e["event_date_verified"] for e in rows))
+        self.assertTrue(all(sources.verified_pdf(e["pdf_url"],e["municipality"],2026) for e in rows))
+        self.assertEqual(cat["events_imported"],0)
+
 if __name__=="__main__":
     unittest.main()
