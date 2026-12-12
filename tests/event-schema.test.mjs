@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import reviewed from '../data/event_schema_facts.json' with {type:'json'};
 import {eventOptionalFacts,localEnd} from '../lib/event-schema.js';
-import {renderEventPage} from '../lib/event-seo.js';
+import {renderEventPage,eventIndexable,renderEventSitemap} from '../lib/event-seo.js';
 const base={id:99999,title:'Prueba de concierto',start:'2026-12-03T20:00:00',municipality:'Las Palmas de Gran Canaria',venue:'Teatro Guiniguada',source_url:'https://cultura.icdcultural.org/programa/',accuracy:'venue',category:'musica',free:null,price:'',details:'Una propuesta de música en directo con un programa artístico de la sala. El público podrá disfrutar del concierto en Gran Canaria como parte de su programación cultural y musical.'};
 const identity=e=>({id:e.id,title:e.title,start:e.start,venue:e.venue,source_url:e.source_url,evidence_url:e.source_url});
 const proof=(e,facts)=>({...e,schema_facts:{...identity(e),...facts}});
@@ -49,4 +49,24 @@ test('reviewed live identities, restrictions and session-specific times',()=>{
  assert.match(page(group).html,/FUNCIÓN INDICADA/);
  const summer={...base,start:'2027-07-01T22:00:00',end:'2027-07-02T00:15:00'};
  assert.equal(markup(summer).endDate,'2027-07-02T00:15:00+01:00');
+});
+
+test('reviewed public municipal event gets one canonical indexable page even without map pin or time',()=>{
+ const e={...base,id:54321,title:'Preuvas de Nochevieja en Vecindario',start:'2026-12-31',
+  municipality:'Santa Lucía de Tirajana',venue:'Plaza de Los Algodoneros',accuracy:'municipality',
+  source_url:'https://www.santaluciagc.com/mas-de-medio-centenar-de-actividades-para-celebrar-que-santa-lucia-de-tirajana-es-el-hogar-de-la-navidad/'};
+ const today='2026-12-12';
+ const result=renderEventPage(e,{today});
+ assert.ok(result.indexable);
+ assert.match(result.html,/Preuvas en Vecindario 2026: fecha y lugar/);
+ assert.match(result.html,/Horario por confirmar/);
+ assert.match(result.html,/Recinto anunciado; punto del mapa no verificado/);
+ assert.match(result.html,/href="https:\/\/dparranda.es\/evento\/54321"/);
+ assert.match(result.html,/href="\/nochevieja-gran-canaria"/);
+ assert.doesNotMatch(result.html,/"@type":"Event"/);
+ assert.match(renderEventSitemap([e],today),/evento\/54321/);
+ for(const changed of [{venue:'Otra plaza'},{start:'2027-12-31'},{source_url:'https://example.com'},{paid_promotion:true}])
+   assert.equal(eventIndexable({...e,...changed},true,today),false);
+ assert.equal(eventIndexable(e,false,today),false);
+ assert.equal(eventIndexable(e,true,'2027-01-01'),false);
 });
