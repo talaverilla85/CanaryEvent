@@ -26,6 +26,7 @@ import official_venue_confirmations
 import ulpgc_cinema_venues
 import official_culture_calendars
 import christmas_markets_verified
+import seasonal_celebrations_verified
 import ai_source_recovery
 import fimc_island_agenda
 import island_eventon_agendas
@@ -643,6 +644,9 @@ def run():
         market_result=christmas_markets_verified.synchronize(conn,NOW,TODAY,upsert=upsert)
         results.append(market_result)
         print("Christmas markets:",market_result)
+        seasonal_result=seasonal_celebrations_verified.synchronize(conn,NOW,TODAY,upsert=upsert,dedup_key=dedup_key)
+        results.append(seasonal_result)
+        print("Verified seasonal celebrations:",seasonal_result)
         # Official Cuyás and SIT individual sessions; keep independent
         # pre-existing organizer entries instead of overwriting provenance.
         stage_entries,stage_sources=official_stage_agendas.collect(TODAY)
