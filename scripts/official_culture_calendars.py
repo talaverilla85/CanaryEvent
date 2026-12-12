@@ -313,18 +313,20 @@ def collect_lpa(reader,today,categorize):
                 pdf=a.get("href","")
                 if "distrit" not in norm(formatted(a)) or not lpa_safe_url(pdf,LPA_PDF_PATH) or pdf in pdf_seen:continue
                 pdf_seen.add(pdf)
-                if pdf!=lpa_districts.PDF_URL:
-                    errors.append({"url":pdf,"reason":"Nuevo PDF de distritos requiere revisión"});continue
+                # A www alias or renamed download is not necessarily a new edition.
+                # The audited SHA, rather than URL spelling, establishes identity.
                 try:
                     blob=reader.pdf(pdf,pdf,LPA_PDF_PATH)
                     if hashlib.sha256(blob).hexdigest()!=lpa_districts.PDF_SHA256:
                         errors.append({"url":pdf,"reason":"El PDF cambió: requiere revisión"});continue
-                    districts.extend(lpa_districts.verified_rows(today))
+                    if not districts:
+                        districts.extend(lpa_districts.verified_rows(today))
                 except (ValueError,RuntimeError,PermissionError,requests.RequestException) as exc:
                     errors.append({"url":pdf,"reason":"PDF revisado no accesible: "+type(exc).__name__})
                     # No retry or bypass. The audited original remains dated and
                     # expires normally; do not silently claim a live recheck.
-                    districts.extend(lpa_districts.verified_rows(today))
+                    if pdf==lpa_districts.PDF_URL and not districts:
+                        districts.extend(lpa_districts.verified_rows(today))
         except (ValueError,RuntimeError,PermissionError,requests.RequestException) as exc:
             errors.append({"url":url,"reason":type(exc).__name__+": "+str(exc)[:100]})
     # The inauguration card lists the start of the programme, not the concert.
