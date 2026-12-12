@@ -168,6 +168,14 @@
       "destination": "/api/catalog?page=mercadillos-navidenos"
     },
     {
+      "source": "/reyes-magos-gran-canaria",
+      "destination": "/api/catalog?page=reyes"
+    },
+    {
+      "source": "/nochevieja-gran-canaria",
+      "destination": "/api/catalog?page=nochevieja"
+    },
+    {
       "source": "/planes-gratis-gran-canaria",
       "destination": "/api/catalog?page=gratis"
     },
