@@ -174,7 +174,7 @@ def download(source,session=None):
     if not rp.can_fetch(AGENT,source["url"]):
         raise PermissionError("Official venue robots.txt disallows this agenda")
     response=sess.get(source["url"],timeout=24,headers=headers,allow_redirects=False)
-    if response.status_code!=200:raise RuntimeError("Official venue agenda unavailable")
+    if response.status_code!=200:raise RuntimeError("Official venue agenda unavailable: HTTP "+str(response.status_code))
     if len(response.content)>1_600_000 or "html" not in response.headers.get("Content-Type","text/html").lower():
         raise ValueError("Oversized or non-HTML venue agenda")
     return BeautifulSoup(response.content,"html.parser")
@@ -191,5 +191,5 @@ def collect(today,*,fetch=download):
                              "error":"","stats":stats})
         except (ValueError,RuntimeError,PermissionError,requests.RequestException) as exc:
             outcomes.append({"source":source["name"],"found":0,
-                             "error":type(exc).__name__})
+                             "error":type(exc).__name__+": "+str(exc)[:150]})
     return all_rows,outcomes
