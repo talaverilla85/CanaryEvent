@@ -1,0 +1,42 @@
+# D’Parranda — plan de ejecución SEO y cobertura
+Inicio: 12 diciembre 2026. Fechas objetivo, no garantías. Responsable de ejecución: cada sesión de trabajo; seguimiento diario SEO existente.
+
+## Línea base (Search Console, consultada 12/12/2026)
+- 3–9 dic: ~1080 impresiones, 25 clics, posición 9,8, CTR 2,3%.
+- 26 nov–2 dic: 205 impresiones, 5 clics, posición 12,7.
+- Indexación (informe 7 dic): 45 indexadas, 18 excluidas (8 descubiertas, 7 noindex, 2 404, 1 redirección).
+- Las Arenas, Alisios, Mesa y López y Mogán Mall: 455 impresiones y 10 clics en el periodo 21 nov–9 dic.
+- 5/14 centros trabajados, no todos con extracción dinámica comprobada. 5 páginas territoriales existentes incluyendo la insular, 4 municipales.
+
+## Regla de ejecución
+Máximo un frente de implementación principal activo. No abrir otro hasta cerrar el actual o documentar bloqueo externo, responsable, próxima comprobación y alternativa. Una incidencia externa no se oculta ni obliga a paralizar todo. El seguimiento diario de indexación y salud de fuentes es transversal. No cambiar fechas de los hitos silenciosamente; registrar desviaciones y razones. No confundir código integrado, publicación, solicitud de indexación e indexación efectiva.
+
+| ID | Prioridad | Fecha objetivo | Entregable | Estado inicial |
+|---|---|---|---|---|
+| P0-01 | P0 | 13 dic | Cerrar publicación de seis actos Reyes/Nochevieja; comprobar fichas únicas, sitemap, noindex correcto y solicitar indexación de URL aptas en GSC | En curso; PR 84/85 integradas, sync 49040588264 en ejecución |
+| P0-02 | P0 | 14 dic | Revisar las 18 exclusiones por URL, corregir causas propias y solicitar indexación de prioridades, comprobar sitemap | Pendiente |
+| P1-01 | P1 | 15 dic | Atlántico Vecindario: fuente, extractor/monitor, pruebas, producción y página SEO si hay contenido | Pendiente |
+| P1-02 | P1 | 16 dic | El Muelle: mismo criterio | Pendiente |
+| P1-03 | P1 | 17 dic | La Ballena: mismo criterio | Pendiente |
+| P0-03 | P0 | 18 dic | Ampliar Reyes/Nochevieja con fuentes municipales pendientes; comprobar que la agenda Nochevieja es indexable y solicitar indexación; fichas singulares | Pendiente |
+| P1-04 | P1 | 20 dic | Las Ramblas, La Minilla, Las Terrazas, uno a uno | Pendiente |
+| P1-05 | P1 | 23 dic | El Mirador, El Tablero y La Mareta, uno a uno | Pendiente |
+| P1-06 | P1 | 27 dic | Agendas municipales: primeros 8 municipios pendientes según volumen y demanda; enlazado y sitemap con contenido suficiente | Pendiente |
+| P1-07 | P1 | 30 dic | Agendas municipales restantes; los 21 municipios cubiertos por página útil o bloqueo documentado | Pendiente |
+| P2-01 | P2 | 4 ene 2027 | Revisión de resultados SEO, fichas singulares, cobertura y errores; replanificar enero | Pendiente |
+
+Los objetivos diarios son orden de trabajo, no promesa de disponibilidad de fuentes. Si el primer bloque se retrasa, replanificar explícitamente. Prioridad P0 prevalece ante incidente crítico o contenido estacional con caducidad próxima.
+
+## Definición de terminado
+- Extractor: fuente pública oficial y fecha verificadas; no promociones; pruebas relevantes y regresión superadas; integración en sync, sin duplicados, sin inventar datos; observar un ciclo real y comprobar producción. Si no hay actos, monitor comprobado y estado explícito; si fuente bloqueada, documentar alternativa y seguimiento, no marcar como automático operativo.
+- Página: HTTP 200, canonical única, título/H1/descripcion útil, contenido confirmado, enlaces desde agenda; sitemap e index/follow si reúne calidad, sin forzar indexación de páginas pobres. Fichas repetitivas se agrupan.
+- Indexación: registrar URL, diagnóstico, solicitud aceptada si posible y fecha; Google decide cuándo indexa. Un ticket técnico puede cerrar con solicitud aceptada, la confirmación de Google queda en seguimiento.
+- Salud: no desactivar TLS/robots, no inventar fechas/horarios, conservar datos verificados, respetar límites de IA y presupuesto. Probar y confirmar producción; no editar datos de cuentas ajenas ni contratar servicios.
+- Cada sesión actualiza esta hoja con fecha, ID de tarea, estado (pendiente/en curso/bloqueada/terminada), evidencia (PR/commit, ejecución, URL), siguiente acción. No declarar terminado solo por commit.
+
+## Rutina transversal
+Cada día: GSC propiedad sc-domain:dparranda.es, datos últimos 7 días vs anteriores (si no hay acceso, informar), URLs prioritarias pendientes, salud del sync, una acción técnica principal, contenido editorial: hasta 3 piezas contrastadas, mínimo una de valor si existen evidencias suficientes. No inventar publicaciones ni usar artículos duplicados. Registrar qué se publicó y dónde.
+Cada domingo: comparar impresiones, clics, CTR, posición, páginas indexadas, cobertura 14 centros/21 municipios; revisar prioridades y asignar siguiente tarea. Objetivos orientativos (no previsiones): 150 páginas indexadas, 10000 impresiones/semana, 300 clics/semana, CTR 3%, posición media 5. Priorizar búsquedas no de marca y páginas de posición 4–15.
+
+## Registro
+- 12 dic: primera fase SEO PR 83 desplegada, agenda Reyes verificada con 17 actividades y sitemap; Nochevieja 7 fichas pero pendiente de calidad. PR 84 añade seis actos oficiales; PR 85 permite indexación ordinaria de sus fichas verificadas. No se ha confirmado aún publicación de los seis ni solicitudes individuales. Sync 49040588264 en curso.
