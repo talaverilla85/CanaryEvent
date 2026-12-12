@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { priorityEventLinks, eventIndexable } from '../lib/event-seo.js';
-import { pageForKey, renderLanding, upcomingEvents } from '../lib/seo-pages.js';
+import { pageForKey, renderLanding, upcomingEvents, renderIntentSitemap } from '../lib/seo-pages.js';
 
 const details='La organización ofrece un espectáculo cultural en este recinto con horario confirmado, programa público, información sobre cómo acceder y recomendaciones para la visita. Consulta el enlace oficial antes de acudir.';
 const e=(id,title,date,extra={})=>({
@@ -55,4 +55,40 @@ test('malicious or unrelated links and incomplete pages are not given a priority
  assert.doesNotMatch(output,/href="javascript:alert/);
  const sparse=renderLanding(page,[sample[0]],{today:'2026-11-30'}).html;
  assert.doesNotMatch(sparse,/verified-upcoming/);
+});
+
+test('Reyes agenda uses only announced receptions and parades and rolls into January',()=>{
+ const rows=[
+  e(81,'Cabalgata de Reyes de Telde','2027-01-05',{municipality:'Telde'}),
+  e(82,'Visita de los Reyes Magos','2027-01-03'),
+  e(83,'Pasacalle de los pajes de los Reyes Magos','2027-01-04'),
+  e(84,'Cabalgata de personajes de fantasía','2027-01-02'),
+  e(85,'Taller infantil: Los Reyes Magos','2027-01-03'),
+  e(86,'Cabalgata de Reyes de Telde','2026-01-05'),
+  e(87,'Visita de los Reyes Magos','2027-02-05'),
+  e(88,'Recepción de los Reyes Magos','2027-01-05',{paid_promotion:true})
+ ];
+ const page=pageForKey('reyes'), today='2026-12-12';
+ assert.deepEqual(upcomingEvents(rows,page,today).map(x=>x.id),[82,83,81]);
+ const result=renderLanding(page,rows,{today});
+ assert.ok(result.indexable);
+ assert.match(result.html,/Reyes Magos en Gran Canaria 2027/);
+ assert.match(result.html,/Fechas y lugares de los próximos planes/);
+ assert.match(result.html,/href="\/evento\/81"/);
+ assert.doesNotMatch(result.html,/href="\/evento\/84"/);
+ assert.match(renderIntentSitemap(rows,today),/reyes-magos-gran-canaria/);
+ assert.doesNotMatch(renderIntentSitemap(rows,'2027-01-07'),/reyes-magos-gran-canaria/);
+});
+test('Nochevieja rejects workshops and donation-only seats; sparse agenda stays out of sitemap',()=>{
+ const rows=[
+  e(91,'Teldespide el año 2026','2026-12-31'),
+  e(92,'FIESTA AÑO NUEVO 2027','2027-01-01'),
+  e(93,'Taller de fin de año','2026-12-27'),
+  e(94,'FILA 0 - Gala de Fin de Año','2026-12-27'),
+  e(95,'Fiesta de Año Nuevo','2027-02-01')
+ ];
+ const page=pageForKey('nochevieja'),today='2026-12-12';
+ assert.deepEqual(upcomingEvents(rows,page,today).map(x=>x.id),[91,92]);
+ assert.equal(renderLanding(page,rows,{today}).indexable,false);
+ assert.doesNotMatch(renderIntentSitemap(rows,today),/nochevieja-gran-canaria/);
 });
