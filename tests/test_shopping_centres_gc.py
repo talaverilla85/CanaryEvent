@@ -205,5 +205,15 @@ class ChristmasShoppingCentreTests(unittest.TestCase):
         conn.close()
 
 
+    def test_eci_market_changed_official_heading_and_time_separator(self):
+        html = """<main><h1>Mercado de Navidad de Mesa y López</h1>
+        <p>Ubicación: Avda. José Mesa y López 18</p>
+        <p>Horario: 12:00 a 23:00</p><p>Acceso: Libre</p>
+        <p>Del 20 de noviembre de 2026 al 5 de enero de 2027</p></main>"""
+        soup = BeautifulSoup(html,"html.parser")
+        self.assertEqual(len(malls.extract_eci_market(soup,dt.date(2026,12,12),2026)),1)
+        self.assertEqual(malls.extract_eci_market(soup,dt.date(2027,12,12),2027),[])
+        self.assertEqual(malls.extract_eci_market(BeautifulSoup(html.replace("Mesa y López","Otro centro"),"html.parser"),dt.date(2026,12,12),2026),[])
+
 if __name__=="__main__":
     unittest.main()
