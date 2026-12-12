@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-12T23:22:41+00:00",
+  "checked_at": "2026-12-12T23:44:04+00:00",
   "quality_counts": {
-    "publicados": 505,
-    "recintos_sin_verificar": 178,
+    "publicados": 516,
+    "recintos_sin_verificar": 219,
     "programas_y_fichas_por_revisar": 6,
-    "precios_sin_confirmar": 389,
-    "distancia_a_centro_municipal": 357,
+    "precios_sin_confirmar": 399,
+    "distancia_a_centro_municipal": 366,
     "fuentes_con_error": 7,
-    "duplicados_potenciales": 2
+    "duplicados_potenciales": 4
   },
   "sources": [
     {
@@ -123,11 +123,11 @@
     {
       "source": "Sociedad Filarmónica de Las Palmas · conciertos",
       "estado": "operativa",
-      "publicados": 1,
+      "publicados": 2,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 1,
+      "precio_sin_confirmar": 2,
       "distancia_al_centro_municipal": 1,
-      "fichas_leidas_en_esta_ejecucion": 1,
+      "fichas_leidas_en_esta_ejecucion": 2,
       "error": ""
     },
     {
@@ -147,7 +147,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 19,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 8,
+      "fichas_leidas_en_esta_ejecucion": 12,
       "error": ""
     },
     {
@@ -158,6 +158,16 @@
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 11,
+      "error": ""
+    },
+    {
+      "source": "Reyes y Nochevieja · programación municipal documentada 2026–2027",
+      "estado": "operativa",
+      "publicados": 0,
+      "recinto_sin_verificar": 0,
+      "precio_sin_confirmar": 0,
+      "distancia_al_centro_municipal": 0,
+      "fichas_leidas_en_esta_ejecucion": 6,
       "error": ""
     },
     {
@@ -453,11 +463,11 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
-      "publicados": 86,
-      "recinto_sin_verificar": 162,
-      "precio_sin_confirmar": 68,
-      "distancia_al_centro_municipal": 51,
-      "fichas_leidas_en_esta_ejecucion": 74,
+      "publicados": 90,
+      "recinto_sin_verificar": 203,
+      "precio_sin_confirmar": 71,
+      "distancia_al_centro_municipal": 54,
+      "fichas_leidas_en_esta_ejecucion": 71,
       "error": ""
     },
     {
@@ -547,7 +557,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 15,
+      "fichas_leidas_en_esta_ejecucion": 17,
       "error": ""
     },
     {
@@ -614,7 +624,7 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 162
+      "count": 203
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
@@ -707,6 +717,70 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261105-0009/exposicion-la-danza-de-los-espiritus"
     },
     {
+      "id": 1850,
+      "title": "PRECE Canarias: Transformación Digital, Gestión Empresarial y Emprendimiento en las Industrias Culturales y Creativas",
+      "start": "2026-11-09",
+      "municipality": "Gáldar",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261109-0002/prece-canarias-transformacion-digital-gestion-empresarial-y-emprendimiento-en-las-industrias-culturales-y-creativas"
+    },
+    {
+      "id": 1846,
+      "title": "Taller de iniciación a la Decoración con globos",
+      "start": "2026-11-11",
+      "municipality": "Teror",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261111-0005/taller-de-iniciacion-a-la-decoracion-con-globos"
+    },
+    {
+      "id": 1838,
+      "title": "Ratones al ataque: Operación Navidad",
+      "start": "2026-11-13",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261113-0047/ratones-al-ataque-operacion-navidad"
+    },
+    {
+      "id": 1839,
+      "title": "Scrooge y los fantasmas de la navidad (ATMOS)",
+      "start": "2026-11-13",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261113-0049/scrooge-y-los-fantasmas-de-la-navidad-atmos"
+    },
+    {
+      "id": 1840,
+      "title": "Ratones al ataque: Operación Navidad",
+      "start": "2026-11-13",
+      "municipality": "Santa Lucía de Tirajana",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261113-0072/ratones-al-ataque-operacion-navidad"
+    },
+    {
+      "id": 1841,
+      "title": "Scrooge y los fantasmas de la Navidad",
+      "start": "2026-11-13",
+      "municipality": "Santa Lucía de Tirajana",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261113-0073/scrooge-y-los-fantasmas-de-la-navidad"
+    },
+    {
+      "id": 1842,
+      "title": "Scrooge y los fantasmas de la Navidad",
+      "start": "2026-11-13",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261113-0075/scrooge-y-los-fantasmas-de-la-navidad"
+    },
+    {
+      "id": 1843,
+      "title": "Scrooge y los fantasmas de la Navidad",
+      "start": "2026-11-13",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261113-0080/scrooge-y-los-fantasmas-de-la-navidad"
+    },
+    {
       "id": 968,
       "title": "CAMPAÑA DE REYES - UN JUGUETE, UNA SONRISA, UNA ILUSIÓN",
       "start": "2026-11-16",
@@ -715,116 +789,52 @@
       "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd01qUT0="
     },
     {
-      "id": 1333,
-      "title": "Retazos y curiosidades de la historia del sureste. Ingenio-Agüimes 1791-1942",
-      "start": "2026-11-23",
-      "municipality": "Agüimes",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261123-0009/retazos-y-curiosidades-de-la-historia-del-sureste-ingenio-aguimes-1791-1942"
-    },
-    {
-      "id": 319,
-      "title": "Casa África en los Encuentros de Bamako 2026/27",
-      "start": "2026-11-26",
+      "id": 1848,
+      "title": "Sesiones de baile con Gabriel Crowty",
+      "start": "2026-11-17",
       "municipality": "Las Palmas de Gran Canaria",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0005/casa-africa-en-los-encuentros-de-bamako-202627"
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261110-0009/sesiones-de-baile-con-gabriel-crowty"
     },
     {
-      "id": 1329,
-      "title": "Recuperando memorias en Los Letreros de Balos",
-      "start": "2026-11-26",
-      "municipality": "Agüimes",
+      "id": 1832,
+      "title": "El arte de edificarse",
+      "start": "2026-11-19",
+      "municipality": "Teror",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0036/recuperando-memorias-en-los-letreros-de-balos"
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261119-0013/el-arte-de-edificarse"
     },
     {
-      "id": 1565,
-      "title": "Club de lectura de Fantasía y Ciencia Ficción",
-      "start": "2026-11-26",
-      "municipality": "Telde",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0023/club-de-lectura-de-fantasia-y-ciencia-ficcion"
-    },
-    {
-      "id": 1566,
-      "title": "Belén Solidario de HiperDino",
-      "start": "2026-11-26",
-      "municipality": "Arucas",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0041/belen-solidario-de-hiperdino"
-    },
-    {
-      "id": 1324,
-      "title": "Hechizo: Bienvenidos a Hexe (ATMOS)",
-      "start": "2026-11-27",
+      "id": 1337,
+      "title": "El director",
+      "start": "2026-11-20",
       "municipality": "Las Palmas de Gran Canaria",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0027/hechizo-bienvenidos-a-hexe-atmos"
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261120-0048/el-director"
     },
     {
-      "id": 1325,
-      "title": "Hechizo: Bienvenidos a Hexe (KIDS)",
-      "start": "2026-11-27",
+      "id": 1821,
+      "title": "Club Kid",
+      "start": "2026-11-20",
       "municipality": "Las Palmas de Gran Canaria",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0028/hechizo-bienvenidos-a-hexe-kids"
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261120-0064/club-kid"
     },
     {
-      "id": 1552,
-      "title": "Ahora los suegros son ellos",
-      "start": "2026-11-27",
+      "id": 1822,
+      "title": "Los juegos del hambre: Amanecer en la cosecha (ATMOS)",
+      "start": "2026-11-20",
       "municipality": "Las Palmas de Gran Canaria",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0034/ahora-los-suegros-son-ellos"
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261120-0020/los-juegos-del-hambre-amanecer-en-la-cosecha-atmos"
     },
     {
-      "id": 1554,
-      "title": "Hechizo: Bienvenidos a Hexe",
-      "start": "2026-11-27",
-      "municipality": "Santa Lucía de Tirajana",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0052/hechizo-bienvenidos-a-hexe"
-    },
-    {
-      "id": 1555,
-      "title": "Hechizo: Bienvenidos a Hexe",
-      "start": "2026-11-27",
+      "id": 1823,
+      "title": "Los juegos del hambre: Amanecer en la cosecha (Screen X)",
+      "start": "2026-11-20",
       "municipality": "Las Palmas de Gran Canaria",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0054/hechizo-bienvenidos-a-hexe"
-    },
-    {
-      "id": 1556,
-      "title": "Madoka Magica",
-      "start": "2026-11-27",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0055/madoka-magica"
-    },
-    {
-      "id": 1557,
-      "title": "Hechizo: Bienvenidos a Hexe",
-      "start": "2026-11-27",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0056/hechizo-bienvenidos-a-hexe"
-    },
-    {
-      "id": 1558,
-      "title": "¡Llega TeldeLandia 2026, donde los sueños se hacen realidad!",
-      "start": "2026-11-27",
-      "municipality": "Telde",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0057/llega-teldelandia-2026-donde-los-suenos-se-hacen-realidad"
-    },
-    {
-      "id": 1472,
-      "title": "La Casa de La Navidad",
-      "start": "2026-11-30",
-      "municipality": "Mogán",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261130-0002/la-casa-de-la-navidad"
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261120-0021/los-juegos-del-hambre-amanecer-en-la-cosecha-screen-x"
     }
   ],
   "guidance": [

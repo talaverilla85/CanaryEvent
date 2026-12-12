@@ -1,11 +1,11 @@
 {
-  "checked_on": "2026-12-12T23:27:53.078004+00:00",
-  "total_events": 505,
-  "known_price_or_free": 116,
+  "checked_on": "2026-12-12T23:49:11.273007+00:00",
+  "total_events": 516,
+  "known_price_or_free": 117,
   "classification": {
     "minimum_zero_ambiguous": 5,
     "contradictory_free": 12,
-    "minimum_positive": 82,
+    "minimum_positive": 83,
     "free": 6,
     "fixed_positive": 11
   },
@@ -15,7 +15,7 @@
     "Juventud Las Palmas de Gran Canaria": 3,
     "El Corte Inglés Mesa y López · Espectáculos de Navidad": 11,
     "Ayuntamiento de Agüimes · programación de teatros": 2,
-    "Portal oficial de Eventos Gran Canaria (Cabildo)": 18,
+    "Portal oficial de Eventos Gran Canaria (Cabildo)": 19,
     "Circuito de Artes Escénicas GC": 2,
     "Ayuntamiento de Telde · Teldelandia 2026": 1,
     "EcoEntradas · Centro Municipal de Cultura de La Aldea": 1,
