@@ -65,4 +65,20 @@ class ChristmasTests(unittest.TestCase):
         self.assertFalse(any('Mesa y López' in r['title'] for r in entries))
         self.assertTrue(any(r['start']=="2026-12-01" and r['end']=="2027-01-05" for r in entries))
 
+    def test_pdf_alias_uses_content_hash_not_url_spelling(self):
+        pdf=b"%PDF-identical"
+        alias=districts.PDF_URL.replace("https://lpacultura.com/","https://www.lpacultura.com/")
+        index=soup(f'<a href="{PROGRAM}">Navidad</a>')
+        page=soup(BOUNDS+f'<a href="{alias}">Navidad en los distritos</a>')
+        class Reader:
+            def html(self,url,*a):return index if url==cult.LPA_INDEX else page
+            def pdf(self,*a):return pdf
+        with patch.object(districts,"PDF_SHA256",hashlib.sha256(pdf).hexdigest()):
+            rows,stats=cult.collect_lpa(Reader(),DAY,lambda t:"ocio")
+        self.assertEqual(len(rows),44)
+        self.assertFalse(stats["error"])
+        rows,stats=cult.collect_lpa(Reader(),DAY,lambda t:"ocio")
+        self.assertEqual(len(rows),0)
+        self.assertIn("PDF cambió",stats["error"])
+
 if __name__=="__main__":unittest.main()
