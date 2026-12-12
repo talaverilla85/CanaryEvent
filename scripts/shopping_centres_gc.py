@@ -261,7 +261,7 @@ def extract_eci_market(soup, today, season):
     if not isinstance(soup, BeautifulSoup):
         soup = BeautifulSoup(str(soup), "html.parser")
     headings = [normalized(h.get_text(" ", strip=True)) for h in soup.select("h1")]
-    if "mercado navideno las palmas" not in headings:
+    if not any(h in {"mercado navideno las palmas", "mercado de navidad de mesa y lopez", "mercado de navidad mesa y lopez"} for h in headings):
         return []
     text = " ".join(soup.get_text(" ", strip=True).split())
     actual_dates = re.compile(
@@ -270,9 +270,9 @@ def extract_eci_market(soup, today, season):
         return []
     if not re.search(r"\bAcceso:\s*Libre\b", text, re.I):
         return []
-    if not re.search(r"\b12:00\s*-\s*23:00\b", text):
+    if not re.search(r"\b12:00\s*(?:[-–—]|a)\s*23:00\b", text):
         return []
-    if "José Mesa y López, 18" not in text:
+    if not re.search(r"\bjose mesa y lopez\s*,?\s*(?:n[.º°o]+\s*)?18\b", normalized(text)):
         return []
     if today > dt.date(season+1, 1, 5):
         return []
@@ -363,8 +363,10 @@ def extract_eci_shows(soup, today, season, verified_market=False):
     if not all(value in normalized(text) for value in (
         "programacion de diciembre", "acceso: libre",
         "del 4 de diciembre al 30 de diciembre",
-        "horario: 18:00 - 19:00",
+
     )):
+        return []
+    if not re.search(r"\bhorario\s*:\s*18:00\s*(?:[-–—]|a)\s*19:00\b", normalized(text)):
         return []
     image = official_image(
         soup, "www.centroscomerciales.elcorteingles.es",
