@@ -184,7 +184,18 @@ def collect(today,*,fetch=download):
     outcomes=[]
     for source in SOURCES:
         try:
-            rows,stats=extract(fetch(source),source,today)
+            # Try the organizer's known homepage only for an empty agenda
+            # or a retired URL. Do not retry denied or rate-limited requests.
+            try:
+                rows,stats=extract(fetch(source),source,today)
+            except RuntimeError as err:
+                if source["venue"]!="Sala Insular de Teatro" or not re.search(r"HTTP (?:404|410)\b",str(err)):
+                    raise
+                rows,stats=[],{}
+            if not rows and source["venue"]=="Sala Insular de Teatro":
+                alternative={**source,"url":source["site"]+"/"}
+                rows,stats=extract(fetch(alternative),alternative,today)
+                if rows:stats["alternate_official_url"]=alternative["url"]
             if not rows:raise ValueError("No individually dated upcoming performances found")
             all_rows.extend(rows)
             outcomes.append({"source":source["name"],"found":len(rows),
