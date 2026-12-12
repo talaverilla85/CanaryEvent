@@ -144,7 +144,7 @@ export default async function handler(req,res) {
       }
       const rendered=renderLanding(seoPage,events,{
         sponsor:christmasAd,
-        mallLinks:seoPage.kind==='christmas' ? mallNavigationLinks(events) : [],
+        mallLinks:['christmas','christmas-markets','kings'].includes(seoPage.kind) ? mallNavigationLinks(events) : [],
         priorityLinks:priorityEventLinks(upcomingEvents(events,seoPage))
       });
       res.setHeader('Content-Type','text/html; charset=utf-8');
