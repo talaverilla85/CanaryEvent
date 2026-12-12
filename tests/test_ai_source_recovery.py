@@ -87,4 +87,20 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual(a['api_calls'],1);self.assertEqual(a['added'],0);self.assertEqual(a['sources'][0]['status'],'ai_or_validation_error')
         self.assertEqual([tuple(r) for r in self.conn.execute('SELECT * FROM events')],before)
 
+    def test_lpa_exact_pdf_www_alias_preferred_and_external_rejected(self):
+        source="LPA Cultura · agenda municipal oficial"
+        url="https://lpacultura.com/programs"
+        target="https://www.lpacultura.com/storage/notices/Navidad/2026/programa.pdf"
+        called=[]
+        self.assertTrue(recovery.same_host(target,url))
+        self.assertFalse(recovery.same_host("https://evil.example/programa.pdf",url))
+        result=self.run_recovery([dict(source=source,found=0,error="PDF cambió",
+            detail_errors=[dict(url="https://lpacultura.com/events/navidad"),
+                           dict(url=target),dict(url="https://evil.example/evil.pdf")])],
+            source_map={source:(url,"Las Palmas de Gran Canaria")},
+            fetch_pdf=lambda u:called.append(u) or b"invalid",
+            fetch_html=lambda u:self.fail("generic page fetched"))
+        self.assertEqual(called,[target])
+        self.assertEqual(result["sources"][0]["url"],target)
+
 if __name__=='__main__':unittest.main()
