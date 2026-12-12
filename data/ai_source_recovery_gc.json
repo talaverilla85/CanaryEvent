@@ -1,12 +1,12 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-11T22:19:26+00:00",
+  "checked_at": "2026-12-12T21:00:14+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
   "error": "",
   "api_calls": 1,
-  "estimated_cost_usd": 0.0001422,
+  "estimated_cost_usd": 0.0001217,
   "max_calls": 3,
   "max_cost_usd": 0.05,
   "fetches": 3,
@@ -34,8 +34,8 @@
       "url": "https://lpacultura.com/programs",
       "official_pdf_links": [],
       "cache": "new",
-      "diagnosis": "no_events",
-      "explanation": "El bloque solo contiene navegación y contadores de eventos; no presenta actos individuales con fecha, hora y recinto."
+      "diagnosis": "needs_detail",
+      "explanation": "El bloque solo contiene navegación y contadores de la agenda; no incluye citas de actos individuales con título, fecha, hora y recinto."
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
@@ -97,7 +97,7 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "trigger": "ValueError; ValueError; ValueError; ValueError; ValueError; ValueError",
+      "trigger": "ValueError",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,

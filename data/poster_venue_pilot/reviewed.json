@@ -1405,6 +1405,93 @@
       "event_date": "2026-12-12",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6afabf5dde2adc3ebc3fb813",
       "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261212-0018/visita-al-museo-y-parque-arqueologico-cueva-pintada-en-familia": {
+      "sha256": "95c61c70ff104dc9fd0d981a69d0b16cfb3425e8cb528cde03a24a7a6f84a5b8",
+      "title": "Visita al Museo y Parque Arqueológico Cueva Pintada en familia",
+      "event_date": "2026-12-12",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6afd65bdde2adc3ebc3fc3e6",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261212-0020/imagina-concierto-de-navidad-de-la-agrupacion-folclorica-y-cultural-umiaya": {
+      "sha256": "ce22568b69b18cafaa896aed6b703e3730650ecff750266d26740c0b2367c8ac",
+      "title": "Imagina - Concierto de Navidad de la Agrupación Folclórica y Cultural Umiaya",
+      "event_date": "2026-12-12",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b03f9b0de2adc3ebc3fddcb",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261212-0021/trofeo-rector-campo-a-traves": {
+      "sha256": "f1c6fe1db0a7ba3e3d574dabda185795843219bce7bb2c4f7254760d26dc2f34",
+      "title": "Trofeo Rector - Campo a través",
+      "event_date": "2026-12-12",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b07a4674e7e510d405e9d32",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261212-0022/ballet-of-lights-la-bella-durmiente": {
+      "sha256": "de80a4a3180d25d1ae3c62febf7f9eca5afaf73f4a602df2e10457456744627c",
+      "title": "Ballet of Lights: La Bella Durmiente",
+      "event_date": "2026-12-12",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b07ee584e7e510d405e9ecd",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261212-0036/miguel-rios-el-ultimo-vals": {
+      "sha256": "58a251a33e28429efd43b0b82733735f58dc5eb914b242f4bcc37cd6bcc6fecd",
+      "title": "MIGUEL RÍOS . EL ÚLTIMO VALS",
+      "event_date": "2026-12-12",
+      "status": "verified",
+      "verified": true,
+      "venue": "Plaza de San Juan",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-12",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b18cecf1f545e370d389746"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261212-0042/ballet-of-lights-la-bella-durmiente": {
+      "sha256": "de80a4a3180d25d1ae3c62febf7f9eca5afaf73f4a602df2e10457456744627c",
+      "title": "Ballet of Lights: La Bella Durmiente",
+      "event_date": "2026-12-12",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b07ee584e7e510d405e9ecd",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261212-0044/unos-duendes-muy-muy-de-guia": {
+      "sha256": "c1ebfd954dc4a3b15ee82342f7fa609a6b42b0ee5ea4432395b2cc872b7b19aa",
+      "title": "Unos duendes muy, muy de Guía",
+      "event_date": "2026-12-12",
+      "status": "verified",
+      "verified": true,
+      "venue": "Teatro Hespérides",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-12",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1a63611f545e370d38a76e"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261212-0047/celebracion-deportiva-de-hugo-lemes-medina": {
+      "sha256": "6c0480e0450a90011cbd7d28b5cbb87dd64fe63599a1864a550b9dc32672e435",
+      "title": "Celebración deportiva de Hugo Lemes Medina",
+      "event_date": "2026-12-12",
+      "status": "verified",
+      "verified": true,
+      "venue": "Plaza Ermita de La Cuevita",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-12",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1bb4cc1f545e370d38b0f3"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261212-0049/charlie-el-superperro-kids": {
+      "event_date": "2026-12-12",
+      "title": "Charlie el superperro (KIDS)",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1a07b31f545e370d38a459",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-14"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261213-0012/senderos-en-familia-dia-mundial-del-arbol": {
+      "sha256": "c0f13546cf1a19b49353a1b65a5485f96a0afda8b8e94f7a3221bc6ce0ef4183",
+      "title": "SENDEROS EN FAMILIA - DÍA MUNDIAL DEL ÁRBOL",
+      "event_date": "2026-12-13",
+      "status": "verified",
+      "verified": true,
+      "venue": "Área Recreativa del Lomo Jurgón",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-12",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b12376b1f545e370d387a82"
     }
   }
 }

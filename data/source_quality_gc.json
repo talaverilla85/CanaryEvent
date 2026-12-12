@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-11T22:19:26+00:00",
+  "checked_at": "2026-12-12T21:00:14+00:00",
   "quality_counts": {
-    "publicados": 527,
+    "publicados": 502,
     "recintos_sin_verificar": 135,
     "programas_y_fichas_por_revisar": 6,
-    "precios_sin_confirmar": 404,
-    "distancia_a_centro_municipal": 374,
+    "precios_sin_confirmar": 387,
+    "distancia_a_centro_municipal": 353,
     "fuentes_con_error": 11,
     "duplicados_potenciales": 2
   },
@@ -13,21 +13,21 @@
     {
       "source": "Ayuntamiento de Ingenio",
       "estado": "operativa",
-      "publicados": 12,
+      "publicados": 11,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 6,
-      "distancia_al_centro_municipal": 12,
+      "distancia_al_centro_municipal": 11,
       "fichas_leidas_en_esta_ejecucion": 11,
       "error": ""
     },
     {
       "source": "Ayuntamiento de Agüimes",
       "estado": "operativa",
-      "publicados": 2,
+      "publicados": 1,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 2,
-      "fichas_leidas_en_esta_ejecucion": 2,
+      "distancia_al_centro_municipal": 1,
+      "fichas_leidas_en_esta_ejecucion": 1,
       "error": ""
     },
     {
@@ -37,27 +37,27 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 3,
-      "fichas_leidas_en_esta_ejecucion": 3,
+      "fichas_leidas_en_esta_ejecucion": 2,
       "error": ""
     },
     {
       "source": "Circuito de Artes Escénicas GC",
       "estado": "operativa",
-      "publicados": 35,
+      "publicados": 31,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 33,
-      "distancia_al_centro_municipal": 30,
-      "fichas_leidas_en_esta_ejecucion": 43,
+      "precio_sin_confirmar": 29,
+      "distancia_al_centro_municipal": 26,
+      "fichas_leidas_en_esta_ejecucion": 39,
       "error": ""
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
       "estado": "operativa",
-      "publicados": 34,
+      "publicados": 32,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 34,
+      "precio_sin_confirmar": 32,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 32,
+      "fichas_leidas_en_esta_ejecucion": 30,
       "error": ""
     },
     {
@@ -73,10 +73,10 @@
     {
       "source": "El Corte Inglés Mesa y López · Espectáculos de Navidad",
       "estado": "error",
-      "publicados": 11,
+      "publicados": 10,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 11,
+      "distancia_al_centro_municipal": 10,
       "fichas_leidas_en_esta_ejecucion": 0,
       "error": "ValueError: Cannot verify December programme season"
     },
@@ -93,11 +93,11 @@
     {
       "source": "Centro Comercial Mogán Mall · Agenda de Navidad 2026",
       "estado": "operativa",
-      "publicados": 31,
+      "publicados": 29,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 31,
-      "distancia_al_centro_municipal": 31,
-      "fichas_leidas_en_esta_ejecucion": 31,
+      "precio_sin_confirmar": 29,
+      "distancia_al_centro_municipal": 29,
+      "fichas_leidas_en_esta_ejecucion": 29,
       "error": ""
     },
     {
@@ -113,10 +113,10 @@
     {
       "source": "LPA Cultura · agenda municipal oficial",
       "estado": "error",
-      "publicados": 43,
+      "publicados": 40,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 43,
-      "distancia_al_centro_municipal": 43,
+      "precio_sin_confirmar": 40,
+      "distancia_al_centro_municipal": 40,
       "fichas_leidas_en_esta_ejecucion": 0,
       "error": "Nuevo PDF de distritos requiere revisión"
     },
@@ -143,11 +143,11 @@
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
       "estado": "operativa",
-      "publicados": 18,
+      "publicados": 19,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 18,
+      "precio_sin_confirmar": 19,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 17,
+      "fichas_leidas_en_esta_ejecucion": 18,
       "error": ""
     },
     {
@@ -197,7 +197,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 2,
-      "fichas_leidas_en_esta_ejecucion": 2,
+      "fichas_leidas_en_esta_ejecucion": 1,
       "error": ""
     },
     {
@@ -234,10 +234,10 @@
       "source": "Ayuntamiento de Arucas · agenda municipal",
       "estado": "operativa",
       "publicados": 0,
-      "recinto_sin_verificar": 16,
+      "recinto_sin_verificar": 15,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 17,
+      "fichas_leidas_en_esta_ejecucion": 16,
       "error": ""
     },
     {
@@ -323,21 +323,21 @@
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "estado": "operativa",
-      "publicados": 34,
+      "publicados": 31,
       "recinto_sin_verificar": 4,
-      "precio_sin_confirmar": 34,
-      "distancia_al_centro_municipal": 34,
-      "fichas_leidas_en_esta_ejecucion": 35,
+      "precio_sin_confirmar": 31,
+      "distancia_al_centro_municipal": 31,
+      "fichas_leidas_en_esta_ejecucion": 31,
       "error": ""
     },
     {
       "source": "Ayuntamiento de Teror · programación del Auditorio",
       "estado": "operativa",
-      "publicados": 5,
+      "publicados": 4,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 5,
-      "fichas_leidas_en_esta_ejecucion": 5,
+      "distancia_al_centro_municipal": 4,
+      "fichas_leidas_en_esta_ejecucion": 4,
       "error": ""
     },
     {
@@ -453,21 +453,21 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
-      "publicados": 88,
-      "recinto_sin_verificar": 115,
-      "precio_sin_confirmar": 69,
-      "distancia_al_centro_municipal": 49,
-      "fichas_leidas_en_esta_ejecucion": 68,
+      "publicados": 83,
+      "recinto_sin_verificar": 116,
+      "precio_sin_confirmar": 66,
+      "distancia_al_centro_municipal": 47,
+      "fichas_leidas_en_esta_ejecucion": 63,
       "error": ""
     },
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
       "estado": "operativa",
-      "publicados": 69,
+      "publicados": 67,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 69,
-      "fichas_leidas_en_esta_ejecucion": 93,
+      "distancia_al_centro_municipal": 67,
+      "fichas_leidas_en_esta_ejecucion": 86,
       "error": ""
     },
     {
@@ -527,8 +527,8 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 4,
-      "error": "ValueError; ValueError; ValueError; ValueError; ValueError; ValueError"
+      "fichas_leidas_en_esta_ejecucion": 9,
+      "error": "ValueError"
     },
     {
       "source": "IA · recuperación de extractores oficiales",
@@ -547,7 +547,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 20,
+      "fichas_leidas_en_esta_ejecucion": 14,
       "error": ""
     },
     {
@@ -567,7 +567,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 37,
       "distancia_al_centro_municipal": 38,
-      "fichas_leidas_en_esta_ejecucion": 43,
+      "fichas_leidas_en_esta_ejecucion": 42,
       "error": "No se pudo comprobar el PDF oficial: RuntimeError"
     },
     {
@@ -577,7 +577,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 35,
+      "fichas_leidas_en_esta_ejecucion": 36,
       "error": ""
     }
   ],
@@ -620,7 +620,7 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "error": "ValueError; ValueError; ValueError; ValueError; ValueError; ValueError"
+      "error": "ValueError"
     },
     {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
@@ -630,11 +630,11 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 115
+      "count": 116
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
-      "count": 16
+      "count": 15
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
