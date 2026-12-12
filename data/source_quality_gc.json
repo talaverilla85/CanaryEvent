@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-12T23:44:04+00:00",
+  "checked_at": "2026-12-12T23:55:38+00:00",
   "quality_counts": {
-    "publicados": 516,
-    "recintos_sin_verificar": 219,
+    "publicados": 517,
+    "recintos_sin_verificar": 253,
     "programas_y_fichas_por_revisar": 6,
     "precios_sin_confirmar": 399,
-    "distancia_a_centro_municipal": 366,
-    "fuentes_con_error": 7,
-    "duplicados_potenciales": 4
+    "distancia_a_centro_municipal": 367,
+    "fuentes_con_error": 9,
+    "duplicados_potenciales": 5
   },
   "sources": [
     {
@@ -132,23 +132,23 @@
     },
     {
       "source": "Teatro Pérez Galdós · programación oficial",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 27,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 27,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 27,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "RuntimeError"
     },
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 19,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 19,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 12,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "RuntimeError"
     },
     {
       "source": "Mercados navideños · programación documentada 2026–2027",
@@ -463,11 +463,11 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
-      "publicados": 90,
-      "recinto_sin_verificar": 203,
+      "publicados": 91,
+      "recinto_sin_verificar": 237,
       "precio_sin_confirmar": 71,
-      "distancia_al_centro_municipal": 54,
-      "fichas_leidas_en_esta_ejecucion": 71,
+      "distancia_al_centro_municipal": 55,
+      "fichas_leidas_en_esta_ejecucion": 70,
       "error": ""
     },
     {
@@ -557,7 +557,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 17,
+      "fichas_leidas_en_esta_ejecucion": 18,
       "error": ""
     },
     {
@@ -597,6 +597,14 @@
       "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
     },
     {
+      "source": "Teatro Pérez Galdós · programación oficial",
+      "error": "RuntimeError"
+    },
+    {
+      "source": "Auditorio Alfredo Kraus · programación oficial",
+      "error": "RuntimeError"
+    },
+    {
       "source": "Sala Insular de Teatro · agenda oficial",
       "error": "RuntimeError: Official venue agenda unavailable: HTTP 301"
     },
@@ -624,7 +632,7 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 203
+      "count": 237
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
@@ -699,6 +707,54 @@
       "municipality": "Arucas",
       "source_name": "Ayuntamiento de Arucas · agenda municipal",
       "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=T1RrNE5nPT0="
+    },
+    {
+      "id": 1871,
+      "title": "En Bici sin Edad",
+      "start": "2026-10-29",
+      "municipality": "Gáldar",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261029-0022/en-bici-sin-edad"
+    },
+    {
+      "id": 1868,
+      "title": "Ahora los suegros son ellos",
+      "start": "2026-10-30",
+      "municipality": "Santa Lucía de Tirajana",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261030-0089/ahora-los-suegros-son-ellos"
+    },
+    {
+      "id": 1869,
+      "title": "Ahora los suegros son ellos",
+      "start": "2026-10-30",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261030-0090/ahora-los-suegros-son-ellos"
+    },
+    {
+      "id": 1870,
+      "title": "Ahora los suegros son ellos",
+      "start": "2026-10-30",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261030-0091/ahora-los-suegros-son-ellos"
+    },
+    {
+      "id": 1862,
+      "title": "El gato con sombrero",
+      "start": "2026-10-31",
+      "municipality": "Santa Lucía de Tirajana",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261031-0038/el-gato-con-sombrero"
+    },
+    {
+      "id": 1863,
+      "title": "El gato con sombrero",
+      "start": "2026-10-31",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261031-0045/el-gato-con-sombrero"
     },
     {
       "id": 1369,
@@ -787,54 +843,6 @@
       "municipality": "Arucas",
       "source_name": "Ayuntamiento de Arucas · agenda municipal",
       "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd01qUT0="
-    },
-    {
-      "id": 1848,
-      "title": "Sesiones de baile con Gabriel Crowty",
-      "start": "2026-11-17",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261110-0009/sesiones-de-baile-con-gabriel-crowty"
-    },
-    {
-      "id": 1832,
-      "title": "El arte de edificarse",
-      "start": "2026-11-19",
-      "municipality": "Teror",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261119-0013/el-arte-de-edificarse"
-    },
-    {
-      "id": 1337,
-      "title": "El director",
-      "start": "2026-11-20",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261120-0048/el-director"
-    },
-    {
-      "id": 1821,
-      "title": "Club Kid",
-      "start": "2026-11-20",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261120-0064/club-kid"
-    },
-    {
-      "id": 1822,
-      "title": "Los juegos del hambre: Amanecer en la cosecha (ATMOS)",
-      "start": "2026-11-20",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261120-0020/los-juegos-del-hambre-amanecer-en-la-cosecha-atmos"
-    },
-    {
-      "id": 1823,
-      "title": "Los juegos del hambre: Amanecer en la cosecha (Screen X)",
-      "start": "2026-11-20",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261120-0021/los-juegos-del-hambre-amanecer-en-la-cosecha-screen-x"
     }
   ],
   "guidance": [
