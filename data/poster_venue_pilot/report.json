@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-12T23:55:38+00:00",
+  "checked_at": "2026-12-13T20:17:11+00:00",
   "checked": 10,
   "manual_verified": 0,
-  "vision_verified": 0,
-  "rejected": 0,
-  "api_calls": 0,
-  "usage_usd": 0.0,
-  "deferred": 165,
+  "vision_verified": 3,
+  "rejected": 7,
+  "api_calls": 20,
+  "usage_usd": 0.0058589,
+  "deferred": 156,
   "errors": []
 }

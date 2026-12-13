@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T23:21:42.573943+00:00",
+  "checked_at": "2026-12-13T20:16:14.139089+00:00",
   "mode": "api_fallback",
   "model": "gpt-6-luna",
   "api_key_configured": true,
@@ -21,19 +21,15 @@
           "error_type": "ValueError"
         }
       ]
-    },
-    {
-      "name": "Fiestas en honor a Nuestra Señora del Pilar en el barrio de Caserones Altos",
-      "pdf_url": "https://www.telde.es/wp-content/uploads/2026/10/caseronesaltos26.pdf",
-      "sha256": "e4816f361dcaf1ec43ff7b1bc42a47b4c017fa8d2845828c417e9803392e48b0",
-      "pages": 15,
-      "bytes": 2981599,
-      "inspected": []
     }
   ],
   "deferred_docs": [
     {
       "pdf_url": "https://www.telde.es/wp-content/uploads/2026/11/sangregorio26.pdf",
+      "reason": "completed_or_end_verified"
+    },
+    {
+      "pdf_url": "https://www.telde.es/wp-content/uploads/2026/10/caseronesaltos26.pdf",
       "reason": "completed_or_end_verified"
     }
   ],

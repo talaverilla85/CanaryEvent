@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-12",
+  "checked_on": "2026-12-13",
   "active_publication_islands": [
     "Gran Canaria"
   ],
@@ -87,9 +87,9 @@
       ],
       "status": "activo",
       "adapter": "island_eventon_agendas",
-      "found_last_run": 2,
+      "found_last_run": 1,
       "last_error": "",
-      "published_cards": 1,
+      "published_cards": 0,
       "has_live_connector": true
     },
     {
@@ -104,7 +104,7 @@
       "adapter": "island_eventon_agendas",
       "found_last_run": 1,
       "last_error": "",
-      "published_cards": 2,
+      "published_cards": 1,
       "has_live_connector": true
     },
     {

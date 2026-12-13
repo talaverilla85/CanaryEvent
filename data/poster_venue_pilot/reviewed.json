@@ -1633,6 +1633,88 @@
       "event_date": "2026-12-16",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6af6f6cade2adc3ebc3fa85c",
       "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261216-0009/cena-confraternizacion-de-mayores": {
+      "sha256": "dfd129f9f49e0969a4409eab0f37d2f9c276ce05c71b2da5225daa1c824a21c7",
+      "title": "Cena Confraternización de Mayores",
+      "event_date": "2026-12-16",
+      "status": "verified",
+      "verified": true,
+      "venue": "Sala Scala Gran Canaria",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-13",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1a6d031f545e370d38ac17"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261216-0010/almuerzo-navideno-para-mayores": {
+      "sha256": "c02d96258685ca5e6b1bbb08338d2c70383a60fa52867e37ce3ec65518314896",
+      "title": "Almuerzo navideño para mayores",
+      "event_date": "2026-12-16",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1bb4c61f545e370d38b0e2",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261217-0014/iii-mercado-de-la-ilustracion": {
+      "sha256": "42ded5ab09ded8224104eb1a9ce4f3fbc18c158e3f3eed816925f33158ade7cd",
+      "title": "III Mercado de la Ilustración",
+      "event_date": "2026-12-17",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b122cdf1f545e370d387a03",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261217-0015/masterclass-de-ilustracion-infantil": {
+      "sha256": "a9d63d3757b6acb9999673565067baf5cc0d7b8f4fe5bf9b418e4d0bfeafa6ab",
+      "title": "Masterclass de ilustración infantil",
+      "event_date": "2026-12-17",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b127a5b1f545e370d387bda",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261217-0017/concierto-de-navidad-de-la-escuela-municipal-de-musica": {
+      "sha256": "2b8e221bc8ca3b645b9d1e615740182cf43cd9df72245f358665ceeba68399c0",
+      "title": "Concierto de Navidad de la Escuela Municipal de Música",
+      "event_date": "2026-12-17",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b127a701f545e370d387bfc",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261217-0008/link-floyd-charade-you-are": {
+      "sha256": "cacf88ab780f885bdaaa68e764cbf22e3b4bffac9a3093ecb8fcfe2f63713923",
+      "title": "Link Floyd- Charade you are",
+      "event_date": "2026-12-17",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6af2d67bde2adc3ebc3f92cd",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261217-0018/nos-subimos-a-escena-por-navidad": {
+      "sha256": "bbc8e53b1ab5cec92091222526fd44d2e370d1b0ea4b7dc7f46bfa3ad6697ae1",
+      "title": "NOS SUBIMOS A ESCENA POR NAVIDAD",
+      "event_date": "2026-12-17",
+      "status": "verified",
+      "verified": true,
+      "venue": "Nuevo Teatro Viejo",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-13",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b18ced51f545e370d389758"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261217-0022/masterclass-de-ilustracion-con-adarucha": {
+      "sha256": "ebb65140d6fab4633bae9ceda080fb9c7a4b92e2ca3799aa2b918773d787283a",
+      "title": "Masterclass de ilustración con Adarucha",
+      "event_date": "2026-12-17",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1a6f551f545e370d38ac47",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261217-0023/taller-celebra-la-navidad-cocina-tu-tronco-navideno-y-aperitivos-navidenos": {
+      "sha256": "4d14559b5d2078a590a7a3fef4f0cf360f89fef3a772197749ffab2482d6f40c",
+      "title": "Taller ‘Celebra la Navidad: cocina tu tronco navideño y aperitivos navideños’",
+      "event_date": "2026-12-17",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1a635e1f545e370d38a762",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261217-0025/muestra-proyeccion-de-fotografias-arucas-en-la-senda-y-senderos-en-familia-2026": {
+      "sha256": "2b7c90a880d6f45b216c922ff38d4130ef4e9fa417fa60e4f7c0ebdfd7e91d3c",
+      "title": "MUESTRA - PROYECCIÓN DE FOTOGRAFÍAS. ARUCAS EN LA SENDA Y SENDEROS EN FAMILIA 2026",
+      "event_date": "2026-12-17",
+      "status": "verified",
+      "verified": true,
+      "venue": "Centro Municipal de Cultura",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-13",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1b71cb1f545e370d38afcf"
     }
   }
 }
