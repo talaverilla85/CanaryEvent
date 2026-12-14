@@ -1285,7 +1285,7 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1a07b11f545e370d38a457",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-14"
+      "retry_on": "2026-12-16"
     },
     "https://www.eventosgrancanaria.com/event/E-20261211-0031/spider-man-brand-new-day-screen-x": {
       "sha256": "d15b8cb4d9e4165da232e814b583e27b2b56ccc754b08ba44ec2c02a596727ed",
@@ -1480,7 +1480,7 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1a07b31f545e370d38a459",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-14"
+      "retry_on": "2026-12-16"
     },
     "https://www.eventosgrancanaria.com/event/E-20261213-0012/senderos-en-familia-dia-mundial-del-arbol": {
       "sha256": "c0f13546cf1a19b49353a1b65a5485f96a0afda8b8e94f7a3221bc6ce0ef4183",
@@ -1715,6 +1715,67 @@
       "method": "two_independent_visual_passes",
       "confirmed_on": "2026-12-13",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1b71cb1f545e370d38afcf"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0016/christmas-soul": {
+      "sha256": "328e718ef808ab762d20e147fd38a511601b8852cd53e55d037c218ca7d843ab",
+      "title": "CHRISTMAS & SOUL",
+      "event_date": "2026-12-18",
+      "status": "verified",
+      "verified": true,
+      "venue": "TEATRO MUNICIPAL JUAN RAMÓN JIMÉNEZ",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-14",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6af7cecade2adc3ebc3fabc9"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0018/concierto-solidario-de-navidad-2026-orquesta-filarmonica-de-gran-canaria": {
+      "sha256": "5c914e84b55c9bbffb910b6c67c6bc40354e962e910073de95344e02a966bef9",
+      "title": "Concierto Solidario de Navidad 2026 Orquesta Filarmónica de Gran Canaria",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6affb0b5de2adc3ebc3fcac4",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0019/donativos-fila-0-concierto-solidario-de-navidad-ofgc-2026": {
+      "sha256": "650023e315fd0c9bd9592e94d4972580d5b94ad2b8bf0da0dc89a579aa3a9672",
+      "title": "Donativos. Fila 0. Concierto Solidario de Navidad OFGC 2026",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6affb0b9de2adc3ebc3fcad4",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0021/lpa-bxmas-party": {
+      "sha256": "8d964b4b87b7b6f5a522f849f16f9f0e98fdedcb6824085dc8575bf3577fc97f",
+      "title": "LPA BXMAS PARTY",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1bb4de1f545e370d38b130",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0026/concierto-de-navidad-de-la-parranda-de-teror": {
+      "sha256": "e3689ab3a1e85451d6e8f0354262424a7d40eabee7fc89a1063995e5ab936190",
+      "title": "Concierto de Navidad de La Parranda de Teror",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1032381f545e370d3871e1",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0029/dj-fano-sanchez-lio-gordo": {
+      "sha256": "eeeb355b28073c448e88bbc2ed7fb30e8c228185e4e271c78831aa1e51cab58b",
+      "title": "DJ Fano Sánchez | Lío Gordo",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b10b4961f545e370d3873e7",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0031/dos-reinos-una-navidad": {
+      "sha256": "2aff6e35ac28406defe8886f2715c6130a40cd2d911cb4bc352633a089954a09",
+      "title": "Dos reinos, una Navidad",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b10b4981f545e370d3873eb",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0009/gran-canaria-big-band-matt-forbes": {
+      "event_date": "2026-12-18",
+      "title": "GRAN CANARIA BIG BAND & MATT FORBES",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6adb0d3e013a6268e07a8c01",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-16"
     }
   }
 }

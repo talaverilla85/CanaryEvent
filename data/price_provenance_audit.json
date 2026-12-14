@@ -1,39 +1,29 @@
 {
-  "checked_on": "2026-12-13T20:21:48.761561+00:00",
-  "total_events": 482,
-  "known_price_or_free": 110,
+  "checked_on": "2026-12-14T23:20:47.534638+00:00",
+  "total_events": 461,
+  "known_price_or_free": 104,
   "classification": {
-    "minimum_zero_ambiguous": 5,
     "contradictory_free": 11,
-    "minimum_positive": 78,
+    "minimum_positive": 75,
     "free": 6,
-    "fixed_positive": 10
+    "fixed_positive": 9,
+    "minimum_zero_ambiguous": 3
   },
   "known_by_source": {
-    "TuReservaOnline · agenda de Gran Canaria": 63,
     "El Corte Inglés Mesa y López · Mercado de Navidad": 1,
-    "Circuito de Artes Escénicas GC": 2,
-    "Ayuntamiento de Telde · Teldelandia 2026": 1,
-    "Portal oficial de Eventos Gran Canaria (Cabildo)": 19,
+    "TuReservaOnline · agenda de Gran Canaria": 58,
     "El Corte Inglés Mesa y López · Espectáculos de Navidad": 10,
+    "Circuito de Artes Escénicas GC": 1,
+    "Portal oficial de Eventos Gran Canaria (Cabildo)": 18,
     "EcoEntradas · Centro Municipal de Cultura de La Aldea": 1,
     "Ayuntamiento de Teror · programación del Auditorio": 4,
-    "Ayuntamiento de Ingenio": 4,
-    "Juventud Las Palmas de Gran Canaria": 2,
+    "Ayuntamiento de Ingenio": 5,
+    "Juventud Las Palmas de Gran Canaria": 3,
     "Ayuntamiento de Agüimes": 1,
     "Ayuntamiento de Agüimes · programación de teatros": 1,
     "Ayuntamiento de Agüimes · Teatro Cruce de Culturas": 1
   },
   "issues": [
-    {
-      "id": 471,
-      "title": "COPA HÍPICA SAN VICENTE 26/27 - CARRERA DE CABALLO",
-      "source": "TuReservaOnline · agenda de Gran Canaria",
-      "label": "Desde 0 €",
-      "free": 0,
-      "category": "minimum_zero_ambiguous",
-      "url": "https://www.tureservaonline.es/es/events/copa-hipica-san-vicente-2627-carrera-de-caballo"
-    },
     {
       "id": 1063,
       "title": "Mercado Navideño Las Palmas · Mesa y López",
@@ -42,15 +32,6 @@
       "free": 1,
       "category": "contradictory_free",
       "url": "https://www.centroscomerciales.elcorteingles.es/centroscomerciales/es/eci/centros/centro-comercial-jose-mesa-y-lopez/eventos/mercado-navideno-las-palmas"
-    },
-    {
-      "id": 1149,
-      "title": "COPA HÍPICA SAN VICENTE 26/27 - CARRERA DE CABALLO",
-      "source": "TuReservaOnline · agenda de Gran Canaria",
-      "label": "Desde 0 €",
-      "free": 0,
-      "category": "minimum_zero_ambiguous",
-      "url": "https://www.tureservaonline.es/es/events/copa-hipica-san-vicente-2627-carrera-de-caballo"
     },
     {
       "id": 1067,

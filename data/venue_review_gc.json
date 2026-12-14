@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T20:17:11+00:00",
-  "not_published": 238,
+  "updated_at": "2026-12-14T23:15:01+00:00",
+  "not_published": 223,
   "note": "Actividades sin recinto verificado: guardadas en SQLite para revisar el organizador; no se publican como planes completos.",
   "events": [
     {
@@ -160,18 +160,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1838,
-      "title": "Ratones al ataque: Operación Navidad",
-      "start": "2026-11-13",
-      "end": "2026-12-13",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261113-0047/ratones-al-ataque-operacion-navidad",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1839,
       "title": "Scrooge y los fantasmas de la navidad (ATMOS)",
       "start": "2026-11-13",
@@ -220,18 +208,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1861,
-      "title": "El gato con sombrero (ATMOS)",
-      "start": "2026-11-17",
-      "end": "2026-12-13",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261031-0027/el-gato-con-sombrero-atmos",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1832,
       "title": "El arte de edificarse",
       "start": "2026-11-19",
@@ -276,30 +252,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261123-0009/retazos-y-curiosidades-de-la-historia-del-sureste-ingenio-aguimes-1791-1942",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1814,
-      "title": "Telde teje ilusión y tradición esta Navidad",
-      "start": "2026-11-23",
-      "end": "2026-12-13",
-      "municipality": "Telde",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261123-0008/telde-teje-ilusion-y-tradicion-esta-navidad",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1815,
-      "title": "Hilos de ilusión en Navidad",
-      "start": "2026-11-23",
-      "end": "2026-12-13",
-      "municipality": "Telde",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261123-0013/hilos-de-ilusion-en-navidad",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -628,18 +580,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1525,
-      "title": "Gran Final de la Liga Nacional de Grafiti 2026",
-      "start": "2026-12-11",
-      "end": "2026-12-13",
-      "municipality": "Agüimes",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261211-0020/gran-final-de-la-liga-nacional-de-grafiti-2026",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1677,
       "title": "Navidad en Artenara 2026-2027",
       "start": "2026-12-11",
@@ -700,18 +640,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1543,
-      "title": "Feria Artesanal y Comercial Mercado Navideño 2026",
-      "start": "2026-12-12",
-      "end": "2026-12-13",
-      "municipality": "Moya",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261212-0017/feria-artesanal-y-comercial-mercado-navideno-2026",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1685,
       "title": "Navidad en Santa María de Guía: Nuevos actos y modificaciones",
       "start": "2026-12-12",
@@ -732,90 +660,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261212-0049/charlie-el-superperro-kids",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1551,
-      "title": "DJ Isma Heríquez | Barco a Venus, tributo a Mecano",
-      "start": "2026-12-13",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261213-0013/dj-isma-heriquez-barco-a-venus-tributo-a-mecano",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1561,
-      "title": "Tradicional Salida a Santa Lucía",
-      "start": "2026-12-13",
-      "end": null,
-      "municipality": "Firgas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261213-0007/tradicional-salida-a-santa-lucia",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1563,
-      "title": "Concierto de la SMVI «Fantasía Canaria»",
-      "start": "2026-12-13",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261213-0009/concierto-de-la-smvi-fantasia-canaria",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1652,
-      "title": "SWINGSTAR - CON ALMA",
-      "start": "2026-12-13",
-      "end": null,
-      "municipality": "Arucas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Ayuntamiento de Arucas · agenda municipal",
-      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd05qTT0=",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1688,
-      "title": "Concierto SwingStar: Con alma",
-      "start": "2026-12-13",
-      "end": null,
-      "municipality": "Arucas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261213-0016/concierto-swingstar-con-alma",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1716,
-      "title": "Navidad Infantil en Moya",
-      "start": "2026-12-13",
-      "end": null,
-      "municipality": "Moya",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261213-0017/navidad-infantil-en-moya",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1731,
-      "title": "Carreras de caballos",
-      "start": "2026-12-13",
-      "end": null,
-      "municipality": "Valleseco",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261213-0020/carreras-de-caballos",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -1008,18 +852,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261217-0008/link-floyd-charade-you-are",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1653,
-      "title": "NOS SUBIMOS A ESCENA POR NAVIDAD",
-      "start": "2026-12-17",
-      "end": null,
-      "municipality": "Arucas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Ayuntamiento de Arucas · agenda municipal",
-      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd05qVT0=",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -2268,18 +2100,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270128-0000/el-arte-de-edificarse-taller-de-desarrollo-personal",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1876,
-      "title": "TE TOCA. MOVING CONCERTS",
-      "start": "2027-01-28",
-      "end": "2027-01-29",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270128-0001/te-toca-moving-concerts",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
