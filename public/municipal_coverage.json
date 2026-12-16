@@ -22,7 +22,7 @@
         {
           "source": "Municipio · descubrimiento oficial · Agaete",
           "found": 0,
-          "error": ""
+          "error": "HTTPSConnectionPool(host='www.agaete.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agaete.es', port=443) at 0x7c330fc47170>, 'Connection to www.agaete.es timed out. (connect timeo"
         }
       ],
       "full_coverage_claim": false
@@ -88,7 +88,7 @@
       "source_health": [
         {
           "source": "Ayuntamiento de Arucas · agenda municipal",
-          "found": 16,
+          "found": 20,
           "error": ""
         }
       ],
@@ -125,9 +125,9 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 14,
+      "catalog_cards_total": 15,
       "municipal_cards_total": 2,
-      "other_sources_cards_total": 12,
+      "other_sources_cards_total": 13,
       "source_health": [
         {
           "source": "Ayuntamiento de Gáldar · Centro Cultural Guaires",
@@ -186,9 +186,9 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 232,
+      "catalog_cards_total": 233,
       "municipal_cards_total": 9,
-      "other_sources_cards_total": 223,
+      "other_sources_cards_total": 224,
       "source_health": [
         {
           "source": "Juventud Las Palmas de Gran Canaria",
@@ -248,9 +248,9 @@
       "original_connector_state": "conector_parcial_articulos_verificados",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial_articulos_contrastados",
-      "catalog_cards_total": 12,
+      "catalog_cards_total": 13,
       "municipal_cards_total": 1,
-      "other_sources_cards_total": 11,
+      "other_sources_cards_total": 12,
       "source_health": [],
       "full_coverage_claim": false
     },
@@ -331,9 +331,9 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 53,
+      "catalog_cards_total": 56,
       "municipal_cards_total": 36,
-      "other_sources_cards_total": 17,
+      "other_sources_cards_total": 20,
       "source_health": [
         {
           "source": "Ayuntamiento de Telde · fiestas y cultura 2026",

@@ -1839,6 +1839,85 @@
       "event_date": "2026-12-19",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b093fd11f545e370d384cf9",
       "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261216-0012/fiestas-de-la-navidad": {
+      "sha256": "aef834d8d774e37679278470092dadda76150531719577d2a5a96d748e101c6f",
+      "title": "Fiestas de la Navidad",
+      "event_date": "2026-12-16",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1fa4461f545e370d38b8e3",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261216-0013/presentacion-del-libro-las-metamorfosis-aka-el-asno-de-oro": {
+      "sha256": "94f6379daeab3cf5a8d409e280f0e176d6fdf755eecfc692cacfc90c26c52d9f",
+      "title": "Presentación del libro 'Las Metamorfosis' [AKA El asno de oro]",
+      "event_date": "2026-12-16",
+      "status": "verified",
+      "verified": true,
+      "venue": "Biblioteca Municipal Saulo Torón, Parque Arnao, Telde",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-16",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1fa9501f545e370d38b941"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261216-0016/audiciones-de-navidad-de-las-escuelas-artisticas-ciudad-de-guia": {
+      "sha256": "ac920de9688dbd423934895b9c5fbf36f552b1dbcae29dca25d47bc9555ab00d",
+      "title": "Audiciones de Navidad de las Escuelas Artísticas Ciudad de Guía",
+      "event_date": "2026-12-16",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b20fab61f545e370d38be56",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261216-0017/almuerzo-navideno-para-los-mayores-de-la-villa-de-moya": {
+      "sha256": "9fe47ea39c4049af39339c9ac8cc8568dd09b47f61f9f0fa10f934f58d932879",
+      "title": "Almuerzo navideño para los mayores de la Villa de Moya",
+      "event_date": "2026-12-16",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b2251431f545e370d38c158",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261216-0019/kakeru-efecto-cinema": {
+      "event_date": "2026-12-16",
+      "title": "Kakeru (Efecto Cinema)",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b21f4471f545e370d38bf44",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-18"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261216-0020/esta-navidad-abrimos-el-circulo-lomo-magullo": {
+      "sha256": "2fa5178796fda1b157d0f96c5d8c138ec8f8083944fdb547b2304a0ca04163b4",
+      "title": "¡Esta Navidad abrimos el círculo! - LOMO MAGULLO",
+      "event_date": "2026-12-16",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b21fee11f545e370d38c0ed",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261216-0022/los-favoritos-esfuerzo-minimo-oro-maximo": {
+      "sha256": "c235259411706a0c9bfc759b3dd1744130aec102a202b12e0c9568369b93df61",
+      "title": "LOS FAVORITOS. ESFUERZO MÍNIMO, ORO MÁXIMO",
+      "event_date": "2026-12-16",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b22094b1f545e370d38c115",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261217-0012/belen-de-plastilina": {
+      "sha256": "5144dbf0c05a3240f7897cbcda007495fbef1d1c168c307c364de6783ac8ecf1",
+      "title": "Belén de plastilina",
+      "event_date": "2026-12-17",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1ff63b1f545e370d38be07",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261217-0020/encuentro-navideno-el-tablero-solidario-2026": {
+      "sha256": "bbb2f5c3a6eb1f4e2afe3485ea05e2bcc7024cd2489eaaf955b1da2a2ae52327",
+      "title": "Encuentro Navideño El Tablero Solidario 2026",
+      "event_date": "2026-12-17",
+      "status": "verified",
+      "verified": true,
+      "venue": "Centro Cultural Carmelo Pérez Rodríguez",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-16",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1fbede1f545e370d38bda7"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261217-0024/presentacion-del-proyecto-parranda-el-cerrillal": {
+      "sha256": "f8dc172809a16790d4c992048e27354f6a405fd63048e922ae5d25e99f0637fd",
+      "title": "Presentación del proyecto Parranda El Cerrillal",
+      "event_date": "2026-12-17",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1ff8d41f545e370d38be1e",
+      "status": "reviewed_no_single_venue"
     }
   }
 }

@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-16T01:30:11+00:00",
+  "checked_at": "2026-12-16T16:17:30+00:00",
   "quality_counts": {
-    "publicados": 460,
-    "recintos_sin_verificar": 218,
+    "publicados": 466,
+    "recintos_sin_verificar": 239,
     "programas_y_fichas_por_revisar": 4,
-    "precios_sin_confirmar": 355,
-    "distancia_a_centro_municipal": 318,
-    "fuentes_con_error": 9,
+    "precios_sin_confirmar": 361,
+    "distancia_a_centro_municipal": 324,
+    "fuentes_con_error": 10,
     "duplicados_potenciales": 6
   },
   "sources": [
@@ -52,13 +52,13 @@
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
-      "estado": "error",
+      "estado": "operativa",
       "publicados": 28,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 28,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='cclasarenas.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='cclasare"
+      "fichas_leidas_en_esta_ejecucion": 26,
+      "error": ""
     },
     {
       "source": "El Corte Inglés Mesa y López · Mercado de Navidad",
@@ -107,8 +107,8 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 6,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.vivealisios.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.vivealisios.com', po"
+      "fichas_leidas_en_esta_ejecucion": 6,
+      "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
     },
     {
       "source": "LPA Cultura · agenda municipal oficial",
@@ -147,7 +147,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 19,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 15,
+      "fichas_leidas_en_esta_ejecucion": 10,
       "error": ""
     },
     {
@@ -172,13 +172,13 @@
     },
     {
       "source": "Teatro Cuyás · agenda oficial",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 31,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 31,
       "distancia_al_centro_municipal": 31,
-      "fichas_leidas_en_esta_ejecucion": 31,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "RuntimeError: Official venue robots.txt is unavailable"
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
@@ -188,7 +188,7 @@
       "precio_sin_confirmar": 7,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "RuntimeError: Official venue agenda unavailable: HTTP 301"
+      "error": "RuntimeError: Official venue robots.txt is unavailable"
     },
     {
       "source": "Festival Internacional de Música de Canarias · agenda oficial",
@@ -244,10 +244,10 @@
       "source": "Ayuntamiento de Arucas · agenda municipal",
       "estado": "operativa",
       "publicados": 0,
-      "recinto_sin_verificar": 14,
+      "recinto_sin_verificar": 18,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 16,
+      "fichas_leidas_en_esta_ejecucion": 20,
       "error": ""
     },
     {
@@ -282,13 +282,13 @@
     },
     {
       "source": "Municipio · descubrimiento oficial · Agaete",
-      "estado": "sin_resultados_en_esta_revision",
+      "estado": "error",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": ""
+      "error": "HTTPSConnectionPool(host='www.agaete.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agaete.es', port=443) at 0x7c330fc47170>, 'Connection to www.agaete.es timed out. (connect timeo"
     },
     {
       "source": "Municipio · descubrimiento oficial · Vega de San Mateo",
@@ -463,11 +463,11 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
-      "publicados": 75,
-      "recinto_sin_verificar": 200,
-      "precio_sin_confirmar": 56,
-      "distancia_al_centro_municipal": 45,
-      "fichas_leidas_en_esta_ejecucion": 14,
+      "publicados": 81,
+      "recinto_sin_verificar": 217,
+      "precio_sin_confirmar": 62,
+      "distancia_al_centro_municipal": 51,
+      "fichas_leidas_en_esta_ejecucion": 66,
       "error": ""
     },
     {
@@ -557,7 +557,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 15,
+      "fichas_leidas_en_esta_ejecucion": 17,
       "error": ""
     },
     {
@@ -587,22 +587,22 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 33,
+      "fichas_leidas_en_esta_ejecucion": 32,
       "error": ""
     }
   ],
   "reported_errors": [
     {
-      "source": "Centro Comercial Las Arenas · Club Arenillo",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='cclasarenas.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='cclasare"
+      "source": "Centro Comercial Alisios · Programación oficial",
+      "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
     },
     {
-      "source": "Centro Comercial Alisios · Programación oficial",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.vivealisios.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.vivealisios.com', po"
+      "source": "Teatro Cuyás · agenda oficial",
+      "error": "RuntimeError: Official venue robots.txt is unavailable"
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
-      "error": "RuntimeError: Official venue agenda unavailable: HTTP 301"
+      "error": "RuntimeError: Official venue robots.txt is unavailable"
     },
     {
       "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
@@ -611,6 +611,10 @@
     {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",
       "error": "Galdar calendar returned no future structured events"
+    },
+    {
+      "source": "Municipio · descubrimiento oficial · Agaete",
+      "error": "HTTPSConnectionPool(host='www.agaete.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agaete.es', port=443) at 0x7c330fc47170>, 'Connection to www.agaete.es timed out. (connect timeo"
     },
     {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
@@ -632,11 +636,11 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 200
+      "count": 217
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
-      "count": 14
+      "count": 18
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",

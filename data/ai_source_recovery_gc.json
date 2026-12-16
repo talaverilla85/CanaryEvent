@@ -1,6 +1,6 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-16T01:30:11+00:00",
+  "checked_at": "2026-12-16T16:17:30+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
@@ -35,7 +35,7 @@
     },
     {
       "source": "Centro Comercial Alisios · Programación oficial",
-      "trigger": "ConnectTimeout: HTTPSConnectionPool(host='www.vivealisios.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.vivealisios.com', po",
+      "trigger": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction",
       "status": "access_unavailable_no_bypass",
       "recovered": 0,
       "added": 0,
@@ -45,13 +45,23 @@
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
-      "trigger": "RuntimeError: Official venue agenda unavailable: HTTP 301",
+      "trigger": "RuntimeError: Official venue robots.txt is unavailable",
       "status": "access_unavailable_no_bypass",
       "recovered": 0,
       "added": 0,
       "changed": 0,
       "rejected": 0,
       "url": "https://salainsulardeteatro.com/agenda.html"
+    },
+    {
+      "source": "Teatro Cuyás · agenda oficial",
+      "trigger": "RuntimeError: Official venue robots.txt is unavailable",
+      "status": "access_unavailable_no_bypass",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0,
+      "url": "https://teatrocuyas.com/programacion/"
     },
     {
       "source": "Ayuntamientos · actos individualmente contrastados",
@@ -81,8 +91,8 @@
       "rejected": 0
     },
     {
-      "source": "Centro Comercial Las Arenas · Club Arenillo",
-      "trigger": "ConnectTimeout: HTTPSConnectionPool(host='cclasarenas.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='cclasare",
+      "source": "Municipio · descubrimiento oficial · Agaete",
+      "trigger": "HTTPSConnectionPool(host='www.agaete.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agaete.es', port=443) at 0x7c330fc47170>, 'Connection to www.agaete.es timed out. (connect timeo",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,
