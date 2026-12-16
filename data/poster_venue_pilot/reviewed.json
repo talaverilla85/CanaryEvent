@@ -1775,7 +1775,70 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6adb0d3e013a6268e07a8c01",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-16"
+      "retry_on": "2026-12-18"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0013/taller-sobre-educacion-canina-como-jugar-con-mi-perro": {
+      "sha256": "fee3671ccc428a4ac7b13a39fe512f7edf450edd1bcaafc157962f0448205d24",
+      "title": "Taller sobre educación canina “¿Cómo Jugar con mi perro?",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aec78bf53caa8798568e07d",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0014/concierto-solidario-de-navidad-2026-a-beneficio-de-felices-con-narices": {
+      "sha256": "946d2b19dd3e8720e9c147e24349472a0dbf4addaa3e95a94b2cb0dbe4f41b8c",
+      "title": "Concierto Solidario de Navidad 2026 a beneficio de Felices con Narices",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aec7fb153caa8798568e529",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0015/charade-you-are": {
+      "sha256": "cacf88ab780f885bdaaa68e764cbf22e3b4bffac9a3093ecb8fcfe2f63713923",
+      "title": "Charade you are",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6af2d67bde2adc3ebc3f92cd",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0036/navidades-por-el-mundo": {
+      "sha256": "de9b24981371078aa6d81ae8d09df894c428a683fb6bdad52e897eaf9fb70724",
+      "title": "NAVIDADES POR EL MUNDO",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b18ced91f545e370d389760",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0044/visita-cultural-a-galdar-para-mayores": {
+      "sha256": "e2ff9cc0afaa11b73accea4cc1443a95aa029b4b2efc781ea65f53b5653181d4",
+      "title": "Visita cultural a Gáldar para mayores",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1bb4c81f545e370d38b0e9",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0045/masterclass-con-bruno-lanzarote": {
+      "sha256": "1056b3a35d4d616a8c75982afe8e4d7370937280e61ae74d0738938c87ac4efa",
+      "title": "Masterclass con Bruno Lanzarote",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1bb4cf1f545e370d38b0fb",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261219-0012/jornada-de-laser-combat": {
+      "sha256": "e9aa10805a2c8290889e45c3ba7b3123c63843f9a51f80ff3041267a50f27f77",
+      "title": "Jornada de Láser Combat",
+      "event_date": "2026-12-19",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aec78bd53caa8798568e075",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261219-0014/guiaverso-2026-encuentro-de-juegos-de-mesa-y-rol": {
+      "sha256": "e1bac8dd5a84060ec2126ea80ff71735ccc74473ea4204f7ba91b5fb76001ab3",
+      "title": "GUIAVERSO 2026 – Encuentro de Juegos de Mesa y Rol",
+      "event_date": "2026-12-19",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b041967de2adc3ebc3fded6",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261219-0016/ruta-de-belenes-de-guia": {
+      "sha256": "3d4d0b84c5a1463858d14feabb5b96c5f3ddc0761a3efe8bd875b1cacbf1914a",
+      "title": "Ruta de Belenes de Guía",
+      "event_date": "2026-12-19",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b093fd11f545e370d384cf9",
+      "status": "reviewed_no_single_venue"
     }
   }
 }

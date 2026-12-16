@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T23:15:01+00:00",
+  "updated_at": "2026-12-16T01:30:11+00:00",
   "note": "Fichas pendientes de desglose o sin un evento identificable; no publicarlas como planes.",
   "pending_programs": [
     {
@@ -23,16 +23,6 @@
       "reason": "Programa con varias actividades: desglosar por fecha, hora y recinto"
     },
     {
-      "id": 1011,
-      "title": "«TALLER DE CORONAS DE ADVIENTO Y CENTROS NAVIDEÑOS.»",
-      "start": "2026-12-01T09:30:00",
-      "end": "2026-12-15",
-      "municipality": "Santa Brígida",
-      "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "source_url": "https://eventos.santabrigida.es/eventos/taller-de-coronas-de-adviento-y-centros-navidenos/",
-      "reason": "Acceso al público general condicionado a plazas para socios, sin disponibilidad confirmada"
-    },
-    {
       "id": 1715,
       "title": "Programación de Navidad en Agüimes",
       "start": "2026-12-09",
@@ -40,16 +30,6 @@
       "municipality": "Agüimes",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261209-0016/programacion-de-navidad-en-aguimes",
-      "reason": "Programa con varias actividades: desglosar por fecha, hora y recinto"
-    },
-    {
-      "id": 1674,
-      "title": "Programación de Navidad en Mogán (Actos del 10 al 15 de diciembre)",
-      "start": "2026-12-10",
-      "end": "2026-12-15",
-      "municipality": "Mogán",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261210-0032/programacion-de-navidad-en-mogan-actos-del-10-al-15-de-diciembre",
       "reason": "Programa con varias actividades: desglosar por fecha, hora y recinto"
     }
   ],

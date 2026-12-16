@@ -1,6 +1,6 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-14T23:15:01+00:00",
+  "checked_at": "2026-12-16T01:30:11+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
@@ -35,7 +35,7 @@
     },
     {
       "source": "Centro Comercial Alisios · Programación oficial",
-      "trigger": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction",
+      "trigger": "ConnectTimeout: HTTPSConnectionPool(host='www.vivealisios.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.vivealisios.com', po",
       "status": "access_unavailable_no_bypass",
       "recovered": 0,
       "added": 0,
@@ -64,7 +64,7 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "trigger": "ValueError; ValueError; ValueError",
+      "trigger": "ValueError",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,
@@ -74,6 +74,15 @@
     {
       "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
       "trigger": "HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'",
+      "status": "source_requires_configuration",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0
+    },
+    {
+      "source": "Centro Comercial Las Arenas · Club Arenillo",
+      "trigger": "ConnectTimeout: HTTPSConnectionPool(host='cclasarenas.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='cclasare",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,

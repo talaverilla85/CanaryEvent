@@ -1,84 +1,84 @@
 {
-  "checked_on": "2026-12-14",
+  "checked_on": "2026-12-16",
   "scope": "Gran Canaria (official candidate links only)",
   "no_auto_publication": true,
   "inspected": [
     {
-      "municipality": "San Bartolomé de Tirajana",
+      "municipality": "Agaete",
       "outcome": "ok",
       "links": 0
     },
     {
-      "municipality": "Santa Lucía de Tirajana",
-      "outcome": "needs_review",
-      "error_type": "SSLError",
-      "links": 0
-    },
-    {
-      "municipality": "Santa María de Guía",
-      "outcome": "needs_review",
-      "error_type": "RuntimeError",
-      "links": 0
-    },
-    {
-      "municipality": "Telde",
-      "outcome": "ok",
-      "links": 12
-    },
-    {
-      "municipality": "Teror",
-      "outcome": "needs_review",
-      "error_type": "RuntimeError",
-      "links": 0
-    },
-    {
-      "municipality": "Valleseco",
+      "municipality": "Artenara",
       "outcome": "ok",
       "links": 0
     },
     {
-      "municipality": "Valsequillo",
-      "outcome": "needs_review",
-      "error_type": "RuntimeError",
-      "links": 0
-    },
-    {
-      "municipality": "Vega de San Mateo",
+      "municipality": "Firgas",
       "outcome": "ok",
       "links": 3
+    },
+    {
+      "municipality": "Gáldar",
+      "outcome": "ok",
+      "links": 6
+    },
+    {
+      "municipality": "La Aldea de San Nicolás",
+      "outcome": "needs_review",
+      "error_type": "ConnectTimeout",
+      "links": 0
+    },
+    {
+      "municipality": "Las Palmas de Gran Canaria",
+      "outcome": "needs_review",
+      "error_type": "RuntimeError",
+      "links": 0
+    },
+    {
+      "municipality": "Mogán",
+      "outcome": "needs_review",
+      "error_type": "RuntimeError",
+      "links": 0
+    },
+    {
+      "municipality": "Moya",
+      "outcome": "needs_review",
+      "error_type": "PermissionError",
+      "links": 0
     }
   ],
   "scan_state": {
     "Agaete": {
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-16",
       "outcome": "ok"
     },
     "Artenara": {
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-16",
       "outcome": "ok"
     },
     "Firgas": {
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-16",
       "outcome": "ok"
     },
     "Gáldar": {
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-16",
       "outcome": "ok"
     },
     "La Aldea de San Nicolás": {
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-16",
       "outcome": "needs_review"
     },
     "Las Palmas de Gran Canaria": {
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-16",
       "outcome": "needs_review"
     },
     "Mogán": {
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-16",
       "outcome": "needs_review"
     },
     "Moya": {
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-16",
       "outcome": "needs_review"
     },
     "San Bartolomé de Tirajana": {
@@ -114,8 +114,89 @@
       "outcome": "ok"
     }
   },
-  "candidate_count": 95,
+  "candidate_count": 96,
   "leads": [
+    {
+      "url": "https://www.galdar.es/mercado/",
+      "label": "Mercado Municipal \"La Recova\"",
+      "kind": "unverified_official_link",
+      "municipality": "Gáldar",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-16",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.galdar.es/galdar-celebrara-el-festival-garbeo-a-lo-cubano-con-trece-horas-de-musica-y-cultura-cubana-dentro-del-carnaval-2027/",
+      "label": "Cultura y Fiestas 14 de diciembre de 2026 Gáldar celebrará el Festival Garbeo a lo Cubano con trece horas de música y cultura cubana dentro del Carnaval 2027",
+      "kind": "unverified_official_link",
+      "municipality": "Gáldar",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.galdar.es/eventos/",
+      "label": "Agenda de Eventos",
+      "kind": "unverified_official_link",
+      "municipality": "Gáldar",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-16",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.galdar.es/el-museo-agaldar-celebra-una-noche-de-navidad-con-talleres-musica-y-visitas-guiadas/",
+      "label": "Museos 11 de diciembre de 2026 El Museo Agáldar celebra una ‘Noche de Navidad’ con talleres, música y visitas guiadas",
+      "kind": "unverified_official_link",
+      "municipality": "Gáldar",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.galdar.es/culturayfiestas/#ert_pane1-1",
+      "label": "Festejos",
+      "kind": "unverified_official_link",
+      "municipality": "Gáldar",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-16",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.galdar.es/bandamunicipal/",
+      "label": "Banda Municipal de Música",
+      "kind": "unverified_official_link",
+      "municipality": "Gáldar",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-16",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.villadefirgas.es/events/taller-de-teatro/",
+      "label": "TALLER DE TEATRO",
+      "kind": "unverified_official_link",
+      "municipality": "Firgas",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-16",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.villadefirgas.es/events/categories/festival/",
+      "label": "Festival",
+      "kind": "unverified_official_link",
+      "municipality": "Firgas",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-16",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.villadefirgas.es/events/categories/casa-cultura/",
+      "label": "Casa Cultura",
+      "kind": "unverified_official_link",
+      "municipality": "Firgas",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-16",
+      "publication_status": "not_an_event"
+    },
     {
       "url": "https://vegadesanmateo.es/areas/patrimonio-cultural-e-historico",
       "label": "Patrimonio Cultural e Histórico",
@@ -252,83 +333,11 @@
       "publication_status": "not_an_event"
     },
     {
-      "url": "https://www.galdar.es/mercado/",
-      "label": "Mercado Municipal \"La Recova\"",
-      "kind": "unverified_official_link",
-      "municipality": "Gáldar",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-13",
-      "publication_status": "not_an_event"
-    },
-    {
       "url": "https://www.galdar.es/galdar-celebra-una-nueva-edicion-del-mercado-agricola-este-domingo-13-de-diciembre/",
       "label": "Desarrollo Socioeconómico 11 de diciembre de 2026 Gáldar celebra una nueva edición del Mercado Agrícola este domingo 13 de diciembre",
       "kind": "unverified_official_link",
       "municipality": "Gáldar",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-13",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.galdar.es/eventos/",
-      "label": "Agenda de Eventos",
-      "kind": "unverified_official_link",
-      "municipality": "Gáldar",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-13",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.galdar.es/el-museo-agaldar-celebra-una-noche-de-navidad-con-talleres-musica-y-visitas-guiadas/",
-      "label": "Museos 11 de diciembre de 2026 El Museo Agáldar celebra una ‘Noche de Navidad’ con talleres, música y visitas guiadas",
-      "kind": "unverified_official_link",
-      "municipality": "Gáldar",
-      "first_seen": "2026-12-12",
-      "last_seen": "2026-12-13",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.galdar.es/culturayfiestas/#ert_pane1-1",
-      "label": "Festejos",
-      "kind": "unverified_official_link",
-      "municipality": "Gáldar",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-13",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.galdar.es/bandamunicipal/",
-      "label": "Banda Municipal de Música",
-      "kind": "unverified_official_link",
-      "municipality": "Gáldar",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-13",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.villadefirgas.es/events/taller-de-teatro/",
-      "label": "TALLER DE TEATRO",
-      "kind": "unverified_official_link",
-      "municipality": "Firgas",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-13",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.villadefirgas.es/events/categories/festival/",
-      "label": "Festival",
-      "kind": "unverified_official_link",
-      "municipality": "Firgas",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-13",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.villadefirgas.es/events/categories/casa-cultura/",
-      "label": "Casa Cultura",
-      "kind": "unverified_official_link",
-      "municipality": "Firgas",
-      "first_seen": "2026-10-27",
       "last_seen": "2026-12-13",
       "publication_status": "not_an_event"
     },
