@@ -1918,6 +1918,84 @@
       "event_date": "2026-12-17",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1ff8d41f545e370d38be1e",
       "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261217-0029/presentacion-de-mubea-gran-canaria": {
+      "event_date": "2026-12-17",
+      "title": "Presentación de MUBEA Gran Canaria",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1fa9541f545e370d38b94d",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-19"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261217-0033/presentacion-del-libro-el-sueno-de-majela-el-sistema-de-luz": {
+      "sha256": "e96d65cd692754722de010d427376da0d8dc0c1b3ebd1d09571ff5e7cb158a11",
+      "title": "Presentación del libro «El sueño de Majela. El sistema de luz»",
+      "event_date": "2026-12-17",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b20fab01f545e370d38be40",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261217-0034/bodas-de-sangre": {
+      "sha256": "4425d3725919aa50523c66ff9c98601c24dbf07a8122f454744ac0c1fb86a7f9",
+      "title": "Bodas de sangre",
+      "event_date": "2026-12-17",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b21d8111f545e370d38bf38",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261217-0043/vengadores-doomsday": {
+      "event_date": "2026-12-17",
+      "title": "Vengadores: Doomsday",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b2345b21f545e370d38c39a",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-19"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261217-0045/vengadores-doomsday-infinity-vision": {
+      "event_date": "2026-12-17",
+      "title": "Vengadores: Doomsday (Infinity Vision)",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b2345b21f545e370d38c39a",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-19"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261217-0047/vengadores-doomsday": {
+      "event_date": "2026-12-17",
+      "title": "Vengadores: Doomsday",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b2345b21f545e370d38c39a",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-19"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261217-0049/voces-que-encienden-la-navidad-ii-encuentro-de-coros-donna-voce": {
+      "sha256": "614d081aa9d671ceb05a842adfd4cb4c7bee7e6f475215c180ed993de7ce0f66",
+      "title": "VOCES QUE ENCIENDEN LA NAVIDAD - II ENCUENTRO DE COROS DONNA VOCE",
+      "event_date": "2026-12-17",
+      "status": "verified",
+      "verified": true,
+      "venue": "Iglesia de San Juan Bautista, Arucas",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-17",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b235aca1f545e370d38c3ec"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261217-0050/ronda-de-navidad-por-la-orquesta-de-guitarras-kitaro-de-las-escuelas-artcisticas-municipales": {
+      "sha256": "d7d7e04f0a5f0804c9016453e4508ddbd305df40a349702044ede56b9979916a",
+      "title": "RONDA DE NAVIDAD POR LA ORQUESTA DE GUITARRAS KÍTARO DE LAS ESCUELAS ARTÇISTICAS MUNICIPALES",
+      "event_date": "2026-12-17",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b235acd1f545e370d38c3f5",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0027/reposteria-navidena": {
+      "sha256": "1a536f52ea188372e7510a4383aa449073d0ef69ab5134fbdd260d1e79c2fe47",
+      "title": "Repostería navideña",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1ff5e51f545e370d38be01",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0028/belen-de-plastilina": {
+      "sha256": "5144dbf0c05a3240f7897cbcda007495fbef1d1c168c307c364de6783ac8ecf1",
+      "title": "Belén de plastilina",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1ff63b1f545e370d38be07",
+      "status": "reviewed_no_single_venue"
     }
   }
 }

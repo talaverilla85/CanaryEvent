@@ -1,15 +1,27 @@
 {
-  "checked_at": "2026-12-16T16:17:30+00:00",
-  "checked": 9,
+  "checked_at": "2026-12-17T11:53:52+00:00",
+  "checked": 6,
   "manual_verified": 0,
-  "vision_verified": 2,
-  "rejected": 7,
-  "api_calls": 18,
-  "usage_usd": 0.0047388,
-  "deferred": 149,
+  "vision_verified": 1,
+  "rejected": 5,
+  "api_calls": 12,
+  "usage_usd": 0.0034745,
+  "deferred": 153,
   "errors": [
     {
-      "event_id": 1970,
+      "event_id": 1973,
+      "error_type": "ValueError"
+    },
+    {
+      "event_id": 1991,
+      "error_type": "ValueError"
+    },
+    {
+      "event_id": 1992,
+      "error_type": "ValueError"
+    },
+    {
+      "event_id": 1993,
       "error_type": "ValueError"
     }
   ]

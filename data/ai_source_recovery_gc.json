@@ -1,6 +1,6 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-16T16:17:30+00:00",
+  "checked_at": "2026-12-17T11:53:52+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
@@ -45,23 +45,13 @@
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
-      "trigger": "RuntimeError: Official venue robots.txt is unavailable",
+      "trigger": "RuntimeError: Official venue agenda unavailable: HTTP 301",
       "status": "access_unavailable_no_bypass",
       "recovered": 0,
       "added": 0,
       "changed": 0,
       "rejected": 0,
       "url": "https://salainsulardeteatro.com/agenda.html"
-    },
-    {
-      "source": "Teatro Cuyás · agenda oficial",
-      "trigger": "RuntimeError: Official venue robots.txt is unavailable",
-      "status": "access_unavailable_no_bypass",
-      "recovered": 0,
-      "added": 0,
-      "changed": 0,
-      "rejected": 0,
-      "url": "https://teatrocuyas.com/programacion/"
     },
     {
       "source": "Ayuntamientos · actos individualmente contrastados",
@@ -74,7 +64,7 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "trigger": "ValueError",
+      "trigger": "ValueError; ValueError; ValueError; ValueError",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,
@@ -84,15 +74,6 @@
     {
       "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
       "trigger": "HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'",
-      "status": "source_requires_configuration",
-      "recovered": 0,
-      "added": 0,
-      "changed": 0,
-      "rejected": 0
-    },
-    {
-      "source": "Municipio · descubrimiento oficial · Agaete",
-      "trigger": "HTTPSConnectionPool(host='www.agaete.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agaete.es', port=443) at 0x7c330fc47170>, 'Connection to www.agaete.es timed out. (connect timeo",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,
