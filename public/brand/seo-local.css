@@ -174,3 +174,13 @@ h2{font:800 clamp(24px,3.4vw,36px)/1.15 'Outfit',sans-serif;letter-spacing:-.9px
 
 /* Market calendars show the organizer’s opening-hour information on the card. */
 .market-details{font-size:.875rem;line-height:1.55;color:#425b5f;margin:.4rem 0 .7rem;overflow-wrap:anywhere}
+
+/* Evergreen island agenda: compact, crawlable intent links and expandable municipality/category choices. */
+.island-guide details{margin-top:11px;border:1px solid #dce8e7;background:#fff;border-radius:11px;padding:12px 14px}
+.island-guide summary{color:#104b64;font-weight:800;font-size:13px;cursor:pointer;line-height:1.45}
+.island-guide details[open] summary{margin-bottom:11px}
+.island-guide .towns{gap:7px}
+.island-guide .towns a{font-size:12px;padding:9px 12px;color:#104b64;overflow-wrap:anywhere;white-space:normal}
+.island-guide .towns small{font-size:11px;font-weight:500;white-space:nowrap;color:#44616d}
+.island-guide .island-guide-actions{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0 0}
+.island-guide-actions a{font-weight:800;color:#104b64}
