@@ -346,6 +346,12 @@ def _build(title, day, start, end, category):
         "Consulta el programa original del organizador para condiciones, "
         "posibles cambios de horario y requisitos de acceso."
     )
+    # Explicit cancellation from the organiser's updated web programme,
+    # checked 2026-12-18; keep the same identity so upsert withdraws it.
+    cancelled = (day == "2026-12-20" and start == "18:00"
+                 and title == "Actuación musical del British School de Maspalomas")
+    if cancelled:
+        details += " Cancelada según la actualización del organizador del 18/12/2026."
     return {
         "title": title + " · Navidad en Mogán Mall",
         "start": begins.isoformat(timespec="seconds"),
@@ -359,7 +365,7 @@ def _build(title, day, start, end, category):
         "source_name": NAME,
         "source_url": OFFICIAL_PDF,
         "organizer_url": OFFICIAL_PAGE,
-        "status": "approved",
+        "status": "cancelled" if cancelled else "approved",
         "image_url": OFFICIAL_IMAGE,
         "image_alt": "Imagen oficial de la agenda navideña 2026 de Mogán Mall",
         "image_origin": OFFICIAL_PDF,

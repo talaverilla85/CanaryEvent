@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import { officialPosterUrl, pageForKey, renderLanding } from '../lib/seo-pages.js';
 import {renderEventPage} from '../lib/event-seo.js';
-import {renderMallPage, mallPageForSlug, renderMallSitemap} from '../lib/mall-seo.js';
+import {renderMallPage, mallPageForSlug, renderMallSitemap, isCancelledMoganSession} from '../lib/mall-seo.js';
 
 const pdf='https://drive.google.com/file/d/1VxOoS5Y20SZCoFPqLlxEgPCHIkk9YT3v/view';
 const image='https://drive.google.com/thumbnail?id=1VxOoS5Y20SZCoFPqLlxEgPCHIkk9YT3v&sz=w640';
@@ -63,4 +63,23 @@ test('front-end PWA recognizes exactly the Mogán Mall official PDF source and d
   assert.match(html,/url\.href===moganImage/);
   assert.match(html,/e\.image_origin===moganPdf/);
   assert.match(html,/e\.source_name==='Centro Comercial Mogán Mall · Agenda de Navidad 2026'/);
+});
+
+test('current Mogán Christmas highlights exclude the cancelled school show and preserve the other concert',()=>{
+ const cancelled=e(2020,'Actuación musical del British School de Maspalomas','2026-12-20T18:00:00');
+ const keep=e(2021,'Concierto familiar Gran Canaria Brass Connection','2026-12-20T19:00:00');
+ const rink={...e(2022,'Pista de hielo sintético de Navidad','2026-12-22T12:00:00'),end:'2027-01-06T20:00:00'};
+ const fountain=e(2023,'Show de la fuente especial de Navidad','2026-12-19T20:00:00');
+ const kings=e(2024,'Gran visita de los Reyes Magos de Oriente','2027-01-04T17:30:00');
+ assert.equal(isCancelledMoganSession(cancelled),true);
+ assert.equal(isCancelledMoganSession({...cancelled,source_name:'Otro centro'}),false);
+ assert.equal(isCancelledMoganSession({...cancelled,start:'2027-12-20T18:00:00'}),false);
+ const result=renderMallPage('mogan-mall',[...entries,cancelled,keep,rink,fountain,kings],{today:'2026-12-18'});
+ assert.match(result.html,/Actividades destacadas y cómo llegar/);
+ assert.match(result.html,/12:00–20:00/);
+ assert.match(result.html,/https:\/\/moganmall.com\/navidad\//);
+ assert.doesNotMatch(result.html,/href="\/evento\/2020"/);
+ assert.match(result.html,/href="\/evento\/2021"/);
+ assert.match(result.html,/se ha suspendido la actuación del British School/);
+ assert.match(result.html,/Navidad en Mogán Mall 2026–2027 \| Horarios y actividades/);
 });

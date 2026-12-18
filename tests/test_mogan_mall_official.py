@@ -73,6 +73,14 @@ class MoganMallProgrammeTests(unittest.TestCase):
         self.assertEqual(rink[0]["end"], "2027-01-06T20:00:00")
         self.assertIn("Abierta de 12:00 a 20:00 h", rink[0]["details"])
 
+    def test_cancellation_keeps_identity_and_other_concert_approved(self):
+        rows = source.verified_entries(dt.date(2026, 12, 18))
+        school = next(e for e in rows if "British School" in e["title"])
+        self.assertEqual(school["status"], "cancelled")
+        self.assertEqual(school["start"], "2026-12-20T18:00:00")
+        brass = next(e for e in rows if "Brass Connection" in e["title"])
+        self.assertEqual(brass["status"], "approved")
+
     def test_past_programmes_and_other_years_never_recycled(self):
         self.assertEqual(source.verified_entries(dt.date(2026, 11, 1)), [])
         self.assertEqual(source.verified_entries(dt.date(2027, 1, 7)), [])
