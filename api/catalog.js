@@ -1,7 +1,7 @@
 import { db } from '../lib/admin-auth.js';
 import { pageForKey, renderLanding, renderIntentSitemap, upcomingEvents } from '../lib/seo-pages.js';
 import { parseEventId, eventPageRemoved, renderEventPage, renderEventSitemap, priorityEventLinks } from '../lib/event-seo.js';
-import { renderMallPage, renderMallSitemap, mallNavigationLinks } from '../lib/mall-seo.js';
+import { renderMallPage, renderMallSitemap, mallNavigationLinks, isCancelledMoganSession } from '../lib/mall-seo.js';
 export default async function handler(req,res) {
   const pageKey = typeof req.query?.page === 'string' ? req.query.page : '';
   const seoPage = pageForKey(pageKey);
@@ -47,7 +47,7 @@ export default async function handler(req,res) {
         return res.status(308).end();
       }
       const event={...record.payload,id:Number(record.id)};
-      if(eventPageRemoved(event,record.active)){
+      if(isCancelledMoganSession(event)||eventPageRemoved(event,record.active)){
         res.setHeader('X-Robots-Tag','noindex');
         res.setHeader('Cache-Control','no-store');
         res.setHeader('Content-Type','text/html; charset=utf-8');
@@ -76,7 +76,7 @@ export default async function handler(req,res) {
         details:row.details_override??row.payload.details,
         venue:row.venue_override??row.payload.venue
       }));
-      const xml=renderEventSitemap(events);
+      const xml=renderEventSitemap(events.filter(e=>!isCancelledMoganSession(e)));
       res.setHeader('Content-Type','application/xml; charset=utf-8');
       res.setHeader('Cache-Control','public, s-maxage=300, stale-while-revalidate=600');
       return res.status(200).end(req.method==='HEAD'?'':xml);
@@ -96,7 +96,7 @@ export default async function handler(req,res) {
         AND (campaign_ends_at IS NULL OR campaign_ends_at>=((now() AT TIME ZONE 'Atlantic/Canary')::date))
       ORDER BY start,id LIMIT 250`
     ]);
-    const events=rows.map(({payload,...o})=>{
+    const events=rows.filter(({payload})=>!isCancelledMoganSession(payload)).map(({payload,...o})=>{
       const e={...payload};
       for(const [source,dest] of [['title_override','title'],['details_override','details'],
         ['venue_override','venue'],['price_override','price'],['category_override','category']])
