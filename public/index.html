@@ -2078,7 +2078,7 @@ body::before{height:5px;position:fixed;z-index:40}
   <h2 id="dpLocalSeoTitle" style="font-size:21px;line-height:1.3;margin:0 0 8px;color:#183831">Explora planes por municipio</h2>
   <p style="font-size:13px;color:#697d70;margin:0 0 14px">Encuentra próximos eventos y actividades en Gran Canaria.</p>
   <nav aria-label="Agendas de Gran Canaria" style="display:flex;flex-wrap:wrap;gap:9px">
-    <a href="/que-hacer-en-gran-canaria" style="background:#fff;border:1px solid #d9e6d9;border-radius:100px;padding:8px 12px;font-size:12px;font-weight:700">Gran Canaria</a>
+    <a href="/que-hacer-en-gran-canaria" style="background:#fff;border:1px solid #d9e6d9;border-radius:100px;padding:8px 12px;font-size:12px;font-weight:700">Eventos en Gran Canaria</a>
     <a href="/eventos-en-las-palmas-de-gran-canaria" style="background:#fff;border:1px solid #d9e6d9;border-radius:100px;padding:8px 12px;font-size:12px;font-weight:700">Las Palmas</a>
     <a href="/que-hacer-en-ingenio" style="background:#fff;border:1px solid #d9e6d9;border-radius:100px;padding:8px 12px;font-size:12px;font-weight:700">Ingenio</a>
     <a href="/eventos-en-telde" style="background:#fff;border:1px solid #d9e6d9;border-radius:100px;padding:8px 12px;font-size:12px;font-weight:700">Telde</a>
@@ -3087,6 +3087,18 @@ function discardOutdatedFeaturedPreview(){
   preview.remove();
  }
 }
+// Read only explicit, allowlisted agenda fragments from the public SEO hub.
+// A fragment opens the existing filters without creating alternate indexable URLs.
+function readAgendaLink(hash, places, categories) {
+ const params=new URLSearchParams(String(hash||'').replace(/^#/,''));
+ if(params.get('agenda')!=='1')return null;
+ const municipality=params.get('municipio')||'';
+ const category=params.get('categoria')||'';
+ const when=params.get('cuando')||'all';
+ return {municipality:Object.hasOwn(places,municipality)?municipality:'',
+  category:categories.some(c=>c[0]===category&&category!=='all')?category:'',
+  when:['all','today','tomorrow','weekend','week'].includes(when)?when:'all'};
+}
 function init(){
  // Show the festive shortcut only October–10 January (Canary date), without
  // leaving a Christmas chip in the everyday search after the season ends.
@@ -3142,6 +3154,15 @@ function init(){
  };
  $('newEventDismiss').onclick=markNewEventsSeen;
  $('loadMoreBtn').onclick=()=>{state.visibleLimit+=24;render()};const m=localStorage.getItem('plangc_municipio');if(m&&PLACES[m]){state.origin=PLACES[m];state.originName=m;state.municipality=m;state.geoManualOverride=true;$('locationName').textContent=m}
+ const agendaLink=readAgendaLink(location.hash,PLACES,CATS);
+ if(agendaLink){
+  state.island='Gran Canaria';state.when=agendaLink.when;
+  state.categories=new Set(agendaLink.category?[agendaLink.category]:[]);
+  state.municipality=agendaLink.municipality;state.origin=state.municipality?PLACES[state.municipality]:null;
+  state.originName=state.municipality||'Toda Gran Canaria';state.geoManualOverride=true;
+  $('locationName').textContent=state.originName;
+  document.querySelectorAll('[data-when]').forEach(b=>b.classList.toggle('active',b.dataset.when===state.when));
+ }
  $('openFiltersBtn').onclick=openFilters;
  $('closeFiltersBtn').onclick=closeFilters;$('filtersBackdrop').onclick=closeFilters;
  $('applyFiltersBtn').onclick=()=>{closeFilters();document.querySelector('.quick-toolbar').scrollIntoView({block:'start',behavior:'smooth'})};
