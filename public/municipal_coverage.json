@@ -108,7 +108,7 @@
         {
           "source": "Municipio · descubrimiento oficial · Firgas",
           "found": 0,
-          "error": "No event links found in official listing; check layout"
+          "error": ""
         },
         {
           "source": "Firgas · Finaos 2026 contrastados con fuentes locales",
@@ -186,9 +186,9 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 225,
+      "catalog_cards_total": 226,
       "municipal_cards_total": 9,
-      "other_sources_cards_total": 216,
+      "other_sources_cards_total": 217,
       "source_health": [
         {
           "source": "Juventud Las Palmas de Gran Canaria",
@@ -261,13 +261,13 @@
       "original_connector_state": "conector_activo",
       "coverage_level": "conector_automatico_parcial",
       "data_status": "conector_activo",
-      "catalog_cards_total": 20,
-      "municipal_cards_total": 19,
+      "catalog_cards_total": 21,
+      "municipal_cards_total": 20,
       "other_sources_cards_total": 1,
       "source_health": [
         {
           "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
-          "found": 21,
+          "found": 22,
           "error": ""
         }
       ],

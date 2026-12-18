@@ -1,6 +1,6 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-18T17:28:00+00:00",
+  "checked_at": "2026-12-18T17:42:53+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
@@ -9,9 +9,20 @@
   "estimated_cost_usd": 0,
   "max_calls": 3,
   "max_cost_usd": 0.05,
-  "fetches": 3,
+  "fetches": 4,
   "model": "gpt-6-luna",
   "sources": [
+    {
+      "source": "Auditorio Alfredo Kraus · programación oficial",
+      "trigger": "RuntimeError",
+      "status": "api_key_not_configured",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0,
+      "url": "https://auditorioalfredokraus.es/",
+      "official_pdf_links": []
+    },
     {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",
       "trigger": "Galdar calendar returned no future structured events",
@@ -25,7 +36,7 @@
     },
     {
       "source": "Centro Comercial Alisios · Programación oficial",
-      "trigger": "ReadTimeout: HTTPSConnectionPool(host='www.vivealisios.com', port=443): Read timed out. (read timeout=23)",
+      "trigger": "ReadTimeout: HTTPSConnectionPool(host='www.vivealisios.com', port=443): Read timed out. (read timeout=12)",
       "status": "access_unavailable",
       "recovered": 0,
       "added": 0,
@@ -78,17 +89,8 @@
       "rejected": 0
     },
     {
-      "source": "Municipio · descubrimiento oficial · Firgas",
-      "trigger": "No event links found in official listing; check layout",
-      "status": "source_requires_configuration",
-      "recovered": 0,
-      "added": 0,
-      "changed": 0,
-      "rejected": 0
-    },
-    {
-      "source": "Recintos · carteles oficiales comprobados",
-      "trigger": "ValueError",
+      "source": "Centro Comercial Las Arenas · Club Arenillo",
+      "trigger": "ReadTimeout: HTTPSConnectionPool(host='cclasarenas.com', port=443): Read timed out. (read timeout=12)",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,
