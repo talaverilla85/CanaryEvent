@@ -60,7 +60,7 @@ test('auto generated Christmas page contains full dates, official media, source,
   assert.equal(result.indexable,true);
   assert.equal(result.total,4);
   assert.match(result.html,/<h1>Navidad en Centro Comercial Las Arenas 2026–2027<\/h1>/);
-  assert.match(result.html,/Navidad en Centro Comercial Las Arenas 2026–2027 \| Agenda y horarios/);
+  assert.match(result.html,/<title>Navidad en Las Arenas 2026–2027 \| Pista de hielo y horarios<\/title>/);
   assert.match(result.html,/canonical" href="https:\/\/dparranda.es\/centros-comerciales\/las-arenas"/);
   assert.match(result.html,/meta name="robots" content="index,follow/);
   assert.match(result.html,/Tren de renos/);
@@ -142,4 +142,28 @@ test('untrusted HTML in venue and titles cannot execute in generated landing',()
   assert.doesNotMatch(page.html,/<img src=x onerror/);
   assert.match(page.html,/&lt;img src=x onerror/);
   assert.doesNotMatch(page.html,/href="javascript:/);
+});
+
+test('Las Arenas seasonal guide exposes confirmed practical details without creating event cards',()=>{
+  const input=[
+    official(601,'Visita de Papá Noel','2026-12-23'),
+    official(602,'Tren navideño','2026-12-30'),
+    official(603,'Visita de Reyes Magos','2027-01-04')
+  ];
+  const result=renderMallPage('las-arenas',input,{today:'2026-12-18'});
+  assert.equal(result.total,3);
+  assert.match(result.html,/Horarios, fechas y precios de Navidad/);
+  assert.match(result.html,/6 € por 45 minutos/);
+  assert.match(result.html,/la-navidad-vuelve-a-deslizarse-sobre-hielo-en-las-arenas/);
+  assert.match(result.html,/18–23 de diciembre/);
+  assert.match(result.html,/20 de diciembre, 27 de diciembre, 3 de enero/);
+  assert.match(result.html,/Ver programación completa de Las Arenas/);
+  assert.match(result.html,/"numberOfItems":3/);
+  const later=renderMallPage('las-arenas',input,{today:'2026-12-24'});
+  assert.doesNotMatch(later.html,/18–23 de diciembre/);
+  assert.doesNotMatch(later.html,/20 de diciembre, 27 de diciembre/);
+  assert.match(later.html,/27 de diciembre, 3 de enero/);
+  const otherSeason=renderMallPage('las-arenas',[official(604,'Taller de Navidad','2027-12-28')],{today:'2027-12-18'});
+  assert.doesNotMatch(otherSeason.html,/6 € por 45 minutos/);
+  assert.doesNotMatch(renderMallPage('mesa-y-lopez',events,{today:'2026-11-24'}).html,/Ver programación completa de Las Arenas/);
 });
