@@ -1,5 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {runInNewContext} from 'node:vm';
 import { SEO_PAGES, pageForKey, upcomingEvents, renderLanding, normalizePlace, officialPosterUrl } from '../lib/seo-pages.js';
 
 const sample = [
@@ -97,4 +99,53 @@ test('brand design and posters render; editorial follows the event cards', () =>
   const scripts=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(x=>x[1]);
   assert.ok(scripts.length > 0);
   for(const code of scripts) assert.doesNotThrow(()=>new Function(code));
+});
+
+test('evergreen island hub uses real counts, contextual links and distinct crawlable event list',()=>{
+  const results=[
+    {id:71,title:'Actividad infantil',start:'2026-12-18T17:00:00',municipality:'Agüimes',category:'familia',venue:'Teatro de Agüimes',free:1,details:'Actividad infantil en familia'},
+    {id:72,title:'Concierto de tarde',start:'2026-12-19T19:00:00',municipality:'Mogán',category:'musica',venue:'Auditorio'},
+    {id:73,title:'Exposición cultural',start:'2026-12-20T10:00:00',municipality:'Telde',category:'cultura',venue:'Museo'},
+    {id:74,title:'Exposición en curso',start:'2026-12-01',end:'2026-12-24',municipality:'Mogán',category:'cultura',venue:'Museo'},
+    {id:75,title:'Otro concierto',start:'2027-01-03T19:00:00',municipality:'Mogán',category:'musica',venue:'Auditorio'},
+    {id:76,title:'Evento caducado',start:'2026-12-17',municipality:'Agaete'},
+    {id:77,title:'Publicidad',start:'2026-12-18',municipality:'Agaete',paid_promotion:true}
+  ];
+  const result=renderLanding(pageForKey('gran-canaria'),results,{today:'2026-12-18'});
+  assert.equal(result.total,5);
+  assert.equal(result.indexable,true);
+  assert.match(result.html,/<title>Eventos en Gran Canaria \| Agenda de ocio y planes/);
+  assert.match(result.html,/<h1>Eventos en Gran Canaria: qué hacer y cuándo<\/h1>/);
+  assert.match(result.html,/5 citas con fecha actual o futura · 3 municipios con citas/);
+  assert.match(result.html,/Eventos de hoy · 1 cita/);
+  assert.match(result.html,/Este fin de semana · 3 citas/);
+  assert.match(result.html,/Planes con niños · 1 cita/);
+  assert.match(result.html,/Planes gratis · 1 cita/);
+  assert.match(result.html,/href="\/#agenda=1&amp;municipio=Mog%C3%A1n">Mogán <small>\(3 citas\)/);
+  assert.match(result.html,/href="\/#agenda=1&amp;categoria=musica">Conciertos y música <small>\(2 citas\)/);
+  assert.match(result.html,/Próximos 7 días: 3 citas con sesión fechada/);
+  assert.match(result.html,/href="\/#agenda=1">Abrir toda la agenda con filtros/);
+  assert.match(result.html,/canonical" href="https:\/\/dparranda.es\/que-hacer-en-gran-canaria"/);
+  assert.match(result.html,/"@type":"ItemList","numberOfItems":5/);
+  assert.doesNotMatch(result.html,/Evento caducado|>Publicidad<|municipio=Agaete/);
+  assert.doesNotMatch(renderLanding(pageForKey('aguimes'),results,{today:'2026-12-18'}).html,/island-guide-heading/);
+});
+
+test('island agenda fragments validate filters and open the existing PWA without new indexable routes',()=>{
+  const html=readFileSync(new URL('../public/index.html',import.meta.url),'utf8');
+  const read=html.match(/function readAgendaLink\(hash, places, categories\) \{[\s\S]*?\n\}/)?.[0];
+  assert.ok(read);
+  const fn=runInNewContext(read+';readAgendaLink',{URLSearchParams});
+  const places={'Mogán':[1,2],'Telde':[3,4]};
+  const cats=[['all'],['musica'],['familia']];
+  const parsed=hash=>JSON.parse(JSON.stringify(fn(hash,places,cats)));
+  assert.equal(fn('#otra-seccion',places,cats),null);
+  assert.deepEqual(parsed('#agenda=1&municipio=Mog%C3%A1n'),{municipality:'Mogán',category:'',when:'all'});
+  assert.deepEqual(parsed('#agenda=1&categoria=musica&cuando=week'),{municipality:'',category:'musica',when:'week'});
+  assert.deepEqual(parsed('#agenda=1&municipio=__proto__&categoria=arbitrary&cuando=bogus'),{municipality:'',category:'',when:'all'});
+  assert.match(html,/const agendaLink=readAgendaLink\(location.hash,PLACES,CATS\);/);
+  assert.match(html,/state\.island='Gran Canaria';state\.when=agendaLink\.when;/);
+  assert.match(html,/state\.categories=new Set\(agendaLink\.category\?\[agendaLink\.category\]:\[\]\)/);
+  assert.match(html,/state\.municipality=agendaLink\.municipality/);
+  assert.match(html,/<link rel="canonical" href="https:\/\/dparranda.es\/">/);
 });
