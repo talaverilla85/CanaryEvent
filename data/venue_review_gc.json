@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T11:35:19+00:00",
-  "not_published": 236,
+  "updated_at": "2026-12-18T17:28:00+00:00",
+  "not_published": 238,
   "note": "Actividades sin recinto verificado: guardadas en SQLite para revisar el organizador; no se publican como planes completos.",
   "events": [
     {
@@ -1960,14 +1960,26 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1990,
-      "title": "FIN DE AÑO EN FAMILIA",
+      "id": 2037,
+      "title": "CAMPANADAS FIN DE AÑO",
       "start": "2026-12-31",
       "end": null,
       "municipality": "Arucas",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Ayuntamiento de Arucas · agenda municipal",
-      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBeE1ERT0=",
+      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBeE1ETT0=",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 2039,
+      "title": "Fiestas de la Navidad",
+      "start": "2026-12-31",
+      "end": null,
+      "municipality": "Agaete",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261231-0007/fiestas-de-la-navidad",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -1980,6 +1992,18 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270101-0001/20-aniversario-de-casa-africa",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 2041,
+      "title": "Fiestas de la Navidad",
+      "start": "2027-01-01",
+      "end": null,
+      "municipality": "Agaete",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270101-0003/fiestas-de-la-navidad",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -2328,7 +2352,7 @@
       "venue": "Gáldar",
       "source_name": "TuReservaOnline · agenda de Gran Canaria",
       "source_url": "https://www.tureservaonline.es/es/events/inscripcion-carrozas-carnaval-galdar-2027",
-      "organizer_url": "",
+      "organizer_url": "https://www.tureservaonline.es/es/events/inscripcion-carrozas-carnaval-galdar-2027",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {

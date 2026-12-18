@@ -2064,6 +2064,14 @@
       "event_date": "2026-12-18",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6927b0cb19ec07461c08029d",
       "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261219-0023/enciende-la-navidad": {
+      "event_date": "2026-12-19",
+      "title": ".Enciende la Navidad",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1632da1f545e370d388ced",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-20"
     }
   }
 }

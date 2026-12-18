@@ -1,17 +1,17 @@
 {
-  "checked_on": "2026-12-18T11:42:07.271691+00:00",
-  "total_events": 447,
-  "known_price_or_free": 98,
+  "checked_on": "2026-12-18T17:33:29.154664+00:00",
+  "total_events": 472,
+  "known_price_or_free": 121,
   "classification": {
     "contradictory_free": 8,
-    "minimum_positive": 74,
+    "minimum_positive": 97,
     "free": 5,
     "fixed_positive": 8,
     "minimum_zero_ambiguous": 3
   },
   "known_by_source": {
     "El Corte Inglés Mesa y López · Mercado de Navidad": 1,
-    "TuReservaOnline · agenda de Gran Canaria": 55,
+    "TuReservaOnline · agenda de Gran Canaria": 78,
     "Juventud Las Palmas de Gran Canaria": 4,
     "El Corte Inglés Mesa y López · Espectáculos de Navidad": 7,
     "Ayuntamiento de Teror · programación del Auditorio": 4,

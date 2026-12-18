@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-18T11:35:19+00:00",
+  "checked_at": "2026-12-18T17:28:00+00:00",
   "quality_counts": {
-    "publicados": 447,
-    "recintos_sin_verificar": 236,
+    "publicados": 472,
+    "recintos_sin_verificar": 238,
     "programas_y_fichas_por_revisar": 4,
-    "precios_sin_confirmar": 349,
-    "distancia_a_centro_municipal": 310,
-    "fuentes_con_error": 11,
-    "duplicados_potenciales": 6
+    "precios_sin_confirmar": 351,
+    "distancia_a_centro_municipal": 335,
+    "fuentes_con_error": 10,
+    "duplicados_potenciales": 7
   },
   "sources": [
     {
@@ -43,10 +43,10 @@
     {
       "source": "Circuito de Artes Escénicas GC",
       "estado": "operativa",
-      "publicados": 23,
+      "publicados": 24,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 22,
-      "distancia_al_centro_municipal": 18,
+      "precio_sin_confirmar": 23,
+      "distancia_al_centro_municipal": 19,
       "fichas_leidas_en_esta_ejecucion": 30,
       "error": ""
     },
@@ -93,10 +93,10 @@
     {
       "source": "Centro Comercial Mogán Mall · Agenda de Navidad 2026",
       "estado": "operativa",
-      "publicados": 24,
+      "publicados": 23,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 24,
-      "distancia_al_centro_municipal": 24,
+      "precio_sin_confirmar": 23,
+      "distancia_al_centro_municipal": 23,
       "fichas_leidas_en_esta_ejecucion": 24,
       "error": ""
     },
@@ -107,8 +107,8 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 5,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 5,
-      "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='www.vivealisios.com', port=443): Read timed out. (read timeout=23)"
     },
     {
       "source": "LPA Cultura · agenda municipal oficial",
@@ -137,7 +137,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 25,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 8,
+      "fichas_leidas_en_esta_ejecucion": 25,
       "error": ""
     },
     {
@@ -147,7 +147,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 19,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 15,
+      "fichas_leidas_en_esta_ejecucion": 13,
       "error": ""
     },
     {
@@ -172,13 +172,13 @@
     },
     {
       "source": "Teatro Cuyás · agenda oficial",
-      "estado": "error",
+      "estado": "operativa",
       "publicados": 31,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 31,
       "distancia_al_centro_municipal": 31,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "RuntimeError: Official venue robots.txt is unavailable"
+      "fichas_leidas_en_esta_ejecucion": 31,
+      "error": ""
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
@@ -188,7 +188,7 @@
       "precio_sin_confirmar": 7,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "RuntimeError: Official venue robots.txt is unavailable"
+      "error": "RuntimeError: Official venue agenda unavailable: HTTP 301"
     },
     {
       "source": "Festival Internacional de Música de Canarias · agenda oficial",
@@ -247,7 +247,7 @@
       "recinto_sin_verificar": 18,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 17,
+      "fichas_leidas_en_esta_ejecucion": 18,
       "error": ""
     },
     {
@@ -262,13 +262,13 @@
     },
     {
       "source": "Municipio · descubrimiento oficial · Firgas",
-      "estado": "sin_resultados_en_esta_revision",
+      "estado": "error",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": ""
+      "error": "No event links found in official listing; check layout"
     },
     {
       "source": "Municipio · descubrimiento oficial · Santa María de Guía",
@@ -282,13 +282,13 @@
     },
     {
       "source": "Municipio · descubrimiento oficial · Agaete",
-      "estado": "error",
+      "estado": "sin_resultados_en_esta_revision",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='www.agaete.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agaete.es', port=443) at 0x7fd11ae91130>, 'Connection to www.agaete.es timed out. (connect timeo"
+      "error": ""
     },
     {
       "source": "Municipio · descubrimiento oficial · Vega de San Mateo",
@@ -463,21 +463,21 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
-      "publicados": 76,
-      "recinto_sin_verificar": 213,
-      "precio_sin_confirmar": 58,
-      "distancia_al_centro_municipal": 48,
-      "fichas_leidas_en_esta_ejecucion": 74,
+      "publicados": 78,
+      "recinto_sin_verificar": 215,
+      "precio_sin_confirmar": 60,
+      "distancia_al_centro_municipal": 50,
+      "fichas_leidas_en_esta_ejecucion": 69,
       "error": ""
     },
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
       "estado": "operativa",
-      "publicados": 55,
+      "publicados": 78,
       "recinto_sin_verificar": 1,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 55,
-      "fichas_leidas_en_esta_ejecucion": 79,
+      "distancia_al_centro_municipal": 78,
+      "fichas_leidas_en_esta_ejecucion": 102,
       "error": ""
     },
     {
@@ -537,8 +537,8 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 8,
-      "error": "ValueError; ValueError"
+      "fichas_leidas_en_esta_ejecucion": 9,
+      "error": "ValueError"
     },
     {
       "source": "IA · recuperación de extractores oficiales",
@@ -587,22 +587,18 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 31,
+      "fichas_leidas_en_esta_ejecucion": 23,
       "error": ""
     }
   ],
   "reported_errors": [
     {
       "source": "Centro Comercial Alisios · Programación oficial",
-      "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
-    },
-    {
-      "source": "Teatro Cuyás · agenda oficial",
-      "error": "RuntimeError: Official venue robots.txt is unavailable"
+      "error": "ReadTimeout: HTTPSConnectionPool(host='www.vivealisios.com', port=443): Read timed out. (read timeout=23)"
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
-      "error": "RuntimeError: Official venue robots.txt is unavailable"
+      "error": "RuntimeError: Official venue agenda unavailable: HTTP 301"
     },
     {
       "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
@@ -613,8 +609,8 @@
       "error": "Galdar calendar returned no future structured events"
     },
     {
-      "source": "Municipio · descubrimiento oficial · Agaete",
-      "error": "HTTPSConnectionPool(host='www.agaete.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agaete.es', port=443) at 0x7fd11ae91130>, 'Connection to www.agaete.es timed out. (connect timeo"
+      "source": "Municipio · descubrimiento oficial · Firgas",
+      "error": "No event links found in official listing; check layout"
     },
     {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
@@ -630,7 +626,7 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "error": "ValueError; ValueError"
+      "error": "ValueError"
     },
     {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
@@ -640,7 +636,7 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 213
+      "count": 215
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",

@@ -1,6 +1,6 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-18T11:35:19+00:00",
+  "checked_at": "2026-12-18T17:28:00+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
@@ -9,7 +9,7 @@
   "estimated_cost_usd": 0,
   "max_calls": 3,
   "max_cost_usd": 0.05,
-  "fetches": 2,
+  "fetches": 3,
   "model": "gpt-6-luna",
   "sources": [
     {
@@ -22,6 +22,17 @@
       "rejected": 0,
       "url": "https://www.galdar.es/event-organizer/concejalia-de-cultura-del-ayuntamiento-de-galdar/",
       "official_pdf_links": []
+    },
+    {
+      "source": "Centro Comercial Alisios · Programación oficial",
+      "trigger": "ReadTimeout: HTTPSConnectionPool(host='www.vivealisios.com', port=443): Read timed out. (read timeout=23)",
+      "status": "access_unavailable",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0,
+      "url": "https://www.vivealisios.com/wp-json/wp/v2/posts?categories=105&per_page=35&orderby=date&order=desc&_fields=id,date,modified,status,link,title,content,categories,featured_media",
+      "error_type": "ReadTimeout"
     },
     {
       "source": "EcoEntradas · Centro Municipal de Cultura de La Aldea",
@@ -48,34 +59,14 @@
       "url": "https://tejeda.eu/agenda-eventos/"
     },
     {
-      "source": "Centro Comercial Alisios · Programación oficial",
-      "trigger": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction",
-      "status": "access_unavailable_no_bypass",
-      "recovered": 0,
-      "added": 0,
-      "changed": 0,
-      "rejected": 0,
-      "url": "https://www.vivealisios.com/wp-json/wp/v2/posts?categories=105&per_page=35&orderby=date&order=desc&_fields=id,date,modified,status,link,title,content,categories,featured_media"
-    },
-    {
       "source": "Sala Insular de Teatro · agenda oficial",
-      "trigger": "RuntimeError: Official venue robots.txt is unavailable",
+      "trigger": "RuntimeError: Official venue agenda unavailable: HTTP 301",
       "status": "access_unavailable_no_bypass",
       "recovered": 0,
       "added": 0,
       "changed": 0,
       "rejected": 0,
       "url": "https://salainsulardeteatro.com/agenda.html"
-    },
-    {
-      "source": "Teatro Cuyás · agenda oficial",
-      "trigger": "RuntimeError: Official venue robots.txt is unavailable",
-      "status": "access_unavailable_no_bypass",
-      "recovered": 0,
-      "added": 0,
-      "changed": 0,
-      "rejected": 0,
-      "url": "https://teatrocuyas.com/programacion/"
     },
     {
       "source": "Ayuntamientos · actos individualmente contrastados",
@@ -87,8 +78,17 @@
       "rejected": 0
     },
     {
+      "source": "Municipio · descubrimiento oficial · Firgas",
+      "trigger": "No event links found in official listing; check layout",
+      "status": "source_requires_configuration",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0
+    },
+    {
       "source": "Recintos · carteles oficiales comprobados",
-      "trigger": "ValueError; ValueError",
+      "trigger": "ValueError",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,
@@ -98,15 +98,6 @@
     {
       "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
       "trigger": "HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'",
-      "status": "source_requires_configuration",
-      "recovered": 0,
-      "added": 0,
-      "changed": 0,
-      "rejected": 0
-    },
-    {
-      "source": "Municipio · descubrimiento oficial · Agaete",
-      "trigger": "HTTPSConnectionPool(host='www.agaete.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agaete.es', port=443) at 0x7fd11ae91130>, 'Connection to www.agaete.es timed out. (connect timeo",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,
