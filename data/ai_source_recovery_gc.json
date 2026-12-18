@@ -1,6 +1,6 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-17T11:53:52+00:00",
+  "checked_at": "2026-12-18T11:35:19+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
@@ -9,7 +9,7 @@
   "estimated_cost_usd": 0,
   "max_calls": 3,
   "max_cost_usd": 0.05,
-  "fetches": 1,
+  "fetches": 2,
   "model": "gpt-6-luna",
   "sources": [
     {
@@ -22,6 +22,20 @@
       "rejected": 0,
       "url": "https://www.galdar.es/event-organizer/concejalia-de-cultura-del-ayuntamiento-de-galdar/",
       "official_pdf_links": []
+    },
+    {
+      "source": "EcoEntradas · Centro Municipal de Cultura de La Aldea",
+      "trigger": "ValueError: EcoEntradas listing has wrong town or island",
+      "status": "checked",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0,
+      "url": "https://ecoentradas.com/recintos/centro-municipal-de-cultura-la-aldea",
+      "official_pdf_links": [],
+      "cache": "hit",
+      "diagnosis": "no_events",
+      "explanation": "La página del recinto indica explícitamente que ahora mismo no hay eventos disponibles."
     },
     {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
@@ -45,13 +59,23 @@
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
-      "trigger": "RuntimeError: Official venue agenda unavailable: HTTP 301",
+      "trigger": "RuntimeError: Official venue robots.txt is unavailable",
       "status": "access_unavailable_no_bypass",
       "recovered": 0,
       "added": 0,
       "changed": 0,
       "rejected": 0,
       "url": "https://salainsulardeteatro.com/agenda.html"
+    },
+    {
+      "source": "Teatro Cuyás · agenda oficial",
+      "trigger": "RuntimeError: Official venue robots.txt is unavailable",
+      "status": "access_unavailable_no_bypass",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0,
+      "url": "https://teatrocuyas.com/programacion/"
     },
     {
       "source": "Ayuntamientos · actos individualmente contrastados",
@@ -64,7 +88,7 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "trigger": "ValueError; ValueError; ValueError; ValueError",
+      "trigger": "ValueError; ValueError",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,
@@ -74,6 +98,15 @@
     {
       "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
       "trigger": "HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'",
+      "status": "source_requires_configuration",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0
+    },
+    {
+      "source": "Municipio · descubrimiento oficial · Agaete",
+      "trigger": "HTTPSConnectionPool(host='www.agaete.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agaete.es', port=443) at 0x7fd11ae91130>, 'Connection to www.agaete.es timed out. (connect timeo",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,

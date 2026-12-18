@@ -1,24 +1,23 @@
 {
-  "checked_on": "2026-12-17T12:00:23.423033+00:00",
-  "total_events": 457,
-  "known_price_or_free": 102,
+  "checked_on": "2026-12-18T11:42:07.271691+00:00",
+  "total_events": 447,
+  "known_price_or_free": 98,
   "classification": {
-    "contradictory_free": 9,
-    "minimum_positive": 75,
-    "free": 6,
-    "fixed_positive": 9,
+    "contradictory_free": 8,
+    "minimum_positive": 74,
+    "free": 5,
+    "fixed_positive": 8,
     "minimum_zero_ambiguous": 3
   },
   "known_by_source": {
     "El Corte Inglés Mesa y López · Mercado de Navidad": 1,
-    "TuReservaOnline · agenda de Gran Canaria": 56,
-    "Portal oficial de Eventos Gran Canaria (Cabildo)": 19,
-    "El Corte Inglés Mesa y López · Espectáculos de Navidad": 8,
-    "EcoEntradas · Centro Municipal de Cultura de La Aldea": 1,
+    "TuReservaOnline · agenda de Gran Canaria": 55,
     "Juventud Las Palmas de Gran Canaria": 4,
+    "El Corte Inglés Mesa y López · Espectáculos de Navidad": 7,
     "Ayuntamiento de Teror · programación del Auditorio": 4,
     "Ayuntamiento de Ingenio": 5,
     "Ayuntamiento de Agüimes": 1,
+    "Portal oficial de Eventos Gran Canaria (Cabildo)": 18,
     "Ayuntamiento de Agüimes · programación de teatros": 1,
     "Circuito de Artes Escénicas GC": 1,
     "Ayuntamiento de Agüimes · Teatro Cruce de Culturas": 1
@@ -32,15 +31,6 @@
       "free": 1,
       "category": "contradictory_free",
       "url": "https://www.centroscomerciales.elcorteingles.es/centroscomerciales/es/eci/centros/centro-comercial-jose-mesa-y-lopez/eventos/mercado-navideno-las-palmas"
-    },
-    {
-      "id": 1069,
-      "title": "Coros escolares · Navidad en Mesa y López",
-      "source": "El Corte Inglés Mesa y López · Espectáculos de Navidad",
-      "label": "Entrada libre",
-      "free": 1,
-      "category": "contradictory_free",
-      "url": "https://www.centroscomerciales.elcorteingles.es/centroscomerciales/es/eci/centros/centro-comercial-jose-mesa-y-lopez/eventos/una-navidad-llena-de-magia-risas-y-diversion-para-toda-la-familia"
     },
     {
       "id": 1070,

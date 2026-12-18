@@ -1775,7 +1775,7 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6adb0d3e013a6268e07a8c01",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-18"
+      "retry_on": "2026-12-20"
     },
     "https://www.eventosgrancanaria.com/event/E-20261218-0013/taller-sobre-educacion-canina-como-jugar-con-mi-perro": {
       "sha256": "fee3671ccc428a4ac7b13a39fe512f7edf450edd1bcaafc157962f0448205d24",
@@ -1995,6 +1995,74 @@
       "title": "Belén de plastilina",
       "event_date": "2026-12-18",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1ff63b1f545e370d38be07",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0035/acto-de-baile-de-la-escuela-sorys-dancers": {
+      "sha256": "28607466580c5d6faa1d37a862306f95652bc7bd7bbee975c7c0ce41733c99ee",
+      "title": "Acto de Baile de la Escuela Sory's Dancers",
+      "event_date": "2026-12-18",
+      "status": "verified",
+      "verified": true,
+      "venue": "Centro Municipal de Cultura de La Aldea de San Nicolás",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1ff6ee1f545e370d38be0d"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0048/fiestas-de-la-navidad": {
+      "sha256": "d5d2f7579e3f5079f137632c02ea374cae2010858b9ec75dcebc4a5327614ee9",
+      "title": "Fiestas de la Navidad",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1fa9371f545e370d38b8f4",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0049/pasacalle-anunciador-la-estrella-de-oriente": {
+      "sha256": "3036a5f2501c1048b37a038a354fa93db5038de329c852ffa0a2dd916d58d2d4",
+      "title": "Pasacalle Anunciador: La Estrella de Oriente",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1ff7681f545e370d38be13",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0051/la-ciudad-magica-de-invierno-casa-de-la-navidad": {
+      "sha256": "b47d20baea3d37316d9a53701679aee4c6a0784164c82a8066eb297abc0b7a5d",
+      "title": "La Ciudad Mágica de Invierno - Casa de la Navidad",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1fe8ca1f545e370d38bdcf",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0059/casa-de-la-navidad": {
+      "sha256": "98ddac780cc4f1be1c7490862a8a28c8a47e2c0c401bfc849d04c45f9731ccc2",
+      "title": "Casa de la Navidad",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b20faba1f545e370d38be63",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0060/baile-en-el-club-de-la-3-edad-la-jaca": {
+      "sha256": "99328711783eb882f174cbf41440303bbc1a613921d822a14f17e445e7e34ed5",
+      "title": "Baile en el Club de la 3º Edad La Jaca",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b20fac81f545e370d38be8a",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0061/los-juegos-del-hambre-amanecer-en-la-cosecha": {
+      "event_date": "2026-12-18",
+      "title": "Los juegos del hambre: Amanecer en la cosecha",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b21f0bb1f545e370d38bf42",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-20"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0063/villancicos-navidenos-con-tajea-y-torna-y-af-arnao": {
+      "sha256": "f5ca0e218ed5cdb5ce2bd4777f5a8c59c8a06e7995822b0957e9104f0a1ae86d",
+      "title": "VILLANCICOS NAVIDEÑOS CON TAJEA Y TORNA Y AF ARNAO",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b21fedc1f545e370d38c0dd",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0064/chiquiplan-en-navidad": {
+      "sha256": "0b65e38e13df86c771aae2fdc69e201ebc504f11633a3fde4f09911c6ee08119",
+      "title": "CHIQUIPLAN EN NAVIDAD",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6927b0cb19ec07461c08029d",
       "status": "reviewed_no_single_venue"
     }
   }
