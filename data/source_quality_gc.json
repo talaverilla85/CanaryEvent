@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-18T17:42:53+00:00",
+  "checked_at": "2026-12-18T22:56:39+00:00",
   "quality_counts": {
     "publicados": 474,
-    "recintos_sin_verificar": 258,
+    "recintos_sin_verificar": 271,
     "programas_y_fichas_por_revisar": 4,
     "precios_sin_confirmar": 353,
     "distancia_a_centro_municipal": 337,
-    "fuentes_con_error": 10,
+    "fuentes_con_error": 9,
     "duplicados_potenciales": 7
   },
   "sources": [
@@ -52,13 +52,13 @@
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
-      "estado": "error",
+      "estado": "operativa",
       "publicados": 27,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 27,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "ReadTimeout: HTTPSConnectionPool(host='cclasarenas.com', port=443): Read timed out. (read timeout=12)"
+      "fichas_leidas_en_esta_ejecucion": 25,
+      "error": ""
     },
     {
       "source": "El Corte Inglés Mesa y López · Mercado de Navidad",
@@ -107,8 +107,8 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 5,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "ReadTimeout: HTTPSConnectionPool(host='www.vivealisios.com', port=443): Read timed out. (read timeout=12)"
+      "fichas_leidas_en_esta_ejecucion": 5,
+      "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
     },
     {
       "source": "LPA Cultura · agenda municipal oficial",
@@ -464,7 +464,7 @@
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
       "publicados": 79,
-      "recinto_sin_verificar": 235,
+      "recinto_sin_verificar": 248,
       "precio_sin_confirmar": 61,
       "distancia_al_centro_municipal": 51,
       "fichas_leidas_en_esta_ejecucion": 69,
@@ -477,7 +477,7 @@
       "recinto_sin_verificar": 1,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 78,
-      "fichas_leidas_en_esta_ejecucion": 102,
+      "fichas_leidas_en_esta_ejecucion": 96,
       "error": ""
     },
     {
@@ -557,7 +557,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 19,
+      "fichas_leidas_en_esta_ejecucion": 22,
       "error": ""
     },
     {
@@ -593,12 +593,8 @@
   ],
   "reported_errors": [
     {
-      "source": "Centro Comercial Las Arenas · Club Arenillo",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='cclasarenas.com', port=443): Read timed out. (read timeout=12)"
-    },
-    {
       "source": "Centro Comercial Alisios · Programación oficial",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='www.vivealisios.com', port=443): Read timed out. (read timeout=12)"
+      "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
     },
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
@@ -636,7 +632,7 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 235
+      "count": 248
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
@@ -717,6 +713,30 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261029-0022/en-bici-sin-edad"
     },
     {
+      "id": 1868,
+      "title": "Ahora los suegros son ellos",
+      "start": "2026-10-30",
+      "municipality": "Santa Lucía de Tirajana",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261030-0089/ahora-los-suegros-son-ellos"
+    },
+    {
+      "id": 1869,
+      "title": "Ahora los suegros son ellos",
+      "start": "2026-10-30",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261030-0090/ahora-los-suegros-son-ellos"
+    },
+    {
+      "id": 1870,
+      "title": "Ahora los suegros son ellos",
+      "start": "2026-10-30",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261030-0091/ahora-los-suegros-son-ellos"
+    },
+    {
       "id": 1369,
       "title": "Exposición | Nyeleni. Seis perspectivas fotográficas femeninas",
       "start": "2026-11-05",
@@ -763,6 +783,14 @@
       "municipality": "Arucas",
       "source_name": "Ayuntamiento de Arucas · agenda municipal",
       "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd01qUT0="
+    },
+    {
+      "id": 1366,
+      "title": "Ruega por nosotras",
+      "start": "2026-11-17",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261106-0036/ruega-por-nosotras"
     },
     {
       "id": 2077,
@@ -819,38 +847,6 @@
       "municipality": "Las Palmas de Gran Canaria",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0028/hechizo-bienvenidos-a-hexe-kids"
-    },
-    {
-      "id": 1552,
-      "title": "Ahora los suegros son ellos",
-      "start": "2026-11-27",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0034/ahora-los-suegros-son-ellos"
-    },
-    {
-      "id": 1554,
-      "title": "Hechizo: Bienvenidos a Hexe",
-      "start": "2026-11-27",
-      "municipality": "Santa Lucía de Tirajana",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0052/hechizo-bienvenidos-a-hexe"
-    },
-    {
-      "id": 1555,
-      "title": "Hechizo: Bienvenidos a Hexe",
-      "start": "2026-11-27",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0054/hechizo-bienvenidos-a-hexe"
-    },
-    {
-      "id": 1557,
-      "title": "Hechizo: Bienvenidos a Hexe",
-      "start": "2026-11-27",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0056/hechizo-bienvenidos-a-hexe"
     }
   ],
   "guidance": [

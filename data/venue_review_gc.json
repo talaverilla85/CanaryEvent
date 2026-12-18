@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T17:42:53+00:00",
-  "not_published": 258,
+  "updated_at": "2026-12-18T22:56:39+00:00",
+  "not_published": 271,
   "note": "Actividades sin recinto verificado: guardadas en SQLite para revisar el organizador; no se publican como planes completos.",
   "events": [
     {
@@ -100,6 +100,42 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
+      "id": 1868,
+      "title": "Ahora los suegros son ellos",
+      "start": "2026-10-30",
+      "end": "2026-12-18",
+      "municipality": "Santa Lucía de Tirajana",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261030-0089/ahora-los-suegros-son-ellos",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1869,
+      "title": "Ahora los suegros son ellos",
+      "start": "2026-10-30",
+      "end": "2026-12-18",
+      "municipality": "Las Palmas de Gran Canaria",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261030-0090/ahora-los-suegros-son-ellos",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1870,
+      "title": "Ahora los suegros son ellos",
+      "start": "2026-10-30",
+      "end": "2026-12-18",
+      "municipality": "Las Palmas de Gran Canaria",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261030-0091/ahora-los-suegros-son-ellos",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
       "id": 1369,
       "title": "Exposición | Nyeleni. Seis perspectivas fotográficas femeninas",
       "start": "2026-11-05",
@@ -168,6 +204,18 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Ayuntamiento de Arucas · agenda municipal",
       "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd01qUT0=",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1366,
+      "title": "Ruega por nosotras",
+      "start": "2026-11-17",
+      "end": "2026-12-24",
+      "municipality": "Las Palmas de Gran Canaria",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261106-0036/ruega-por-nosotras",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -2464,6 +2512,30 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
+      "id": 2079,
+      "title": "43 FIMC - Wiener Symphoniker",
+      "start": "2027-01-23",
+      "end": null,
+      "municipality": "Las Palmas de Gran Canaria",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270123-0010/43-fimc-wiener-symphoniker",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 2080,
+      "title": "Suite Atlántica | 43º FIMC #EnParalelo",
+      "start": "2027-01-25",
+      "end": null,
+      "municipality": "Las Palmas de Gran Canaria",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270125-0000/suite-atlantica-43-fimc-enparalelo",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
       "id": 1872,
       "title": "Mahler en estado puro en el 43 FIMC",
       "start": "2027-01-26",
@@ -2472,6 +2544,18 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270126-0000/mahler-en-estado-puro-en-el-43-fimc",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 2081,
+      "title": "43 FIMC - Orquesta Filarmónica de Gran Canaria",
+      "start": "2027-01-26",
+      "end": null,
+      "municipality": "Las Palmas de Gran Canaria",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270126-0001/43-fimc-orquesta-filarmonica-de-gran-canaria",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -2524,6 +2608,18 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
+      "id": 2082,
+      "title": "43 FIMC - Amsterdam Baroque Orchestra & Choir",
+      "start": "2027-01-28",
+      "end": null,
+      "municipality": "Las Palmas de Gran Canaria",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270128-0004/43-fimc-amsterdam-baroque-orchestra-choir",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
       "id": 1878,
       "title": "INVISIBLE, basada en la novela de ELOY MORENO",
       "start": "2027-01-29",
@@ -2560,6 +2656,18 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
+      "id": 2083,
+      "title": "43 FIMC - London Philharmonic Orchestra",
+      "start": "2027-01-29",
+      "end": null,
+      "municipality": "Las Palmas de Gran Canaria",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270129-0006/43-fimc-london-philharmonic-orchestra",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
       "id": 1882,
       "title": "INVISIBLE, basada en la novela de ELOY MORENO",
       "start": "2027-01-30",
@@ -2568,6 +2676,42 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270130-0004/invisible-basada-en-la-novela-de-eloy-moreno",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 2084,
+      "title": "43 FIMC - Orchestre de L´Opera Royal du Château de Versailles",
+      "start": "2027-01-31",
+      "end": null,
+      "municipality": "Las Palmas de Gran Canaria",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270131-0001/43-fimc-orchestre-de-lopera-royal-du-chateau-de-versailles",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 2085,
+      "title": "43 FIMC - Royal Concertgebouw de Amsterdam I",
+      "start": "2027-02-01",
+      "end": null,
+      "municipality": "Las Palmas de Gran Canaria",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270201-0000/43-fimc-royal-concertgebouw-de-amsterdam-i",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 2086,
+      "title": "43 FIMC - Royal Concertgebouw Amsterdam II",
+      "start": "2027-02-02",
+      "end": null,
+      "municipality": "Las Palmas de Gran Canaria",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270202-0000/43-fimc-royal-concertgebouw-amsterdam-ii",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -2628,6 +2772,18 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270213-0000/te-toca-moving-concerts",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 2087,
+      "title": "Festival Garbeo a lo Cubano",
+      "start": "2027-02-13",
+      "end": null,
+      "municipality": "Gáldar",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270213-0001/festival-garbeo-a-lo-cubano",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
