@@ -60,7 +60,7 @@ test('auto generated Christmas page contains full dates, official media, source,
   assert.equal(result.indexable,true);
   assert.equal(result.total,4);
   assert.match(result.html,/<h1>Navidad en Centro Comercial Las Arenas 2026–2027<\/h1>/);
-  assert.match(result.html,/Navidad en Centro Comercial Las Arenas 2026–2027 \| Programación y horarios/);
+  assert.match(result.html,/Navidad en Centro Comercial Las Arenas 2026–2027 \| Agenda y horarios/);
   assert.match(result.html,/canonical" href="https:\/\/dparranda.es\/centros-comerciales\/las-arenas"/);
   assert.match(result.html,/meta name="robots" content="index,follow/);
   assert.match(result.html,/Tren de renos/);
