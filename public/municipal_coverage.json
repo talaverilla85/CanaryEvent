@@ -192,7 +192,7 @@
       "source_health": [
         {
           "source": "Juventud Las Palmas de Gran Canaria",
-          "found": 4,
+          "found": 2,
           "error": ""
         }
       ],
@@ -205,9 +205,9 @@
       "original_connector_state": "conector_parcial_noticia_2026_revisada",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial_noticia_2026_revisada",
-      "catalog_cards_total": 27,
+      "catalog_cards_total": 28,
       "municipal_cards_total": 1,
-      "other_sources_cards_total": 26,
+      "other_sources_cards_total": 27,
       "source_health": [
         {
           "source": "Centro Comercial Mogán Mall · Agenda de Navidad 2026",

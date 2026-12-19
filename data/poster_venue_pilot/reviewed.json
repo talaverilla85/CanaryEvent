@@ -2080,6 +2080,80 @@
       "status": "image_error",
       "error_type": "ValueError",
       "retry_on": "2026-12-21"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261219-0021/photocall-navideno-y-visita-de-papa-noel": {
+      "sha256": "afc95920637d16b6870d8bd9f01a679e59b69a4c30f7af78f113175bf3e99468",
+      "title": "Photocall Navideño y visita de Papá Noel",
+      "event_date": "2026-12-19",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1fadfb1f545e370d38bd80",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261219-0022/dj-isma-henriquez-la-trova-buscando-la-luz": {
+      "sha256": "37210a1cee8db0c9b57d492c5dfbcbbf7dd1f9d80e51dedcb2be63b8aca07239",
+      "title": "DJ Isma Henríquez | La Trova \"Buscando la luz\"",
+      "event_date": "2026-12-19",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b10b4991f545e370d3873f1",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261219-0025/mercado-de-la-navidad": {
+      "sha256": "7756a0a329f08d2f5af7f1add3920894abcc230ea8ff92752c833e48c196575d",
+      "title": "Mercado de la Navidad",
+      "event_date": "2026-12-19",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1976c21f545e370d389bdd",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261219-0027/animal-de-compania": {
+      "sha256": "063468d3ea191d2a442a209d3f07d256aef387c59c01c11d9ba31de7ccb2af0d",
+      "title": "Animal de compañía",
+      "event_date": "2026-12-19",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1a6ce71f545e370d38ac11",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261219-0028/visitas-de-papa-noel": {
+      "sha256": "ef5f8372a636917b77628ea1c0624ed11ec4543a82da7e2147aab0165f6418f1",
+      "title": "VISITAS DE PAPÁ NOEL",
+      "event_date": "2026-12-19",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1b71cd1f545e370d38afd8",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261219-0029/talleres-infantiles": {
+      "sha256": "a51dd6d75716698f0da7865440da8bac1ad1da264948924091ee7002932db2a1",
+      "title": "TALLERES INFANTILES",
+      "event_date": "2026-12-19",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1b71d11f545e370d38afe3",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261219-0032/brindis-navideno-y-baile": {
+      "sha256": "e8e8e88b0d0ef50a0deab88dd90c9e863adab88de5d113f6fb1f2af61282d842",
+      "title": "Brindis Navideño y Baile",
+      "event_date": "2026-12-19",
+      "status": "verified",
+      "verified": true,
+      "venue": "Club de la 3ª Edad La Jaca",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-19",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1bb4e61f545e370d38b14b"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261219-0019/iii-navidades-del-mundo": {
+      "sha256": "0a66eef559f6ddffeb858219469b5169afdb96381ce59af46f4e688e5f7f8c27",
+      "title": "III Navidades del Mundo",
+      "event_date": "2026-12-19",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0d2f351f545e370d385d71",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261219-0020/karaoke-party-lpa-bxmas-party": {
+      "sha256": "aba10a324af91f609caa8e78d89793a84acdeacdea633c4896cb691c02c63942",
+      "title": "Karaoke Party · LPA BXMAS Party",
+      "event_date": "2026-12-19",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0d34331f545e370d385da8",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261219-0037/concierto-de-nia-en-navidad": {
+      "sha256": "751d53727447227d2ad339460838d49bb91997a6a35e93a21230be13b2a40a4b",
+      "title": "Concierto de NIA en Navidad",
+      "event_date": "2026-12-19",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1ff5541f545e370d38bdfc",
+      "status": "reviewed_no_single_venue"
     }
   }
 }

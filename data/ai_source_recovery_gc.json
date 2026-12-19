@@ -1,15 +1,15 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-19T01:01:44+00:00",
+  "checked_at": "2026-12-19T10:58:36+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
   "error": "",
-  "api_calls": 0,
-  "estimated_cost_usd": 0,
+  "api_calls": 1,
+  "estimated_cost_usd": 0.0001308,
   "max_calls": 3,
   "max_cost_usd": 0.05,
-  "fetches": 2,
+  "fetches": 3,
   "model": "gpt-6-luna",
   "sources": [
     {
@@ -36,6 +36,20 @@
       "cache": "hit",
       "diagnosis": "no_events",
       "explanation": "La página del recinto indica explícitamente que ahora mismo no hay eventos disponibles."
+    },
+    {
+      "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "trigger": "Caída de 58 a 2 fichas",
+      "status": "checked",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0,
+      "url": "https://www.eventosgrancanaria.com",
+      "official_pdf_links": [],
+      "cache": "new",
+      "diagnosis": "no_events",
+      "explanation": "El contenido muestra categorías y enlaces para ver más, pero no incluye actos individuales con fecha, hora y recinto en una cita literal contigua."
     },
     {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
@@ -70,15 +84,6 @@
     {
       "source": "Ayuntamientos · actos individualmente contrastados",
       "trigger": "Santa Lucía de Tirajana: SSLError",
-      "status": "source_requires_configuration",
-      "recovered": 0,
-      "added": 0,
-      "changed": 0,
-      "rejected": 0
-    },
-    {
-      "source": "Recintos · carteles oficiales comprobados",
-      "trigger": "ValueError",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,

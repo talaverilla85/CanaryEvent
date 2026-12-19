@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-19T01:01:44+00:00",
+  "checked_at": "2026-12-19T10:58:36+00:00",
   "quality_counts": {
-    "publicados": 433,
-    "recintos_sin_verificar": 244,
+    "publicados": 434,
+    "recintos_sin_verificar": 245,
     "programas_y_fichas_por_revisar": 4,
-    "precios_sin_confirmar": 320,
-    "distancia_a_centro_municipal": 303,
-    "fuentes_con_error": 9,
+    "precios_sin_confirmar": 321,
+    "distancia_a_centro_municipal": 304,
+    "fuentes_con_error": 8,
     "duplicados_potenciales": 7
   },
   "sources": [
@@ -37,7 +37,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 1,
       "distancia_al_centro_municipal": 4,
-      "fichas_leidas_en_esta_ejecucion": 4,
+      "fichas_leidas_en_esta_ejecucion": 2,
       "error": ""
     },
     {
@@ -147,7 +147,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 18,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 14,
+      "fichas_leidas_en_esta_ejecucion": 13,
       "error": ""
     },
     {
@@ -463,11 +463,11 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
-      "publicados": 74,
-      "recinto_sin_verificar": 223,
-      "precio_sin_confirmar": 56,
-      "distancia_al_centro_municipal": 47,
-      "fichas_leidas_en_esta_ejecucion": 58,
+      "publicados": 75,
+      "recinto_sin_verificar": 224,
+      "precio_sin_confirmar": 57,
+      "distancia_al_centro_municipal": 48,
+      "fichas_leidas_en_esta_ejecucion": 2,
       "error": ""
     },
     {
@@ -532,13 +532,13 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "estado": "error",
+      "estado": "operativa",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 9,
-      "error": "ValueError"
+      "fichas_leidas_en_esta_ejecucion": 10,
+      "error": ""
     },
     {
       "source": "IA · recuperación de extractores oficiales",
@@ -557,7 +557,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 24,
+      "fichas_leidas_en_esta_ejecucion": 22,
       "error": ""
     },
     {
@@ -587,7 +587,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 21,
+      "fichas_leidas_en_esta_ejecucion": 24,
       "error": ""
     }
   ],
@@ -621,10 +621,6 @@
       "error": "ValueError: EcoEntradas listing has wrong town or island"
     },
     {
-      "source": "Recintos · carteles oficiales comprobados",
-      "error": "ValueError"
-    },
-    {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
       "error": "No se pudo comprobar el PDF oficial: RuntimeError"
     }
@@ -632,7 +628,7 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 223
+      "count": 224
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
@@ -761,6 +757,14 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261119-0013/el-arte-de-edificarse"
     },
     {
+      "id": 1826,
+      "title": "Los juegos del hambre: Amanecer en la cosecha",
+      "start": "2026-11-20",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261120-0049/los-juegos-del-hambre-amanecer-en-la-cosecha"
+    },
+    {
       "id": 1333,
       "title": "Retazos y curiosidades de la historia del sureste. Ingenio-Agüimes 1791-1942",
       "start": "2026-11-23",
@@ -839,14 +843,6 @@
       "municipality": "Telde",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261203-0009/abrimos-plazas-para-el-club-de-lectura-de-fantasia-y-ciencia-ficcion-de-las-bibliotecas-municipales-de-telde"
-    },
-    {
-      "id": 1322,
-      "title": "Teror es Navidad 2026-2027",
-      "start": "2026-12-04",
-      "municipality": "Teror",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0026/teror-es-navidad-2026-2027"
     }
   ],
   "guidance": [

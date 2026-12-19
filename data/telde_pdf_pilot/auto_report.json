@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T11:34:24.852817+00:00",
+  "checked_at": "2026-12-19T10:57:43.776500+00:00",
   "mode": "api_fallback",
   "model": "gpt-6-luna",
   "api_key_configured": true,
@@ -21,18 +21,17 @@
           "error_type": "ValueError"
         }
       ]
-    }
-  ],
-  "deferred_docs": [
-    {
-      "pdf_url": "https://www.telde.es/wp-content/uploads/2026/11/sangregorio26.pdf",
-      "reason": "completed_or_end_verified"
     },
     {
-      "pdf_url": "https://www.telde.es/wp-content/uploads/2026/10/caseronesaltos26.pdf",
-      "reason": "completed_or_end_verified"
+      "name": "Fiestas en honor a San Gregorio Taumaturgo",
+      "pdf_url": "https://www.telde.es/wp-content/uploads/2026/11/sangregorio26.pdf",
+      "sha256": "d7ccd179e26c55070583fa428843470e8a1ae2a71e0158388d1a62ad7a4636df",
+      "pages": 16,
+      "bytes": 2979368,
+      "inspected": []
     }
   ],
+  "deferred_docs": [],
   "pending_review_count": 0,
   "auto_verified_count": 0,
   "archived_count": 227,

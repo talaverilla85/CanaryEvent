@@ -623,6 +623,28 @@
       "organizer_url": "https://teldecultura.org/events/llega-teldelandia-2026-donde-los-suenos-se-hacen-realidad/"
     },
     {
+      "id": 1747,
+      "title": "Brindis Navideño y Baile",
+      "start": "2026-12-19",
+      "end": null,
+      "municipality": "Mogán",
+      "venue": "Club de la 3ª Edad La Jaca",
+      "category": "ocio",
+      "free": null,
+      "price": "",
+      "details": "Actividad en Mogán. Consulta el recinto, el programa y las condiciones con el organizador.",
+      "lat": 27.884,
+      "lng": -15.723,
+      "accuracy": "municipality",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0032/brindis-navideno-y-baile",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1bb4e61f545e370d38b14b",
+      "image_alt": "Brindis Navideño y Baile",
+      "image_origin": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "image_status": "official_remote",
+      "organizer_url": ""
+    },
+    {
       "id": 1748,
       "title": "NAVIDAD SINFÓNICA",
       "start": "2026-12-19",
@@ -814,7 +836,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-899-la-leyenda-de-tomte.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_899-1.jpg?fp=efc79c02db4b219e0249f12a9d6713cb",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_899-1.jpg?fp=3cd535d8d5288deeda11abe64e3aa9d3",
       "image_alt": "La leyenda de Tomte: El pequeño ayudante de Santa Claus",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -1144,7 +1166,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-843-el-zapatero-real.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_843-1.jpg?fp=efc79c02db4b219e0249f12a9d6713cb",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_843-1.jpg?fp=3cd535d8d5288deeda11abe64e3aa9d3",
       "image_alt": "El zapatero real",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -1166,7 +1188,7 @@
       "accuracy": "venue",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-820-residencias-sit3.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_820-1.jpg?fp=efc79c02db4b219e0249f12a9d6713cb",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_820-1.jpg?fp=3cd535d8d5288deeda11abe64e3aa9d3",
       "image_alt": "RESIDENCIAS SIT3 - RAVE-N de Guaxara Baldassarre",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -1390,26 +1412,7 @@
       "image_alt": "",
       "image_origin": "",
       "image_status": "",
-      "organizer_url": "",
-      "schema_facts": {
-        "id": 1003,
-        "title": "Litus y la Perinké Big Band",
-        "start": "2026-12-19T20:30:00",
-        "venue": "Auditorio Alfredo Kraus",
-        "source_url": "https://auditorioalfredokraus.es/evento/litus-y-la-perinke-big-band",
-        "evidence_url": "https://auditorioalfredokraus.es/evento/litus-y-la-perinke-big-band",
-        "organizer": {
-          "@type": "Organization",
-          "name": "Auditorio Alfredo Kraus",
-          "url": "https://auditorioalfredokraus.es/"
-        },
-        "sessions": [
-          "20:30"
-        ],
-        "end": "2026-12-19T21:45:00",
-        "end_estimated": true,
-        "ticket_url": "https://auditorioalfredokraus.es/evento/litus-y-la-perinke-big-band"
-      }
+      "organizer_url": ""
     },
     {
       "id": 1287,
@@ -1936,7 +1939,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-910-bodas-de-sangre.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_910-1.jpg?fp=efc79c02db4b219e0249f12a9d6713cb",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_910-1.jpg?fp=3cd535d8d5288deeda11abe64e3aa9d3",
       "image_alt": "BODAS DE SANGRE ITINERANTE",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -2002,7 +2005,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-858-rafaelillo-clown.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_858-1.jpg?fp=efc79c02db4b219e0249f12a9d6713cb",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_858-1.jpg?fp=3cd535d8d5288deeda11abe64e3aa9d3",
       "image_alt": "Rafaelillo Clown Viajando con la Imaginación",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -2134,7 +2137,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-862-blancanieves-y-el.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_862-1.jpg?fp=efc79c02db4b219e0249f12a9d6713cb",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_862-1.jpg?fp=3cd535d8d5288deeda11abe64e3aa9d3",
       "image_alt": "BLANCANIEVES Y EL SECRETO DEL ESPEJO",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -2586,7 +2589,7 @@
       "accuracy": "venue",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-821-navidad1-the.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_821-1.jpg?fp=efc79c02db4b219e0249f12a9d6713cb",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_821-1.jpg?fp=3cd535d8d5288deeda11abe64e3aa9d3",
       "image_alt": "NAVIDAD1 - THE GREAT MAGO MANU & XULIO MERINO SHOW",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -2928,7 +2931,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-870-10-conexion.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_870-1.jpg?fp=efc79c02db4b219e0249f12a9d6713cb",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_870-1.jpg?fp=3cd535d8d5288deeda11abe64e3aa9d3",
       "image_alt": "1.0 CONEXIÓN",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -2950,7 +2953,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-845-hipatia-y-el.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_845-1.jpg?fp=efc79c02db4b219e0249f12a9d6713cb",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_845-1.jpg?fp=3cd535d8d5288deeda11abe64e3aa9d3",
       "image_alt": "HIPATIA y el Asteroide B-612",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -2972,7 +2975,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-874-en-busca-de-la.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_874-1.jpg?fp=efc79c02db4b219e0249f12a9d6713cb",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_874-1.jpg?fp=3cd535d8d5288deeda11abe64e3aa9d3",
       "image_alt": "En Busca De La Magia - Un musical Fantastico",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -3072,7 +3075,7 @@
       "accuracy": "venue",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-821-navidad1-the.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_821-1.jpg?fp=efc79c02db4b219e0249f12a9d6713cb",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_821-1.jpg?fp=3cd535d8d5288deeda11abe64e3aa9d3",
       "image_alt": "NAVIDAD1 - THE GREAT MAGO MANU & XULIO MERINO SHOW",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -3166,7 +3169,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-916-rafaelillo-clown.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_916-1.jpg?fp=efc79c02db4b219e0249f12a9d6713cb",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_916-1.jpg?fp=3cd535d8d5288deeda11abe64e3aa9d3",
       "image_alt": "Rafaelillo Clown Viajando con la Imaginación",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -3594,7 +3597,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-863-corazon-valiente.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_863-1.jpg?fp=efc79c02db4b219e0249f12a9d6713cb",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_863-1.jpg?fp=3cd535d8d5288deeda11abe64e3aa9d3",
       "image_alt": "CORAZÓN VALIENTE",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -3638,7 +3641,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-907-las-travesuras-del.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_907-1.jpg?fp=efc79c02db4b219e0249f12a9d6713cb",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_907-1.jpg?fp=3cd535d8d5288deeda11abe64e3aa9d3",
       "image_alt": "Las Travesuras del Payaso Zapitto",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -3748,7 +3751,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-915-los-coquillos-gira.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_915-1.jpg?fp=efc79c02db4b219e0249f12a9d6713cb",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_915-1.jpg?fp=3cd535d8d5288deeda11abe64e3aa9d3",
       "image_alt": "LOS COQUILLOS GIRA 30 ANIVERSARIO",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -4044,7 +4047,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-871-hipatia-y-el.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_871-1.jpg?fp=efc79c02db4b219e0249f12a9d6713cb",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_871-1.jpg?fp=3cd535d8d5288deeda11abe64e3aa9d3",
       "image_alt": "HIPATIA y el Asteroide B-612",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -4110,7 +4113,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-856-supersaurio.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_856-1.png?fp=efc79c02db4b219e0249f12a9d6713cb",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_856-1.png?fp=3cd535d8d5288deeda11abe64e3aa9d3",
       "image_alt": "Supersaurio",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -4421,7 +4424,7 @@
       "accuracy": "venue",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-822-navidad2-los.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_822-1.jpg?fp=efc79c02db4b219e0249f12a9d6713cb",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_822-1.jpg?fp=3cd535d8d5288deeda11abe64e3aa9d3",
       "image_alt": "NAVIDAD2- LOS VIAJES DE FLIP",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -4509,7 +4512,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-924-la-reina-de-las.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_924-1.jpg?fp=efc79c02db4b219e0249f12a9d6713cb",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_924-1.jpg?fp=3cd535d8d5288deeda11abe64e3aa9d3",
       "image_alt": "La reina de las Nieves",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -4801,7 +4804,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-922-ultima-llave-en.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_922-1.jpg?fp=efc79c02db4b219e0249f12a9d6713cb",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_922-1.jpg?fp=3cd535d8d5288deeda11abe64e3aa9d3",
       "image_alt": "ÚLTIMA LLAVE EN CONCIERTO",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -6439,26 +6442,7 @@
       "image_alt": "",
       "image_origin": "",
       "image_status": "",
-      "organizer_url": "",
-      "schema_facts": {
-        "id": 1726,
-        "title": "Cristina Ramos y Los Tenampas",
-        "start": "2027-01-15T20:00:00",
-        "venue": "Auditorio Alfredo Kraus",
-        "source_url": "https://auditorioalfredokraus.es/evento/cristina-ramos-y-los-tenampas",
-        "evidence_url": "https://auditorioalfredokraus.es/evento/cristina-ramos-y-los-tenampas",
-        "organizer": {
-          "@type": "Organization",
-          "name": "Auditorio Alfredo Kraus",
-          "url": "https://auditorioalfredokraus.es/"
-        },
-        "sessions": [
-          "20:00"
-        ],
-        "end": "2027-01-15T22:00:00",
-        "end_estimated": true,
-        "ticket_url": "https://auditorioalfredokraus.es/evento/cristina-ramos-y-los-tenampas"
-      }
+      "organizer_url": ""
     },
     {
       "id": -42620270116,
@@ -6640,26 +6624,7 @@
       "image_alt": "",
       "image_origin": "",
       "image_status": "",
-      "organizer_url": "",
-      "schema_facts": {
-        "id": 1727,
-        "title": "Cristina Ramos y Los Tenampas",
-        "start": "2027-01-16T20:30:00",
-        "venue": "Auditorio Alfredo Kraus",
-        "source_url": "https://auditorioalfredokraus.es/evento/cristina-ramos-y-los-tenampas",
-        "evidence_url": "https://auditorioalfredokraus.es/evento/cristina-ramos-y-los-tenampas",
-        "organizer": {
-          "@type": "Organization",
-          "name": "Auditorio Alfredo Kraus",
-          "url": "https://auditorioalfredokraus.es/"
-        },
-        "sessions": [
-          "20:30"
-        ],
-        "end": "2027-01-16T22:30:00",
-        "end_estimated": true,
-        "ticket_url": "https://auditorioalfredokraus.es/evento/cristina-ramos-y-los-tenampas"
-      }
+      "organizer_url": ""
     },
     {
       "id": 1945,
@@ -6681,26 +6646,7 @@
       "image_alt": "",
       "image_origin": "",
       "image_status": "",
-      "organizer_url": "",
-      "schema_facts": {
-        "id": 1945,
-        "title": "Bill Laurance",
-        "start": "2027-01-16T20:30:00",
-        "venue": "Auditorio Alfredo Kraus",
-        "source_url": "https://auditorioalfredokraus.es/evento/bill-laurance",
-        "evidence_url": "https://auditorioalfredokraus.es/evento/bill-laurance",
-        "organizer": {
-          "@type": "Organization",
-          "name": "Auditorio Alfredo Kraus",
-          "url": "https://auditorioalfredokraus.es/"
-        },
-        "sessions": [
-          "20:30"
-        ],
-        "end": "2027-01-16T21:45:00",
-        "end_estimated": true,
-        "ticket_url": "https://auditorioalfredokraus.es/evento/bill-laurance"
-      }
+      "organizer_url": ""
     },
     {
       "id": 675,
@@ -6970,24 +6916,7 @@
       "image_alt": "",
       "image_origin": "",
       "image_status": "",
-      "organizer_url": "",
-      "schema_facts": {
-        "id": 1946,
-        "title": "Acantha Lang",
-        "start": "2027-01-22T20:30:00",
-        "venue": "Auditorio Alfredo Kraus",
-        "source_url": "https://auditorioalfredokraus.es/evento/acantha-lang",
-        "evidence_url": "https://auditorioalfredokraus.es/evento/acantha-lang",
-        "organizer": {
-          "@type": "Organization",
-          "name": "Auditorio Alfredo Kraus",
-          "url": "https://auditorioalfredokraus.es/"
-        },
-        "sessions": [
-          "20:30"
-        ],
-        "ticket_url": "https://auditorioalfredokraus.es/evento/acantha-lang"
-      }
+      "organizer_url": ""
     },
     {
       "id": -43120270123,
@@ -10184,7 +10113,7 @@
       "organizer_url": "https://www.tureservaonline.es/es/events/chiara-oliver"
     }
   ],
-  "generated_at": "2026-12-19T01:01:44+00:00",
+  "generated_at": "2026-12-19T10:58:36+00:00",
   "timezone": "Atlantic/Canary",
-  "verified_sources": 49
+  "verified_sources": 50
 }
