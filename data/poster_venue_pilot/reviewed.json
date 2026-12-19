@@ -2072,6 +2072,14 @@
       "status": "image_error",
       "error_type": "ValueError",
       "retry_on": "2026-12-20"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261219-0035/fiestas-de-la-navidad": {
+      "event_date": "2026-12-19",
+      "title": "Fiestas de la Navidad",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1fa9391f545e370d38b8fa",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-21"
     }
   }
 }

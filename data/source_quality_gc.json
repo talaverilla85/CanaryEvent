@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-18T22:56:39+00:00",
+  "checked_at": "2026-12-19T01:01:44+00:00",
   "quality_counts": {
-    "publicados": 474,
-    "recintos_sin_verificar": 271,
+    "publicados": 433,
+    "recintos_sin_verificar": 244,
     "programas_y_fichas_por_revisar": 4,
-    "precios_sin_confirmar": 353,
-    "distancia_a_centro_municipal": 337,
+    "precios_sin_confirmar": 320,
+    "distancia_a_centro_municipal": 303,
     "fuentes_con_error": 9,
     "duplicados_potenciales": 7
   },
@@ -13,10 +13,10 @@
     {
       "source": "Ayuntamiento de Ingenio",
       "estado": "operativa",
-      "publicados": 13,
+      "publicados": 11,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 8,
-      "distancia_al_centro_municipal": 13,
+      "precio_sin_confirmar": 7,
+      "distancia_al_centro_municipal": 11,
       "fichas_leidas_en_esta_ejecucion": 11,
       "error": ""
     },
@@ -33,31 +33,31 @@
     {
       "source": "Juventud Las Palmas de Gran Canaria",
       "estado": "operativa",
-      "publicados": 5,
+      "publicados": 4,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 1,
-      "distancia_al_centro_municipal": 5,
-      "fichas_leidas_en_esta_ejecucion": 5,
+      "distancia_al_centro_municipal": 4,
+      "fichas_leidas_en_esta_ejecucion": 4,
       "error": ""
     },
     {
       "source": "Circuito de Artes Escénicas GC",
       "estado": "operativa",
-      "publicados": 24,
+      "publicados": 21,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 23,
-      "distancia_al_centro_municipal": 19,
-      "fichas_leidas_en_esta_ejecucion": 30,
+      "precio_sin_confirmar": 20,
+      "distancia_al_centro_municipal": 17,
+      "fichas_leidas_en_esta_ejecucion": 26,
       "error": ""
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
       "estado": "operativa",
-      "publicados": 27,
+      "publicados": 24,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 27,
+      "precio_sin_confirmar": 24,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 25,
+      "fichas_leidas_en_esta_ejecucion": 23,
       "error": ""
     },
     {
@@ -73,11 +73,11 @@
     {
       "source": "El Corte Inglés Mesa y López · Espectáculos de Navidad",
       "estado": "operativa",
-      "publicados": 7,
+      "publicados": 6,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 7,
-      "fichas_leidas_en_esta_ejecucion": 7,
+      "distancia_al_centro_municipal": 6,
+      "fichas_leidas_en_esta_ejecucion": 6,
       "error": ""
     },
     {
@@ -93,11 +93,11 @@
     {
       "source": "Centro Comercial Mogán Mall · Agenda de Navidad 2026",
       "estado": "operativa",
-      "publicados": 23,
+      "publicados": 20,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 23,
-      "distancia_al_centro_municipal": 23,
-      "fichas_leidas_en_esta_ejecucion": 24,
+      "precio_sin_confirmar": 20,
+      "distancia_al_centro_municipal": 20,
+      "fichas_leidas_en_esta_ejecucion": 21,
       "error": ""
     },
     {
@@ -113,42 +113,42 @@
     {
       "source": "LPA Cultura · agenda municipal oficial",
       "estado": "operativa",
-      "publicados": 31,
+      "publicados": 27,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 31,
-      "distancia_al_centro_municipal": 31,
-      "fichas_leidas_en_esta_ejecucion": 23,
+      "precio_sin_confirmar": 27,
+      "distancia_al_centro_municipal": 27,
+      "fichas_leidas_en_esta_ejecucion": 19,
       "error": ""
     },
     {
       "source": "Sociedad Filarmónica de Las Palmas · conciertos",
       "estado": "operativa",
-      "publicados": 8,
+      "publicados": 7,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 8,
-      "distancia_al_centro_municipal": 2,
-      "fichas_leidas_en_esta_ejecucion": 8,
+      "precio_sin_confirmar": 7,
+      "distancia_al_centro_municipal": 1,
+      "fichas_leidas_en_esta_ejecucion": 7,
       "error": ""
     },
     {
       "source": "Teatro Pérez Galdós · programación oficial",
       "estado": "operativa",
-      "publicados": 25,
+      "publicados": 24,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 25,
+      "precio_sin_confirmar": 24,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 25,
+      "fichas_leidas_en_esta_ejecucion": 24,
       "error": ""
     },
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
-      "estado": "error",
-      "publicados": 19,
+      "estado": "operativa",
+      "publicados": 18,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 19,
+      "precio_sin_confirmar": 18,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "RuntimeError"
+      "fichas_leidas_en_esta_ejecucion": 14,
+      "error": ""
     },
     {
       "source": "Mercados navideños · programación documentada 2026–2027",
@@ -173,11 +173,11 @@
     {
       "source": "Teatro Cuyás · agenda oficial",
       "estado": "operativa",
-      "publicados": 31,
+      "publicados": 30,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 31,
-      "distancia_al_centro_municipal": 31,
-      "fichas_leidas_en_esta_ejecucion": 31,
+      "precio_sin_confirmar": 30,
+      "distancia_al_centro_municipal": 30,
+      "fichas_leidas_en_esta_ejecucion": 30,
       "error": ""
     },
     {
@@ -244,10 +244,10 @@
       "source": "Ayuntamiento de Arucas · agenda municipal",
       "estado": "operativa",
       "publicados": 0,
-      "recinto_sin_verificar": 18,
+      "recinto_sin_verificar": 16,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 18,
+      "fichas_leidas_en_esta_ejecucion": 15,
       "error": ""
     },
     {
@@ -333,21 +333,21 @@
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "estado": "operativa",
-      "publicados": 20,
+      "publicados": 15,
       "recinto_sin_verificar": 4,
-      "precio_sin_confirmar": 20,
-      "distancia_al_centro_municipal": 20,
-      "fichas_leidas_en_esta_ejecucion": 22,
+      "precio_sin_confirmar": 15,
+      "distancia_al_centro_municipal": 15,
+      "fichas_leidas_en_esta_ejecucion": 17,
       "error": ""
     },
     {
       "source": "Ayuntamiento de Teror · programación del Auditorio",
       "estado": "operativa",
-      "publicados": 4,
+      "publicados": 3,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 4,
-      "fichas_leidas_en_esta_ejecucion": 4,
+      "distancia_al_centro_municipal": 3,
+      "fichas_leidas_en_esta_ejecucion": 3,
       "error": ""
     },
     {
@@ -463,20 +463,20 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
-      "publicados": 79,
-      "recinto_sin_verificar": 248,
-      "precio_sin_confirmar": 61,
-      "distancia_al_centro_municipal": 51,
-      "fichas_leidas_en_esta_ejecucion": 69,
+      "publicados": 74,
+      "recinto_sin_verificar": 223,
+      "precio_sin_confirmar": 56,
+      "distancia_al_centro_municipal": 47,
+      "fichas_leidas_en_esta_ejecucion": 58,
       "error": ""
     },
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
       "estado": "operativa",
-      "publicados": 78,
+      "publicados": 74,
       "recinto_sin_verificar": 1,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 78,
+      "distancia_al_centro_municipal": 74,
       "fichas_leidas_en_esta_ejecucion": 96,
       "error": ""
     },
@@ -532,13 +532,13 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 10,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 9,
+      "error": "ValueError"
     },
     {
       "source": "IA · recuperación de extractores oficiales",
@@ -557,7 +557,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 22,
+      "fichas_leidas_en_esta_ejecucion": 24,
       "error": ""
     },
     {
@@ -573,11 +573,11 @@
     {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
       "estado": "error",
-      "publicados": 34,
+      "publicados": 31,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 34,
-      "distancia_al_centro_municipal": 34,
-      "fichas_leidas_en_esta_ejecucion": 35,
+      "precio_sin_confirmar": 31,
+      "distancia_al_centro_municipal": 31,
+      "fichas_leidas_en_esta_ejecucion": 31,
       "error": "No se pudo comprobar el PDF oficial: RuntimeError"
     },
     {
@@ -587,7 +587,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 23,
+      "fichas_leidas_en_esta_ejecucion": 21,
       "error": ""
     }
   ],
@@ -595,10 +595,6 @@
     {
       "source": "Centro Comercial Alisios · Programación oficial",
       "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
-    },
-    {
-      "source": "Auditorio Alfredo Kraus · programación oficial",
-      "error": "RuntimeError"
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
@@ -625,6 +621,10 @@
       "error": "ValueError: EcoEntradas listing has wrong town or island"
     },
     {
+      "source": "Recintos · carteles oficiales comprobados",
+      "error": "ValueError"
+    },
+    {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
       "error": "No se pudo comprobar el PDF oficial: RuntimeError"
     }
@@ -632,11 +632,11 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 248
+      "count": 223
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
-      "count": 18
+      "count": 16
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
@@ -713,30 +713,6 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261029-0022/en-bici-sin-edad"
     },
     {
-      "id": 1868,
-      "title": "Ahora los suegros son ellos",
-      "start": "2026-10-30",
-      "municipality": "Santa Lucía de Tirajana",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261030-0089/ahora-los-suegros-son-ellos"
-    },
-    {
-      "id": 1869,
-      "title": "Ahora los suegros son ellos",
-      "start": "2026-10-30",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261030-0090/ahora-los-suegros-son-ellos"
-    },
-    {
-      "id": 1870,
-      "title": "Ahora los suegros son ellos",
-      "start": "2026-10-30",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261030-0091/ahora-los-suegros-son-ellos"
-    },
-    {
       "id": 1369,
       "title": "Exposición | Nyeleni. Seis perspectivas fotográficas femeninas",
       "start": "2026-11-05",
@@ -753,36 +729,12 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261105-0009/exposicion-la-danza-de-los-espiritus"
     },
     {
-      "id": 1850,
-      "title": "PRECE Canarias: Transformación Digital, Gestión Empresarial y Emprendimiento en las Industrias Culturales y Creativas",
-      "start": "2026-11-09",
-      "municipality": "Gáldar",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261109-0002/prece-canarias-transformacion-digital-gestion-empresarial-y-emprendimiento-en-las-industrias-culturales-y-creativas"
-    },
-    {
       "id": 1839,
       "title": "Scrooge y los fantasmas de la navidad (ATMOS)",
       "start": "2026-11-13",
       "municipality": "Las Palmas de Gran Canaria",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261113-0049/scrooge-y-los-fantasmas-de-la-navidad-atmos"
-    },
-    {
-      "id": 1841,
-      "title": "Scrooge y los fantasmas de la Navidad",
-      "start": "2026-11-13",
-      "municipality": "Santa Lucía de Tirajana",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261113-0073/scrooge-y-los-fantasmas-de-la-navidad"
-    },
-    {
-      "id": 968,
-      "title": "CAMPAÑA DE REYES - UN JUGUETE, UNA SONRISA, UNA ILUSIÓN",
-      "start": "2026-11-16",
-      "municipality": "Arucas",
-      "source_name": "Ayuntamiento de Arucas · agenda municipal",
-      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd01qUT0="
     },
     {
       "id": 1366,
@@ -847,6 +799,54 @@
       "municipality": "Las Palmas de Gran Canaria",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0028/hechizo-bienvenidos-a-hexe-kids"
+    },
+    {
+      "id": 1552,
+      "title": "Ahora los suegros son ellos",
+      "start": "2026-11-27",
+      "municipality": "Las Palmas de Gran Canaria",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0034/ahora-los-suegros-son-ellos"
+    },
+    {
+      "id": 1558,
+      "title": "¡Llega TeldeLandia 2026, donde los sueños se hacen realidad!",
+      "start": "2026-11-27",
+      "municipality": "Telde",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0057/llega-teldelandia-2026-donde-los-suenos-se-hacen-realidad"
+    },
+    {
+      "id": 1844,
+      "title": "Exposición: `Miró Mainou: Vivir y pintar en Moya´",
+      "start": "2026-11-27",
+      "municipality": "Moya",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261112-0014/exposicion-miro-mainou-vivir-y-pintar-en-moya"
+    },
+    {
+      "id": 1387,
+      "title": "Talleres de alimentación saludable 'Descubre la salud en tu plato'",
+      "start": "2026-12-02",
+      "municipality": "Teror",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261202-0008/talleres-de-alimentacion-saludable-descubre-la-salud-en-tu-plato"
+    },
+    {
+      "id": 1376,
+      "title": "¡Abrimos plazas para el Club de lectura de Fantasía y Ciencia Ficción de las Bibliotecas Municipales de Telde!",
+      "start": "2026-12-03",
+      "municipality": "Telde",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261203-0009/abrimos-plazas-para-el-club-de-lectura-de-fantasia-y-ciencia-ficcion-de-las-bibliotecas-municipales-de-telde"
+    },
+    {
+      "id": 1322,
+      "title": "Teror es Navidad 2026-2027",
+      "start": "2026-12-04",
+      "municipality": "Teror",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0026/teror-es-navidad-2026-2027"
     }
   ],
   "guidance": [

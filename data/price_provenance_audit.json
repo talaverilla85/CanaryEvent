@@ -1,25 +1,25 @@
 {
-  "checked_on": "2026-12-18T23:01:08.138484+00:00",
-  "total_events": 474,
-  "known_price_or_free": 121,
+  "checked_on": "2026-12-19T01:06:37.596183+00:00",
+  "total_events": 433,
+  "known_price_or_free": 113,
   "classification": {
-    "contradictory_free": 8,
-    "minimum_positive": 97,
-    "free": 5,
-    "fixed_positive": 8,
+    "contradictory_free": 7,
+    "minimum_positive": 92,
+    "free": 4,
+    "fixed_positive": 7,
     "minimum_zero_ambiguous": 3
   },
   "known_by_source": {
     "El Corte Inglés Mesa y López · Mercado de Navidad": 1,
-    "TuReservaOnline · agenda de Gran Canaria": 78,
-    "Juventud Las Palmas de Gran Canaria": 4,
-    "El Corte Inglés Mesa y López · Espectáculos de Navidad": 7,
-    "Ayuntamiento de Teror · programación del Auditorio": 4,
-    "Ayuntamiento de Ingenio": 5,
+    "TuReservaOnline · agenda de Gran Canaria": 74,
+    "Juventud Las Palmas de Gran Canaria": 3,
     "Ayuntamiento de Agüimes": 1,
+    "El Corte Inglés Mesa y López · Espectáculos de Navidad": 6,
     "Portal oficial de Eventos Gran Canaria (Cabildo)": 18,
+    "Ayuntamiento de Ingenio": 4,
     "Ayuntamiento de Agüimes · programación de teatros": 1,
     "Circuito de Artes Escénicas GC": 1,
+    "Ayuntamiento de Teror · programación del Auditorio": 3,
     "Ayuntamiento de Agüimes · Teatro Cruce de Culturas": 1
   },
   "issues": [
@@ -31,15 +31,6 @@
       "free": 1,
       "category": "contradictory_free",
       "url": "https://www.centroscomerciales.elcorteingles.es/centroscomerciales/es/eci/centros/centro-comercial-jose-mesa-y-lopez/eventos/mercado-navideno-las-palmas"
-    },
-    {
-      "id": 1070,
-      "title": "Rafaelillo Clown · Navidad en Mesa y López",
-      "source": "El Corte Inglés Mesa y López · Espectáculos de Navidad",
-      "label": "Entrada libre",
-      "free": 1,
-      "category": "contradictory_free",
-      "url": "https://www.centroscomerciales.elcorteingles.es/centroscomerciales/es/eci/centros/centro-comercial-jose-mesa-y-lopez/eventos/una-navidad-llena-de-magia-risas-y-diversion-para-toda-la-familia"
     },
     {
       "id": 1071,

@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-18",
+  "updated_on": "2026-12-19",
   "scope": "21 municipios de Gran Canaria",
   "municipalities_total": 21,
   "municipalities_with_any_catalog_cards": 20,
@@ -88,7 +88,7 @@
       "source_health": [
         {
           "source": "Ayuntamiento de Arucas · agenda municipal",
-          "found": 18,
+          "found": 15,
           "error": ""
         }
       ],
@@ -125,9 +125,9 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 15,
+      "catalog_cards_total": 14,
       "municipal_cards_total": 2,
-      "other_sources_cards_total": 13,
+      "other_sources_cards_total": 12,
       "source_health": [
         {
           "source": "Ayuntamiento de Gáldar · Centro Cultural Guaires",
@@ -149,8 +149,8 @@
       "original_connector_state": "conector_activo",
       "coverage_level": "conector_automatico_parcial",
       "data_status": "conector_activo",
-      "catalog_cards_total": 28,
-      "municipal_cards_total": 13,
+      "catalog_cards_total": 26,
+      "municipal_cards_total": 11,
       "other_sources_cards_total": 15,
       "source_health": [
         {
@@ -173,9 +173,9 @@
       "original_connector_state": "taquilla_recinto_verificada_tlsoficial_pendiente",
       "coverage_level": "sin_extraccion_municipal_automatizada",
       "data_status": "taquilla_recinto_verificada_tlsoficial_pendiente",
-      "catalog_cards_total": 3,
+      "catalog_cards_total": 2,
       "municipal_cards_total": 0,
-      "other_sources_cards_total": 3,
+      "other_sources_cards_total": 2,
       "source_health": [],
       "full_coverage_claim": false
     },
@@ -186,13 +186,13 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 226,
-      "municipal_cards_total": 9,
-      "other_sources_cards_total": 217,
+      "catalog_cards_total": 210,
+      "municipal_cards_total": 8,
+      "other_sources_cards_total": 202,
       "source_health": [
         {
           "source": "Juventud Las Palmas de Gran Canaria",
-          "found": 5,
+          "found": 4,
           "error": ""
         }
       ],
@@ -205,13 +205,13 @@
       "original_connector_state": "conector_parcial_noticia_2026_revisada",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial_noticia_2026_revisada",
-      "catalog_cards_total": 31,
+      "catalog_cards_total": 27,
       "municipal_cards_total": 1,
-      "other_sources_cards_total": 30,
+      "other_sources_cards_total": 26,
       "source_health": [
         {
           "source": "Centro Comercial Mogán Mall · Agenda de Navidad 2026",
-          "found": 24,
+          "found": 21,
           "error": ""
         },
         {
@@ -229,9 +229,9 @@
       "original_connector_state": "conector_parcial_folleto_2026_revisado",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial_folleto_2026_revisado",
-      "catalog_cards_total": 6,
+      "catalog_cards_total": 5,
       "municipal_cards_total": 0,
-      "other_sources_cards_total": 6,
+      "other_sources_cards_total": 5,
       "source_health": [
         {
           "source": "Ayuntamiento de Moya · Otoño es Cultura 2026",
@@ -248,9 +248,9 @@
       "original_connector_state": "conector_parcial_articulos_verificados",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial_articulos_contrastados",
-      "catalog_cards_total": 10,
+      "catalog_cards_total": 9,
       "municipal_cards_total": 1,
-      "other_sources_cards_total": 9,
+      "other_sources_cards_total": 8,
       "source_health": [],
       "full_coverage_claim": false
     },
@@ -261,13 +261,13 @@
       "original_connector_state": "conector_activo",
       "coverage_level": "conector_automatico_parcial",
       "data_status": "conector_activo",
-      "catalog_cards_total": 21,
-      "municipal_cards_total": 20,
+      "catalog_cards_total": 16,
+      "municipal_cards_total": 15,
       "other_sources_cards_total": 1,
       "source_health": [
         {
           "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
-          "found": 22,
+          "found": 17,
           "error": ""
         }
       ],
@@ -280,9 +280,9 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 40,
-      "municipal_cards_total": 3,
-      "other_sources_cards_total": 37,
+      "catalog_cards_total": 38,
+      "municipal_cards_total": 2,
+      "other_sources_cards_total": 36,
       "source_health": [],
       "full_coverage_claim": false
     },
@@ -331,9 +331,9 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 52,
-      "municipal_cards_total": 34,
-      "other_sources_cards_total": 18,
+      "catalog_cards_total": 47,
+      "municipal_cards_total": 31,
+      "other_sources_cards_total": 16,
       "source_health": [
         {
           "source": "Ayuntamiento de Telde · fiestas y cultura 2026",
@@ -357,7 +357,7 @@
         },
         {
           "source": "Ayuntamiento de Telde · Teldelandia 2026",
-          "found": 35,
+          "found": 31,
           "error": "No se pudo comprobar el PDF oficial: RuntimeError"
         }
       ],
@@ -370,13 +370,13 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 7,
-      "municipal_cards_total": 4,
+      "catalog_cards_total": 6,
+      "municipal_cards_total": 3,
       "other_sources_cards_total": 3,
       "source_health": [
         {
           "source": "Ayuntamiento de Teror · programación del Auditorio",
-          "found": 4,
+          "found": 3,
           "error": ""
         }
       ],
@@ -389,9 +389,9 @@
       "original_connector_state": "conector_parcial_calendario_2026_revisado",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial_calendario_2026_revisado",
-      "catalog_cards_total": 5,
+      "catalog_cards_total": 4,
       "municipal_cards_total": 0,
-      "other_sources_cards_total": 5,
+      "other_sources_cards_total": 4,
       "source_health": [
         {
           "source": "Mancomunidad de Medianías · Alma de Medianías en Valsequillo",
@@ -413,9 +413,9 @@
       "original_connector_state": "agenda_localizada_por_validar_datos",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "agenda_localizada_por_validar_datos",
-      "catalog_cards_total": 2,
+      "catalog_cards_total": 1,
       "municipal_cards_total": 0,
-      "other_sources_cards_total": 2,
+      "other_sources_cards_total": 1,
       "source_health": [],
       "full_coverage_claim": false
     },

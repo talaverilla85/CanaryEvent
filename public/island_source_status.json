@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-18",
+  "checked_on": "2026-12-19",
   "active_publication_islands": [
     "Gran Canaria"
   ],
@@ -134,7 +134,7 @@
       "adapter": "gc_documented_events",
       "found_last_run": null,
       "last_error": null,
-      "published_cards": 1,
+      "published_cards": 0,
       "has_live_connector": false
     },
     {
