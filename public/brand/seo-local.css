@@ -184,3 +184,26 @@ h2{font:800 clamp(24px,3.4vw,36px)/1.15 'Outfit',sans-serif;letter-spacing:-.9px
 .island-guide .towns small{font-size:11px;font-weight:500;white-space:nowrap;color:#44616d}
 .island-guide .island-guide-actions{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0 0}
 .island-guide-actions a{font-weight:800;color:#104b64}
+
+/* Date agendas: complete linked schedules, lightweight posters and day anchors. */
+.date-guide{margin-top:12px}
+.date-agenda-days{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.date-agenda-days a{background:#fff;border:1px solid #dce8e7;border-radius:11px;padding:10px 13px;color:#104b64;font-size:13px;font-weight:800}
+.date-agenda-days small{font-weight:500;white-space:nowrap}
+.date-agenda-days a:hover{border-color:#08859a}
+.date-agenda-day{margin:0 0 25px;scroll-margin-top:12px}
+.date-agenda-day>h3{font:800 clamp(20px,3vw,28px)/1.2 'Outfit',sans-serif;color:#10364d;margin:0;text-transform:capitalize}
+.day-count{font-size:13px;color:#52727b;margin:4px 0 12px}
+.date-agenda-day .cards{padding-bottom:15px}
+.date-agenda-day .event-card h4{font:800 18px/1.25 'Outfit',sans-serif;letter-spacing:-.3px;color:#163E51;margin:9px 0 11px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.date-agenda-day .event-card:first-child h4{font-size:clamp(22px,2.6vw,30px)}
+.date-agenda-list{margin-bottom:0}
+.date-agenda-list h4{font:800 20px/1.25 'Outfit',sans-serif;margin:0 0 12px}
+.date-agenda-list li{display:flex;flex-direction:column;background:#fff;border:1px solid #dce8e7;border-radius:11px;overflow:hidden}
+.date-agenda-list li a{border:0;border-radius:0;height:auto}
+.date-agenda-list li a:first-child{flex:1}
+.date-agenda-list li a.date-source{font-size:11px;color:#527987;padding:6px 14px;text-decoration:underline;border-top:1px solid #e9f0f0}
+@media(max-width:620px){
+ .date-agenda-days a{flex:1 1 100%;font-size:12px}
+ .date-agenda-day .event-card:not(:first-child) h4{font-size:16px;margin:7px 0}
+}
