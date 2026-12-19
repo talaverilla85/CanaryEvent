@@ -287,3 +287,52 @@ test('today agenda lists all sessions and safely escapes compact entries',()=>{
  assert.doesNotMatch(result.html,/<script>evil\(\)<\/script>|href="javascript:|<img onerror=bad>/);
  assert.doesNotMatch(result.html,/class="date-agenda-days"/);
 });
+
+test('family selection needs audience evidence and rejects plot-only descriptions and adult restrictions',()=>{
+ const today='2026-12-19';
+ const events=[
+  official(1,'Actividad infantil',today),
+  official(2,'Cena en familia y otros sketches',today,{details:'Una comedia de sketches sobre la vida familiar.'}),
+  official(3,'Mago Aníbal',today,{details:'Actividad de la programación navideña familiar del centro comercial.',free:1}),
+  official(4,'Teatro familiar',today,{details:'Espectáculo familiar, exclusivo para personas entre 18 y 30 años.'}),
+  official(5,'Para todos los públicos',today,{details:'Un concierto para todos los públicos, sin información de edad.'}),
+  official(6,'Ruta en familia',today),
+  official(7,'Actividad infantil de pago',today,{free:0,price:'8 €'})
+ ];
+ assert.deepEqual(upcomingEvents(events,pageForKey('con-ninos'),today).map(e=>e.id),[1,3,6,7]);
+});
+
+test('audience landings list all events by municipality, with explicit admission and restrictions',()=>{
+ const today='2026-12-19';
+ const items=Array.from({length:60},(_,i)=>official(i+1,'Teatro familiar '+i,today+'T17:00:00',{
+   municipality:'Telde',free:i===0?1:null,price:i===1?'8 €':''
+ }));
+ items.push(official(61,'Cuentacuentos',today+'T18:00:00',{municipality:'Mogán',free:1,
+   details:'Actividad familiar. Entrada libre. Aforo limitado; exclusiva para jóvenes entre 12 y 17 años. Consulta plazas e inscripción.'}));
+ items.push(official(62,'Mercado',today,{municipality:'Agüimes',free:1,price:'Acceso libre',details:'Los productos y consumiciones son de pago. Acceso libre al mercado.'}));
+ items.push(official(63,'Otro evento gratuito',today,{municipality:'Agüimes',free:null,price:'Desde 0 €'}));
+ const kids=renderLanding(pageForKey('con-ninos'),items,{today});
+ assert.equal(kids.total,61);
+ assert.equal(kids.displayed,61);
+ assert.match(kids.html,/Planes con niños en Gran Canaria \| Agenda familiar/);
+ assert.match(kids.html,/Mogán <small>\(1 cita\)/);
+ assert.match(kids.html,/Telde <small>\(60 citas\)/);
+ assert.match(kids.html,/Precio publicado: 8 €/);
+ assert.match(kids.html,/Precio: consulta la fuente/);
+ assert.match(kids.html,/Edad: consulta la fuente/);
+ assert.match(kids.html,/Entrada gratuita confirmada/);
+ assert.match(kids.html,/Aforo o plazas limitados/);
+ assert.match(kids.html,/Edad anunciada: exclusiva para jóvenes entre 12 y 17 años/i);
+ assert.doesNotMatch(kids.html,/Mostrando los 48/);
+ const links=[...kids.html.matchAll(/href="\/evento\/(\d+)"/g)].map(m=>Number(m[1]));
+ assert.deepEqual([...links].sort((a,b)=>a-b),Array.from({length:61},(_,i)=>i+1));
+ const schema=JSON.parse(kids.html.match(/<script type="application\/ld\+json">(.+?)<\/script>/)[1]);
+ assert.equal(schema[0].mainEntity.numberOfItems,61);
+ assert.deepEqual(schema[0].mainEntity.itemListElement.map(x=>+x.url.split('/').pop()),links);
+ const free=renderLanding(pageForKey('gratis'),items,{today});
+ assert.equal(free.total,3);
+ assert.match(free.html,/Acceso libre confirmado/);
+ assert.match(free.html,/Productos o consumiciones de pago/);
+ assert.doesNotMatch(free.html,/Precio: consulta la fuente|Otro evento gratuito/);
+ assert.match(free.html,/href="\/que-hacer-con-ninos-gran-canaria"/);
+});
