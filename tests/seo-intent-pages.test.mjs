@@ -239,3 +239,51 @@ test('intent HTML is crawlable, correctly canonicalized and shows date not ficti
  assert.equal(poor.indexable,false);
  assert.match(poor.html, /noindex,follow/);
 });
+
+test('weekend agenda exposes every scheduled event, groups dates and keeps stable canonical',()=>{
+ const day='2026-12-18';
+ const events=Array.from({length:60},(_,i)=>official(i+1,'Concierto '+i,day+'T18:00:00',{municipality:'Telde',free:i===0?1:null,category:'musica'}));
+ events.push(official(61,'Teatro del sábado','2026-12-19T17:00:00',{municipality:'Mogán'}));
+ events.push(official(62,'Taller infantil del domingo','2026-12-20',{municipality:'Agüimes',free:true}));
+ events.push(official(63,'Programa anterior sin sesión','2026-12-01',{end:'2026-12-20'}));
+ events.push(official(64,'Fuera del fin de semana','2026-12-21T18:00:00'));
+ const p=pageForKey('fin-de-semana'), result=renderLanding(p,events,{today:day});
+ assert.equal(result.total,62);
+ assert.equal(result.displayed,62);
+ assert.match(result.html,/id="dia-2026-12-18"/);
+ assert.match(result.html,/id="dia-2026-12-19"/);
+ assert.match(result.html,/id="dia-2026-12-20"/);
+ assert.match(result.html,/href="#dia-2026-12-20"/);
+ assert.match(result.html,/href="\/#agenda=1&amp;cuando=weekend&amp;municipio=Mog%C3%A1n"/);
+ assert.match(result.html,/href="\/#agenda=1&amp;cuando=weekend&amp;categoria=musica"/);
+ assert.match(result.html,/2 citas con gratuidad confirmada/);
+ assert.match(result.html,/Horario por confirmar/);
+ assert.doesNotMatch(result.html,/Mostrando los 48/);
+ assert.doesNotMatch(result.html,/Programa anterior sin sesión|Fuera del fin de semana/);
+ const links=[...result.html.matchAll(/href="\/evento\/(\d+)"/g)].map(m=>Number(m[1]));
+ assert.deepEqual([...links].sort((a,b)=>a-b),Array.from({length:62},(_,i)=>i+1));
+ assert.equal((result.html.match(/class="event-card"/g)||[]).length,8);
+ const json=JSON.parse(result.html.match(/<script type="application\/ld\+json">(.+?)<\/script>/)[1]);
+ assert.equal(json[0].mainEntity.numberOfItems,62);
+ assert.equal(json[0].mainEntity.itemListElement.length,62);
+ assert.equal(json[0].url,'https://dparranda.es'+p.path);
+ const sunday=renderLanding(p,events,{today:'2026-12-20'});
+ assert.equal(sunday.total,1);
+ assert.doesNotMatch(sunday.html,/id="dia-2026-12-18"|id="dia-2026-12-19"/);
+ assert.match(sunday.html,/id="dia-2026-12-20"/);
+ assert.equal(sunday.indexable,false);
+});
+
+test('today agenda lists all sessions and safely escapes compact entries',()=>{
+ const today='2026-12-19';
+ const events=Array.from({length:9},(_,i)=>official(i+1,'Teatro '+i,today+'T19:00:00'));
+ events.push(official(10,'<script>evil()</script>',today+'T20:00:00',{venue:'<img onerror=bad>',source_url:'javascript:bad()'}));
+ const result=renderLanding(pageForKey('hoy'),events,{today});
+ assert.equal(result.total,10);
+ assert.equal(result.displayed,10);
+ assert.match(result.html,/href="\/#agenda=1&amp;cuando=today"/);
+ assert.match(result.html,/Qué hacer hoy en Gran Canaria \| Eventos de hoy/);
+ assert.match(result.html,/&lt;script&gt;evil\(\)&lt;\/script&gt;/);
+ assert.doesNotMatch(result.html,/<script>evil\(\)<\/script>|href="javascript:|<img onerror=bad>/);
+ assert.doesNotMatch(result.html,/class="date-agenda-days"/);
+});
