@@ -2154,6 +2154,89 @@
       "event_date": "2026-12-19",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1ff5541f545e370d38bdfc",
       "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261220-0010/dj-pablo-alamo-kilian-viera": {
+      "sha256": "dd1bd3787ae0e88b5ac19d6e0a08f6da4a76176a534d9c1bd2825034825a023e",
+      "title": "DJ Pablo Álamo | Kilian Viera",
+      "event_date": "2026-12-20",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b10b49b1f545e370d3873f5",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261220-0011/navidad-en-concierto": {
+      "sha256": "c34869f53a6e896a21917536c572a8607454bc33a977b617bf360a85d5a7c4d7",
+      "title": "Navidad en Concierto",
+      "event_date": "2026-12-20",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b127a721f545e370d387c03",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261220-0012/saul-romero-fantasia": {
+      "sha256": "d21d657d23bd78762650440895d9ab756ef778fb8cddef3aebc7f2da1fbc0cca",
+      "title": "Saúl Romero - Fantasía",
+      "event_date": "2026-12-20",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1ff4621f545e370d38bdf1",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261220-0013/encuentro-de-corales-ciudad-de-arucas": {
+      "sha256": "e052f6e68ae99dcdff98d740c6c6c72da00911eaeba266861a0a2723e12bf28d",
+      "title": "ENCUENTRO DE CORALES ´CIUDAD DE ARUCAS´",
+      "event_date": "2026-12-20",
+      "status": "verified",
+      "verified": true,
+      "venue": "Iglesia de San Juan Bautista",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-20",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1cc34e1f545e370d38b789"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261220-0014/la-reina-de-las-nieves": {
+      "sha256": "98548532c3a2d33d30176877513cc1bc500998db646dca5d0375360fbc0b21d8",
+      "title": "LA REINA DE LAS NIEVES",
+      "event_date": "2026-12-20",
+      "status": "verified",
+      "verified": true,
+      "venue": "Plaza de San Juan",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-20",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1cc3511f545e370d38b792"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261220-0016/fiestas-de-la-navidad": {
+      "sha256": "18485d298a06edfd4feb913e934a53280d318ebf770331b7f73fc7329d9e8f57",
+      "title": "Fiestas de la Navidad",
+      "event_date": "2026-12-20",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1fa93e1f545e370d38b90d",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261220-0017/concierto-de-los-gofiones": {
+      "sha256": "5582e4dfcb6a24969d9c0b72c1809484533b60d456d0ce7f8ea0dcb17628b426",
+      "title": "Concierto de Los Gofiones",
+      "event_date": "2026-12-20",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1ff39b1f545e370d38bdeb",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261220-0018/cuentos-y-estrellas-de-navidad": {
+      "sha256": "42d67b1d3c58c5ff1bbb65bc4204f8367ca607560ac769bb63bc23fc7e654344",
+      "title": "Cuentos y Estrellas de Navidad",
+      "event_date": "2026-12-20",
+      "status": "verified",
+      "verified": true,
+      "venue": "Plaza Rosa Nueva, El Hoyo",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-20",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1ff4d61f545e370d38bdf7"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261220-0019/tarde-de-pelis-mufasa-y-godzilla-y-kong": {
+      "event_date": "2026-12-20",
+      "title": "Tarde de pelis: Mufasa y Godzilla y Kong",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b20fabf1f545e370d38be6d",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-22"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261221-0001/concierto-de-navidad-escuela-de-la-smvi": {
+      "sha256": "2d81a7fa620a005f162584f5e0980bdf3f655a3c7fee4ab86b97abd91bfcf25a",
+      "title": "Concierto de Navidad escuela de la SMVI",
+      "event_date": "2026-12-21",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b07ee504e7e510d405e9eaf",
+      "status": "reviewed_no_single_venue"
     }
   }
 }

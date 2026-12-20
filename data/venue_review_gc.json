@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T10:58:36+00:00",
-  "not_published": 245,
+  "updated_at": "2026-12-20T11:05:04+00:00",
+  "not_published": 222,
   "note": "Actividades sin recinto verificado: guardadas en SQLite para revisar el organizador; no se publican como planes completos.",
   "events": [
     {
@@ -172,14 +172,14 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1826,
+      "id": 1827,
       "title": "Los juegos del hambre: Amanecer en la cosecha",
       "start": "2026-11-20",
-      "end": "2026-12-19",
+      "end": "2026-12-20",
       "municipality": "Las Palmas de Gran Canaria",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261120-0049/los-juegos-del-hambre-amanecer-en-la-cosecha",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261120-0053/los-juegos-del-hambre-amanecer-en-la-cosecha",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -352,18 +352,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1413,
-      "title": "El Pelete 2026 - Actividades de Diciembre",
-      "start": "2026-12-04",
-      "end": "2026-12-19",
-      "municipality": "Agüimes",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0024/el-pelete-2026-actividades-de-diciembre",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1510,
       "title": "La Plaza de Navidad de los Barrios de Teror",
       "start": "2026-12-04",
@@ -532,26 +520,38 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1622,
-      "title": "Masterclass de ilustración infantil",
+      "id": 1991,
+      "title": "Vengadores: Doomsday",
       "start": "2026-12-17",
-      "end": "2026-12-19",
-      "municipality": "Telde",
+      "end": "2026-12-20",
+      "municipality": "Santa Lucía de Tirajana",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261217-0015/masterclass-de-ilustracion-infantil",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261217-0043/vengadores-doomsday",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1346,
-      "title": "LPA BXMAS PARTY",
-      "start": "2026-12-18",
-      "end": "2026-12-19",
+      "id": 1992,
+      "title": "Vengadores: Doomsday (Infinity Vision)",
+      "start": "2026-12-17",
+      "end": "2026-12-20",
       "municipality": "Las Palmas de Gran Canaria",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261218-0021/lpa-bxmas-party",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261217-0045/vengadores-doomsday-infinity-vision",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1993,
+      "title": "Vengadores: Doomsday",
+      "start": "2026-12-17",
+      "end": "2026-12-20",
+      "municipality": "Las Palmas de Gran Canaria",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261217-0047/vengadores-doomsday",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -604,102 +604,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1352,
-      "title": "Jornada de Láser Combat",
-      "start": "2026-12-19",
-      "end": null,
-      "municipality": "Teror",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0012/jornada-de-laser-combat",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1353,
-      "title": "GUIAVERSO 2026 – Encuentro de Juegos de Mesa y Rol",
-      "start": "2026-12-19",
-      "end": null,
-      "municipality": "Santa María de Guía",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0014/guiaverso-2026-encuentro-de-juegos-de-mesa-y-rol",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1355,
-      "title": "Ruta de Belenes de Guía",
-      "start": "2026-12-19",
-      "end": null,
-      "municipality": "Santa María de Guía",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0016/ruta-de-belenes-de-guia",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1647,
-      "title": "Photocall Navideño y visita de Papá Noel",
-      "start": "2026-12-19",
-      "end": null,
-      "municipality": "Teror",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0021/photocall-navideno-y-visita-de-papa-noel",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1669,
-      "title": "TALLERES INFANTILES",
-      "start": "2026-12-19",
-      "end": null,
-      "municipality": "Arucas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Ayuntamiento de Arucas · agenda municipal",
-      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd056RT0=",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1671,
-      "title": "ANIMAL DE COMPAÑÍA",
-      "start": "2026-12-19",
-      "end": null,
-      "municipality": "Arucas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Ayuntamiento de Arucas · agenda municipal",
-      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd056ST0=",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1741,
-      "title": "DJ Isma Henríquez | La Trova \"Buscando la luz\"",
-      "start": "2026-12-19",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0022/dj-isma-henriquez-la-trova-buscando-la-luz",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1742,
-      "title": ".Enciende la Navidad",
-      "start": "2026-12-19",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0023/enciende-la-navidad",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1743,
       "title": "Mercado de la Navidad",
       "start": "2026-12-19",
@@ -708,18 +612,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0025/mercado-de-la-navidad",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1744,
-      "title": "Animal de compañía",
-      "start": "2026-12-19",
-      "end": null,
-      "municipality": "Arucas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0027/animal-de-compania",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -736,18 +628,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1746,
-      "title": "TALLERES INFANTILES",
-      "start": "2026-12-19",
-      "end": null,
-      "municipality": "Ingenio",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0029/talleres-infantiles",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1750,
       "title": "III Navidades del Mundo",
       "start": "2026-12-19",
@@ -756,126 +636,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0019/iii-navidades-del-mundo",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1751,
-      "title": "Karaoke Party · LPA BXMAS Party",
-      "start": "2026-12-19",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0020/karaoke-party-lpa-bxmas-party",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1996,
-      "title": "Fiestas de la Navidad",
-      "start": "2026-12-19",
-      "end": null,
-      "municipality": "Agaete",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0035/fiestas-de-la-navidad",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1997,
-      "title": "Concierto de NIA en Navidad",
-      "start": "2026-12-19",
-      "end": null,
-      "municipality": "San Bartolomé de Tirajana",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0037/concierto-de-nia-en-navidad",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1999,
-      "title": "Partido benéfico ‘Jugamos por Juguetes’",
-      "start": "2026-12-19",
-      "end": null,
-      "municipality": "Mogán",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0039/partido-benefico-jugamos-por-juguetes",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2000,
-      "title": "Tronco Dulce Navideño",
-      "start": "2026-12-19",
-      "end": null,
-      "municipality": "Moya",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0040/tronco-dulce-navideno",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2001,
-      "title": "Belén Viviente Nacimiento Canario en Tábata",
-      "start": "2026-12-19",
-      "end": null,
-      "municipality": "Gáldar",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0041/belen-viviente-nacimiento-canario-en-tabata",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2002,
-      "title": "Senderismo",
-      "start": "2026-12-19",
-      "end": null,
-      "municipality": "Valleseco",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0042/senderismo",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2014,
-      "title": "verbena navideña",
-      "start": "2026-12-19",
-      "end": null,
-      "municipality": "Agüimes",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0046/verbena-navidena",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2016,
-      "title": "CHIQUIPLAN EN NAVIDAD",
-      "start": "2026-12-19",
-      "end": null,
-      "municipality": "Agüimes",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0049/chiquiplan-en-navidad",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 402,
-      "title": "I Maratón Solidaria de Envite a Firgas",
-      "start": "2026-12-19T09:00:00",
-      "end": "2026-12-19T17:00:00",
-      "municipality": "Firgas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0007/i-maraton-solidaria-de-envite-a-firgas",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -952,30 +712,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1755,
-      "title": "ENCUENTRO DE CORALES ´CIUDAD DE ARUCAS´",
-      "start": "2026-12-20",
-      "end": null,
-      "municipality": "Arucas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261220-0013/encuentro-de-corales-ciudad-de-arucas",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1756,
-      "title": "LA REINA DE LAS NIEVES",
-      "start": "2026-12-20",
-      "end": null,
-      "municipality": "Arucas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261220-0014/la-reina-de-las-nieves",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 2005,
       "title": "Fiestas de la Navidad",
       "start": "2026-12-20",
@@ -996,18 +732,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261220-0017/concierto-de-los-gofiones",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2007,
-      "title": "Cuentos y Estrellas de Navidad",
-      "start": "2026-12-20",
-      "end": null,
-      "municipality": "La Aldea de San Nicolás",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261220-0018/cuentos-y-estrellas-de-navidad",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },

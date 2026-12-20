@@ -1,24 +1,22 @@
 {
-  "checked_on": "2026-12-19T11:04:06.414239+00:00",
-  "total_events": 434,
-  "known_price_or_free": 113,
+  "checked_on": "2026-12-20T11:10:04.952713+00:00",
+  "total_events": 396,
+  "known_price_or_free": 104,
   "classification": {
-    "contradictory_free": 7,
-    "minimum_positive": 92,
-    "free": 4,
-    "fixed_positive": 7,
-    "minimum_zero_ambiguous": 3
+    "contradictory_free": 6,
+    "minimum_positive": 88,
+    "fixed_positive": 6,
+    "minimum_zero_ambiguous": 3,
+    "free": 1
   },
   "known_by_source": {
     "El Corte Inglés Mesa y López · Mercado de Navidad": 1,
-    "TuReservaOnline · agenda de Gran Canaria": 74,
-    "Juventud Las Palmas de Gran Canaria": 3,
-    "Ayuntamiento de Agüimes": 1,
-    "El Corte Inglés Mesa y López · Espectáculos de Navidad": 6,
-    "Portal oficial de Eventos Gran Canaria (Cabildo)": 18,
-    "Ayuntamiento de Ingenio": 4,
-    "Ayuntamiento de Agüimes · programación de teatros": 1,
+    "TuReservaOnline · agenda de Gran Canaria": 73,
+    "Ayuntamiento de Ingenio": 3,
+    "Portal oficial de Eventos Gran Canaria (Cabildo)": 16,
+    "El Corte Inglés Mesa y López · Espectáculos de Navidad": 5,
     "Circuito de Artes Escénicas GC": 1,
+    "Juventud Las Palmas de Gran Canaria": 1,
     "Ayuntamiento de Teror · programación del Auditorio": 3,
     "Ayuntamiento de Agüimes · Teatro Cruce de Culturas": 1
   },
@@ -31,15 +29,6 @@
       "free": 1,
       "category": "contradictory_free",
       "url": "https://www.centroscomerciales.elcorteingles.es/centroscomerciales/es/eci/centros/centro-comercial-jose-mesa-y-lopez/eventos/mercado-navideno-las-palmas"
-    },
-    {
-      "id": 1071,
-      "title": "Octavio Clown · Navidad en Mesa y López",
-      "source": "El Corte Inglés Mesa y López · Espectáculos de Navidad",
-      "label": "Entrada libre",
-      "free": 1,
-      "category": "contradictory_free",
-      "url": "https://www.centroscomerciales.elcorteingles.es/centroscomerciales/es/eci/centros/centro-comercial-jose-mesa-y-lopez/eventos/una-navidad-llena-de-magia-risas-y-diversion-para-toda-la-familia"
     },
     {
       "id": 1072,

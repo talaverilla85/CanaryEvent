@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-19",
+  "updated_on": "2026-12-20",
   "scope": "21 municipios de Gran Canaria",
   "municipalities_total": 21,
   "municipalities_with_any_catalog_cards": 20,
@@ -34,19 +34,19 @@
       "original_connector_state": "conector_activo",
       "coverage_level": "conector_automatico_parcial",
       "data_status": "conector_activo",
-      "catalog_cards_total": 10,
-      "municipal_cards_total": 4,
+      "catalog_cards_total": 7,
+      "municipal_cards_total": 1,
       "other_sources_cards_total": 6,
       "source_health": [
         {
           "source": "Ayuntamiento de Agüimes",
-          "found": 1,
-          "error": ""
+          "found": 0,
+          "error": "No verified entries; parser or page may have changed"
         },
         {
           "source": "Ayuntamiento de Agüimes · programación de teatros",
-          "found": 3,
-          "error": ""
+          "found": 0,
+          "error": "ValueError"
         },
         {
           "source": "Ayuntamiento de Agüimes · Teatro Cruce de Culturas",
@@ -63,9 +63,9 @@
       "original_connector_state": "conector_parcial_articulo_corrobora_plaza",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial_articulo_corrobora_plaza",
-      "catalog_cards_total": 2,
+      "catalog_cards_total": 1,
       "municipal_cards_total": 0,
-      "other_sources_cards_total": 2,
+      "other_sources_cards_total": 1,
       "source_health": [
         {
           "source": "Ayuntamiento de Artenara · ferias tradicionales 2026",
@@ -88,7 +88,7 @@
       "source_health": [
         {
           "source": "Ayuntamiento de Arucas · agenda municipal",
-          "found": 15,
+          "found": 12,
           "error": ""
         }
       ],
@@ -149,13 +149,13 @@
       "original_connector_state": "conector_activo",
       "coverage_level": "conector_automatico_parcial",
       "data_status": "conector_activo",
-      "catalog_cards_total": 26,
-      "municipal_cards_total": 11,
+      "catalog_cards_total": 24,
+      "municipal_cards_total": 9,
       "other_sources_cards_total": 15,
       "source_health": [
         {
           "source": "Ayuntamiento de Ingenio",
-          "found": 11,
+          "found": 9,
           "error": ""
         },
         {
@@ -173,9 +173,9 @@
       "original_connector_state": "taquilla_recinto_verificada_tlsoficial_pendiente",
       "coverage_level": "sin_extraccion_municipal_automatizada",
       "data_status": "taquilla_recinto_verificada_tlsoficial_pendiente",
-      "catalog_cards_total": 2,
+      "catalog_cards_total": 3,
       "municipal_cards_total": 0,
-      "other_sources_cards_total": 2,
+      "other_sources_cards_total": 3,
       "source_health": [],
       "full_coverage_claim": false
     },
@@ -186,13 +186,13 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 210,
-      "municipal_cards_total": 8,
-      "other_sources_cards_total": 202,
+      "catalog_cards_total": 194,
+      "municipal_cards_total": 6,
+      "other_sources_cards_total": 188,
       "source_health": [
         {
           "source": "Juventud Las Palmas de Gran Canaria",
-          "found": 2,
+          "found": 1,
           "error": ""
         }
       ],
@@ -205,13 +205,13 @@
       "original_connector_state": "conector_parcial_noticia_2026_revisada",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial_noticia_2026_revisada",
-      "catalog_cards_total": 28,
+      "catalog_cards_total": 22,
       "municipal_cards_total": 1,
-      "other_sources_cards_total": 27,
+      "other_sources_cards_total": 21,
       "source_health": [
         {
           "source": "Centro Comercial Mogán Mall · Agenda de Navidad 2026",
-          "found": 21,
+          "found": 18,
           "error": ""
         },
         {
@@ -261,13 +261,13 @@
       "original_connector_state": "conector_activo",
       "coverage_level": "conector_automatico_parcial",
       "data_status": "conector_activo",
-      "catalog_cards_total": 16,
-      "municipal_cards_total": 15,
+      "catalog_cards_total": 14,
+      "municipal_cards_total": 13,
       "other_sources_cards_total": 1,
       "source_health": [
         {
           "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
-          "found": 17,
+          "found": 15,
           "error": ""
         }
       ],
@@ -280,9 +280,9 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 38,
+      "catalog_cards_total": 36,
       "municipal_cards_total": 2,
-      "other_sources_cards_total": 36,
+      "other_sources_cards_total": 34,
       "source_health": [],
       "full_coverage_claim": false
     },
@@ -331,9 +331,9 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 47,
-      "municipal_cards_total": 31,
-      "other_sources_cards_total": 16,
+      "catalog_cards_total": 40,
+      "municipal_cards_total": 27,
+      "other_sources_cards_total": 13,
       "source_health": [
         {
           "source": "Ayuntamiento de Telde · fiestas y cultura 2026",
@@ -357,7 +357,7 @@
         },
         {
           "source": "Ayuntamiento de Telde · Teldelandia 2026",
-          "found": 31,
+          "found": 26,
           "error": "No se pudo comprobar el PDF oficial: RuntimeError"
         }
       ],

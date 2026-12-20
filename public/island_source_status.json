@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-19",
+  "checked_on": "2026-12-20",
   "active_publication_islands": [
     "Gran Canaria"
   ],
@@ -102,9 +102,9 @@
       ],
       "status": "activo",
       "adapter": "island_eventon_agendas",
-      "found_last_run": 3,
-      "last_error": "",
-      "published_cards": 2,
+      "found_last_run": 0,
+      "last_error": "ValueError",
+      "published_cards": 0,
       "has_live_connector": true
     },
     {
@@ -163,7 +163,7 @@
       "status": "activo_solo_recinto_la_aldea;_expansion_islena_pendiente",
       "adapter": "aldea_ecoentradas",
       "found_last_run": 0,
-      "last_error": "ValueError: EcoEntradas listing has wrong town or island",
+      "last_error": "RuntimeError: EcoEntradas robots unavailable (HTTP 503)",
       "published_cards": 0,
       "has_live_connector": true
     }

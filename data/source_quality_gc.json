@@ -1,63 +1,63 @@
 {
-  "checked_at": "2026-12-19T10:58:36+00:00",
+  "checked_at": "2026-12-20T11:05:04+00:00",
   "quality_counts": {
-    "publicados": 434,
-    "recintos_sin_verificar": 245,
+    "publicados": 396,
+    "recintos_sin_verificar": 222,
     "programas_y_fichas_por_revisar": 4,
-    "precios_sin_confirmar": 321,
-    "distancia_a_centro_municipal": 304,
-    "fuentes_con_error": 8,
-    "duplicados_potenciales": 7
+    "precios_sin_confirmar": 292,
+    "distancia_a_centro_municipal": 271,
+    "fuentes_con_error": 12,
+    "duplicados_potenciales": 6
   },
   "sources": [
     {
       "source": "Ayuntamiento de Ingenio",
       "estado": "operativa",
-      "publicados": 11,
+      "publicados": 9,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 7,
-      "distancia_al_centro_municipal": 11,
-      "fichas_leidas_en_esta_ejecucion": 11,
+      "precio_sin_confirmar": 6,
+      "distancia_al_centro_municipal": 9,
+      "fichas_leidas_en_esta_ejecucion": 9,
       "error": ""
     },
     {
       "source": "Ayuntamiento de Agüimes",
-      "estado": "operativa",
-      "publicados": 1,
+      "estado": "error",
+      "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 1,
-      "fichas_leidas_en_esta_ejecucion": 1,
-      "error": ""
+      "distancia_al_centro_municipal": 0,
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "No verified entries; parser or page may have changed"
     },
     {
       "source": "Juventud Las Palmas de Gran Canaria",
       "estado": "operativa",
-      "publicados": 4,
+      "publicados": 2,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 1,
-      "distancia_al_centro_municipal": 4,
-      "fichas_leidas_en_esta_ejecucion": 2,
+      "distancia_al_centro_municipal": 2,
+      "fichas_leidas_en_esta_ejecucion": 1,
       "error": ""
     },
     {
       "source": "Circuito de Artes Escénicas GC",
       "estado": "operativa",
-      "publicados": 21,
+      "publicados": 18,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 20,
-      "distancia_al_centro_municipal": 17,
-      "fichas_leidas_en_esta_ejecucion": 26,
+      "precio_sin_confirmar": 17,
+      "distancia_al_centro_municipal": 15,
+      "fichas_leidas_en_esta_ejecucion": 22,
       "error": ""
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
       "estado": "operativa",
-      "publicados": 24,
+      "publicados": 22,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 24,
+      "precio_sin_confirmar": 22,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 23,
+      "fichas_leidas_en_esta_ejecucion": 21,
       "error": ""
     },
     {
@@ -73,11 +73,11 @@
     {
       "source": "El Corte Inglés Mesa y López · Espectáculos de Navidad",
       "estado": "operativa",
-      "publicados": 6,
+      "publicados": 5,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 6,
-      "fichas_leidas_en_esta_ejecucion": 6,
+      "distancia_al_centro_municipal": 5,
+      "fichas_leidas_en_esta_ejecucion": 5,
       "error": ""
     },
     {
@@ -93,11 +93,11 @@
     {
       "source": "Centro Comercial Mogán Mall · Agenda de Navidad 2026",
       "estado": "operativa",
-      "publicados": 20,
+      "publicados": 17,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 20,
-      "distancia_al_centro_municipal": 20,
-      "fichas_leidas_en_esta_ejecucion": 21,
+      "precio_sin_confirmar": 17,
+      "distancia_al_centro_municipal": 17,
+      "fichas_leidas_en_esta_ejecucion": 18,
       "error": ""
     },
     {
@@ -113,11 +113,11 @@
     {
       "source": "LPA Cultura · agenda municipal oficial",
       "estado": "operativa",
-      "publicados": 27,
+      "publicados": 21,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 27,
-      "distancia_al_centro_municipal": 27,
-      "fichas_leidas_en_esta_ejecucion": 19,
+      "precio_sin_confirmar": 21,
+      "distancia_al_centro_municipal": 21,
+      "fichas_leidas_en_esta_ejecucion": 15,
       "error": ""
     },
     {
@@ -133,21 +133,21 @@
     {
       "source": "Teatro Pérez Galdós · programación oficial",
       "estado": "operativa",
-      "publicados": 24,
+      "publicados": 23,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 24,
+      "precio_sin_confirmar": 23,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 24,
+      "fichas_leidas_en_esta_ejecucion": 23,
       "error": ""
     },
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
       "estado": "operativa",
-      "publicados": 18,
+      "publicados": 17,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 18,
+      "precio_sin_confirmar": 17,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 13,
+      "fichas_leidas_en_esta_ejecucion": 8,
       "error": ""
     },
     {
@@ -172,13 +172,13 @@
     },
     {
       "source": "Teatro Cuyás · agenda oficial",
-      "estado": "operativa",
-      "publicados": 30,
+      "estado": "error",
+      "publicados": 29,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 30,
-      "distancia_al_centro_municipal": 30,
-      "fichas_leidas_en_esta_ejecucion": 30,
-      "error": ""
+      "precio_sin_confirmar": 29,
+      "distancia_al_centro_municipal": 29,
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "RuntimeError: Official venue robots.txt is unavailable"
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
@@ -188,7 +188,7 @@
       "precio_sin_confirmar": 7,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "RuntimeError: Official venue agenda unavailable: HTTP 301"
+      "error": "RuntimeError: Official venue robots.txt is unavailable"
     },
     {
       "source": "Festival Internacional de Música de Canarias · agenda oficial",
@@ -202,13 +202,13 @@
     },
     {
       "source": "Ayuntamiento de Agüimes · programación de teatros",
-      "estado": "operativa",
-      "publicados": 2,
+      "estado": "error",
+      "publicados": 0,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 1,
-      "distancia_al_centro_municipal": 2,
-      "fichas_leidas_en_esta_ejecucion": 3,
-      "error": ""
+      "precio_sin_confirmar": 0,
+      "distancia_al_centro_municipal": 0,
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "ValueError"
     },
     {
       "source": "Ayuntamiento de Agüimes · Teatro Cruce de Culturas",
@@ -244,10 +244,10 @@
       "source": "Ayuntamiento de Arucas · agenda municipal",
       "estado": "operativa",
       "publicados": 0,
-      "recinto_sin_verificar": 16,
+      "recinto_sin_verificar": 14,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 15,
+      "fichas_leidas_en_esta_ejecucion": 12,
       "error": ""
     },
     {
@@ -333,11 +333,11 @@
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "estado": "operativa",
-      "publicados": 15,
+      "publicados": 13,
       "recinto_sin_verificar": 4,
-      "precio_sin_confirmar": 15,
-      "distancia_al_centro_municipal": 15,
-      "fichas_leidas_en_esta_ejecucion": 17,
+      "precio_sin_confirmar": 13,
+      "distancia_al_centro_municipal": 13,
+      "fichas_leidas_en_esta_ejecucion": 15,
       "error": ""
     },
     {
@@ -408,7 +408,7 @@
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "ValueError: EcoEntradas listing has wrong town or island"
+      "error": "RuntimeError: EcoEntradas robots unavailable (HTTP 503)"
     },
     {
       "source": "Ayuntamiento de Moya · Otoño es Cultura 2026",
@@ -463,21 +463,21 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
-      "publicados": 75,
-      "recinto_sin_verificar": 224,
-      "precio_sin_confirmar": 57,
-      "distancia_al_centro_municipal": 48,
-      "fichas_leidas_en_esta_ejecucion": 2,
+      "publicados": 70,
+      "recinto_sin_verificar": 203,
+      "precio_sin_confirmar": 54,
+      "distancia_al_centro_municipal": 43,
+      "fichas_leidas_en_esta_ejecucion": 26,
       "error": ""
     },
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
       "estado": "operativa",
-      "publicados": 74,
+      "publicados": 73,
       "recinto_sin_verificar": 1,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 74,
-      "fichas_leidas_en_esta_ejecucion": 96,
+      "distancia_al_centro_municipal": 73,
+      "fichas_leidas_en_esta_ejecucion": 91,
       "error": ""
     },
     {
@@ -532,13 +532,13 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 10,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 9,
+      "error": "ValueError"
     },
     {
       "source": "IA · recuperación de extractores oficiales",
@@ -557,7 +557,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 22,
+      "fichas_leidas_en_esta_ejecucion": 30,
       "error": ""
     },
     {
@@ -573,11 +573,11 @@
     {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
       "estado": "error",
-      "publicados": 31,
+      "publicados": 27,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 31,
-      "distancia_al_centro_municipal": 31,
-      "fichas_leidas_en_esta_ejecucion": 31,
+      "precio_sin_confirmar": 27,
+      "distancia_al_centro_municipal": 27,
+      "fichas_leidas_en_esta_ejecucion": 26,
       "error": "No se pudo comprobar el PDF oficial: RuntimeError"
     },
     {
@@ -587,18 +587,30 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 24,
+      "fichas_leidas_en_esta_ejecucion": 19,
       "error": ""
     }
   ],
   "reported_errors": [
     {
+      "source": "Ayuntamiento de Agüimes",
+      "error": "No verified entries; parser or page may have changed"
+    },
+    {
       "source": "Centro Comercial Alisios · Programación oficial",
       "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
     },
     {
+      "source": "Teatro Cuyás · agenda oficial",
+      "error": "RuntimeError: Official venue robots.txt is unavailable"
+    },
+    {
       "source": "Sala Insular de Teatro · agenda oficial",
-      "error": "RuntimeError: Official venue agenda unavailable: HTTP 301"
+      "error": "RuntimeError: Official venue robots.txt is unavailable"
+    },
+    {
+      "source": "Ayuntamiento de Agüimes · programación de teatros",
+      "error": "ValueError"
     },
     {
       "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
@@ -618,7 +630,11 @@
     },
     {
       "source": "EcoEntradas · Centro Municipal de Cultura de La Aldea",
-      "error": "ValueError: EcoEntradas listing has wrong town or island"
+      "error": "RuntimeError: EcoEntradas robots unavailable (HTTP 503)"
+    },
+    {
+      "source": "Recintos · carteles oficiales comprobados",
+      "error": "ValueError"
     },
     {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
@@ -628,11 +644,11 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 224
+      "count": 203
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
-      "count": 16
+      "count": 14
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
@@ -757,12 +773,12 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261119-0013/el-arte-de-edificarse"
     },
     {
-      "id": 1826,
+      "id": 1827,
       "title": "Los juegos del hambre: Amanecer en la cosecha",
       "start": "2026-11-20",
       "municipality": "Las Palmas de Gran Canaria",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261120-0049/los-juegos-del-hambre-amanecer-en-la-cosecha"
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261120-0053/los-juegos-del-hambre-amanecer-en-la-cosecha"
     },
     {
       "id": 1333,
