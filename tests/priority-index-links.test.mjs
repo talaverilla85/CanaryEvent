@@ -73,7 +73,9 @@ test('Reyes agenda uses only announced receptions and parades and rolls into Jan
  const result=renderLanding(page,rows,{today});
  assert.ok(result.indexable);
  assert.match(result.html,/Reyes Magos en Gran Canaria 2027/);
- assert.match(result.html,/Fechas y lugares de los próximos planes/);
+ assert.match(result.html,/Cuándo son las cabalgatas de Reyes y las visitas/);
+ assert.match(result.html,/href="#dia-2027-01-05"/);
+ assert.match(result.html,/Municipios con citas en esta agenda: Las Palmas de Gran Canaria · Telde/);
  assert.match(result.html,/href="\/evento\/81"/);
  assert.doesNotMatch(result.html,/href="\/evento\/84"/);
  assert.match(renderIntentSitemap(rows,today),/reyes-magos-gran-canaria/);
