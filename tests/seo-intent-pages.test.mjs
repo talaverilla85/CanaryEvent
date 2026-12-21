@@ -336,3 +336,46 @@ test('audience landings list all events by municipality, with explicit admission
  assert.doesNotMatch(free.html,/Precio: consulta la fuente|Otro evento gratuito/);
  assert.match(free.html,/href="\/que-hacer-con-ninos-gran-canaria"/);
 });
+
+test('Reyes shows the key day immediately and retains every published visit and cabalgata',()=>{
+ const today='2026-12-21';
+ const data=Array.from({length:50},(_,i)=>official(i+1,'Visita de Reyes Magos '+i,'2027-01-02T17:00:00',{municipality:'Las Palmas de Gran Canaria'}));
+ data.push(official(51,'Cabalgata de Reyes Magos en Telde','2027-01-05T18:00:00',{municipality:'Telde',free:1}),
+  official(52,'Recepción de Reyes Magos','2027-01-06',{municipality:'Agüimes'}));
+ const result=renderLanding(pageForKey('reyes'),data,{today});
+ assert.equal(result.displayed,52);
+ assert.equal(result.indexable,true);
+ assert.match(result.html,/<title>Cabalgatas de Reyes Magos en Gran Canaria 2027/);
+ assert.match(result.html,/Municipios con citas en esta agenda: Agüimes · Las Palmas de Gran Canaria · Telde/);
+ assert.match(result.html,/href="#dia-2027-01-05"/);
+ assert.ok(result.html.indexOf('href="#dia-2027-01-05"')<result.html.indexOf('href="#dia-2027-01-02"'));
+ assert.match(result.html,/Horario por confirmar/);
+ assert.match(result.html,/Entrada gratuita confirmada/);
+ assert.doesNotMatch(result.html,/Mostrando los 48/);
+ const schema=JSON.parse(result.html.match(/<script type="application\/ld\+json">(.+?)<\/script>/)[1])[0];
+ assert.equal(schema.mainEntity.numberOfItems,52);
+ assert.equal(schema.mainEntity.itemListElement.length,52);
+ assert.equal(schema.url,'https://dparranda.es/reyes-magos-gran-canaria');
+ assert.equal(new Set([...result.html.matchAll(/href="\/evento\/(\d+)"/g)].map(m=>m[1])).size,52);
+});
+
+test('New Year distinguishes early concerts, December 31 and January 1, without inventing access or dates',()=>{
+ const today='2026-12-21';
+ const data=[official(1,'Concierto de Año Nuevo','2026-12-26T18:00:00'),
+  official(2,'Fiesta de Nochevieja','2026-12-31T22:00:00',{municipality:'Gáldar',price:'12 €'}),
+  official(3,'Fiesta de Año Nuevo','2027-01-01T00:30:00',{municipality:'Agüimes'}),
+  official(4,'Taller de Nochevieja','2026-12-30T12:00:00')];
+ const p=pageForKey('nochevieja'),result=renderLanding(p,data,{today});
+ assert.equal(result.total,3);
+ assert.match(result.html,/<title>Nochevieja en Gran Canaria 2026 \| Campanadas y fiestas/);
+ assert.match(result.html,/href="#dia-2026-12-31"/);
+ assert.match(result.html,/href="#dia-2027-01-01"/);
+ assert.ok(result.html.indexOf('href="#dia-2026-12-31"')<result.html.indexOf('href="#dia-2026-12-26"'));
+ assert.match(result.html,/Precio publicado: 12 €/);
+ assert.match(result.html,/Precio: consulta la fuente/);
+ assert.doesNotMatch(result.html,/Taller de Nochevieja/);
+ const later=renderLanding(p,data,{today:'2027-01-01'});
+ assert.equal(later.total,1);
+ assert.doesNotMatch(later.html,/href="#dia-2026-12-31"/);
+ assert.equal(later.indexable,false);
+});
