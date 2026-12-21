@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T17:08:41+00:00",
-  "not_published": 194,
+  "updated_at": "2026-12-21T21:57:47+00:00",
+  "not_published": 181,
   "note": "Actividades sin recinto verificado: guardadas en SQLite para revisar el organizador; no se publican como planes completos.",
   "events": [
     {
@@ -252,7 +252,7 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0057/llega-teldelandia-2026-donde-los-suenos-se-hacen-realidad",
-      "organizer_url": "",
+      "organizer_url": "https://teldecultura.org/events/llega-teldelandia-2026-donde-los-suenos-se-hacen-realidad/",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -276,18 +276,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261202-0008/talleres-de-alimentacion-saludable-descubre-la-salud-en-tu-plato",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1376,
-      "title": "¡Abrimos plazas para el Club de lectura de Fantasía y Ciencia Ficción de las Bibliotecas Municipales de Telde!",
-      "start": "2026-12-03",
-      "end": "2027-06-24",
-      "municipality": "Telde",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261203-0009/abrimos-plazas-para-el-club-de-lectura-de-fantasia-y-ciencia-ficcion-de-las-bibliotecas-municipales-de-telde",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -720,18 +708,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261223-0010/campus-de-navidad-2026-plan-corresponsables",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1958,
-      "title": "EL TREN DE LA NAVIDAD",
-      "start": "2026-12-23",
-      "end": null,
-      "municipality": "Arucas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Ayuntamiento de Arucas · agenda municipal",
-      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd09Eaz0=",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -1276,18 +1252,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1835,
-      "title": "OFGC & Alfredo Rodríguez Trío",
-      "start": "2027-01-08",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270108-0002/ofgc-alfredo-rodriguez-trio",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 420,
       "title": "Exposición \\\"CONFLUENCIA\\\"",
       "start": "2027-01-08T20:00:00",
@@ -1312,21 +1276,9 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 2074,
-      "title": "43 FIMC - Julia Fischer Quartet",
-      "start": "2027-01-12",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270112-0000/43-fimc-julia-fischer-quartet",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1847,
       "title": "La Pantalla Inversa: Un poeta",
-      "start": "2027-01-13",
+      "start": "2027-01-13T19:00:00",
       "end": null,
       "municipality": "Las Palmas de Gran Canaria",
       "venue": "Consultar el recinto en la ficha oficial",
@@ -1338,36 +1290,12 @@
     {
       "id": 1849,
       "title": "Salida Cultural al Teatro Pérez Galdós: El Fantasma de la Ópera",
-      "start": "2027-01-13",
+      "start": "2027-01-13T21:00:00",
       "end": null,
       "municipality": "Las Palmas de Gran Canaria",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270113-0001/salida-cultural-al-teatro-perez-galdos-el-fantasma-de-la-opera",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2075,
-      "title": "43 FIMC - Sinfónica de Tenerife",
-      "start": "2027-01-13",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270113-0004/43-fimc-sinfonica-de-tenerife",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1851,
-      "title": "'El arte de edificarse': taller de desarrollo personal",
-      "start": "2027-01-14",
-      "end": null,
-      "municipality": "Teror",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270114-0001/el-arte-de-edificarse-taller-de-desarrollo-personal",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -1384,9 +1312,33 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
+      "id": 1851,
+      "title": "'El arte de edificarse': taller de desarrollo personal",
+      "start": "2027-01-14T10:30:00",
+      "end": "2027-01-14T12:00:00",
+      "municipality": "Teror",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270114-0001/el-arte-de-edificarse-taller-de-desarrollo-personal",
+      "organizer_url": "https://teror.es/events/el-arte-de-edificarse-taller-de-desarrollo-personal-3/var/ri-.l-L1",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1854,
+      "title": "LARGO VIAJE HACIA LA NOCHE de Eugene ONeill",
+      "start": "2027-01-15T19:30:00",
+      "end": "2027-01-15T21:10:00",
+      "municipality": "Las Palmas de Gran Canaria",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270115-0004/largo-viaje-hacia-la-noche-de-eugene-oneill",
+      "organizer_url": "https://artesescenicasgrancanaria.com/evento-776-largo-viaje-hacia.html?f=2027-01-15",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
       "id": 1853,
       "title": "Fantasía - Saúl Romero",
-      "start": "2027-01-15",
+      "start": "2027-01-15T20:00:00",
       "end": null,
       "municipality": "San Bartolomé de Tirajana",
       "venue": "Consultar el recinto en la ficha oficial",
@@ -1396,27 +1348,15 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1854,
-      "title": "LARGO VIAJE HACIA LA NOCHE de Eugene ONeill",
-      "start": "2027-01-15",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270115-0004/largo-viaje-hacia-la-noche-de-eugene-oneill",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1856,
       "title": "LARGO VIAJE HACIA LA NOCHE de Eugene ONeill",
-      "start": "2027-01-16",
-      "end": null,
+      "start": "2027-01-16T19:30:00",
+      "end": "2027-01-16T21:10:00",
       "municipality": "Las Palmas de Gran Canaria",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270116-0002/largo-viaje-hacia-la-noche-de-eugene-oneill",
-      "organizer_url": "",
+      "organizer_url": "https://artesescenicasgrancanaria.com/evento-776-largo-viaje-hacia.html?f=2027-01-16",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -1432,21 +1372,21 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 2076,
-      "title": "On air | 43º FIMC #EnParalelo",
-      "start": "2027-01-20",
-      "end": null,
+      "id": 1860,
+      "title": "FRONTERAS de Henry Naylor",
+      "start": "2027-01-22T19:30:00",
+      "end": "2027-01-22T21:00:00",
       "municipality": "Las Palmas de Gran Canaria",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270120-0002/on-air-43-fimc-enparalelo",
-      "organizer_url": "",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270122-0004/fronteras-de-henry-naylor",
+      "organizer_url": "https://artesescenicasgrancanaria.com/evento-777-fronteras-de-henry.html?f=2027-01-22",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
       "id": 1859,
       "title": "Disparate - Omayra Cazorla",
-      "start": "2027-01-22",
+      "start": "2027-01-22T20:00:00",
       "end": null,
       "municipality": "San Bartolomé de Tirajana",
       "venue": "Consultar el recinto en la ficha oficial",
@@ -1456,135 +1396,15 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1860,
-      "title": "FRONTERAS de Henry Naylor",
-      "start": "2027-01-22",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270122-0004/fronteras-de-henry-naylor",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2078,
-      "title": "Mariposas negras en concierto | 43º FIMC #EnParalelo",
-      "start": "2027-01-22",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270122-0006/mariposas-negras-en-concierto-43-fimc-enparalelo",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1864,
       "title": "FRONTERAS de Henry Naylor",
-      "start": "2027-01-23",
-      "end": null,
+      "start": "2027-01-23T19:30:00",
+      "end": "2027-01-23T21:00:00",
       "municipality": "Las Palmas de Gran Canaria",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270123-0004/fronteras-de-henry-naylor",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2079,
-      "title": "43 FIMC - Wiener Symphoniker",
-      "start": "2027-01-23",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270123-0010/43-fimc-wiener-symphoniker",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2080,
-      "title": "Suite Atlántica | 43º FIMC #EnParalelo",
-      "start": "2027-01-25",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270125-0000/suite-atlantica-43-fimc-enparalelo",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1872,
-      "title": "Mahler en estado puro en el 43 FIMC",
-      "start": "2027-01-26",
-      "end": "2027-01-27",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270126-0000/mahler-en-estado-puro-en-el-43-fimc",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2081,
-      "title": "43 FIMC - Orquesta Filarmónica de Gran Canaria",
-      "start": "2027-01-26",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270126-0001/43-fimc-orquesta-filarmonica-de-gran-canaria",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1873,
-      "title": "La voz de los libros",
-      "start": "2027-01-27",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270127-0001/la-voz-de-los-libros",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1874,
-      "title": "En Otra Clave",
-      "start": "2027-01-28",
-      "end": null,
-      "municipality": "San Bartolomé de Tirajana",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270128-0003/en-otra-clave",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1875,
-      "title": "'El arte de edificarse': taller de desarrollo personal",
-      "start": "2027-01-28",
-      "end": null,
-      "municipality": "Teror",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270128-0000/el-arte-de-edificarse-taller-de-desarrollo-personal",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1877,
-      "title": "Entre páginas",
-      "start": "2027-01-28",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270128-0002/entre-paginas",
-      "organizer_url": "",
+      "organizer_url": "https://artesescenicasgrancanaria.com/evento-777-fronteras-de-henry.html?f=2027-01-23",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -1596,6 +1416,30 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270128-0004/43-fimc-amsterdam-baroque-orchestra-choir",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1875,
+      "title": "'El arte de edificarse': taller de desarrollo personal",
+      "start": "2027-01-28T10:30:00",
+      "end": "2027-01-28T12:00:00",
+      "municipality": "Teror",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270128-0000/el-arte-de-edificarse-taller-de-desarrollo-personal",
+      "organizer_url": "https://teror.es/events/el-arte-de-edificarse-taller-de-desarrollo-personal-4/var/ri-.l-L1",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1874,
+      "title": "En Otra Clave",
+      "start": "2027-01-28T20:00:00",
+      "end": null,
+      "municipality": "San Bartolomé de Tirajana",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270128-0003/en-otra-clave",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },

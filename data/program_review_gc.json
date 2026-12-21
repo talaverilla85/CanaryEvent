@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:08:41+00:00",
+  "updated_at": "2026-12-21T21:57:47+00:00",
   "note": "Fichas pendientes de desglose o sin un evento identificable; no publicarlas como planes.",
   "pending_programs": [
     {
@@ -41,6 +41,16 @@
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261218-0081/programacion-de-navidad-en-mogan",
       "reason": "Programa con varias actividades: desglosar por fecha, hora y recinto"
+    },
+    {
+      "id": 1455,
+      "title": "«BAILE  ESPECIAL FIN DE AÑO»",
+      "start": "2026-12-30T18:00:00",
+      "end": "2026-12-30T22:00:00",
+      "municipality": "Santa Brígida",
+      "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
+      "source_url": "https://eventos.santabrigida.es/eventos/baile-especial-fin-de-ano-5/",
+      "reason": "Acceso al público general condicionado a plazas para socios, sin disponibilidad confirmada"
     }
   ],
   "source_venue_conflicts": [],

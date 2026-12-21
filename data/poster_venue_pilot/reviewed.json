@@ -2378,6 +2378,14 @@
       "status": "image_error",
       "error_type": "ValueError",
       "retry_on": "2026-12-23"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261227-0010/excursion-navidena-al-mercadillo-de-jinamar-y-a-galdar": {
+      "event_date": "2026-12-27",
+      "title": "Excursión Navideña al Mercadillo de Jinámar y a Gáldar",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1ff0ff1f545e370d38bde7",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-23"
     }
   }
 }

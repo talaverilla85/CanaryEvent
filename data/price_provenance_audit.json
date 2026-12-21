@@ -1,21 +1,22 @@
 {
-  "checked_on": "2026-12-21T17:14:12.741605+00:00",
-  "total_events": 402,
-  "known_price_or_free": 100,
+  "checked_on": "2026-12-21T22:03:32.902597+00:00",
+  "total_events": 443,
+  "known_price_or_free": 105,
   "classification": {
-    "contradictory_free": 6,
-    "minimum_positive": 84,
+    "contradictory_free": 7,
+    "minimum_positive": 88,
     "minimum_zero_ambiguous": 4,
     "free": 1,
     "fixed_positive": 5
   },
   "known_by_source": {
     "El Corte Inglés Mesa y López · Mercado de Navidad": 1,
-    "TuReservaOnline · agenda de Gran Canaria": 73,
+    "TuReservaOnline · agenda de Gran Canaria": 75,
     "El Corte Inglés Mesa y López · Espectáculos de Navidad": 5,
-    "Portal oficial de Eventos Gran Canaria (Cabildo)": 13,
+    "Portal oficial de Eventos Gran Canaria (Cabildo)": 15,
     "Circuito de Artes Escénicas GC": 1,
     "Ayuntamiento de Ingenio": 2,
+    "Ayuntamiento de Agüimes · programación de Navidad": 1,
     "Juventud Las Palmas de Gran Canaria": 1,
     "Ayuntamiento de Teror · programación del Auditorio": 3,
     "Ayuntamiento de Agüimes · Teatro Cruce de Culturas": 1
@@ -56,6 +57,15 @@
       "free": 0,
       "category": "minimum_zero_ambiguous",
       "url": "https://www.tureservaonline.es/es/events/planetagc26"
+    },
+    {
+      "id": 2122,
+      "title": "Guateque Familiar de Agüimes",
+      "source": "Ayuntamiento de Agüimes · programación de Navidad",
+      "label": "Gratis hasta completar aforo",
+      "free": 1,
+      "category": "contradictory_free",
+      "url": "https://aguimes.es/aguimes-celebra-la-navidad-con-mas-de-40-actividades-en-todos-los-barrios/"
     },
     {
       "id": 1074,

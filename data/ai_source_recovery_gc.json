@@ -1,31 +1,17 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-21T17:08:41+00:00",
+  "checked_at": "2026-12-21T21:57:47+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
   "error": "",
-  "api_calls": 2,
-  "estimated_cost_usd": 0.0003771,
+  "api_calls": 0,
+  "estimated_cost_usd": 0,
   "max_calls": 3,
   "max_cost_usd": 0.05,
-  "fetches": 6,
+  "fetches": 5,
   "model": "gpt-6-luna",
   "sources": [
-    {
-      "source": "Auditorio Alfredo Kraus · programación oficial",
-      "trigger": "RuntimeError",
-      "status": "checked",
-      "recovered": 0,
-      "added": 0,
-      "changed": 0,
-      "rejected": 0,
-      "url": "https://auditorioalfredokraus.es/",
-      "official_pdf_links": [],
-      "cache": "new",
-      "diagnosis": "needs_detail",
-      "explanation": "Los listados muestran títulos y fechas, pero no incluyen hora ni recinto concreto. El bloque 16 da hora y sala, pero la cita que contiene esos datos no incluye el título exacto ni el año de celebración; la fecha de publicación no permite inferirlo. No hay una cita contigua que reúna todos los datos "
-    },
     {
       "source": "Ayuntamiento de Agüimes",
       "trigger": "No verified entries; parser or page may have changed",
@@ -52,15 +38,26 @@
       "official_pdf_links": []
     },
     {
+      "source": "Ayuntamiento de Gáldar · Centro Cultural Guaires",
+      "trigger": "ReadTimeout",
+      "status": "access_unavailable",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0,
+      "url": "https://www.galdar.es/event-location/centro-cultural-guaires/",
+      "error_type": "ReadTimeout"
+    },
+    {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",
-      "trigger": "Galdar calendar returned no future structured events",
-      "status": "no_readable_text",
+      "trigger": "HTTPSConnectionPool(host='www.galdar.es', port=443): Read timed out. (read timeout=12)",
+      "status": "access_unavailable",
       "recovered": 0,
       "added": 0,
       "changed": 0,
       "rejected": 0,
       "url": "https://www.galdar.es/event-organizer/concejalia-de-cultura-del-ayuntamiento-de-galdar/",
-      "official_pdf_links": []
+      "error_type": "ReadTimeout"
     },
     {
       "source": "EcoEntradas · Centro Municipal de Cultura de La Aldea",
@@ -75,20 +72,6 @@
       "cache": "hit",
       "diagnosis": "no_events",
       "explanation": "La página del recinto indica explícitamente que ahora mismo no hay eventos disponibles."
-    },
-    {
-      "source": "Teatro Pérez Galdós · programación oficial",
-      "trigger": "RuntimeError",
-      "status": "checked",
-      "recovered": 0,
-      "added": 0,
-      "changed": 0,
-      "rejected": 0,
-      "url": "https://teatroperezgaldos.es/",
-      "official_pdf_links": [],
-      "cache": "new",
-      "diagnosis": "not_calendar",
-      "explanation": "El bloque solo contiene una invitación a suscribirse a una newsletter; no presenta actos de la agenda."
     },
     {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
@@ -131,7 +114,7 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "trigger": "ValueError; ValueError; ValueError",
+      "trigger": "ValueError",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,
@@ -141,6 +124,15 @@
     {
       "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
       "trigger": "HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'",
+      "status": "source_requires_configuration",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0
+    },
+    {
+      "source": "Municipio · descubrimiento oficial · Agaete",
+      "trigger": "HTTPSConnectionPool(host='www.agaete.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agaete.es', port=443) at 0x7f199b664590>, 'Connection to www.agaete.es timed out. (connect timeo",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,
