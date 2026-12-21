@@ -1,15 +1,15 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-20T11:05:04+00:00",
+  "checked_at": "2026-12-21T13:28:33+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
   "error": "",
-  "api_calls": 1,
-  "estimated_cost_usd": 0.0001057,
+  "api_calls": 0,
+  "estimated_cost_usd": 0,
   "max_calls": 3,
   "max_cost_usd": 0.05,
-  "fetches": 3,
+  "fetches": 4,
   "model": "gpt-6-luna",
   "sources": [
     {
@@ -22,7 +22,7 @@
       "rejected": 0,
       "url": "https://eventos.aguimes.es/",
       "official_pdf_links": [],
-      "cache": "new",
+      "cache": "hit",
       "diagnosis": "no_events",
       "explanation": "El portal indica «No se han encontrado eventos» y no presenta actos individuales."
     },
@@ -49,6 +49,20 @@
       "official_pdf_links": []
     },
     {
+      "source": "EcoEntradas · Centro Municipal de Cultura de La Aldea",
+      "trigger": "ValueError: EcoEntradas listing has wrong town or island",
+      "status": "checked",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0,
+      "url": "https://ecoentradas.com/recintos/centro-municipal-de-cultura-la-aldea",
+      "official_pdf_links": [],
+      "cache": "hit",
+      "diagnosis": "no_events",
+      "explanation": "La página del recinto indica explícitamente que ahora mismo no hay eventos disponibles."
+    },
+    {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
       "trigger": "Tejeda: web oficial no disponible; HTTP 301 sin destino de redirección al consultar robots.txt",
       "status": "access_unavailable_no_bypass",
@@ -69,34 +83,14 @@
       "url": "https://www.vivealisios.com/wp-json/wp/v2/posts?categories=105&per_page=35&orderby=date&order=desc&_fields=id,date,modified,status,link,title,content,categories,featured_media"
     },
     {
-      "source": "EcoEntradas · Centro Municipal de Cultura de La Aldea",
-      "trigger": "RuntimeError: EcoEntradas robots unavailable (HTTP 503)",
-      "status": "access_unavailable_no_bypass",
-      "recovered": 0,
-      "added": 0,
-      "changed": 0,
-      "rejected": 0,
-      "url": "https://ecoentradas.com/recintos/centro-municipal-de-cultura-la-aldea"
-    },
-    {
       "source": "Sala Insular de Teatro · agenda oficial",
-      "trigger": "RuntimeError: Official venue robots.txt is unavailable",
+      "trigger": "RuntimeError: Official venue agenda unavailable: HTTP 301",
       "status": "access_unavailable_no_bypass",
       "recovered": 0,
       "added": 0,
       "changed": 0,
       "rejected": 0,
       "url": "https://salainsulardeteatro.com/agenda.html"
-    },
-    {
-      "source": "Teatro Cuyás · agenda oficial",
-      "trigger": "RuntimeError: Official venue robots.txt is unavailable",
-      "status": "access_unavailable_no_bypass",
-      "recovered": 0,
-      "added": 0,
-      "changed": 0,
-      "rejected": 0,
-      "url": "https://teatrocuyas.com/programacion/"
     },
     {
       "source": "Ayuntamientos · actos individualmente contrastados",
@@ -109,7 +103,7 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "trigger": "ValueError",
+      "trigger": "ValueError; ValueError",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,

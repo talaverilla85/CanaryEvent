@@ -2237,6 +2237,78 @@
       "event_date": "2026-12-21",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b07ee504e7e510d405e9eaf",
       "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261221-0007/navidades-artisticas": {
+      "sha256": "2e56a0110f907f323b964973fa307051f74d88b36765e4331a3b7e722f62bbda",
+      "title": "NAVIDADES ARTÍSTICAS",
+      "event_date": "2026-12-21",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b22094e1f545e370d38c11e",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261221-0008/rondas-de-navidad": {
+      "sha256": "df0ec031bd5a95a80aafb8d46e21537f59e6883d5c26258e84f5e285cc414e43",
+      "title": "RONDAS DE NAVIDAD",
+      "event_date": "2026-12-21",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b2209521f545e370d38c127",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261221-0011/la-casita-de-la-navidad": {
+      "sha256": "e9da5193abd01615bca722a26cc4e35d219c0b1ee030954451591fc9061c44ed",
+      "title": "La Casita de la Navidad",
+      "event_date": "2026-12-21",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b290468d3fe453ed48943b8",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261221-0012/k-pop-las-cazadoras-de-demonios": {
+      "sha256": "cafa403eac07af980cf62fb48b5cb999c62fd37e8eb656b5f92317b0486c4829",
+      "title": "K-POP: Las cazadoras de demonios",
+      "event_date": "2026-12-21",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b2904aed3fe453ed48944df",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261222-0002/el-arte-de-regalar-taller-navideno-de-polaroid-lift": {
+      "event_date": "2026-12-22",
+      "title": "El Arte de Regalar: Taller Navideño de Polaroid Lift",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aec78b753caa8798568e060",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-23"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261222-0008/taller-creaciones-navidenas": {
+      "sha256": "2f7e0ddb4c3a12122597e30a2dfb609440a9eb4e4b91edd654d72fd89226dc19",
+      "title": "Taller Creaciones navideñas",
+      "event_date": "2026-12-22",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b29049bd3fe453ed4894495",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261223-0012/ruta-motera-de-papa-noel-2026": {
+      "event_date": "2026-12-23",
+      "title": "Ruta Motera de Papá Noel 2026",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0e85cb1f545e370d38640c",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-23"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261223-0014/campus-junior-de-navidad-2026": {
+      "sha256": "24e9ebfd1ed31c27bcfff03263bb0c6902e6390af86a2cdce617ea09faa97c01",
+      "title": "Campus Junior de Navidad 2026",
+      "event_date": "2026-12-23",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0fd7351f545e370d386c32",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261223-0015/campus-de-navidad-la-fabrica-de-los-suenos": {
+      "sha256": "f508dacd355fef4c79cbfc53adc51368dc99feacac3fea98668d85e10c768a4d",
+      "title": "Campus de Navidad La Fábrica de los Sueños",
+      "event_date": "2026-12-23",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b12d6a01f545e370d388193",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261223-0009/campus-de-navidad-2026-2027": {
+      "sha256": "97de5d5b11ffeb41b04cb7a831303bd012804bd9219deb23f223f5a01c535f47",
+      "title": "Campus de Navidad 2026-2027",
+      "event_date": "2026-12-23",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6af184c1de2adc3ebc3f89f6",
+      "status": "reviewed_no_single_venue"
     }
   }
 }
