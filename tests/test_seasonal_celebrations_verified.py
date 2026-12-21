@@ -7,6 +7,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
 import seasonal_celebrations_verified as seasonal
 import sync_events as sync
 import venue_quality
+import event_copy_quality
 
 class SeasonalCelebrationsTests(unittest.TestCase):
     def test_confirmed_season_and_midnight_rollover(self):
@@ -31,4 +32,49 @@ class SeasonalCelebrationsTests(unittest.TestCase):
             self.assertEqual(b["added"],0)
             self.assertEqual(b["preserved"],6)
             self.assertEqual(conn.execute("SELECT status FROM events WHERE dedup_key=?",(sync.dedup_key(rows[0]),)).fetchone()[0],"cancelled")
+    def test_december_expansion_verified_calendar_and_idempotence(self):
+        today=dt.date(2026,12,21)
+        rows=seasonal.verified_rows(today)
+        self.assertEqual(len(rows),25)
+        self.assertEqual(len(venue_quality.split_verified(rows)[1]),0)
+        self.assertEqual(len({sync.dedup_key(r) for r in rows}),len(rows))
+        self.assertEqual({r["municipality"] for r in rows},
+                         {"Las Palmas de Gran Canaria","Gáldar","Santa Lucía de Tirajana",
+                          "Teror","Arucas","Agüimes","Mogán"})
+        free=[r for r in rows if r["free"]==1]
+        self.assertEqual([r["title"] for r in free],["Guateque Familiar de Agüimes"])
+        self.assertIn("aforo",free[0]["price"])
+        self.assertTrue(all(r["free"] is None for r in rows if r not in free))
+        arucas=[r for r in rows if r["title"]=="Mercadillo de Reyes de Arucas"]
+        self.assertEqual([r["start"] for r in arucas],
+                         ["2027-01-02T11:00:00","2027-01-03T11:00:00"])
+        mogan=next(r for r in rows if r["title"]=="Fiesta de Fin de Año en Arguineguín")
+        self.assertEqual(mogan["start"],"2027-01-01T00:30:00")
+        self.assertFalse(seasonal.verified_rows(dt.date(2027,1,7)))
+        self.assertTrue(all((r["end"] or r["start"])[:10]>="2027-01-02"
+                            for r in seasonal.verified_rows(dt.date(2027,1,2))))
+        with sqlite3.connect(":memory:") as conn:
+            conn.row_factory=sqlite3.Row
+            sync.init(conn)
+            first=seasonal.synchronize(conn,sync.NOW,today,upsert=sync.upsert,dedup_key=sync.dedup_key)
+            again=seasonal.synchronize(conn,sync.NOW,today,upsert=sync.upsert,dedup_key=sync.dedup_key)
+            self.assertEqual(first["added"],25)
+            self.assertEqual(again["added"],0)
+            self.assertEqual(again["preserved"],25)
+
+    def test_santa_brigida_verified_admission_and_conflicting_time(self):
+        original={"source_url":event_copy_quality.BAILE_SOURCE,
+                  "source_name":"Ayuntamiento de Santa Brígida · agenda de eventos",
+                  "start":"2026-12-30T17:00:00","end":"2026-12-30T22:00:00",
+                  "free":None,"price":"","details":""}
+        corrected=event_copy_quality.normalize_event(original)
+        self.assertEqual(corrected["free"],1)
+        self.assertEqual(corrected["start"],"2026-12-30T18:00:00")
+        self.assertIn("17:00",corrected["details"])
+        self.assertIn("socios",corrected["details"])
+        self.assertIn("aforo",corrected["price"])
+        later=event_copy_quality.normalize_event(dict(original,start="2027-12-30T17:00:00"))
+        self.assertIsNone(later["free"])
+        self.assertEqual(later["start"],"2027-12-30T17:00:00")
+
 if __name__=="__main__":unittest.main()
