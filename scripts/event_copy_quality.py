@@ -17,6 +17,8 @@ TRIP_SOURCE = (
 )
 TRIP_DATE = "2026-11-27"
 TRIP_VENUE = "Club Municipal de Mayores de Santa Brígida"
+BAILE_SOURCE = "https://eventos.santabrigida.es/eventos/baile-especial-fin-de-ano-5/"
+BAILE_DATE = "2026-12-30"
 
 
 def plain_description(value):
@@ -64,5 +66,24 @@ def normalize_event(record):
             "La fuente identifica el Club de Mayores como local, "
             "pero no confirma el punto exacto de encuentro o salida. "
             "Consulta a la organización antes de desplazarte."
+        )
+    if (item.get("source_url") == BAILE_SOURCE and
+            str(item.get("start", "")).startswith(BAILE_DATE) and
+            item.get("source_name", "").startswith("Ayuntamiento de Santa Brígida")):
+        # Official event body (verified 2026-12-21) repeats 18:00–22:00
+        # and explicitly confirms free admission, unlike the calendar header.
+        item["start"] = BAILE_DATE + "T18:00:00"
+        item["end"] = BAILE_DATE + "T22:00:00"
+        item["free"] = 1
+        item["price"] = "Gratis hasta completar aforo"
+        item["venue"] = TRIP_VENUE
+        item["details"] = (
+            "Baile especial de fin de año organizado por el Club Municipal "
+            "de Mayores de Santa Brígida, con música de Demelza y Raúl y "
+            "campanadas simbólicas. Entrada gratuita con aforo limitado: "
+            "prioridad para socios y acceso al público general si quedan plazas. "
+            "El texto de la ficha municipal indica de 18:00 a 22:00, aunque "
+            "su cabecera señala las 17:00. Confirma la hora con el club "
+            "antes de acudir (928 644 242)."
         )
     return item
