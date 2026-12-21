@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-21T13:28:33+00:00",
+  "checked_at": "2026-12-21T17:08:41+00:00",
   "quality_counts": {
-    "publicados": 387,
-    "recintos_sin_verificar": 202,
+    "publicados": 402,
+    "recintos_sin_verificar": 194,
     "programas_y_fichas_por_revisar": 5,
-    "precios_sin_confirmar": 287,
-    "distancia_a_centro_municipal": 266,
-    "fuentes_con_error": 11,
-    "duplicados_potenciales": 5
+    "precios_sin_confirmar": 302,
+    "distancia_a_centro_municipal": 276,
+    "fuentes_con_error": 13,
+    "duplicados_potenciales": 6
   },
   "sources": [
     {
@@ -132,23 +132,23 @@
     },
     {
       "source": "Teatro Pérez Galdós · programación oficial",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 22,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 22,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 22,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "RuntimeError"
     },
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 16,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 16,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 14,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "RuntimeError"
     },
     {
       "source": "Mercados navideños · programación documentada 2026–2027",
@@ -463,11 +463,11 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
-      "publicados": 76,
-      "recinto_sin_verificar": 186,
-      "precio_sin_confirmar": 63,
-      "distancia_al_centro_municipal": 49,
-      "fichas_leidas_en_esta_ejecucion": 70,
+      "publicados": 91,
+      "recinto_sin_verificar": 178,
+      "precio_sin_confirmar": 78,
+      "distancia_al_centro_municipal": 59,
+      "fichas_leidas_en_esta_ejecucion": 67,
       "error": ""
     },
     {
@@ -487,7 +487,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 14,
+      "fichas_leidas_en_esta_ejecucion": 13,
       "error": ""
     },
     {
@@ -537,8 +537,8 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 8,
-      "error": "ValueError; ValueError"
+      "fichas_leidas_en_esta_ejecucion": 7,
+      "error": "ValueError; ValueError; ValueError"
     },
     {
       "source": "IA · recuperación de extractores oficiales",
@@ -557,7 +557,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 20,
+      "fichas_leidas_en_esta_ejecucion": 19,
       "error": ""
     },
     {
@@ -587,7 +587,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 26,
+      "fichas_leidas_en_esta_ejecucion": 21,
       "error": ""
     }
   ],
@@ -599,6 +599,14 @@
     {
       "source": "Centro Comercial Alisios · Programación oficial",
       "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
+    },
+    {
+      "source": "Teatro Pérez Galdós · programación oficial",
+      "error": "RuntimeError"
+    },
+    {
+      "source": "Auditorio Alfredo Kraus · programación oficial",
+      "error": "RuntimeError"
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
@@ -630,7 +638,7 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "error": "ValueError; ValueError"
+      "error": "ValueError; ValueError; ValueError"
     },
     {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
@@ -640,7 +648,7 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 186
+      "count": 178
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",

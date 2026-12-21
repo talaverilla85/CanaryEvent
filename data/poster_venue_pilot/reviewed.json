@@ -2049,7 +2049,7 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b21f0bb1f545e370d38bf42",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-20"
+      "retry_on": "2026-12-23"
     },
     "https://www.eventosgrancanaria.com/event/E-20261218-0063/villancicos-navidenos-con-tajea-y-torna-y-af-arnao": {
       "sha256": "f5ca0e218ed5cdb5ce2bd4777f5a8c59c8a06e7995822b0957e9104f0a1ae86d",
@@ -2309,6 +2309,75 @@
       "event_date": "2026-12-23",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6af184c1de2adc3ebc3f89f6",
       "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261223-0010/campus-de-navidad-2026-plan-corresponsables": {
+      "sha256": "2b0e37aa87485fec736a1b16ea34465e75d02d888c9600dc6d2880a72d1663e0",
+      "title": "Campus de Navidad 2026 - Plan Corresponsables",
+      "event_date": "2026-12-23",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6afd65cfde2adc3ebc3fc3f7",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261223-0011/encuentro-navideno-en-tasarte": {
+      "event_date": "2026-12-23",
+      "title": "Encuentro Navideño en Tasarte",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0d342d1f545e370d385d97",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-23"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261223-0021/fiestas-de-la-navidad": {
+      "sha256": "ea2e66a0879e91ad82c4c0280860057c7e3db808de0da546360091765c465749",
+      "title": "Fiestas de la Navidad",
+      "event_date": "2026-12-23",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1fa9401f545e370d38b917",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261223-0022/campus-de-navidad": {
+      "sha256": "9ffdceadaf59d3a95eeeefecc841b6860622acde07dfd0725ae6587715ae0ec9",
+      "title": "Campus de Navidad",
+      "event_date": "2026-12-23",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1fa9791f545e370d38ba4a",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261223-0024/el-tren-de-la-navidad": {
+      "sha256": "580b30c6248bd646af4436840cfd6534a21e8ae369f2365c4cad13319a0693c0",
+      "title": "EL TREN DE LA NAVIDAD",
+      "event_date": "2026-12-23",
+      "status": "verified",
+      "verified": true,
+      "venue": "Plaza de la Constitución",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-21",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b2209551f545e370d38c132"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261219-0064/belen-municipal": {
+      "sha256": "ac68cbaa98dac8073bd0ef5323bfc8e8cc385c21508b188ec185b76354895bb4",
+      "title": "Belén Municipal",
+      "event_date": "2026-12-19",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b290574d3fe453ed48947dd",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261219-0066/semana-de-la-navidad": {
+      "sha256": "51b31e9cc49eb487357ff9014d8ab17c242aeb17d5f2b24261dc0ff81e848e11",
+      "title": "Semana de la Navidad",
+      "event_date": "2026-12-19",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b29058cd3fe453ed4894847",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0065/vengadores-doomsday": {
+      "sha256": "b5ccc4b8ff3f5f1d96ccf8cd7ac45c2a52f05a42b50f27cd3e94eb704c822c08",
+      "title": "Vengadores: Doomsday",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1caac31f545e370d38b71f",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261224-0001/fiestas-de-la-navidad": {
+      "event_date": "2026-12-24",
+      "title": "Fiestas de la Navidad",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1fa9421f545e370d38b91b",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-23"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T13:28:33+00:00",
-  "not_published": 202,
+  "updated_at": "2026-12-21T17:08:41+00:00",
+  "not_published": 194,
   "note": "Actividades sin recinto verificado: guardadas en SQLite para revisar el organizador; no se publican como planes completos.",
   "events": [
     {
@@ -304,18 +304,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1389,
-      "title": "Mercado navideño \"Ciudad de la Navidad\"",
-      "start": "2026-12-04",
-      "end": "2027-01-05",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0032/mercado-navideno-ciudad-de-la-navidad",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1395,
       "title": "ARUCAS NAVIDAD PARA COMPARTIR 2026 - 2027",
       "start": "2026-12-04",
@@ -324,7 +312,7 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0041/arucas-navidad-para-compartir-2026-2027",
-      "organizer_url": "",
+      "organizer_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd016Zz0=",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -784,18 +772,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 2025,
-      "title": "EL TREN DE LA NAVIDAD",
-      "start": "2026-12-23",
-      "end": "2027-01-01",
-      "municipality": "Arucas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261223-0024/el-tren-de-la-navidad",
-      "organizer_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd09Eaz0=",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 2107,
       "title": "Campus Navideño \"Un viaje por la Navidad\"",
       "start": "2026-12-23",
@@ -976,18 +952,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1788,
-      "title": "Excursión Navideña al Mercadillo de Jinámar y a Gáldar",
-      "start": "2026-12-27",
-      "end": null,
-      "municipality": "Mogán",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261227-0010/excursion-navidena-al-mercadillo-de-jinamar-y-a-galdar",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1959,
       "title": "CAMPEONATO DE CANARIAS INDIVIDUAL FEDERADO DE TENIS DE MESA 2026",
       "start": "2026-12-27",
@@ -1012,14 +976,14 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 2034,
-      "title": "OMAYRA CAZORLA - DISPARATE",
-      "start": "2026-12-27",
-      "end": null,
-      "municipality": "Arucas",
+      "id": 1788,
+      "title": "Excursión Navideña al Mercadillo de Jinámar y a Gáldar",
+      "start": "2026-12-27T08:00:00",
+      "end": "2026-12-27T17:00:00",
+      "municipality": "Mogán",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261227-0011/omayra-cazorla-disparate",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261227-0010/excursion-navidena-al-mercadillo-de-jinamar-y-a-galdar",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -1048,27 +1012,15 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1793,
-      "title": "Bricomagia navideña",
-      "start": "2026-12-28",
+      "id": 2034,
+      "title": "OMAYRA CAZORLA - DISPARATE",
+      "start": "2026-12-27T19:00:00",
       "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
+      "municipality": "Arucas",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261228-0001/bricomagia-navidena",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1794,
-      "title": "Invierno",
-      "start": "2026-12-28",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261228-0002/invierno",
-      "organizer_url": "",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261227-0011/omayra-cazorla-disparate",
+      "organizer_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBeE1EQT0=",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -1096,50 +1048,14 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1805,
-      "title": "Navidad circense",
-      "start": "2026-12-29",
+      "id": 2111,
+      "title": "III Maspalomas Talent Show",
+      "start": "2026-12-29T19:00:00",
       "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
+      "municipality": "San Bartolomé de Tirajana",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261229-0004/navidad-circense",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1808,
-      "title": "BTS World Tour 'ARIRANG' in Jakarta: Live Viewing (Directo)",
-      "start": "2026-12-29",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261229-0003/bts-world-tour-arirang-in-jakarta-live-viewing-directo",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1809,
-      "title": "Concierto de Fin de Año",
-      "start": "2026-12-30",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261230-0001/concierto-de-fin-de-ano",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1811,
-      "title": "XI SwimSilvestre",
-      "start": "2026-12-31",
-      "end": null,
-      "municipality": "Gáldar",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261231-0004/xi-swimsilvestre",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261229-0007/iii-maspalomas-talent-show",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -1152,30 +1068,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261231-0005/fiesta-y-campanadas-de-fin-de-ano-en-moya",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1813,
-      "title": "Fiesta de Fin de Año 2026",
-      "start": "2026-12-31",
-      "end": null,
-      "municipality": "Telde",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261231-0006/fiesta-de-fin-de-ano-2026",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1816,
-      "title": "VI Carrera Solidaria San Silvestre Aldeana",
-      "start": "2026-12-31",
-      "end": null,
-      "municipality": "La Aldea de San Nicolás",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261231-0002/vi-carrera-solidaria-san-silvestre-aldeana",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -1200,7 +1092,7 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261231-0007/fiestas-de-la-navidad",
-      "organizer_url": "",
+      "organizer_url": "https://agaete.es/evento/fiestas-de-la-navidad-10",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -1212,18 +1104,66 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261231-0009/campanadas-fin-de-ano",
+      "organizer_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBeE1ETT0=",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1811,
+      "title": "XI SwimSilvestre",
+      "start": "2026-12-31T11:00:00",
+      "end": null,
+      "municipality": "Gáldar",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261231-0004/xi-swimsilvestre",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1817,
-      "title": "20 aniversario de Casa África",
-      "start": "2027-01-01",
-      "end": "2027-12-31",
-      "municipality": "Las Palmas de Gran Canaria",
+      "id": 2112,
+      "title": "Adiós, Hello!",
+      "start": "2026-12-31T11:00:00",
+      "end": "2026-12-31T16:00:00",
+      "municipality": "Mogán",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270101-0001/20-aniversario-de-casa-africa",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261231-0011/adios-hello",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1813,
+      "title": "Fiesta de Fin de Año 2026",
+      "start": "2026-12-31T12:00:00",
+      "end": null,
+      "municipality": "Telde",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261231-0006/fiesta-de-fin-de-ano-2026",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 2113,
+      "title": "Concierto de Última Llave",
+      "start": "2026-12-31T12:00:00",
+      "end": null,
+      "municipality": "Artenara",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261231-0013/concierto-de-ultima-llave",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1816,
+      "title": "VI Carrera Solidaria San Silvestre Aldeana",
+      "start": "2026-12-31T17:00:00",
+      "end": null,
+      "municipality": "La Aldea de San Nicolás",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261231-0002/vi-carrera-solidaria-san-silvestre-aldeana",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -1236,7 +1176,7 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270101-0003/fiestas-de-la-navidad",
-      "organizer_url": "",
+      "organizer_url": "https://agaete.es/evento/fiestas-de-la-navidad-11",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -1260,31 +1200,19 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270102-0002/fiestas-de-la-navidad",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2067,
-      "title": "Magical Christmas: una Navidad a la luz de las velas. Concierto",
-      "start": "2027-01-02",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270102-0003/magical-christmas-una-navidad-a-la-luz-de-las-velas-concierto",
-      "organizer_url": "",
+      "organizer_url": "https://agaete.es/evento/fiestas-de-la-navidad-12",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
       "id": 2068,
       "title": "TORNEO SOLIDARIO DE TENIS DE MESA",
-      "start": "2027-01-02",
+      "start": "2027-01-02T10:00:00",
       "end": null,
       "municipality": "Arucas",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270102-0004/torneo-solidario-de-tenis-de-mesa",
-      "organizer_url": "",
+      "organizer_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd09URT0=",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -1296,31 +1224,7 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270103-0003/fiestas-de-la-navidad",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1830,
-      "title": "Invierno",
-      "start": "2027-01-04",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270104-0000/invierno",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1831,
-      "title": "Bricomagia navideña",
-      "start": "2027-01-04",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270104-0001/bricomagia-navidena",
-      "organizer_url": "",
+      "organizer_url": "https://agaete.es/evento/fiestas-de-la-navidad-13",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -1332,19 +1236,7 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270104-0004/fiestas-de-la-navidad",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1834,
-      "title": "Gran verbena navideña de víspera de Reyes",
-      "start": "2027-01-05",
-      "end": null,
-      "municipality": "La Aldea de San Nicolás",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270105-0002/gran-verbena-navidena-de-vispera-de-reyes",
-      "organizer_url": "",
+      "organizer_url": "https://agaete.es/evento/fiestas-de-la-navidad-14",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -1356,6 +1248,18 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270105-0003/fiestas-de-la-navidad",
+      "organizer_url": "https://agaete.es/evento/fiestas-de-la-navidad-15",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1834,
+      "title": "Gran verbena navideña de víspera de Reyes",
+      "start": "2027-01-05T22:30:00",
+      "end": null,
+      "municipality": "La Aldea de San Nicolás",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270105-0002/gran-verbena-navidena-de-vispera-de-reyes",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -1368,7 +1272,7 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270106-0000/fiestas-de-la-navidad",
-      "organizer_url": "",
+      "organizer_url": "https://agaete.es/evento/fiestas-de-la-navidad-18",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {

@@ -1,33 +1,33 @@
 {
-  "checked_at": "2026-12-21T13:28:33+00:00",
-  "active_events": 652,
-  "pending": 593,
-  "checked": 20,
-  "verified": 1,
-  "restored": 9,
-  "newly_eligible": 0,
-  "one_seo_gap": 147,
-  "two_seo_gaps": 246,
-  "near_ready": 393,
+  "checked_at": "2026-12-21T17:08:41+00:00",
+  "active_events": 659,
+  "pending": 580,
+  "checked": 19,
+  "verified": 4,
+  "restored": 11,
+  "newly_eligible": 1,
+  "one_seo_gap": 152,
+  "two_seo_gaps": 258,
+  "near_ready": 410,
   "checked_by_priority": {
     "one": 10,
     "two": 5,
-    "deep": 3,
+    "deep": 2,
     "polish": 2
   },
   "requests": 16,
-  "cooldown_skipped": 59,
+  "cooldown_skipped": 79,
   "missing_by_field": {
-    "hora": 303,
-    "recinto": 204,
-    "ubicacion": 492,
-    "descripcion": 516,
-    "cartel": 108,
-    "precio": 544
+    "hora": 284,
+    "recinto": 196,
+    "ubicacion": 495,
+    "descripcion": 521,
+    "cartel": 109,
+    "precio": 550
   },
   "outcomes": {
-    "verified": 1,
-    "no_matching_evidence": 11,
+    "verified": 4,
+    "no_matching_evidence": 7,
     "source_failed": 1,
     "no_eligible_source": 7
   }

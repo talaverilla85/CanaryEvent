@@ -1,17 +1,31 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-21T13:28:33+00:00",
+  "checked_at": "2026-12-21T17:08:41+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
   "error": "",
-  "api_calls": 0,
-  "estimated_cost_usd": 0,
+  "api_calls": 2,
+  "estimated_cost_usd": 0.0003771,
   "max_calls": 3,
   "max_cost_usd": 0.05,
-  "fetches": 4,
+  "fetches": 6,
   "model": "gpt-6-luna",
   "sources": [
+    {
+      "source": "Auditorio Alfredo Kraus · programación oficial",
+      "trigger": "RuntimeError",
+      "status": "checked",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0,
+      "url": "https://auditorioalfredokraus.es/",
+      "official_pdf_links": [],
+      "cache": "new",
+      "diagnosis": "needs_detail",
+      "explanation": "Los listados muestran títulos y fechas, pero no incluyen hora ni recinto concreto. El bloque 16 da hora y sala, pero la cita que contiene esos datos no incluye el título exacto ni el año de celebración; la fecha de publicación no permite inferirlo. No hay una cita contigua que reúna todos los datos "
+    },
     {
       "source": "Ayuntamiento de Agüimes",
       "trigger": "No verified entries; parser or page may have changed",
@@ -63,6 +77,20 @@
       "explanation": "La página del recinto indica explícitamente que ahora mismo no hay eventos disponibles."
     },
     {
+      "source": "Teatro Pérez Galdós · programación oficial",
+      "trigger": "RuntimeError",
+      "status": "checked",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0,
+      "url": "https://teatroperezgaldos.es/",
+      "official_pdf_links": [],
+      "cache": "new",
+      "diagnosis": "not_calendar",
+      "explanation": "El bloque solo contiene una invitación a suscribirse a una newsletter; no presenta actos de la agenda."
+    },
+    {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
       "trigger": "Tejeda: web oficial no disponible; HTTP 301 sin destino de redirección al consultar robots.txt",
       "status": "access_unavailable_no_bypass",
@@ -103,7 +131,7 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "trigger": "ValueError; ValueError",
+      "trigger": "ValueError; ValueError; ValueError",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,
