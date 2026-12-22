@@ -2068,5 +2068,324 @@
       },
       "total_tokens": 2002
     }
+  },
+  "4deb15454acc8796f93b6d4f4baea3d083b52fbe02a3a104e3cdc37092bb99e6/2/gpt-6-luna/text-fallback-vision-v3/ai_vision": {
+    "output": {
+      "events": [
+        {
+          "title": "Belén San Rafael",
+          "date": "20 de noviembre de 2026–3 de enero de 2027",
+          "time": "Viernes y sábados, de 17.00 a 20.00 h; sábados y domingos, de 10.00 a 13.00 h",
+          "venue": "Plaza de San Rafael",
+          "evidence": "BELÉN SAN RAFAEL — Del 20 de noviembre al 3 de enero",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "religioso"
+        },
+        {
+          "title": "Encendido de luces vecindario",
+          "date": "20 de noviembre de 2026",
+          "time": "19:30",
+          "venue": "Plaza de Los Algodoneros — Zona Peatonal de la Avenida de Canarias",
+          "evidence": "ENCENDIDO DE LUCES VECINDARIO — Viernes 20 de noviembre, 19.30 h",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "fiesta"
+        },
+        {
+          "title": "XVIII Gran Canaria Media Maratón Memorial Alcalde Camilo Sánchez",
+          "date": "21 de noviembre de 2026",
+          "time": null,
+          "venue": null,
+          "evidence": "XVIII GRAN CANARIA MEDIA MARATÓN MEMORIAL ALCALDE CAMILO SÁNCHEZ — Sábado 21 de noviembre",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "deporte"
+        },
+        {
+          "title": "Feria de eventos y celebraciones",
+          "date": "27 de noviembre de 2026",
+          "time": "11:00–22:00",
+          "venue": "Zona Peatonal de la Avenida de Canarias",
+          "evidence": "FERIA DE EVENTOS Y CELEBRACIONES — Viernes 27 de noviembre, de 11.00 a 22.00 h",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "otros"
+        },
+        {
+          "title": "Feria de eventos y celebraciones",
+          "date": "28 de noviembre de 2026",
+          "time": "10:00–22:00",
+          "venue": "Zona Peatonal de la Avenida de Canarias",
+          "evidence": "FERIA DE EVENTOS Y CELEBRACIONES — Sábado 28 de noviembre, de 10.00 a 22.00 h",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "otros"
+        }
+      ],
+      "page_is_program": true
+    },
+    "usage": {
+      "input_tokens": 1538,
+      "input_tokens_details": {
+        "cache_write_tokens": 1535,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1535
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 1671,
+      "output_tokens_details": {
+        "reasoning_tokens": 1180
+      },
+      "total_tokens": 3209
+    }
+  },
+  "4deb15454acc8796f93b6d4f4baea3d083b52fbe02a3a104e3cdc37092bb99e6/3/gpt-6-luna/text-fallback-vision-v3/ai_vision": {
+    "output": {
+      "events": [
+        {
+          "title": "Punto-J Fest Te Falta Kalle IV edición",
+          "date": "28 de noviembre de 2026",
+          "time": "16:30–23:30 h",
+          "venue": "Recinto Ferial de Vecindario",
+          "evidence": "“PUNTO-J FEST TE FALTA KALLE IV EDICIÓN” · “Sábado 28 de noviembre, de 16.30 a 23.30 h”",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "fiesta"
+        },
+        {
+          "title": "Búsqueda del Elfo",
+          "date": "4, 5, 6, 9, 10, 15, 16, 17, 19, 20, 22 y 23 de diciembre de 2026",
+          "time": null,
+          "venue": "Comercios locales en las Zonas Comerciales Abiertas",
+          "evidence": "“BÚSQUEDA DEL ELFO” · “los días: 4, 5, 6, 9, 10, 15, 16, 17, 19, 20, 22 y 23 de diciembre”",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Fiesta infantil",
+          "date": "5 de diciembre de 2026",
+          "time": "17:00–20:30 h",
+          "venue": "Zona Peatonal de la Avenida de Canarias",
+          "evidence": "“FIESTA INFANTIL” · “Sábado 5 de diciembre, de 17.00 a 20:30 h”",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Blancanieves. Más allá del espejo",
+          "date": "5 de diciembre de 2026",
+          "time": "18:00 h",
+          "venue": "Teatro Víctor Jara",
+          "evidence": "“BLANCANIEVES. MÁS ALLÁ DEL ESPEJO” · “Sábado 5 de diciembre, 18.00 h” · “8 €”",
+          "admission_type": "paid",
+          "admission_details": "8 €",
+          "type": "familia"
+        },
+        {
+          "title": "Acto de encendido navideño en Santa Lucía casco",
+          "date": "5 de diciembre de 2026",
+          "time": "19:30 h",
+          "venue": "Parque de Santa Lucía casco",
+          "evidence": "“ACTO DE ENCENDIDO NAVIDEÑO EN SANTA LUCÍA CASCO” · “Sábado 5 de diciembre, 19.30 h”",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "fiesta"
+        },
+        {
+          "title": "Belén orientalista",
+          "date": "Del 11 de diciembre de 2026 al 15 de enero de 2027",
+          "time": null,
+          "venue": "Sala de Exposiciones Felo Monzón – Ateneo Municipal",
+          "evidence": "“BELÉN ORIENTALISTA” · “Del 11 de diciembre 2026 al 15 de enero 2027”",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "cultura"
+        },
+        {
+          "title": "Inauguración del Belén orientalista",
+          "date": "11 de diciembre de 2026",
+          "time": "19:00 h",
+          "venue": "Sala de Exposiciones Felo Monzón – Ateneo Municipal",
+          "evidence": "“Inauguración: viernes 11 de diciembre, a las 19:00 h”",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "cultura"
+        }
+      ],
+      "page_is_program": true
+    },
+    "usage": {
+      "input_tokens": 1538,
+      "input_tokens_details": {
+        "cache_write_tokens": 1535,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1535
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 1420,
+      "output_tokens_details": {
+        "reasoning_tokens": 682
+      },
+      "total_tokens": 2958
+    }
+  },
+  "4deb15454acc8796f93b6d4f4baea3d083b52fbe02a3a104e3cdc37092bb99e6/4/gpt-6-luna/text-fallback-vision-v3/ai_vision": {
+    "output": {
+      "events": [
+        {
+          "title": "Mercado de Navidad",
+          "date": "2026-12-11",
+          "time": "17:00–23:00",
+          "venue": "Plaza de San Nicolás Bari de Sardina del Sur",
+          "evidence": "MERCADO DE NAVIDAD; Viernes 11 de diciembre, de 17.00 a 23.00 h",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "fiesta"
+        },
+        {
+          "title": "Mercado de Navidad",
+          "date": "2026-12-12",
+          "time": "10:00–23:00",
+          "venue": "Plaza de San Nicolás Bari de Sardina del Sur",
+          "evidence": "MERCADO DE NAVIDAD; Sábado 12 de diciembre, de 10.00 a 23.00 h",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "fiesta"
+        },
+        {
+          "title": "Mercado de Navidad",
+          "date": "2026-12-13",
+          "time": "10:00–15:00",
+          "venue": "Plaza de San Nicolás Bari de Sardina del Sur",
+          "evidence": "MERCADO DE NAVIDAD; Domingo 13 de diciembre, de 10.00 a 15.00 h",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "fiesta"
+        },
+        {
+          "title": "Tren de la Navidad",
+          "date": "2026-12-15",
+          "time": "17:00–20:30",
+          "venue": null,
+          "evidence": "TREN DE LA NAVIDAD; Los días 15, 16, 17, 21, 22 y 23 de diciembre; De 17.00 a 20.30 h",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Tren de la Navidad",
+          "date": "2026-12-16",
+          "time": "17:00–20:30",
+          "venue": null,
+          "evidence": "TREN DE LA NAVIDAD; Los días 15, 16, 17, 21, 22 y 23 de diciembre; De 17.00 a 20.30 h",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Actividad mayores",
+          "date": "2026-12-16",
+          "time": "18:00",
+          "venue": null,
+          "evidence": "ACTIVIDAD MAYORES; Miércoles 16 de diciembre, a las 18.00 h",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "cultura"
+        },
+        {
+          "title": "Tren de la Navidad",
+          "date": "2026-12-17",
+          "time": "17:00–20:30",
+          "venue": null,
+          "evidence": "TREN DE LA NAVIDAD; Los días 15, 16, 17, 21, 22 y 23 de diciembre; De 17.00 a 20.30 h",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Concierto de coros infantiles",
+          "date": "2026-12-17",
+          "time": "18:00",
+          "venue": "Zona Peatonal de la Avenida de Canarias",
+          "evidence": "CONCIERTO DE COROS INFANTILES; Jueves 17 de diciembre, 18.00 h",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "musica"
+        },
+        {
+          "title": "Tren de la Navidad",
+          "date": "2026-12-21",
+          "time": "17:00–20:30",
+          "venue": null,
+          "evidence": "TREN DE LA NAVIDAD; Los días 15, 16, 17, 21, 22 y 23 de diciembre; De 17.00 a 20.30 h",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Tren de la Navidad",
+          "date": "2026-12-22",
+          "time": "17:00–20:30",
+          "venue": null,
+          "evidence": "TREN DE LA NAVIDAD; Los días 15, 16, 17, 21, 22 y 23 de diciembre; De 17.00 a 20.30 h",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Tren de la Navidad",
+          "date": "2026-12-23",
+          "time": "17:00–20:30",
+          "venue": null,
+          "evidence": "TREN DE LA NAVIDAD; Los días 15, 16, 17, 21, 22 y 23 de diciembre; De 17.00 a 20.30 h",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Actividad mayores: La Navidad de nuestros recuerdos",
+          "date": "2026-12-18",
+          "time": "18:00",
+          "venue": "Zona Peatonal de la Avenida de Canarias",
+          "evidence": "ACTIVIDAD MAYORES: LA NAVIDAD DE NUESTROS RECUERDOS; Viernes 18 de diciembre, a las 18.00 h",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "cultura"
+        },
+        {
+          "title": "Nació en una cucaña",
+          "date": "2026-12-18",
+          "time": "19:00, 20:15 y 21:30",
+          "venue": "Museo de La Zafra",
+          "evidence": "NACIÓ EN UNA CUCAÑA; Viernes 18 de diciembre; Horarios (tres pases): 19.00, 20.15 y 21.30 h; Museo de La Zafra",
+          "admission_type": "free",
+          "admission_details": null,
+          "type": "cultura"
+        }
+      ],
+      "page_is_program": true
+    },
+    "usage": {
+      "input_tokens": 1538,
+      "input_tokens_details": {
+        "cache_write_tokens": 1535,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1535
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 2059,
+      "output_tokens_details": {
+        "reasoning_tokens": 880
+      },
+      "total_tokens": 3597
+    }
   }
 }

@@ -1,14 +1,12 @@
 {
-  "checked_at": "2026-12-21T17:08:28.349611+00:00",
+  "checked_at": "2026-12-22T12:56:25.339388+00:00",
   "year": 2026,
   "scope": [
     "Santa Lucía de Tirajana",
     "Agüimes",
     "Gáldar"
   ],
-  "errors": {
-    "Santa Lucía de Tirajana": "SSLError: HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificati"
-  },
+  "errors": {},
   "program_count": 10,
   "events_imported": 0,
   "note": "Official PDF inventory only. Unverified acts never enter the public calendar.",
@@ -89,15 +87,15 @@
     },
     {
       "municipality": "Santa Lucía de Tirajana",
-      "title": "Programa oficial 2026 de Santa Lucía de Tirajana",
+      "title": "Descargar programa de Fiestas San Rafael 2026",
       "pdf_url": "https://www.santaluciagc.com/wp-content/uploads/2026/10/Programa_Fiestas-SanRafael_2026_web-1.pdf",
       "year": 2026,
       "official_index_url": "https://www.santaluciagc.com/fiestas-san-rafael-2026/",
-      "discovery": "official_pdf_confirmed_2026",
+      "discovery": "official_html",
       "event_date_verified": false,
+      "first_seen_at": "2026-10-27T23:00:48.804859+00:00",
       "program_end_hint": "2026-11-01",
-      "program_end_evidence_url": "https://www.santaluciagc.com/wp-content/uploads/2026/10/Programa_Fiestas-SanRafael_2026_web-1.pdf",
-      "first_seen_at": "2026-10-27T23:00:48.804859+00:00"
+      "program_end_evidence_url": "https://www.santaluciagc.com/wp-content/uploads/2026/10/Programa_Fiestas-SanRafael_2026_web-1.pdf"
     },
     {
       "municipality": "Santa Lucía de Tirajana",

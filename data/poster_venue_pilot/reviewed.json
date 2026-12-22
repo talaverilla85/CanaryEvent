@@ -2386,6 +2386,81 @@
       "status": "image_error",
       "error_type": "ValueError",
       "retry_on": "2026-12-23"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261222-0009/la-magia-de-la-navidad": {
+      "sha256": "9e05db34228d8a0f810d5f9d23463a714a6d91ad60b97e6be4d98e19f3fe27ed",
+      "title": "La Magia de la Navidad",
+      "event_date": "2026-12-22",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b2a312dd3fe453ed4894d12",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261222-0012/villancicos-navidenos-2026-con-af-cendro": {
+      "sha256": "2528d5382df98bdda0f3f90dbfbf7b8496dbbc65a5a2598b4f990e90779a0dbd",
+      "title": "Villancicos Navideños 2026 con A.F. Cendro",
+      "event_date": "2026-12-22",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b2a353ed3fe453ed4894d75",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261222-0013/villancicos-navidenos-2026-con-tajea-y-torna": {
+      "sha256": "7ff60d71a998dd6d9f1417c2bf27869ec408476c7c6e95585fe3f495e79657b1",
+      "title": "Villancicos Navideños 2026 con Tajea y Torna",
+      "event_date": "2026-12-22",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b2a3542d3fe453ed4894d7e",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261225-0003/jumanji-mundo-abierto-atmos": {
+      "sha256": "0aa943c4c389988557a6e4a9c5a30d9c72118122a12f1ace1d55663e82f12683",
+      "title": "Jumanji: Mundo abierto (ATMOS)",
+      "event_date": "2026-12-25",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b2342361f545e370d38c392",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261225-0004/39-edicion-del-belen-viviente-de-veneguera": {
+      "sha256": "eacae7ef2c633e8d250b16ba5d521180dac84a409af468f6ce07bfe00da26559",
+      "title": "39ª Edición del Belén Viviente de Veneguera",
+      "event_date": "2026-12-25",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b290461d3fe453ed48943a1",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261226-0010/planeta-gran-canaria": {
+      "sha256": "e2bfdd1138760f0d1ac818d8d54de8d0ca994657407024a9cede4b26ef441774",
+      "title": "Planeta Gran Canaria",
+      "event_date": "2026-12-26",
+      "status": "model_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-24"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261226-0012/visita-al-parque-sur-de-maspalomas-san-bartolome-de-tirajana": {
+      "sha256": "c54bd8cca3fc360471daef69c1546eab7a56ff864c857060c4ad4b918a7d22eb",
+      "title": "Visita al Parque Sur de Maspalomas · San Bartolomé de Tirajana",
+      "event_date": "2026-12-26",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b069cbe4e7e510d405e9314",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261226-0015/fiestas-de-la-navidad": {
+      "sha256": "a9c4fd64db9ae4c5ffa2c0ab5a9d82018f97dab96d8f31dd012be6fbe0f88e1f",
+      "title": "Fiestas de la Navidad",
+      "event_date": "2026-12-26",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1fa9441f545e370d38b91f",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261226-0017/campeonato-de-canarias-individual-federado-de-tenis-de-mesa-2026": {
+      "sha256": "4ff5499662f931cb0ef94044c9921042af1a0bbff68a54ebdab7bf83950539df",
+      "title": "CAMPEONATO DE CANARIAS INDIVIDUAL FEDERADO DE TENIS DE MESA 2026",
+      "event_date": "2026-12-26",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b2209581f545e370d38c13b",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261226-0018/la-fabrica-de-sonidos-tradicional-concierto-de-navidad": {
+      "sha256": "2dbfb42f1d9c7049f6ac940207a44951deb3d795cd9b13574ead8a22ac4eb5c3",
+      "title": "LA FABRICA DE SONIDOS - TRADICIONAL CONCIERTO DE NAVIDAD",
+      "event_date": "2026-12-26",
+      "status": "verified",
+      "verified": true,
+      "venue": "Plaza de San Juan, Arucas",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-22",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b24ac4bd3fe453ed48933dd"
     }
   }
 }

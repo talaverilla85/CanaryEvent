@@ -1,23 +1,23 @@
 {
-  "checked_at": "2026-12-21T21:57:47+00:00",
+  "checked_at": "2026-12-22T12:57:47+00:00",
   "quality_counts": {
-    "publicados": 443,
-    "recintos_sin_verificar": 181,
+    "publicados": 461,
+    "recintos_sin_verificar": 163,
     "programas_y_fichas_por_revisar": 6,
-    "precios_sin_confirmar": 338,
-    "distancia_a_centro_municipal": 304,
-    "fuentes_con_error": 13,
+    "precios_sin_confirmar": 352,
+    "distancia_a_centro_municipal": 334,
+    "fuentes_con_error": 10,
     "duplicados_potenciales": 9
   },
   "sources": [
     {
       "source": "Ayuntamiento de Ingenio",
       "estado": "operativa",
-      "publicados": 7,
+      "publicados": 6,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 5,
-      "distancia_al_centro_municipal": 7,
-      "fichas_leidas_en_esta_ejecucion": 7,
+      "precio_sin_confirmar": 4,
+      "distancia_al_centro_municipal": 6,
+      "fichas_leidas_en_esta_ejecucion": 6,
       "error": ""
     },
     {
@@ -43,21 +43,21 @@
     {
       "source": "Circuito de Artes Escénicas GC",
       "estado": "operativa",
-      "publicados": 15,
+      "publicados": 14,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 14,
-      "distancia_al_centro_municipal": 12,
-      "fichas_leidas_en_esta_ejecucion": 19,
+      "precio_sin_confirmar": 13,
+      "distancia_al_centro_municipal": 11,
+      "fichas_leidas_en_esta_ejecucion": 18,
       "error": ""
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
       "estado": "operativa",
-      "publicados": 20,
+      "publicados": 18,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 20,
+      "precio_sin_confirmar": 18,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 19,
+      "fichas_leidas_en_esta_ejecucion": 17,
       "error": ""
     },
     {
@@ -93,11 +93,11 @@
     {
       "source": "Centro Comercial Mogán Mall · Agenda de Navidad 2026",
       "estado": "operativa",
-      "publicados": 16,
+      "publicados": 15,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 16,
-      "distancia_al_centro_municipal": 16,
-      "fichas_leidas_en_esta_ejecucion": 16,
+      "precio_sin_confirmar": 15,
+      "distancia_al_centro_municipal": 15,
+      "fichas_leidas_en_esta_ejecucion": 15,
       "error": ""
     },
     {
@@ -113,11 +113,11 @@
     {
       "source": "LPA Cultura · agenda municipal oficial",
       "estado": "operativa",
-      "publicados": 17,
+      "publicados": 14,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 17,
-      "distancia_al_centro_municipal": 17,
-      "fichas_leidas_en_esta_ejecucion": 12,
+      "precio_sin_confirmar": 14,
+      "distancia_al_centro_municipal": 14,
+      "fichas_leidas_en_esta_ejecucion": 9,
       "error": ""
     },
     {
@@ -133,22 +133,22 @@
     {
       "source": "Teatro Pérez Galdós · programación oficial",
       "estado": "operativa",
-      "publicados": 22,
+      "publicados": 21,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 22,
+      "precio_sin_confirmar": 21,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 22,
+      "fichas_leidas_en_esta_ejecucion": 13,
       "error": ""
     },
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 16,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 16,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 6,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "RuntimeError"
     },
     {
       "source": "Mercados navideños · programación documentada 2026–2027",
@@ -222,23 +222,23 @@
     },
     {
       "source": "Ayuntamiento de Gáldar · Centro Cultural Guaires",
-      "estado": "error",
+      "estado": "operativa",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "ReadTimeout"
+      "fichas_leidas_en_esta_ejecucion": 1,
+      "error": ""
     },
     {
       "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
-      "estado": "error",
+      "estado": "sin_resultados_en_esta_revision",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'"
+      "error": ""
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
@@ -247,7 +247,7 @@
       "recinto_sin_verificar": 10,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 12,
+      "fichas_leidas_en_esta_ejecucion": 10,
       "error": ""
     },
     {
@@ -282,13 +282,13 @@
     },
     {
       "source": "Municipio · descubrimiento oficial · Agaete",
-      "estado": "error",
+      "estado": "sin_resultados_en_esta_revision",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='www.agaete.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agaete.es', port=443) at 0x7f199b664590>, 'Connection to www.agaete.es timed out. (connect timeo"
+      "error": ""
     },
     {
       "source": "Municipio · descubrimiento oficial · Vega de San Mateo",
@@ -333,11 +333,11 @@
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "estado": "operativa",
-      "publicados": 12,
+      "publicados": 14,
       "recinto_sin_verificar": 4,
-      "precio_sin_confirmar": 12,
-      "distancia_al_centro_municipal": 12,
-      "fichas_leidas_en_esta_ejecucion": 14,
+      "precio_sin_confirmar": 14,
+      "distancia_al_centro_municipal": 14,
+      "fichas_leidas_en_esta_ejecucion": 15,
       "error": ""
     },
     {
@@ -392,13 +392,13 @@
     },
     {
       "source": "Ayuntamientos · actos individualmente contrastados",
-      "estado": "error",
+      "estado": "operativa",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "Santa Lucía de Tirajana: SSLError"
+      "fichas_leidas_en_esta_ejecucion": 1,
+      "error": ""
     },
     {
       "source": "EcoEntradas · Centro Municipal de Cultura de La Aldea",
@@ -463,21 +463,21 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
-      "publicados": 112,
-      "recinto_sin_verificar": 166,
-      "precio_sin_confirmar": 97,
-      "distancia_al_centro_municipal": 67,
-      "fichas_leidas_en_esta_ejecucion": 67,
+      "publicados": 136,
+      "recinto_sin_verificar": 148,
+      "precio_sin_confirmar": 120,
+      "distancia_al_centro_municipal": 100,
+      "fichas_leidas_en_esta_ejecucion": 69,
       "error": ""
     },
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
       "estado": "operativa",
-      "publicados": 75,
+      "publicados": 78,
       "recinto_sin_verificar": 1,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 75,
-      "fichas_leidas_en_esta_ejecucion": 90,
+      "distancia_al_centro_municipal": 78,
+      "fichas_leidas_en_esta_ejecucion": 94,
       "error": ""
     },
     {
@@ -487,7 +487,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 5,
+      "fichas_leidas_en_esta_ejecucion": 1,
       "error": ""
     },
     {
@@ -537,7 +537,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 9,
+      "fichas_leidas_en_esta_ejecucion": 10,
       "error": "ValueError"
     },
     {
@@ -557,7 +557,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 19,
+      "fichas_leidas_en_esta_ejecucion": 13,
       "error": ""
     },
     {
@@ -573,11 +573,11 @@
     {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
       "estado": "error",
-      "publicados": 25,
+      "publicados": 23,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 25,
-      "distancia_al_centro_municipal": 25,
-      "fichas_leidas_en_esta_ejecucion": 23,
+      "precio_sin_confirmar": 23,
+      "distancia_al_centro_municipal": 23,
+      "fichas_leidas_en_esta_ejecucion": 21,
       "error": "No se pudo comprobar el PDF oficial: RuntimeError"
     },
     {
@@ -587,7 +587,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 18,
+      "fichas_leidas_en_esta_ejecucion": 20,
       "error": ""
     }
   ],
@@ -601,6 +601,10 @@
       "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
     },
     {
+      "source": "Auditorio Alfredo Kraus · programación oficial",
+      "error": "RuntimeError"
+    },
+    {
       "source": "Sala Insular de Teatro · agenda oficial",
       "error": "RuntimeError: Official venue agenda unavailable: HTTP 301"
     },
@@ -609,28 +613,12 @@
       "error": "ValueError"
     },
     {
-      "source": "Ayuntamiento de Gáldar · Centro Cultural Guaires",
-      "error": "ReadTimeout"
-    },
-    {
-      "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
-      "error": "HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'"
-    },
-    {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",
       "error": "HTTPSConnectionPool(host='www.galdar.es', port=443): Read timed out. (read timeout=12)"
     },
     {
-      "source": "Municipio · descubrimiento oficial · Agaete",
-      "error": "HTTPSConnectionPool(host='www.agaete.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agaete.es', port=443) at 0x7f199b664590>, 'Connection to www.agaete.es timed out. (connect timeo"
-    },
-    {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
       "error": "Tejeda: web oficial no disponible; HTTP 301 sin destino de redirección al consultar robots.txt"
-    },
-    {
-      "source": "Ayuntamientos · actos individualmente contrastados",
-      "error": "Santa Lucía de Tirajana: SSLError"
     },
     {
       "source": "EcoEntradas · Centro Municipal de Cultura de La Aldea",
@@ -648,7 +636,7 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 166
+      "count": 148
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
@@ -664,14 +652,6 @@
     }
   ],
   "upcoming_venue_review": [
-    {
-      "id": 298,
-      "title": "II Campeonato de Envite Pal’ Pie Villa de Firgas",
-      "start": "2026-09-25",
-      "municipality": "Firgas",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20260925-0010/ii-campeonato-de-envite-pal-pie-villa-de-firgas"
-    },
     {
       "id": 253,
       "title": "XVIII Curso de Lenguaje Silbado",
@@ -729,36 +709,12 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261029-0022/en-bici-sin-edad"
     },
     {
-      "id": 1369,
-      "title": "Exposición | Nyeleni. Seis perspectivas fotográficas femeninas",
-      "start": "2026-11-05",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261105-0007/exposicion-nyeleni-seis-perspectivas-fotograficas-femeninas"
-    },
-    {
-      "id": 1370,
-      "title": "Exposición | La danza de los espíritus",
-      "start": "2026-11-05",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261105-0009/exposicion-la-danza-de-los-espiritus"
-    },
-    {
       "id": 1839,
       "title": "Scrooge y los fantasmas de la navidad (ATMOS)",
       "start": "2026-11-13",
       "municipality": "Las Palmas de Gran Canaria",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261113-0049/scrooge-y-los-fantasmas-de-la-navidad-atmos"
-    },
-    {
-      "id": 1366,
-      "title": "Ruega por nosotras",
-      "start": "2026-11-17",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261106-0036/ruega-por-nosotras"
     },
     {
       "id": 2077,
@@ -833,14 +789,6 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0057/llega-teldelandia-2026-donde-los-suenos-se-hacen-realidad"
     },
     {
-      "id": 1844,
-      "title": "Exposición: `Miró Mainou: Vivir y pintar en Moya´",
-      "start": "2026-11-27",
-      "municipality": "Moya",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261112-0014/exposicion-miro-mainou-vivir-y-pintar-en-moya"
-    },
-    {
       "id": 1387,
       "title": "Talleres de alimentación saludable 'Descubre la salud en tu plato'",
       "start": "2026-12-02",
@@ -863,6 +811,46 @@
       "municipality": "Arucas",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0041/arucas-navidad-para-compartir-2026-2027"
+    },
+    {
+      "id": 1510,
+      "title": "La Plaza de Navidad de los Barrios de Teror",
+      "start": "2026-12-04",
+      "municipality": "Teror",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261204-0081/la-plaza-de-navidad-de-los-barrios-de-teror"
+    },
+    {
+      "id": 1415,
+      "title": "Inauguración del Belén Tradicional y Participativo Vecinal",
+      "start": "2026-12-05",
+      "municipality": "Arucas",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261205-0043/inauguracion-del-belen-tradicional-y-participativo-vecinal"
+    },
+    {
+      "id": 1503,
+      "title": "Programa de Navidad 'Navidad con Ilusión'",
+      "start": "2026-12-05",
+      "municipality": "Valsequillo",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261205-0051/programa-de-navidad-navidad-con-ilusion"
+    },
+    {
+      "id": 1465,
+      "title": "Mercado Navideño",
+      "start": "2026-12-06",
+      "municipality": "San Bartolomé de Tirajana",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261206-0001/mercado-navideno"
+    },
+    {
+      "id": 1481,
+      "title": "Espectáculos de Navidad de Mogán",
+      "start": "2026-12-10",
+      "municipality": "Mogán",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261210-0012/espectaculos-de-navidad-de-mogan"
     }
   ],
   "guidance": [

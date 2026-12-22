@@ -1,84 +1,85 @@
 {
-  "checked_on": "2026-12-21",
+  "checked_on": "2026-12-22",
   "scope": "Gran Canaria (official candidate links only)",
   "no_auto_publication": true,
   "inspected": [
     {
-      "municipality": "San Bartolomé de Tirajana",
+      "municipality": "Agaete",
       "outcome": "ok",
       "links": 0
     },
     {
-      "municipality": "Santa Lucía de Tirajana",
+      "municipality": "Artenara",
+      "outcome": "ok",
+      "links": 0
+    },
+    {
+      "municipality": "Firgas",
+      "outcome": "ok",
+      "links": 3
+    },
+    {
+      "municipality": "Gáldar",
+      "outcome": "needs_review",
+      "error_type": "ReadTimeout",
+      "links": 0
+    },
+    {
+      "municipality": "La Aldea de San Nicolás",
       "outcome": "needs_review",
       "error_type": "SSLError",
       "links": 0
     },
     {
-      "municipality": "Santa María de Guía",
+      "municipality": "Las Palmas de Gran Canaria",
       "outcome": "needs_review",
       "error_type": "RuntimeError",
       "links": 0
     },
     {
-      "municipality": "Telde",
-      "outcome": "ok",
-      "links": 12
-    },
-    {
-      "municipality": "Teror",
+      "municipality": "Mogán",
       "outcome": "needs_review",
       "error_type": "RuntimeError",
       "links": 0
     },
     {
-      "municipality": "Valleseco",
-      "outcome": "ok",
-      "links": 0
-    },
-    {
-      "municipality": "Valsequillo",
+      "municipality": "Moya",
       "outcome": "needs_review",
-      "error_type": "RuntimeError",
+      "error_type": "PermissionError",
       "links": 0
-    },
-    {
-      "municipality": "Vega de San Mateo",
-      "outcome": "ok",
-      "links": 3
     }
   ],
   "scan_state": {
     "Agaete": {
-      "checked_on": "2026-12-21",
+      "checked_on": "2026-12-22",
       "outcome": "ok"
     },
     "Artenara": {
-      "checked_on": "2026-12-21",
+      "checked_on": "2026-12-22",
       "outcome": "ok"
     },
     "Firgas": {
-      "checked_on": "2026-12-21",
+      "checked_on": "2026-12-22",
       "outcome": "ok"
     },
     "Gáldar": {
-      "checked_on": "2026-12-21",
-      "outcome": "ok"
+      "checked_on": "2026-12-22",
+      "outcome": "needs_review"
     },
     "La Aldea de San Nicolás": {
-      "checked_on": "2026-12-21",
+      "checked_on": "2026-12-22",
       "outcome": "needs_review"
     },
     "Las Palmas de Gran Canaria": {
-      "checked_on": "2026-12-21",
+      "checked_on": "2026-12-22",
       "outcome": "needs_review"
     },
     "Mogán": {
-      "checked_on": "2026-12-21",
+      "checked_on": "2026-12-22",
       "outcome": "needs_review"
     },
     "Moya": {
-      "checked_on": "2026-12-21",
+      "checked_on": "2026-12-22",
       "outcome": "needs_review"
     },
     "San Bartolomé de Tirajana": {
@@ -116,6 +117,33 @@
   },
   "candidate_count": 108,
   "leads": [
+    {
+      "url": "https://www.villadefirgas.es/events/taller-de-teatro/",
+      "label": "TALLER DE TEATRO",
+      "kind": "unverified_official_link",
+      "municipality": "Firgas",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-22",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.villadefirgas.es/events/categories/festival/",
+      "label": "Festival",
+      "kind": "unverified_official_link",
+      "municipality": "Firgas",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-22",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.villadefirgas.es/events/categories/casa-cultura/",
+      "label": "Casa Cultura",
+      "kind": "unverified_official_link",
+      "municipality": "Firgas",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-22",
+      "publication_status": "not_an_event"
+    },
     {
       "url": "https://vegadesanmateo.es/areas/patrimonio-cultural-e-historico",
       "label": "Patrimonio Cultural e Histórico",
@@ -310,33 +338,6 @@
       "label": "Banda Municipal de Música",
       "kind": "unverified_official_link",
       "municipality": "Gáldar",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-21",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.villadefirgas.es/events/taller-de-teatro/",
-      "label": "TALLER DE TEATRO",
-      "kind": "unverified_official_link",
-      "municipality": "Firgas",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-21",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.villadefirgas.es/events/categories/festival/",
-      "label": "Festival",
-      "kind": "unverified_official_link",
-      "municipality": "Firgas",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-21",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.villadefirgas.es/events/categories/casa-cultura/",
-      "label": "Casa Cultura",
-      "kind": "unverified_official_link",
-      "municipality": "Firgas",
       "first_seen": "2026-10-27",
       "last_seen": "2026-12-21",
       "publication_status": "not_an_event"

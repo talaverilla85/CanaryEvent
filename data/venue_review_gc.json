@@ -1,20 +1,8 @@
 {
-  "updated_at": "2026-12-21T21:57:47+00:00",
-  "not_published": 181,
+  "updated_at": "2026-12-22T12:57:47+00:00",
+  "not_published": 163,
   "note": "Actividades sin recinto verificado: guardadas en SQLite para revisar el organizador; no se publican como planes completos.",
   "events": [
-    {
-      "id": 298,
-      "title": "II Campeonato de Envite Pal’ Pie Villa de Firgas",
-      "start": "2026-09-25",
-      "end": "2026-12-21",
-      "municipality": "Firgas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20260925-0010/ii-campeonato-de-envite-pal-pie-villa-de-firgas",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
     {
       "id": 253,
       "title": "XVIII Curso de Lenguaje Silbado",
@@ -100,30 +88,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1369,
-      "title": "Exposición | Nyeleni. Seis perspectivas fotográficas femeninas",
-      "start": "2026-11-05",
-      "end": "2027-03-12",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261105-0007/exposicion-nyeleni-seis-perspectivas-fotograficas-femeninas",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1370,
-      "title": "Exposición | La danza de los espíritus",
-      "start": "2026-11-05",
-      "end": "2027-03-28",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261105-0009/exposicion-la-danza-de-los-espiritus",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1839,
       "title": "Scrooge y los fantasmas de la navidad (ATMOS)",
       "start": "2026-11-13",
@@ -132,18 +96,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261113-0049/scrooge-y-los-fantasmas-de-la-navidad-atmos",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1366,
-      "title": "Ruega por nosotras",
-      "start": "2026-11-17",
-      "end": "2026-12-24",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261106-0036/ruega-por-nosotras",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -253,18 +205,6 @@
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0057/llega-teldelandia-2026-donde-los-suenos-se-hacen-realidad",
       "organizer_url": "https://teldecultura.org/events/llega-teldelandia-2026-donde-los-suenos-se-hacen-realidad/",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1844,
-      "title": "Exposición: `Miró Mainou: Vivir y pintar en Moya´",
-      "start": "2026-11-27",
-      "end": "2027-03-28",
-      "municipality": "Moya",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261112-0014/exposicion-miro-mainou-vivir-y-pintar-en-moya",
-      "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -532,42 +472,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1363,
-      "title": "Concierto de Navidad escuela de la SMVI",
-      "start": "2026-12-21",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261221-0001/concierto-de-navidad-escuela-de-la-smvi",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2009,
-      "title": "NAVIDADES ARTÍSTICAS",
-      "start": "2026-12-21",
-      "end": "2026-12-22",
-      "municipality": "Arucas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261221-0007/navidades-artisticas",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2010,
-      "title": "RONDAS DE NAVIDAD",
-      "start": "2026-12-21",
-      "end": "2026-12-22",
-      "municipality": "Arucas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261221-0008/rondas-de-navidad",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 2102,
       "title": "La Casita de la Navidad",
       "start": "2026-12-21",
@@ -576,18 +480,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261221-0011/la-casita-de-la-navidad",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2103,
-      "title": "K-POP: Las cazadoras de demonios",
-      "start": "2026-12-21T19:00:00",
-      "end": null,
-      "municipality": "San Bartolomé de Tirajana",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261221-0012/k-pop-las-cazadoras-de-demonios",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -616,15 +508,15 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1365,
-      "title": "El Arte de Regalar: Taller Navideño de Polaroid Lift",
-      "start": "2026-12-22T17:00:00",
-      "end": "2026-12-22T20:00:00",
-      "municipality": "Teror",
+      "id": 2139,
+      "title": "La Magia de la Navidad",
+      "start": "2026-12-22",
+      "end": "2027-01-04",
+      "municipality": "San Bartolomé de Tirajana",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261222-0002/el-arte-de-regalar-taller-navideno-de-polaroid-lift",
-      "organizer_url": "https://teror.es/events/el-arte-de-regalar-taller-navideno-de-polaroid-lift/var/ri-.l-L1",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261222-0009/la-magia-de-la-navidad",
+      "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -648,6 +540,30 @@
       "venue": "CENTRO CULTURAL",
       "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "source_url": "https://eventos.santabrigida.es/eventos/la-escuela-de-musica-de-santa-brigida-celebrara-su-concierto-de-navidad/",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 2140,
+      "title": "Villancicos Navideños 2026 con A.F. Cendro",
+      "start": "2026-12-22T19:30:00",
+      "end": null,
+      "municipality": "Telde",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261222-0012/villancicos-navidenos-2026-con-af-cendro",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 2141,
+      "title": "Villancicos Navideños 2026 con Tajea y Torna",
+      "start": "2026-12-22T19:30:00",
+      "end": null,
+      "municipality": "Telde",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261222-0013/villancicos-navidenos-2026-con-tajea-y-torna",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -916,15 +832,15 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 2032,
-      "title": "LA FABRICA DE SONIDOS - TRADICIONAL CONCIERTO DE NAVIDAD",
-      "start": "2026-12-26T20:00:00",
+      "id": 2142,
+      "title": "Precampanadas 2026",
+      "start": "2026-12-26T21:00:00",
       "end": null,
-      "municipality": "Arucas",
+      "municipality": "San Bartolomé de Tirajana",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261226-0018/la-fabrica-de-sonidos-tradicional-concierto-de-navidad",
-      "organizer_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd09Uaz0=",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261226-0020/precampanadas-2026",
+      "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -1032,6 +948,18 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261229-0007/iii-maspalomas-talent-show",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 2143,
+      "title": "Cerebritos en Juego con Abraham Curbelo",
+      "start": "2026-12-30T19:00:00",
+      "end": "2026-12-30T23:00:00",
+      "municipality": "Las Palmas de Gran Canaria",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261230-0004/cerebritos-en-juego-con-abraham-curbelo",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -1153,6 +1081,18 @@
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270101-0003/fiestas-de-la-navidad",
       "organizer_url": "https://agaete.es/evento/fiestas-de-la-navidad-11",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 2144,
+      "title": "Apertura de la Puerta Santa del Templo Matriz de Santiago de los Caballeros",
+      "start": "2027-01-01T19:30:00",
+      "end": null,
+      "municipality": "Gáldar",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270101-0004/apertura-de-la-puerta-santa-del-templo-matriz-de-santiago-de-los-caballeros",
+      "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -1408,18 +1348,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 2082,
-      "title": "43 FIMC - Amsterdam Baroque Orchestra & Choir",
-      "start": "2027-01-28",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270128-0004/43-fimc-amsterdam-baroque-orchestra-choir",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1875,
       "title": "'El arte de edificarse': taller de desarrollo personal",
       "start": "2027-01-28T10:30:00",
@@ -1444,18 +1372,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1878,
-      "title": "INVISIBLE, basada en la novela de ELOY MORENO",
-      "start": "2027-01-29",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270129-0003/invisible-basada-en-la-novela-de-eloy-moreno",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1879,
       "title": "Carnaval de Gáldar - El Bosque Encantado",
       "start": "2027-01-29",
@@ -1468,74 +1384,26 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1880,
-      "title": "Trofeo Rector - Squash",
-      "start": "2027-01-29",
-      "end": null,
+      "id": 1878,
+      "title": "INVISIBLE, basada en la novela de ELOY MORENO",
+      "start": "2027-01-29T19:30:00",
+      "end": "2027-01-29T21:00:00",
       "municipality": "Las Palmas de Gran Canaria",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270129-0005/trofeo-rector-squash",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2083,
-      "title": "43 FIMC - London Philharmonic Orchestra",
-      "start": "2027-01-29",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270129-0006/43-fimc-london-philharmonic-orchestra",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270129-0003/invisible-basada-en-la-novela-de-eloy-moreno",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
       "id": 1882,
       "title": "INVISIBLE, basada en la novela de ELOY MORENO",
-      "start": "2027-01-30",
-      "end": null,
+      "start": "2027-01-30T19:30:00",
+      "end": "2027-01-30T21:00:00",
       "municipality": "Las Palmas de Gran Canaria",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270130-0004/invisible-basada-en-la-novela-de-eloy-moreno",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2084,
-      "title": "43 FIMC - Orchestre de L´Opera Royal du Château de Versailles",
-      "start": "2027-01-31",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270131-0001/43-fimc-orchestre-de-lopera-royal-du-chateau-de-versailles",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2085,
-      "title": "43 FIMC - Royal Concertgebouw de Amsterdam I",
-      "start": "2027-02-01",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270201-0000/43-fimc-royal-concertgebouw-de-amsterdam-i",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2086,
-      "title": "43 FIMC - Royal Concertgebouw Amsterdam II",
-      "start": "2027-02-02",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270202-0000/43-fimc-royal-concertgebouw-amsterdam-ii",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -1564,21 +1432,9 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1884,
-      "title": "'El arte de edificarse': taller de desarrollo personal",
-      "start": "2027-02-11",
-      "end": null,
-      "municipality": "Teror",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270211-0001/el-arte-de-edificarse-taller-de-desarrollo-personal",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1885,
       "title": "Alpipil",
-      "start": "2027-02-12",
+      "start": "2027-02-12T20:00:00",
       "end": null,
       "municipality": "San Bartolomé de Tirajana",
       "venue": "Consultar el recinto en la ficha oficial",
@@ -1588,86 +1444,14 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1886,
-      "title": "TE TOCA. MOVING CONCERTS",
-      "start": "2027-02-13",
-      "end": "2027-02-14",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270213-0000/te-toca-moving-concerts",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 2087,
       "title": "Festival Garbeo a lo Cubano",
-      "start": "2027-02-13",
+      "start": "2027-02-13T13:00:00",
       "end": null,
       "municipality": "Gáldar",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270213-0001/festival-garbeo-a-lo-cubano",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1887,
-      "title": "El viaje de Matilda (CES3)",
-      "start": "2027-02-16",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270216-0001/el-viaje-de-matilda-ces3",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1888,
-      "title": "El viaje de Matilda (CES3)",
-      "start": "2027-02-17",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270217-0000/el-viaje-de-matilda-ces3",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1889,
-      "title": "El viaje de Matilda (CES3)",
-      "start": "2027-02-18",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270218-0000/el-viaje-de-matilda-ces3",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1890,
-      "title": "El viaje de Matilda (CES3)",
-      "start": "2027-02-19",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270219-0001/el-viaje-de-matilda-ces3",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1891,
-      "title": "Exposición \\\"¿Qué pinta el derecho a la vivienda?\\\"",
-      "start": "2027-02-19",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270219-0000/exposicion-que-pinta-el-derecho-a-la-vivienda",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
