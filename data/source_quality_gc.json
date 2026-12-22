@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-22T12:57:47+00:00",
+  "checked_at": "2026-12-22T20:55:32+00:00",
   "quality_counts": {
-    "publicados": 461,
-    "recintos_sin_verificar": 163,
+    "publicados": 514,
+    "recintos_sin_verificar": 129,
     "programas_y_fichas_por_revisar": 6,
-    "precios_sin_confirmar": 352,
-    "distancia_a_centro_municipal": 334,
-    "fuentes_con_error": 10,
-    "duplicados_potenciales": 9
+    "precios_sin_confirmar": 404,
+    "distancia_a_centro_municipal": 383,
+    "fuentes_con_error": 9,
+    "duplicados_potenciales": 8
   },
   "sources": [
     {
@@ -43,9 +43,9 @@
     {
       "source": "Circuito de Artes Escénicas GC",
       "estado": "operativa",
-      "publicados": 14,
+      "publicados": 13,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 13,
+      "precio_sin_confirmar": 12,
       "distancia_al_centro_municipal": 11,
       "fichas_leidas_en_esta_ejecucion": 18,
       "error": ""
@@ -53,9 +53,9 @@
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
       "estado": "operativa",
-      "publicados": 18,
+      "publicados": 17,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 18,
+      "precio_sin_confirmar": 17,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 17,
       "error": ""
@@ -137,7 +137,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 21,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 13,
+      "fichas_leidas_en_esta_ejecucion": 18,
       "error": ""
     },
     {
@@ -167,7 +167,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 25,
+      "fichas_leidas_en_esta_ejecucion": 39,
       "error": ""
     },
     {
@@ -244,7 +244,7 @@
       "source": "Ayuntamiento de Arucas · agenda municipal",
       "estado": "operativa",
       "publicados": 0,
-      "recinto_sin_verificar": 10,
+      "recinto_sin_verificar": 9,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 10,
@@ -258,7 +258,7 @@
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='www.galdar.es', port=443): Read timed out. (read timeout=12)"
+      "error": "Galdar calendar returned no future structured events"
     },
     {
       "source": "Municipio · descubrimiento oficial · Firgas",
@@ -272,12 +272,12 @@
     },
     {
       "source": "Municipio · descubrimiento oficial · Santa María de Guía",
-      "estado": "sin_resultados_en_esta_revision",
-      "publicados": 0,
+      "estado": "operativa",
+      "publicados": 1,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 0,
+      "precio_sin_confirmar": 1,
+      "distancia_al_centro_municipal": 1,
+      "fichas_leidas_en_esta_ejecucion": 1,
       "error": ""
     },
     {
@@ -463,21 +463,21 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
-      "publicados": 136,
-      "recinto_sin_verificar": 148,
-      "precio_sin_confirmar": 120,
-      "distancia_al_centro_municipal": 100,
-      "fichas_leidas_en_esta_ejecucion": 69,
+      "publicados": 175,
+      "recinto_sin_verificar": 115,
+      "precio_sin_confirmar": 159,
+      "distancia_al_centro_municipal": 133,
+      "fichas_leidas_en_esta_ejecucion": 63,
       "error": ""
     },
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
       "estado": "operativa",
-      "publicados": 78,
+      "publicados": 79,
       "recinto_sin_verificar": 1,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 78,
-      "fichas_leidas_en_esta_ejecucion": 94,
+      "distancia_al_centro_municipal": 79,
+      "fichas_leidas_en_esta_ejecucion": 95,
       "error": ""
     },
     {
@@ -532,13 +532,13 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "estado": "error",
+      "estado": "operativa",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 10,
-      "error": "ValueError"
+      "error": ""
     },
     {
       "source": "IA · recuperación de extractores oficiales",
@@ -557,7 +557,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 13,
+      "fichas_leidas_en_esta_ejecucion": 22,
       "error": ""
     },
     {
@@ -587,7 +587,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 20,
+      "fichas_leidas_en_esta_ejecucion": 19,
       "error": ""
     }
   ],
@@ -614,7 +614,7 @@
     },
     {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",
-      "error": "HTTPSConnectionPool(host='www.galdar.es', port=443): Read timed out. (read timeout=12)"
+      "error": "Galdar calendar returned no future structured events"
     },
     {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
@@ -625,10 +625,6 @@
       "error": "ValueError: EcoEntradas listing has wrong town or island"
     },
     {
-      "source": "Recintos · carteles oficiales comprobados",
-      "error": "ValueError"
-    },
-    {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
       "error": "No se pudo comprobar el PDF oficial: RuntimeError"
     }
@@ -636,11 +632,11 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 148
+      "count": 115
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
-      "count": 10
+      "count": 9
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
@@ -683,14 +679,6 @@
       "municipality": "Las Palmas de Gran Canaria",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261006-0005/cursos-de-formacion-especializada"
-    },
-    {
-      "id": 134,
-      "title": "Exposición fotográfica: Barreras de la visión de Tim Parchikov",
-      "start": "2026-10-15",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261015-0023/exposicion-fotografica-barreras-de-la-vision-de-tim-parchikov"
     },
     {
       "id": 71,
@@ -851,6 +839,14 @@
       "municipality": "Mogán",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261210-0012/espectaculos-de-navidad-de-mogan"
+    },
+    {
+      "id": 1712,
+      "title": "Belén del Museo Agáldar",
+      "start": "2026-12-10",
+      "municipality": "Gáldar",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261210-0039/belen-del-museo-agaldar"
     }
   ],
   "guidance": [

@@ -1,17 +1,17 @@
 {
-  "checked_on": "2026-12-22T13:06:29.022028+00:00",
-  "total_events": 461,
-  "known_price_or_free": 109,
+  "checked_on": "2026-12-22T21:01:22.945403+00:00",
+  "total_events": 514,
+  "known_price_or_free": 110,
   "classification": {
     "contradictory_free": 7,
     "minimum_positive": 90,
-    "minimum_zero_ambiguous": 6,
+    "minimum_zero_ambiguous": 7,
     "free": 1,
     "fixed_positive": 5
   },
   "known_by_source": {
     "El Corte Inglés Mesa y López · Mercado de Navidad": 1,
-    "TuReservaOnline · agenda de Gran Canaria": 78,
+    "TuReservaOnline · agenda de Gran Canaria": 79,
     "El Corte Inglés Mesa y López · Espectáculos de Navidad": 5,
     "Portal oficial de Eventos Gran Canaria (Cabildo)": 16,
     "Circuito de Artes Escénicas GC": 1,
@@ -138,6 +138,15 @@
       "free": 0,
       "category": "minimum_zero_ambiguous",
       "url": "https://www.tureservaonline.es/es/events/filca2027"
+    },
+    {
+      "id": 1895,
+      "title": "FILCA 2027 - FERIA DE LA INNOVACIÓN LOGÍSTICA DE CANARIAS",
+      "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "label": "Desde 0 €",
+      "free": 0,
+      "category": "minimum_zero_ambiguous",
+      "url": "https://www.eventosgrancanaria.com/event/E-20270224-0000/filca-2027-feria-de-la-innovacion-logistica-de-canarias"
     }
   ],
   "live_ticket_check": {

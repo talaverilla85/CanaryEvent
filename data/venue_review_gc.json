@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T12:57:47+00:00",
-  "not_published": 163,
+  "updated_at": "2026-12-22T20:55:32+00:00",
+  "not_published": 129,
   "note": "Actividades sin recinto verificado: guardadas en SQLite para revisar el organizador; no se publican como planes completos.",
   "events": [
     {
@@ -49,18 +49,6 @@
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261006-0005/cursos-de-formacion-especializada",
       "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 134,
-      "title": "Exposición fotográfica: Barreras de la visión de Tim Parchikov",
-      "start": "2026-10-15",
-      "end": "2027-02-07",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261015-0023/exposicion-fotografica-barreras-de-la-vision-de-tim-parchikov",
-      "organizer_url": "https://cabildo.grancanaria.com/agenda?calendarBooking=11227488",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -796,18 +784,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1988,
-      "title": "LA FABRICA DE SONIDOS - TRADICIONAL CONCIERTO DE NAVIDAD",
-      "start": "2026-12-26",
-      "end": null,
-      "municipality": "Arucas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Ayuntamiento de Arucas · agenda municipal",
-      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd09Uaz0=",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 2030,
       "title": "Fiestas de la Navidad",
       "start": "2026-12-26",
@@ -901,18 +877,6 @@
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261227-0009/xii-gala-lirica-de-fin-de-ano",
       "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2034,
-      "title": "OMAYRA CAZORLA - DISPARATE",
-      "start": "2026-12-27T19:00:00",
-      "end": null,
-      "municipality": "Arucas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261227-0011/omayra-cazorla-disparate",
-      "organizer_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBeE1EQT0=",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -1408,18 +1372,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1932,
-      "title": "Laura Gallego",
-      "start": "2027-02-06",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270403-0001/laura-gallego",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 2035,
       "title": "INSCRIPCIÓN CARROZAS CARNAVAL GÁLDAR 2027",
       "start": "2027-02-06T17:00:00",
@@ -1456,54 +1408,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1892,
-      "title": "El viaje de Matilda",
-      "start": "2027-02-20",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270220-0002/el-viaje-de-matilda",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1893,
-      "title": "TRÍO DE LEYENDAS – Pedro Quintana",
-      "start": "2027-02-20",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270220-0001/trio-de-leyendas-pedro-quintana",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1896,
-      "title": "'El arte de edificarse': taller de desarrollo personal",
-      "start": "2027-02-25",
-      "end": null,
-      "municipality": "Teror",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270225-0000/el-arte-de-edificarse-taller-de-desarrollo-personal",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1905,
-      "title": "GRANDES ÉXITOS MECANO – JOANA CERPA",
-      "start": "2027-02-26",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270226-0004/grandes-exitos-mecano-joana-cerpa",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1907,
       "title": "Feria Europea del Queso",
       "start": "2027-03-06",
@@ -1516,82 +1420,10 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1908,
-      "title": "Trofeo Rector - Pádel Masculino y Femenino",
-      "start": "2027-03-06",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270306-0002/trofeo-rector-padel-masculino-y-femenino",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1909,
-      "title": "El sonido de Motown",
-      "start": "2027-03-06",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270306-0003/el-sonido-de-motown",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1911,
-      "title": "'El arte de edificarse': taller de desarrollo personal",
-      "start": "2027-03-11",
-      "end": null,
-      "municipality": "Teror",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270311-0000/el-arte-de-edificarse-taller-de-desarrollo-personal",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1912,
-      "title": "Besay Pérez",
-      "start": "2027-03-12",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270312-0004/besay-perez",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1913,
-      "title": "gREAT sTRAITS",
-      "start": "2027-03-12",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270312-0000/great-straits",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1914,
-      "title": "RESIDENCIAS SIT6 - MASDANZA: RICHARD MASCHERIN",
-      "start": "2027-03-12",
-      "end": "2027-03-13",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270312-0001/residencias-sit6-masdanza-richard-mascherin",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1915,
       "title": "RESIDENCIAS SIT6 - MASDANZA: RICHARD MASCHERIN",
-      "start": "2027-03-12",
-      "end": null,
+      "start": "2027-03-12T19:30:00",
+      "end": "2027-03-12T20:30:00",
       "municipality": "Las Palmas de Gran Canaria",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
@@ -1600,46 +1432,10 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 2088,
-      "title": "Julia Rodríguez",
-      "start": "2027-03-12",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270312-0005/julia-rodriguez",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2089,
-      "title": "Exposición Ángel Arencibia Díaz \\\"MENTIR MANIPULACIONES Y LAGUNAS\\\"",
-      "start": "2027-03-12",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270312-0006/exposicion-angel-arencibia-diaz-mentir-manipulaciones-y-lagunas",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1916,
-      "title": "Catherine Russell",
-      "start": "2027-03-13",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270313-0000/catherine-russell",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1917,
       "title": "RESIDENCIAS SIT6 - MASDANZA: RICHARD MASCHERIN",
-      "start": "2027-03-13",
-      "end": null,
+      "start": "2027-03-13T19:30:00",
+      "end": "2027-03-13T20:30:00",
       "municipality": "Las Palmas de Gran Canaria",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
@@ -1648,46 +1444,10 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1918,
-      "title": "Trofeo Rector de Pádel Mixto",
-      "start": "2027-03-13",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270313-0002/trofeo-rector-de-padel-mixto",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1919,
-      "title": "Primera FEB - Club Ourense Baloncesto",
-      "start": "2027-03-14",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270314-0000/primera-feb-club-ourense-baloncesto",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1920,
-      "title": "Grupo ANTÍGONA de la ONCE - AQUÍ SEGUIMOS",
-      "start": "2027-03-19",
-      "end": "2027-03-20",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270319-0000/grupo-antigona-de-la-once-aqui-seguimos",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1921,
       "title": "Grupo ANTÍGONA de la ONCE - AQUÍ SEGUIMOS",
-      "start": "2027-03-19",
-      "end": null,
+      "start": "2027-03-19T19:30:00",
+      "end": "2027-03-19T20:40:00",
       "municipality": "Las Palmas de Gran Canaria",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
@@ -1698,8 +1458,8 @@
     {
       "id": 1922,
       "title": "Grupo ANTÍGONA de la ONCE - AQUÍ SEGUIMOS",
-      "start": "2027-03-20",
-      "end": null,
+      "start": "2027-03-20T19:30:00",
+      "end": "2027-03-20T20:40:00",
       "municipality": "Las Palmas de Gran Canaria",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
@@ -1708,14 +1468,14 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1924,
-      "title": "'El arte de edificarse': taller de desarrollo personal",
+      "id": 2166,
+      "title": "Maspalomas Vive Fest - Semana Santa 2027",
       "start": "2027-03-25",
-      "end": null,
-      "municipality": "Teror",
+      "end": "2027-03-27",
+      "municipality": "San Bartolomé de Tirajana",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270325-0000/el-arte-de-edificarse-taller-de-desarrollo-personal",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270325-0001/maspalomas-vive-fest-semana-santa-2027",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -1744,30 +1504,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1927,
-      "title": "Primera FEB - Flexicar Fuenlabrada",
-      "start": "2027-03-27",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270327-0000/primera-feb-flexicar-fuenlabrada",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1928,
-      "title": "Beethoven 5: Concierto y Sinfonía",
-      "start": "2027-04-01",
-      "end": "2027-04-02",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270401-0001/beethoven-5-concierto-y-sinfonia",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1930,
       "title": "MONOPOL — Music & Culture Festival",
       "start": "2027-04-02",
@@ -1780,70 +1516,10 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 2090,
-      "title": "3ª parada del Trofeo eSports ULPGC",
-      "start": "2027-04-02",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270402-0004/3-parada-del-trofeo-esports-ulpgc",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1931,
-      "title": "Salvador Sobral",
-      "start": "2027-04-03",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270403-0000/salvador-sobral",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1933,
-      "title": "'El arte de edificarse': taller de desarrollo personal",
-      "start": "2027-04-08",
-      "end": null,
-      "municipality": "Teror",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270408-0000/el-arte-de-edificarse-taller-de-desarrollo-personal",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1934,
-      "title": "La Quinta de Bruckner",
-      "start": "2027-04-09",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270409-0000/la-quinta-de-bruckner",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1935,
-      "title": "RESIDENCIAS SIT7 - NORA Y LAS ABEJAS de Lucila Juliá- Cía. La Intempesta",
-      "start": "2027-04-09",
-      "end": "2027-04-10",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270409-0002/residencias-sit7-nora-y-las-abejas-de-lucila-julia-cia-la-intempesta",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1936,
       "title": "RESIDENCIAS SIT7 - NORA Y LAS ABEJAS de Lucila Juliá- Cía. La Intempesta",
-      "start": "2027-04-09",
-      "end": null,
+      "start": "2027-04-09T19:30:00",
+      "end": "2027-04-09T21:05:00",
       "municipality": "Las Palmas de Gran Canaria",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
@@ -1852,46 +1528,10 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 2091,
-      "title": "Marta Soto",
-      "start": "2027-04-09",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270409-0004/marta-soto",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1937,
-      "title": "La Local Jazz Band",
-      "start": "2027-04-10",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270410-0000/la-local-jazz-band",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1938,
-      "title": "Primera FEB - Palmer Basket Mallorca Palma",
-      "start": "2027-04-10",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270410-0001/primera-feb-palmer-basket-mallorca-palma",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1939,
       "title": "RESIDENCIAS SIT7 - NORA Y LAS ABEJAS de Lucila Juliá- Cía. La Intempesta",
-      "start": "2027-04-10",
-      "end": null,
+      "start": "2027-04-10T19:30:00",
+      "end": "2027-04-10T21:05:00",
       "municipality": "Las Palmas de Gran Canaria",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
@@ -1900,62 +1540,14 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1940,
-      "title": "Trofeo Rector - Tenis de Mesa",
-      "start": "2027-04-10",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270410-0003/trofeo-rector-tenis-de-mesa",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2092,
-      "title": "IMPROSIT1 - VIVES IMPRO: ENCRUCIJADAS",
-      "start": "2027-04-17",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270417-0000/improsit1-vives-impro-encrucijadas",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2093,
-      "title": "Primera FEB - Insolac Caja 87",
-      "start": "2027-04-17",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270417-0001/primera-feb-insolac-caja-87",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 2094,
       "title": "IMPROSIT1 - VIVES IMPRO: ENCRUCIJADAS",
-      "start": "2027-04-17",
-      "end": null,
+      "start": "2027-04-17T19:30:00",
+      "end": "2027-04-17T20:30:00",
       "municipality": "Las Palmas de Gran Canaria",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270417-0002/improsit1-vives-impro-encrucijadas",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2095,
-      "title": "El Consorcio",
-      "start": "2027-04-17",
-      "end": null,
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270417-0003/el-consorcio",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     }

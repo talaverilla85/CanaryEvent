@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-22T12:57:47+00:00",
+  "checked_at": "2026-12-22T20:55:32+00:00",
   "sources": [
     {
       "source": "Ayuntamiento de Ingenio",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 6,
       "added": 0,
       "changed": 2,
@@ -11,7 +11,7 @@
     },
     {
       "source": "Ayuntamiento de Agüimes",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -19,7 +19,7 @@
     },
     {
       "source": "Juventud Las Palmas de Gran Canaria",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 1,
       "added": 0,
       "changed": 0,
@@ -27,7 +27,7 @@
     },
     {
       "source": "Circuito de Artes Escénicas GC",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 18,
       "added": 0,
       "changed": 18,
@@ -35,7 +35,7 @@
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 17,
       "added": 0,
       "changed": 0,
@@ -44,7 +44,7 @@
     },
     {
       "source": "El Corte Inglés Mesa y López · Mercado de Navidad",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 1,
       "added": 0,
       "changed": 0,
@@ -53,7 +53,7 @@
     },
     {
       "source": "El Corte Inglés Mesa y López · Espectáculos de Navidad",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 5,
       "added": 0,
       "changed": 0,
@@ -62,7 +62,7 @@
     },
     {
       "source": "Centro Comercial Siete Palmas · agenda oficial",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -72,7 +72,7 @@
     },
     {
       "source": "Centro Comercial Mogán Mall · Agenda de Navidad 2026",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 15,
       "added": 0,
       "changed": 0,
@@ -82,7 +82,7 @@
     },
     {
       "source": "Centro Comercial Alisios · Programación oficial",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 5,
       "added": 0,
       "changed": 0,
@@ -93,7 +93,7 @@
     },
     {
       "source": "LPA Cultura · agenda municipal oficial",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 9,
       "added": 0,
       "changed": 0,
@@ -103,7 +103,7 @@
     },
     {
       "source": "Sociedad Filarmónica de Las Palmas · conciertos",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 7,
       "added": 0,
       "changed": 0,
@@ -113,32 +113,12 @@
     },
     {
       "source": "Teatro Pérez Galdós · programación oficial",
-      "checked_at": "2026-12-22T12:57:47+00:00",
-      "found": 13,
+      "checked_at": "2026-12-22T20:55:32+00:00",
+      "found": 18,
       "added": 0,
       "changed": 0,
       "detail_pages": 12,
       "detail_errors": [
-        {
-          "event_url": "https://teatroperezgaldos.es/evento/mujeres-y-hombres-del-27",
-          "error_type": "ValueError",
-          "reason": "Title does not match official event detail"
-        },
-        {
-          "event_url": "https://teatroperezgaldos.es/evento/esencia-de-los-elementos",
-          "error_type": "ValueError",
-          "reason": "Title does not match official event detail"
-        },
-        {
-          "event_url": "https://teatroperezgaldos.es/evento/poeta-perdido-en-nueva-york",
-          "error_type": "ValueError",
-          "reason": "Title does not match official event detail"
-        },
-        {
-          "event_url": "https://teatroperezgaldos.es/evento/panorama-desde-el-puente",
-          "error_type": "ValueError",
-          "reason": "Title does not match official event detail"
-        },
         {
           "event_url": "https://teatroperezgaldos.es/evento/london-city-ballet",
           "error_type": "ValueError",
@@ -154,7 +134,7 @@
     },
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -164,7 +144,7 @@
     },
     {
       "source": "Mercados navideños · programación documentada 2026–2027",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 6,
       "added": 0,
       "changed": 1,
@@ -173,9 +153,9 @@
     },
     {
       "source": "Reyes y Nochevieja · programación municipal documentada 2026–2027",
-      "checked_at": "2026-12-22T12:57:47+00:00",
-      "found": 25,
-      "added": 0,
+      "checked_at": "2026-12-22T20:55:32+00:00",
+      "found": 39,
+      "added": 14,
       "changed": 0,
       "error": "",
       "preserved": 25,
@@ -183,7 +163,7 @@
     },
     {
       "source": "Teatro Cuyás · agenda oficial",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 31,
       "added": 0,
       "changed": 0,
@@ -197,7 +177,7 @@
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -207,7 +187,7 @@
     },
     {
       "source": "Festival Internacional de Música de Canarias · agenda oficial",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 14,
       "added": 0,
       "changed": 0,
@@ -218,7 +198,7 @@
     },
     {
       "source": "Ayuntamiento de Agüimes · programación de teatros",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -229,7 +209,7 @@
     },
     {
       "source": "Ayuntamiento de Agüimes · Teatro Cruce de Culturas",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 1,
       "added": 0,
       "changed": 1,
@@ -243,7 +223,7 @@
     },
     {
       "source": "Ayuntamiento de Gáldar · Centro Cultural Guaires",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 1,
       "added": 0,
       "changed": 0,
@@ -257,7 +237,7 @@
     },
     {
       "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -265,7 +245,7 @@
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 10,
       "added": 0,
       "changed": 0,
@@ -273,15 +253,15 @@
     },
     {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
-      "error": "HTTPSConnectionPool(host='www.galdar.es', port=443): Read timed out. (read timeout=12)"
+      "error": "Galdar calendar returned no future structured events"
     },
     {
       "source": "Municipio · descubrimiento oficial · Firgas",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -289,15 +269,15 @@
     },
     {
       "source": "Municipio · descubrimiento oficial · Santa María de Guía",
-      "checked_at": "2026-12-22T12:57:47+00:00",
-      "found": 0,
-      "added": 0,
+      "checked_at": "2026-12-22T20:55:32+00:00",
+      "found": 1,
+      "added": 1,
       "changed": 0,
       "error": ""
     },
     {
       "source": "Municipio · descubrimiento oficial · Agaete",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -305,7 +285,7 @@
     },
     {
       "source": "Municipio · descubrimiento oficial · Vega de San Mateo",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -313,7 +293,7 @@
     },
     {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -321,7 +301,7 @@
     },
     {
       "source": "Mancomunidad de Medianías · Alma de Medianías en Valsequillo",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -329,7 +309,7 @@
     },
     {
       "source": "Ayuntamiento de Artenara · ferias tradicionales 2026",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -337,15 +317,15 @@
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 15,
-      "added": 2,
-      "changed": 9,
+      "added": 0,
+      "changed": 10,
       "error": ""
     },
     {
       "source": "Ayuntamiento de Teror · programación del Auditorio",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 3,
       "added": 0,
       "changed": 1,
@@ -353,7 +333,7 @@
     },
     {
       "source": "Ayuntamiento de Telde · fiestas y cultura 2026",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -361,7 +341,7 @@
     },
     {
       "source": "Ayuntamiento de Telde · índice de programas PDF",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -369,7 +349,7 @@
     },
     {
       "source": "Ayuntamiento de Telde · programas PDF verificados (doble lectura IA)",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -377,7 +357,7 @@
     },
     {
       "source": "Ayuntamientos · programas PDF verificados",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -386,7 +366,7 @@
     },
     {
       "source": "Ayuntamientos · actos individualmente contrastados",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 1,
       "added": 0,
       "changed": 1,
@@ -404,7 +384,7 @@
     },
     {
       "source": "EcoEntradas · Centro Municipal de Cultura de La Aldea",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -413,7 +393,7 @@
     },
     {
       "source": "Ayuntamiento de Moya · Otoño es Cultura 2026",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -428,7 +408,7 @@
     },
     {
       "source": "Ayuntamiento de Valsequillo · calendario municipal",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -442,7 +422,7 @@
     },
     {
       "source": "Ayuntamiento de Mogán · actividades documentadas",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -456,7 +436,7 @@
     },
     {
       "source": "Firgas · Finaos 2026 contrastados con fuentes locales",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -469,7 +449,7 @@
     },
     {
       "source": "Juventud de Ingenio · programa de otoño desglosado",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -477,46 +457,46 @@
     },
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "checked_at": "2026-12-22T12:57:47+00:00",
-      "found": 69,
-      "added": 9,
-      "changed": 50,
-      "scanned": 75,
+      "checked_at": "2026-12-22T20:55:32+00:00",
+      "found": 63,
+      "added": 2,
+      "changed": 52,
+      "scanned": 68,
       "sitemap_count": 418,
-      "eligible_urls": 363,
-      "due_urls": 143,
+      "eligible_urls": 357,
+      "due_urls": 68,
       "pending_venue_rechecks": 0,
       "pending_full_text_rechecks": 0,
-      "skipped_recent": 220,
-      "queued_remaining": 68,
+      "skipped_recent": 289,
+      "queued_remaining": 0,
       "refresh_interval_hours": 48,
       "error": ""
     },
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
-      "checked_at": "2026-12-22T12:57:47+00:00",
-      "found": 94,
-      "added": 3,
+      "checked_at": "2026-12-22T20:55:32+00:00",
+      "found": 95,
+      "added": 1,
       "changed": 10,
-      "skipped_other_islands_or_expired": 5,
+      "skipped_other_islands_or_expired": 6,
       "error": "",
       "recent_pages_checked": 0
     },
     {
       "source": "Recintos · fichas oficiales de organizadores",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 1,
       "added": 0,
       "changed": 0,
       "verified_venues": 0,
-      "eligible_missing": 9,
-      "skipped_cached": 8,
+      "eligible_missing": 8,
+      "skipped_cached": 7,
       "max_pages": 24,
       "error": ""
     },
     {
       "source": "Recintos · confirmaciones de noticias oficiales",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -525,7 +505,7 @@
     },
     {
       "source": "ULPGC · cine documental con recinto confirmado",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -534,7 +514,7 @@
     },
     {
       "source": "Cuyás · reconciliación con programas originales",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -542,7 +522,7 @@
     },
     {
       "source": "Telde Cultura · funciones vinculadas a recintos oficiales",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 5,
       "added": 0,
       "changed": 0,
@@ -551,24 +531,24 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 10,
       "added": 0,
       "changed": 1,
-      "error": "ValueError",
+      "error": "",
       "poster_readings": 20,
-      "vision_usd": 0.005382,
-      "posters_deferred": 103
+      "vision_usd": 0.0064179,
+      "posters_deferred": 61
     },
     {
       "source": "IA · recuperación de extractores oficiales",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
       "error": "",
       "api_calls": 1,
-      "estimated_cost_usd": 0.0001673,
+      "estimated_cost_usd": 0.0002686,
       "max_calls": 3,
       "max_cost_usd": 0.05,
       "fetches": 5,
@@ -586,7 +566,7 @@
           "official_pdf_links": [],
           "cache": "new",
           "diagnosis": "needs_detail",
-          "explanation": "Los bloques 2–6 muestran títulos y fechas, pero no indican hora inicial ni recinto dentro de una cita literal contigua. El bloque 1 es una promoción de entradas y no acredita un acto; el bloque 7 es una invitación a suscribirse."
+          "explanation": "Los listados no incluyen recinto ni hora; el recinto del encabezado no aparece en las citas individuales. En el bloque 17 sí consta una hora y un recinto, pero la fecha de celebración no incluye año. El año de publicación no permite completar ese dato. No hay una cita contigua que reúna todos los re"
         },
         {
           "source": "Ayuntamiento de Agüimes",
@@ -615,7 +595,7 @@
         },
         {
           "source": "Ayuntamiento de Gáldar · agenda de Cultura",
-          "trigger": "HTTPSConnectionPool(host='www.galdar.es', port=443): Read timed out. (read timeout=12)",
+          "trigger": "Galdar calendar returned no future structured events",
           "status": "no_readable_text",
           "recovered": 0,
           "added": 0,
@@ -667,29 +647,20 @@
           "changed": 0,
           "rejected": 0,
           "url": "https://salainsulardeteatro.com/agenda.html"
-        },
-        {
-          "source": "Recintos · carteles oficiales comprobados",
-          "trigger": "ValueError",
-          "status": "source_requires_configuration",
-          "recovered": 0,
-          "added": 0,
-          "changed": 0,
-          "rejected": 0
         }
       ]
     },
     {
       "source": "Enriquecimiento de fuentes originales",
-      "checked_at": "2026-12-22T12:57:47+00:00",
-      "found": 13,
+      "checked_at": "2026-12-22T20:55:32+00:00",
+      "found": 22,
       "added": 0,
-      "changed": 5,
+      "changed": 2,
       "error": ""
     },
     {
       "source": "Carteles municipales oficiales contrastados",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 0,
       "added": 0,
       "changed": 0,
@@ -697,7 +668,7 @@
     },
     {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
-      "checked_at": "2026-12-22T12:57:47+00:00",
+      "checked_at": "2026-12-22T20:55:32+00:00",
       "found": 21,
       "added": 0,
       "changed": 1,
@@ -712,13 +683,13 @@
     },
     {
       "source": "SEO · datos estructurados de eventos",
-      "checked_at": "2026-12-22T12:57:47+00:00",
-      "found": 20,
+      "checked_at": "2026-12-22T20:55:32+00:00",
+      "found": 19,
       "added": 0,
       "changed": 3,
       "error": "",
-      "reviewed": 17,
-      "requests": 6,
+      "reviewed": 16,
+      "requests": 5,
       "matched": 3,
       "cached": 14,
       "failed": 0
@@ -726,12 +697,12 @@
   ],
   "changes": {
     "available": true,
-    "new": 45,
-    "updated": 27,
-    "removed": 27,
-    "finished": 27,
-    "replaced": 0,
-    "review_removed": 0
+    "new": 57,
+    "updated": 20,
+    "removed": 4,
+    "finished": 0,
+    "replaced": 1,
+    "review_removed": 3
   },
   "municipal_connector_health": {
     "Firgas": {
@@ -748,9 +719,9 @@
     "Santa María de Guía": {
       "status": "live_discovery_checked",
       "live_discovery": true,
-      "live_events_found": 0,
+      "live_events_found": 1,
       "live_error": "",
-      "published_upcoming_cards": 7,
+      "published_upcoming_cards": 9,
       "next_event_date": "2026-12-12",
       "curated_source_checks_ok": true,
       "action_required": false,
@@ -780,18 +751,18 @@
     }
   },
   "occurrences": {
-    "raw_events": 507,
-    "daily_cards": 537,
-    "short_ranges_expanded": 27,
-    "extra_daily_cards": 30,
-    "long_ranges_preserved": 62,
-    "post_dedup_cards": 461
+    "raw_events": 559,
+    "daily_cards": 592,
+    "short_ranges_expanded": 30,
+    "extra_daily_cards": 33,
+    "long_ranges_preserved": 66,
+    "post_dedup_cards": 514
   },
   "counts": {
-    "approved": 461,
-    "candidate_events": 670,
-    "verified_source_events_before_daily_projection": 507,
-    "excluded_missing_venue": 163,
+    "approved": 514,
+    "candidate_events": 688,
+    "verified_source_events_before_daily_projection": 559,
+    "excluded_missing_venue": 129,
     "excluded_commercial_cinema": 0,
     "excluded_sister_venue_conflicts": 0,
     "pending": 0,
@@ -799,10 +770,10 @@
     "archived_or_expired": 1409,
     "cancelled": 1,
     "pdf_events_double_verified": 0,
-    "prices_confirmed": 109,
-    "prices_to_verify": 352,
-    "venues_to_verify": 163,
-    "venues_verified": 461
+    "prices_confirmed": 110,
+    "prices_to_verify": 404,
+    "venues_to_verify": 129,
+    "venues_verified": 514
   },
   "description": "Actualización programada de fuentes oficiales. Un cambio o cancelación solo se afirma cuando está explícitamente indicado."
 }

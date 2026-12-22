@@ -57,9 +57,17 @@
     "done_pages": [
       2,
       3,
-      4
+      4,
+      6,
+      7
     ],
-    "page_failures": {},
+    "page_failures": {
+      "5": {
+        "attempts": 1,
+        "last_error_type": "ValueError",
+        "retry_after": "2026-12-23"
+      }
+    },
     "complete": false,
     "checked_at": "2026-12-22"
   }

@@ -2387,5 +2387,317 @@
       },
       "total_tokens": 3597
     }
+  },
+  "4deb15454acc8796f93b6d4f4baea3d083b52fbe02a3a104e3cdc37092bb99e6/5/gpt-6-luna/text-fallback-vision-v3/ai_vision": {
+    "output": {
+      "events": [
+        {
+          "title": "Fiesta infantil",
+          "date": "2026-12-19",
+          "time": "17:00–20:30",
+          "venue": "Zona Peatonal de la Avenida de Canarias",
+          "evidence": "FIESTA INFANTIL — Sábado 19 de diciembre, de 17.00 a 20.30 h",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Santa Lucía hecha a mano",
+          "date": "2026-12-21 a 2026-12-23",
+          "time": "18:00–22:00",
+          "venue": "Zona Peatonal de la Avenida de Canarias",
+          "evidence": "SANTA LUCÍA HECHA A MANO — Del lunes 21 al miércoles 23 de diciembre, de 18.00 a 22.00 h",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "cultura"
+        },
+        {
+          "title": "En busca de la magia",
+          "date": "2026-12-23",
+          "time": "18:30",
+          "venue": "Teatro Víctor Jara",
+          "evidence": "EN BUSCA DE LA MAGIA — Miércoles 23 de diciembre, 18.30 h",
+          "admission_type": "paid",
+          "admission_details": "8 €",
+          "type": "familia"
+        },
+        {
+          "title": "Fiesta infantil",
+          "date": "2026-12-24",
+          "time": "11:00–13:30",
+          "venue": "Zona Peatonal de la Avenida de Canarias",
+          "evidence": "FIESTA INFANTIL — Jueves 24 de diciembre, de 11.00 a 13.30 h",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Belén viviente",
+          "date": "2026-12-25",
+          "time": "19:00 y 21:00",
+          "venue": "Plaza de Casa Pastores",
+          "evidence": "BELÉN VIVIENTE — Viernes 25 de diciembre. Dos pases: 19.00 y 21.00 h",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "religioso"
+        }
+      ],
+      "page_is_program": true
+    },
+    "usage": {
+      "input_tokens": 1538,
+      "input_tokens_details": {
+        "cache_write_tokens": 1535,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1535
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 654,
+      "output_tokens_details": {
+        "reasoning_tokens": 204
+      },
+      "total_tokens": 2192
+    }
+  },
+  "4deb15454acc8796f93b6d4f4baea3d083b52fbe02a3a104e3cdc37092bb99e6/5/gpt-6-luna/text-fallback-vision-v3/independent_double_read": {
+    "output": {
+      "events": [
+        {
+          "title": "Fiesta infantil",
+          "date": "2026-12-19",
+          "time": "17:00-20:30",
+          "venue": "Zona Peatonal de la Avenida de Canarias",
+          "evidence": "«Sábado 19 de diciembre, de 17.00 a 20.30 h»; «Zona Peatonal de la Avenida de Canarias»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Santa Lucía hecha a mano",
+          "date": "2026-12-21",
+          "time": "18:00-22:00",
+          "venue": "Zona Peatonal de la Avenida de Canarias",
+          "evidence": "«Del lunes 21 al miércoles 23 de diciembre, de 18.00 a 22.00 h»; «Zona Peatonal de la Avenida de Canarias»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "cultura"
+        },
+        {
+          "title": "Santa Lucía hecha a mano",
+          "date": "2026-12-22",
+          "time": "18:00-22:00",
+          "venue": "Zona Peatonal de la Avenida de Canarias",
+          "evidence": "«Del lunes 21 al miércoles 23 de diciembre, de 18.00 a 22.00 h»; «Zona Peatonal de la Avenida de Canarias»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "cultura"
+        },
+        {
+          "title": "Santa Lucía hecha a mano",
+          "date": "2026-12-23",
+          "time": "18:00-22:00",
+          "venue": "Zona Peatonal de la Avenida de Canarias",
+          "evidence": "«Del lunes 21 al miércoles 23 de diciembre, de 18.00 a 22.00 h»; «Zona Peatonal de la Avenida de Canarias»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "cultura"
+        },
+        {
+          "title": "En busca de la magia",
+          "date": "2026-12-23",
+          "time": "18:30",
+          "venue": "Teatro Víctor Jara",
+          "evidence": "«Miércoles 23 de diciembre, 18.30 h»; «Teatro Víctor Jara»; «8 €»",
+          "admission_type": "paid",
+          "admission_details": "8 €",
+          "type": "familia"
+        },
+        {
+          "title": "Fiesta infantil",
+          "date": "2026-12-24",
+          "time": "11:00-13:30",
+          "venue": "Zona Peatonal de la Avenida de Canarias",
+          "evidence": "«Jueves 24 de diciembre, de 11.00 a 13.30 h»; «Zona Peatonal de la Avenida de Canarias»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Belén viviente",
+          "date": "2026-12-25",
+          "time": "19:00 y 21:00",
+          "venue": "Plaza de Casa Pastores",
+          "evidence": "«Viernes 25 de diciembre. Dos pases: 19.00 y 21.00 h»; «Plaza de Casa Pastores»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "religioso"
+        }
+      ],
+      "page_is_program": true
+    },
+    "usage": {
+      "input_tokens": 1402,
+      "input_tokens_details": {
+        "cache_write_tokens": 1399,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1399
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 1180,
+      "output_tokens_details": {
+        "reasoning_tokens": 516
+      },
+      "total_tokens": 2582
+    }
+  },
+  "4deb15454acc8796f93b6d4f4baea3d083b52fbe02a3a104e3cdc37092bb99e6/6/gpt-6-luna/text-fallback-vision-v3/ai_vision": {
+    "output": {
+      "events": [
+        {
+          "title": "FIESTA INFANTIL",
+          "date": "2026-12-26",
+          "time": "17.00 a 20.30 h",
+          "venue": "Zona Peatonal de la Avenida de Canarias",
+          "evidence": "FIESTA INFANTIL — Sábado 26 de diciembre, de 17.00 a 20.30 h",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "NAVIDAD MUSICAL",
+          "date": "2026-12-26",
+          "time": "18.30 a 20.00 h",
+          "venue": "Doctoral, La Era, calle Canalejas, Cruce de Sardina y Zona Peatonal",
+          "evidence": "NAVIDAD MUSICAL — Sábado 26 de diciembre, de 18.30 a 20.00 h",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "musica"
+        },
+        {
+          "title": "BEJEQUE KIDS",
+          "date": "2026-12-26",
+          "time": "20.00 h",
+          "venue": "Teatro Víctor Jara",
+          "evidence": "BEJEQUE KIDS — Sábado 26 de diciembre, 20.00 h — 10 €",
+          "admission_type": "paid",
+          "admission_details": "10 €",
+          "type": "musica"
+        },
+        {
+          "title": "ACTUACIÓN MUSICAL",
+          "date": "2026-12-26",
+          "time": "20.30 a 22.00 h",
+          "venue": "Plaza de Los Algodoneros",
+          "evidence": "ACTUACIÓN MUSICAL — Sábado 26 de diciembre, de 20.30 a 22.00 h",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "musica"
+        }
+      ],
+      "page_is_program": true
+    },
+    "usage": {
+      "input_tokens": 1538,
+      "input_tokens_details": {
+        "cache_write_tokens": 1535,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1535
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 698,
+      "output_tokens_details": {
+        "reasoning_tokens": 330
+      },
+      "total_tokens": 2236
+    }
+  },
+  "4deb15454acc8796f93b6d4f4baea3d083b52fbe02a3a104e3cdc37092bb99e6/7/gpt-6-luna/text-fallback-vision-v3/ai_vision": {
+    "output": {
+      "events": [
+        {
+          "title": "Espectáculo infantil: El Mago Willy",
+          "date": "2026-12-27",
+          "time": "12:00–13:30",
+          "venue": "Plaza de Los Algodoneros",
+          "evidence": "«Espectáculo infantil: El Mago Willy. Domingo 27 de diciembre, de 12.00 a 13.30 h»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Viaje a Oriente",
+          "date": "2026-12-27/2027-01-03",
+          "time": "12:00 (inauguración)",
+          "venue": "Salón Ateneo – Vecindario",
+          "evidence": "«Del 27 de diciembre al 3 de enero. Inauguración: domingo 27 de diciembre, 12.00 h»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Pista de patinaje",
+          "date": "2026-12-29/2027-01-04",
+          "time": "17:00 (inauguración)",
+          "venue": "Doctoral",
+          "evidence": "«Del 29 de diciembre al 4 de enero. Inauguración: martes 29 de diciembre, 17.00 h»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Evento Pre-Uvas",
+          "date": "2026-12-31",
+          "time": "10:00–15:00",
+          "venue": "Plaza de Los Algodoneros",
+          "evidence": "«EVENTO PRE-U VAS»; «Jueves 31 de diciembre, de 10.00 a 15.00 h»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "fiesta"
+        },
+        {
+          "title": "Fiesta de fin de año",
+          "date": "2026-12-31",
+          "time": "00:15–06:00",
+          "venue": "La Karpa",
+          "evidence": "«FIESTA DE FIN DE AÑO»; «Jueves 31 de diciembre, de 00.15 a 06.00 h»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "fiesta"
+        },
+        {
+          "title": "Feria de Reyes 2027",
+          "date": "2027-01-02/2027-01-05",
+          "time": "10:00–21:00",
+          "venue": "Zona Peatonal de la Avenida de Canarias",
+          "evidence": "«FERIA DE REYES 2027»; «Del sábado 2 al martes 5 de enero, de 10.00 a 21.00 h»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "gastronomia"
+        }
+      ],
+      "page_is_program": true
+    },
+    "usage": {
+      "input_tokens": 1538,
+      "input_tokens_details": {
+        "cache_write_tokens": 1535,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1535
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 1680,
+      "output_tokens_details": {
+        "reasoning_tokens": 1105
+      },
+      "total_tokens": 3218
+    }
   }
 }

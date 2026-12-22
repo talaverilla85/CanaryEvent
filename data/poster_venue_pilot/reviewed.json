@@ -2461,6 +2461,80 @@
       "method": "two_independent_visual_passes",
       "confirmed_on": "2026-12-22",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b24ac4bd3fe453ed48933dd"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261218-0081/programacion-de-navidad-en-mogan": {
+      "sha256": "7e5f28a7d7de2cd49be2855cb074588aee6c7ddee16bbbae035c2764fc87c669",
+      "title": "Programación de Navidad en Mogán",
+      "event_date": "2026-12-18",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b290512d3fe453ed48946af",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261226-0020/precampanadas-2026": {
+      "sha256": "6f1412743d673476b2286acf72f0d24768feaaa636e73b86b4ce76902fdf7058",
+      "title": "Precampanadas 2026",
+      "event_date": "2026-12-26",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b2a3531d3fe453ed4894d48",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261227-0009/xii-gala-lirica-de-fin-de-ano": {
+      "sha256": "20c605950d29ede7fdd2bb7510eab29628d32cef3c52b643a9c0627fd7e7d769",
+      "title": "XII Gala Lírica de Fin de Año",
+      "event_date": "2026-12-27",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1bb4d41f545e370d38b10e",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261227-0011/omayra-cazorla-disparate": {
+      "sha256": "32f57fb52863fafdbb4222fcd107366769ad1d0b51cceba98f1632bbae773790",
+      "title": "OMAYRA CAZORLA - DISPARATE",
+      "event_date": "2026-12-27",
+      "status": "verified",
+      "verified": true,
+      "venue": "Nuevo Teatro Viejo de Arucas",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-22",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b24ac4dd3fe453ed48933e3"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261228-0005/talleres-ludico-educativos-de-prevencion-de-adicciones": {
+      "sha256": "0d0335a05e92ac5d2f56994833a3c9e50b9932707d66b2808ac72aa87d404af3",
+      "title": "Talleres lúdico-educativos de Prevención de Adicciones",
+      "event_date": "2026-12-28",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b127a581f545e370d387bd1",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261228-0006/programa-de-talleres-navidenos-en-navidad-tu-punto-de-conexion": {
+      "sha256": "ed50de4e2c792546e9cb3f15c94fcce2666396d535fbd933975302e76700976b",
+      "title": "Programa de talleres navideños «En Navidad, tu Punto de Conexión»",
+      "event_date": "2026-12-28",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1a63eb1f545e370d38ab25",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261229-0007/iii-maspalomas-talent-show": {
+      "sha256": "6452f8df270d1ddf7bd470ecb6a90a02e54073dcde8ea948ee95fddc488cf879",
+      "title": "III Maspalomas Talent Show",
+      "event_date": "2026-12-29",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b290455d3fe453ed4894376",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261214-0004/belen-ornamental-de-mogan": {
+      "sha256": "5537641294c8af140e8aaa040dc009fbec7975380ee9e1eb279bb0b74a402e2a",
+      "title": "Belén Ornamental de Mogán",
+      "event_date": "2026-12-14",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1fc2b31f545e370d38bdac",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261230-0004/cerebritos-en-juego-con-abraham-curbelo": {
+      "sha256": "9493d430bdea93cfbc5130f9aed3c3bdb7cdc7e3ef87dd4c60cb800e8dbf1588",
+      "title": "Cerebritos en Juego con Abraham Curbelo",
+      "event_date": "2026-12-30",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b2a3537d3fe453ed4894d5c",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261231-0004/xi-swimsilvestre": {
+      "sha256": "0f8f9709323a8f629424d08080fc01a26b17888bc1643b4738a8f52290a2afc1",
+      "title": "XI SwimSilvestre",
+      "event_date": "2026-12-31",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1be33f1f545e370d38b398",
+      "status": "reviewed_no_single_venue"
     }
   }
 }

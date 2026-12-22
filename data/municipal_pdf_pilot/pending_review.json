@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "id": "municipal-pdf-d53f3c460765490d",
+    "title": "En busca de la magia",
+    "date": "2026-12-23",
+    "time": "18:30",
+    "venue": "Teatro Víctor Jara",
+    "type": "familia",
+    "evidence": "EN BUSCA DE LA MAGIA — Miércoles 23 de diciembre, 18.30 h",
+    "municipality": "Santa Lucía de Tirajana",
+    "program_title": "Santa Lucía, el hogar de la Navidad 2026",
+    "pdf_url": "https://www.santaluciagc.com/wp-content/uploads/2026/11/2026_PRG_Navidad_SantaLucia.pdf",
+    "admission_type": "paid",
+    "admission_details": "8 €",
+    "pdf_sha256": "4deb15454acc8796f93b6d4f4baea3d083b52fbe02a3a104e3cdc37092bb99e6",
+    "pdf_page": 6,
+    "review_status": "pending_review",
+    "date_state": "upcoming",
+    "note": "NO PUBLICAR sin contrastar fecha/horario con la página escaneada",
+    "extractor": "ai_vision"
+  }
+]

@@ -1,12 +1,12 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-22T12:57:47+00:00",
+  "checked_at": "2026-12-22T20:55:32+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
   "error": "",
   "api_calls": 1,
-  "estimated_cost_usd": 0.0001673,
+  "estimated_cost_usd": 0.0002686,
   "max_calls": 3,
   "max_cost_usd": 0.05,
   "fetches": 5,
@@ -24,7 +24,7 @@
       "official_pdf_links": [],
       "cache": "new",
       "diagnosis": "needs_detail",
-      "explanation": "Los bloques 2–6 muestran títulos y fechas, pero no indican hora inicial ni recinto dentro de una cita literal contigua. El bloque 1 es una promoción de entradas y no acredita un acto; el bloque 7 es una invitación a suscribirse."
+      "explanation": "Los listados no incluyen recinto ni hora; el recinto del encabezado no aparece en las citas individuales. En el bloque 17 sí consta una hora y un recinto, pero la fecha de celebración no incluye año. El año de publicación no permite completar ese dato. No hay una cita contigua que reúna todos los re"
     },
     {
       "source": "Ayuntamiento de Agüimes",
@@ -53,7 +53,7 @@
     },
     {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",
-      "trigger": "HTTPSConnectionPool(host='www.galdar.es', port=443): Read timed out. (read timeout=12)",
+      "trigger": "Galdar calendar returned no future structured events",
       "status": "no_readable_text",
       "recovered": 0,
       "added": 0,
@@ -105,15 +105,6 @@
       "changed": 0,
       "rejected": 0,
       "url": "https://salainsulardeteatro.com/agenda.html"
-    },
-    {
-      "source": "Recintos · carteles oficiales comprobados",
-      "trigger": "ValueError",
-      "status": "source_requires_configuration",
-      "recovered": 0,
-      "added": 0,
-      "changed": 0,
-      "rejected": 0
     }
   ]
 }
