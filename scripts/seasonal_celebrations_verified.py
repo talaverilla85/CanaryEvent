@@ -51,12 +51,33 @@ EXPANSION_EVENTS=(
  ("Cabalgata de Reyes de Arguineguín","2027-01-05T18:00:00",None,"Mogán","Acceso al Muelle de Arguineguín (salida)","familia",MOGAN,"Desfile desde el muelle hasta plaza Pérez Galdós, con entrega de la llave y recogida de cartas. El programa prevé un tramo sin ruido hasta la playa de Las Marañuelas."),
  ("Auto de Reyes Magos en Mogán","2027-01-05T20:30:00",None,"Mogán","Iglesia de San Antonio de Padua, Mogán pueblo","familia",MOGAN,"Representación del Auto de Reyes a las 20:30, en la iglesia de San Antonio de Padua.")
 )
+# Second review on 2026-12-22, cross-checked against the published catalogue.
+GALDAR_PDF="https://www.galdar.es/wp-content/uploads/2026/11/Programa-Galdar-Ciudad-Navidad-26-27.pdf#page=13"
+INGENIO_PDF="https://ingenio.es/wp-content/uploads/2026/11/Revista_Navidad_web.pdf"
+SBT="https://www.maspalomas.com/mnunotprensa/3125-2026-pr-el-pasacalles-la-estrella-de-oriente-anunciara-las-navidades-del-mundo"
+GUIA_PDF="https://santamariadeguia.es/wp-content/uploads/2026/11/Programa-Navidad-Guia-26-27.pdf#page=9"
+SECOND_EXPANSION=(
+ ("Llegada de Reyes Magos a Gáldar","2027-01-05T12:00:00",None,"Gáldar","Estadio de Barrial","familia",GALDAR_PDF,"El programa de Gáldar anuncia un espectáculo infantil a las 11:00 en el estadio de Barrial y la llegada de los Reyes en helicóptero a las 12:00. Consulta las condiciones de acceso."),
+ ("Cabalgata de Reyes en Gáldar","2027-01-05T17:00:00",None,"Gáldar","Paseo de los Guanartemes (salida)","familia",GALDAR_PDF,"Desfile de los Reyes por las calles del casco histórico desde el paseo de los Guanartemes. El programa municipal anuncia la salida a las 17:00; no especifica la hora final."),
+ ("Auto de Reyes Magos en Gáldar","2027-01-05T19:00:00",None,"Gáldar","Plaza de Santiago","familia",GALDAR_PDF,"Representación del Auto de Reyes Magos a las 19:00 en la plaza de Santiago, después de la cabalgata. La programación de la ciudad continúa a las 21:00 con un concierto."),
+ ("XXII Fiesta de Fin de Año en Ingenio","2026-12-31T23:30:00","2027-01-01T06:00:00","Ingenio","Plaza de la Candelaria","musica",INGENIO_PDF,"La carpa de la plaza abre la fiesta a las 23:30 con DJ Valdy, Tony Bob y Sam-myto; en la explanada junto al Ayuntamiento actúan Paco Guedes, Ulises Acosta y Señor Natilla desde las 00:15. Ambas zonas terminan a las 06:00."),
+ ("Recepción de los Reyes Magos en Ingenio","2027-01-05T10:00:00",None,"Ingenio","Campo de Fútbol Municipal Cristóbal Herrera","familia",INGENIO_PDF,"La revista municipal de Navidad anuncia la recepción de los Reyes a las 10:00 en el campo de fútbol Cristóbal Herrera. Consulta el programa antes de desplazarte."),
+ ("Cabalgata de Reyes Magos en Ingenio","2027-01-05T18:30:00",None,"Ingenio","Casa del Obispo (salida)","familia",INGENIO_PDF,"La cabalgata sale a las 18:30 de la Casa del Obispo y termina en la plaza de la Coronación, según la revista navideña del Ayuntamiento. No consta hora de finalización."),
+ ("Cabalgata de Reyes Magos en Maspalomas","2027-01-05T17:30:00",None,"San Bartolomé de Tirajana","Centro Comercial Yumbo (salida)","familia",SBT,"El desfile comienza en el Yumbo, sigue por las avenidas de Tirajana y Tunte y termina en el Pabellón Municipal de San Fernando. El Ayuntamiento anuncia recepción a las 20:00 y después música de Los Lola."),
+ ("Precampanadas de Fin de Año en El Tablero","2026-12-27T21:00:00",None,"San Bartolomé de Tirajana","Plaza de El Tablero","musica",SBT,"Celebración anticipada de fin de año con Mejor con copas, DJ Twinyi y Ochentour desde las 21:00. La noticia municipal no indica precio ni hora de cierre."),
+ ("Campanadas infantiles en Playa del Inglés","2026-12-27T11:00:00","2026-12-27T19:00:00","San Bartolomé de Tirajana","Playa del Inglés","familia",SBT,"Jornada de campanadas para niños con hinchables acuáticos, talleres y actuaciones en directo, de 11:00 a 19:00. La noticia municipal no detalla el acceso ni la ubicación dentro de la playa."),
+ ("Concierto de Año Nuevo de Olga Cerpa y Mestisay","2027-01-01T18:30:00",None,"San Bartolomé de Tirajana","Mirador de Las Dunas","musica",SBT,"Concierto de bienvenida al nuevo año con Olga Cerpa y Mestisay a las 18:30 en el Mirador de Las Dunas, anunciado por el área municipal de Cultura."),
+ ("Fiesta de Fin de Año en San Fernando de Maspalomas","2026-12-31",None,"San Bartolomé de Tirajana","Plaza Parque de San Fernando de Maspalomas","musica",SBT,"El Ayuntamiento confirma la despedida del año con música y cotillón en San Fernando; las bases municipales de instalación de chiringuitos identifican la plaza Parque. Horario y condiciones concretas pendientes de publicación."),
+ ("Fiesta de Fin de Año en Castillo del Romeral","2026-12-31",None,"San Bartolomé de Tirajana","Plaza de la Paz (Castillo del Romeral)","musica",SBT,"Celebración municipal con música y cotillón en Castillo del Romeral. Las bases municipales de chiringuitos identifican la plaza de la Paz. El anuncio no precisa el horario ni el precio."),
+ ("Fiesta de Fin de Año en Tunte","2026-12-31",None,"San Bartolomé de Tirajana","Plaza de Tunte","musica",SBT,"Despedida del año con música y cotillón, según el anuncio municipal. Las bases de chiringuitos de las fiestas identifican la plaza de Tunte. Horario y precio no publicados."),
+ ("Cabalgata de Reyes Magos en Santa María de Guía","2027-01-05T17:30:00",None,"Santa María de Guía","Casco histórico de Santa María de Guía","familia",GUIA_PDF,"La programación oficial anuncia el desfile a las 17:30 por las calles Marqués del Muni y Médico Estévez hasta la iglesia matriz. Después tendrá lugar un espectáculo infantil en Plaza Grande y la entrega de las llaves. Consulta la salida actualizada en el programa.")
+)
 FREE_TITLES={"Guateque Familiar de Agüimes"}
 
 def verified_rows(today):
     if not dt.date(2026,12,12)<=today<=dt.date(2027,1,6):
         return []
-    entries=EVENTS+(EXPANSION_EVENTS if today>=dt.date(2026,12,21) else ())
+    entries=EVENTS+(EXPANSION_EVENTS if today>=dt.date(2026,12,21) else ())+(SECOND_EXPANSION if today>=dt.date(2026,12,22) else ())
     return [dict(title=title,start=start,end=end,municipality=muni,venue=venue,
                  category=cat,source_name="Ayuntamiento de "+muni+" · programación de Navidad",
                  source_url=url,organizer_url=url,details=details,

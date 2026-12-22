@@ -379,3 +379,19 @@ test('New Year distinguishes early concerts, December 31 and January 1, without 
  assert.doesNotMatch(later.html,/href="#dia-2026-12-31"/);
  assert.equal(later.indexable,false);
 });
+
+test('seasonal classification includes documented local parades, autos and precampanadas',()=>{
+ const today='2026-12-22';
+ const rows=[
+  official(1,'Cabalgata de Reyes en Arucas','2027-01-05T19:00:00'),
+  official(2,'Auto de Reyes Magos en Mogán','2027-01-05T20:30:00'),
+  official(3,'Espectáculo familiar de Reyes en Arinaga','2027-01-05T13:00:00'),
+  official(4,'Taller de cabalgata de Reyes Magos','2027-01-05T12:00:00'),
+  official(5,'Último Tardeo del Año en Arinaga','2026-12-31'),
+  official(6,'Precampanadas de El Tablero','2026-12-27T21:00:00'),
+  official(7,'Fiesta Fin de Año en Ingenio','2026-12-31T23:30:00',{end:'2027-01-01T06:00:00'})
+ ];
+ assert.deepEqual(upcomingEvents(rows,pageForKey('reyes'),today).map(e=>e.id),[3,1,2]);
+ assert.deepEqual(upcomingEvents(rows,pageForKey('nochevieja'),today).map(e=>e.id),[6,5,7]);
+ assert.match(renderLanding(pageForKey('nochevieja'),rows,{today}).html,/31 dic 2026 · 23:30 – 1 ene 2027 · 06:00/);
+});

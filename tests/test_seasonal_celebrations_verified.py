@@ -62,6 +62,22 @@ class SeasonalCelebrationsTests(unittest.TestCase):
             self.assertEqual(again["added"],0)
             self.assertEqual(again["preserved"],25)
 
+    def test_second_expansion_is_bounded_and_named(self):
+        today=dt.date(2026,12,22)
+        rows=seasonal.verified_rows(today)
+        self.assertEqual(len(rows),39)
+        self.assertEqual(len(venue_quality.split_verified(rows)[1]),0)
+        self.assertEqual(len({sync.dedup_key(r) for r in rows}),39)
+        self.assertTrue({"Gáldar","Ingenio","San Bartolomé de Tirajana","Santa María de Guía"} <= {r["municipality"] for r in rows})
+        ingenio=next(r for r in rows if r["title"]=="XXII Fiesta de Fin de Año en Ingenio")
+        self.assertEqual(ingenio["end"],"2027-01-01T06:00:00")
+        self.assertEqual(len(seasonal.SECOND_EXPANSION),14)
+        with sqlite3.connect(":memory:") as conn:
+            conn.row_factory=sqlite3.Row
+            sync.init(conn)
+            self.assertEqual(seasonal.synchronize(conn,sync.NOW,today,upsert=sync.upsert,dedup_key=sync.dedup_key)["added"],39)
+            self.assertEqual(seasonal.synchronize(conn,sync.NOW,today,upsert=sync.upsert,dedup_key=sync.dedup_key)["added"],0)
+
     def test_santa_brigida_verified_admission_and_conflicting_time(self):
         original={"source_url":event_copy_quality.BAILE_SOURCE,
                   "source_name":"Ayuntamiento de Santa Brígida · agenda de eventos",
