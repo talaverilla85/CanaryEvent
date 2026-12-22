@@ -72,17 +72,30 @@ SECOND_EXPANSION=(
  ("Fiesta de Fin de Año en Tunte","2026-12-31",None,"San Bartolomé de Tirajana","Plaza de Tunte","musica",SBT,"Despedida del año con música y cotillón, según el anuncio municipal. Las bases de chiringuitos de las fiestas identifican la plaza de Tunte. Horario y precio no publicados."),
  ("Cabalgata de Reyes Magos en Santa María de Guía","2027-01-05T17:30:00",None,"Santa María de Guía","Casco histórico de Santa María de Guía","familia",GUIA_PDF,"La programación oficial anuncia el desfile a las 17:30 por las calles Marqués del Muni y Médico Estévez hasta la iglesia matriz. Después tendrá lugar un espectáculo infantil en Plaza Grande y la entrega de las llaves. Consulta la salida actualizada en el programa.")
 )
-FREE_TITLES={"Guateque Familiar de Agüimes"}
+# Third review: municipal PDFs and a corroborated local-media reproduction.
+SAN_MATEO_MEDIA="https://nublo.tv/index.php/vega-de-san-mateo-navidad-26-27/"
+VALSEQUILLO_PDF="https://www.valsequillogc.es/ayto3/wp-content/uploads/2026/12/Programa-Navidad-Valsequillo-2026.pdf#page=25"
+THIRD_EXPANSION=(
+ ("Concierto navideño de Pedro Manuel Afonso","2026-12-23T19:30:00",None,"Vega de San Mateo","Local Sociocultural","musica",SAN_MATEO_MEDIA,"Concierto de Pedro Manuel Afonso a las 19:30, según la programación municipal reproducida por Nublo TV y Canarias Fiestas. Consulta el acceso antes de acudir."),
+ ("Taller de LEGO en San Mateo","2026-12-29T12:00:00",None,"Vega de San Mateo","Biblioteca Municipal, calle del Agua","familia",SAN_MATEO_MEDIA,"Taller de LEGO a las 12:00 en la biblioteca, con inscripción previa según la programación reproducida por medios locales. Consulta disponibilidad y condiciones."),
+ ("Concierto de Navidad de Besay Pérez","2026-12-30T19:30:00",None,"Vega de San Mateo","Local Sociocultural","musica",SAN_MATEO_MEDIA,"Concierto de Besay Pérez a las 19:30, recogido en la programación municipal reproducida por medios locales. No consta precio en los anuncios consultados."),
+ ("Fin de Año de Día en San Mateo","2026-12-31T11:00:00",None,"Vega de San Mateo","Alameda de Santa Ana y Plaza Nuestra Señora del Pino","musica",SAN_MATEO_MEDIA,"Celebración diurna desde las 11:00 con campanadas al mediodía. El programa reproducido por medios locales anuncia animación musical; consulta cualquier cambio."),
+ ("Cabalgata de Reyes Magos en San Mateo","2027-01-05T17:00:00",None,"Vega de San Mateo","Casco histórico de Vega de San Mateo","familia",SAN_MATEO_MEDIA,"Cabalgata anunciada a las 17:00 en la programación municipal reproducida por Nublo TV y Canarias Fiestas. Consulta el recorrido y los detalles de salida antes de acudir."),
+ ("Nochevieja anticipada en Valsequillo","2026-12-26T21:00:00",None,"Valsequillo","Plaza de Tifariti","musica",VALSEQUILLO_PDF,"Fiesta de fin de año anticipada desde las 21:00, con Los Coquillos, Yoni y Aya, Armonía Show y DJ. Entrada gratuita según el programa municipal; el concierto de Los Coquillos forma parte de la misma celebración."),
+ ("Cabalgata de Reyes Magos en Tenteniguada","2027-01-05T19:30:00",None,"Valsequillo","Calles de Tenteniguada","familia",VALSEQUILLO_PDF,"Cabalgata por las calles de Tenteniguada a las 19:30 según el programa municipal. Consulta el punto exacto de salida en los avisos del Ayuntamiento."),
+ ("Gran Fiesta de Fin de Año en Santa María de Guía","2026-12-31T12:00:00",None,"Santa María de Guía","Plaza Grande","musica",GUIA_PDF,"Despedida del año en Plaza Grande desde las 12:00, con campanadas a las 18:00 según el programa municipal. No consta precio en la información consultada.")
+)
+FREE_TITLES={"Guateque Familiar de Agüimes","Nochevieja anticipada en Valsequillo"}
 
 def verified_rows(today):
     if not dt.date(2026,12,12)<=today<=dt.date(2027,1,6):
         return []
-    entries=EVENTS+(EXPANSION_EVENTS if today>=dt.date(2026,12,21) else ())+(SECOND_EXPANSION if today>=dt.date(2026,12,22) else ())
+    entries=EVENTS+(EXPANSION_EVENTS if today>=dt.date(2026,12,21) else ())+(SECOND_EXPANSION+THIRD_EXPANSION if today>=dt.date(2026,12,22) else ())
     return [dict(title=title,start=start,end=end,municipality=muni,venue=venue,
-                 category=cat,source_name="Ayuntamiento de "+muni+" · programación de Navidad",
-                 source_url=url,organizer_url=url,details=details,
+                 category=cat,source_name=("Nublo TV · programación municipal reproducida" if url==SAN_MATEO_MEDIA else "Ayuntamiento de "+muni+" · programación de Navidad"),
+                 source_url=url,organizer_url=("" if url==SAN_MATEO_MEDIA else url),details=details,
                  free=1 if title in FREE_TITLES else None,
-                 price="Gratis hasta completar aforo" if title in FREE_TITLES else "",status="approved")
+                 price=("Gratis hasta completar aforo" if title=="Guateque Familiar de Agüimes" else "Gratis" if title in FREE_TITLES else ""),status="approved")
             for title,start,end,muni,venue,cat,url,details in entries
             if (end or start)[:10]>=today.isoformat()]
 
@@ -103,4 +116,4 @@ def synchronize(conn,now,today,*,upsert,dedup_key):
         changed=excluded.changed,error=excluded.error""",(NAME,now,len(rows),added,changed,""))
     conn.commit()
     return dict(source=NAME,checked_at=now,found=len(rows),added=added,changed=changed,error="",preserved=preserved,
-                method="reviewed_official_seasonal_snapshot")
+                method="reviewed_seasonal_snapshot")
