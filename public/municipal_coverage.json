@@ -2,9 +2,9 @@
   "updated_on": "2026-12-22",
   "scope": "21 municipios de Gran Canaria",
   "municipalities_total": 21,
-  "municipalities_with_any_catalog_cards": 20,
-  "municipalities_with_official_municipal_cards": 12,
-  "municipalities_without_municipal_cards": 9,
+  "municipalities_with_any_catalog_cards": 21,
+  "municipalities_with_official_municipal_cards": 13,
+  "municipalities_without_municipal_cards": 8,
   "full_coverage_confirmed": false,
   "important": "Municipal coverage is NOT the same as having third-party events near that town. Partial official connectors do not guarantee every local event.",
   "municipalities": [
@@ -293,8 +293,8 @@
       "original_connector_state": "conector_parcial_articulos_verificados",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial_articulos_contrastados",
-      "catalog_cards_total": 9,
-      "municipal_cards_total": 1,
+      "catalog_cards_total": 10,
+      "municipal_cards_total": 2,
       "other_sources_cards_total": 8,
       "source_health": [
         {
@@ -389,8 +389,8 @@
       "original_connector_state": "conector_parcial_calendario_2026_revisado",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial_calendario_2026_revisado",
-      "catalog_cards_total": 3,
-      "municipal_cards_total": 0,
+      "catalog_cards_total": 5,
+      "municipal_cards_total": 2,
       "other_sources_cards_total": 3,
       "source_health": [
         {
@@ -426,9 +426,9 @@
       "original_connector_state": "conector_parcial_articulos_verificados",
       "coverage_level": "sin_extraccion_municipal_automatizada",
       "data_status": "fuente_oficial_contrastada_sin_actos_futuros",
-      "catalog_cards_total": 0,
+      "catalog_cards_total": 5,
       "municipal_cards_total": 0,
-      "other_sources_cards_total": 0,
+      "other_sources_cards_total": 5,
       "source_health": [
         {
           "source": "Municipio · descubrimiento oficial · Vega de San Mateo",

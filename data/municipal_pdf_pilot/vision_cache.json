@@ -2699,5 +2699,203 @@
       },
       "total_tokens": 3218
     }
+  },
+  "4deb15454acc8796f93b6d4f4baea3d083b52fbe02a3a104e3cdc37092bb99e6/8/gpt-6-luna/text-fallback-vision-v3/ai_vision": {
+    "output": {
+      "events": [
+        {
+          "title": "Actos de recogidas de cartas por los barrios — Sardina del Sur",
+          "date": "2026-01-02",
+          "time": "11.00 h",
+          "venue": "Sardina del Sur",
+          "evidence": "«ACTOS DE RECOGIDAS DE CARTAS POR LOS BARRIOS»; «Sábado, 2 de enero: Sardina del Sur, a las 11.00 h»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Actos de recogidas de cartas por los barrios — Casa Pastores",
+          "date": "2026-01-02",
+          "time": "16.00 h",
+          "venue": "Casa Pastores",
+          "evidence": "«ACTOS DE RECOGIDAS DE CARTAS POR LOS BARRIOS»; «Sábado, 2 de enero: Casa Pastores, a las 16.00 h»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Actos de recogidas de cartas por los barrios — Balos",
+          "date": "2026-01-03",
+          "time": "11.00 h",
+          "venue": "Balos",
+          "evidence": "«ACTOS DE RECOGIDAS DE CARTAS POR LOS BARRIOS»; «Domingo, 3 de enero: Balos, a las 11.00 h»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Actos de recogidas de cartas por los barrios — Pozo Izquierdo",
+          "date": "2026-01-03",
+          "time": "16.00 h",
+          "venue": "Pozo Izquierdo",
+          "evidence": "«ACTOS DE RECOGIDAS DE CARTAS POR LOS BARRIOS»; «Domingo, 3 de enero: Pozo Izquierdo, a las 16.00 h»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Actuación musical — Una Navidad muy mexicana con Yamiley Cruz",
+          "date": "2026-01-02",
+          "time": "20.30 a 22:00 h",
+          "venue": "Plaza de Los Algodoneros",
+          "evidence": "«ACTUACIÓN MUSICAL»; «Sábado 2 de enero, de 20.30 a 22:00 h»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "musica"
+        },
+        {
+          "title": "Espectáculo infantil — La Navidad Perdida",
+          "date": "2026-01-03",
+          "time": "12.00 a 13.30 h",
+          "venue": "Plaza de Los Algodoneros",
+          "evidence": "«ESPECTÁCULO INFANTIL»; «Domingo 3 de enero, de 12.00 a 13.30 h»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Acto de recogida de cartas inclusivo",
+          "date": "2026-01-04",
+          "time": "17.00 h",
+          "venue": "Plaza de San Rafael",
+          "evidence": "«ACTO DE RECOGIDA DE CARTAS INCLUSIVO»; «Lunes 4 de enero, a las 17.00 h»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Fiesta infantil",
+          "date": "2026-01-04",
+          "time": "17.00 a 20.30 h",
+          "venue": "Zona Peatonal de la Avenida de Canarias",
+          "evidence": "«FIESTA INFANTIL»; «Lunes 4 de enero, de 17.00 a 20.30 h»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Acto de bienvenida a SS.MM. los Reyes Magos de Oriente y recogida de cartas",
+          "date": "2026-01-04",
+          "time": "17.30 h",
+          "venue": "Plaza de San Rafael",
+          "evidence": "«ACTO DE BIENVENIDA A SS.MM. LOS REYES MAGOS DE ORIENTE Y RECOGIDA DE CARTAS»; «Lunes 4 de enero, a las 17.30 h»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        },
+        {
+          "title": "Acto de recogida de cartas en Santa Lucía casco",
+          "date": "2026-01-05",
+          "time": "16.00 h",
+          "venue": "Parque de Santa Lucía casco",
+          "evidence": "«ACTO DE RECOGIDA DE CARTAS EN SANTA LUCÍA CASCO»; «Martes 5 de enero, a las 16.00 h»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "familia"
+        }
+      ],
+      "page_is_program": true
+    },
+    "usage": {
+      "input_tokens": 1538,
+      "input_tokens_details": {
+        "cache_write_tokens": 1535,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1535
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 1889,
+      "output_tokens_details": {
+        "reasoning_tokens": 877
+      },
+      "total_tokens": 3427
+    }
+  },
+  "4deb15454acc8796f93b6d4f4baea3d083b52fbe02a3a104e3cdc37092bb99e6/9/gpt-6-luna/text-fallback-vision-v3/ai_vision": {
+    "output": {
+      "events": [
+        {
+          "title": "Cabalgata de Reyes 2027",
+          "date": "2027-01-05",
+          "time": "18:30",
+          "venue": "Avenida de Canarias",
+          "evidence": "«CABALGATA DE REYES 2027»; «Martes 5 de enero, a las 18.30 h»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "fiesta"
+        },
+        {
+          "title": "Navidad musical",
+          "date": "2027-01-05",
+          "time": "18:30–20:00",
+          "venue": "Doctoral, La Era, calle Canalejas, Cruce de Sardina y Zona Peatonal",
+          "evidence": "«NAVIDAD MUSICAL»; «Martes 5 de enero, de 18.30 a 20.00 h»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "musica"
+        },
+        {
+          "title": "Actuación musical: El Viaje por Kevin Carballo",
+          "date": "2027-01-05",
+          "time": null,
+          "venue": "Plaza de Los Algodoneros",
+          "evidence": "«ACTUACIÓN MUSICAL»; «Martes 5 de enero»",
+          "admission_type": "unknown",
+          "admission_details": null,
+          "type": "musica"
+        }
+      ],
+      "page_is_program": true
+    },
+    "usage": {
+      "input_tokens": 1538,
+      "input_tokens_details": {
+        "cache_write_tokens": 1535,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1535
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 711,
+      "output_tokens_details": {
+        "reasoning_tokens": 433
+      },
+      "total_tokens": 2249
+    }
+  },
+  "4deb15454acc8796f93b6d4f4baea3d083b52fbe02a3a104e3cdc37092bb99e6/0/gpt-6-luna/text-fallback-vision-v3/ai_vision": {
+    "output": {
+      "events": [],
+      "page_is_program": false
+    },
+    "usage": {
+      "input_tokens": 1538,
+      "input_tokens_details": {
+        "cache_write_tokens": 1535,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1535
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 43,
+      "output_tokens_details": {
+        "reasoning_tokens": 21
+      },
+      "total_tokens": 1581
+    }
   }
 }

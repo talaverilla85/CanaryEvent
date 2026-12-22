@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T20:55:32+00:00",
-  "not_published": 129,
+  "updated_at": "2026-12-22T21:24:43+00:00",
+  "not_published": 128,
   "note": "Actividades sin recinto verificado: guardadas en SQLite para revisar el organizador; no se publican como planes completos.",
   "events": [
     {
@@ -498,7 +498,7 @@
     {
       "id": 2139,
       "title": "La Magia de la Navidad",
-      "start": "2026-12-22",
+      "start": "2026-12-22T00:00:00",
       "end": "2027-01-04",
       "municipality": "San Bartolomé de Tirajana",
       "venue": "Consultar el recinto en la ficha oficial",
@@ -828,18 +828,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Ayuntamiento de Arucas · agenda municipal",
       "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd09UQT0=",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1989,
-      "title": "OMAYRA CAZORLA - DISPARATE",
-      "start": "2026-12-27",
-      "end": null,
-      "municipality": "Arucas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Ayuntamiento de Arucas · agenda municipal",
-      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBeE1EQT0=",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },

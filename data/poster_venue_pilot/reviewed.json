@@ -2535,6 +2535,76 @@
       "event_date": "2026-12-31",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1be33f1f545e370d38b398",
       "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261231-0005/fiesta-y-campanadas-de-fin-de-ano-en-moya": {
+      "sha256": "a4e49b5ab273ab8753d24e63168c47030824dc274bff04d778e91ca94169507d",
+      "title": "Fiesta y Campanadas de Fin de Año en Moya",
+      "event_date": "2026-12-31",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1be3f61f545e370d38b3ab",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261231-0006/fiesta-de-fin-de-ano-2026": {
+      "sha256": "afff3e50de7f12cdeaccbbb372c187c1d9c1a8ef7ccedce849472156bd09ed4a",
+      "title": "Fiesta de Fin de Año 2026",
+      "event_date": "2026-12-31",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1be4561f545e370d38b3b4",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261231-0002/vi-carrera-solidaria-san-silvestre-aldeana": {
+      "sha256": "3c3b0f941ca7c55fca538e0572138f64491f15f16847cfd83533d3dcad8898fd",
+      "title": "VI Carrera Solidaria San Silvestre Aldeana",
+      "event_date": "2026-12-31",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b069d7e4e7e510d405e96b0",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261231-0007/fiestas-de-la-navidad": {
+      "sha256": "4ae373450fe58ff25a2efefa5d3876ffad38c5eeb4f3bba328320e9e7e8b5fcc",
+      "title": "Fiestas de la Navidad",
+      "event_date": "2026-12-31",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1128c91f545e370d387627",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261231-0009/campanadas-fin-de-ano": {
+      "sha256": "9ccf12cf39d4cadfb7d5d2ed3f19b157b656f3571a3220826ab669f9f134c9f8",
+      "title": "CAMPANADAS FIN DE AÑO",
+      "event_date": "2026-12-31",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b25fdcbd3fe453ed489389c",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261231-0011/adios-hello": {
+      "sha256": "e008c50c938b18162fbf36592657c914a42a1ae01509f45211b12051d9b837bc",
+      "title": "Adiós, Hello!",
+      "event_date": "2026-12-31",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b290523d3fe453ed48946f6",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261231-0013/concierto-de-ultima-llave": {
+      "sha256": "80d1879b3474024fc9aea58a6e335c0d90fb1abf2da032a6937f3f272797992d",
+      "title": "Concierto de Última Llave",
+      "event_date": "2026-12-31",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b29057ad3fe453ed48947ef",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261212-0040/navidad-en-santa-maria-de-guia-nuevos-actos-y-modificaciones": {
+      "sha256": "ed524237e608ea4c0dac7a452b268a7a556636cc7e7720d8257566c7402f8bd8",
+      "title": "Navidad en Santa María de Guía: Nuevos actos y modificaciones",
+      "event_date": "2026-12-12",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1feb141f545e370d38bdd7",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270101-0003/fiestas-de-la-navidad": {
+      "sha256": "c1258abe8ad7254e0b8db11ca880728569f30117974f1cb110a4d0ddbf65ea1a",
+      "title": "Fiestas de la Navidad",
+      "event_date": "2027-01-01",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1fa9471f545e370d38b925",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270101-0004/apertura-de-la-puerta-santa-del-templo-matriz-de-santiago-de-los-caballeros": {
+      "sha256": "7e398d3abcf25e6e7038a048895de5bcff4c8292f90aecbbc1345afb7ee4a1b4",
+      "title": "Apertura de la Puerta Santa del Templo Matriz de Santiago de los Caballeros",
+      "event_date": "2027-01-01",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b2a3533d3fe453ed4894d50",
+      "status": "reviewed_no_single_venue"
     }
   }
 }
