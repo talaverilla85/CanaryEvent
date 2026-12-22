@@ -303,4 +303,26 @@ def reconcile(events,norm):
                     -int(e["id"])))
                 eliminated.add(b["id"] if winner is a else a["id"])
                 if a["id"] in eliminated:break
+    # Verified one-off duplicates, matched by exact IDs, source, municipality,
+    # date and clock. Keep primary-source records; never delete SQLite rows.
+    # These three pairs were checked against the public catalogue 2026-12-22.
+    seasonal_pairs=(
+        (1802,1833,"2027-01-05T16:30:00","Las Palmas de Gran Canaria",
+         "https://www.lpacultura.com/events/2422-gran-cabalgata-ssmm-reyes-magos-de-oriente",
+         "https://www.eventosgrancanaria.com/event/E-20270105-0001/gran-cabalgata-ssmm-reyes-magos-de-oriente"),
+        (1695,1818,"2027-01-01T00:30:00","Agüimes",
+         "https://www.tureservaonline.es/es/events/fiesta-ano-nuevo-2027",
+         "https://www.eventosgrancanaria.com/event/E-20270101-0002/fiesta-ano-nuevo-2027"),
+        (1031,1129,"2027-01-02T17:00:00","Las Palmas de Gran Canaria",
+         "https://cclasarenas.com/club-arenillo-programacion-navidad-2026/",
+         "https://cclasarenas.com/club-arenillo-programacion-navidad-2026/"),
+    )
+    by_id={e["id"]:e for e in events}
+    for keep,copy,start,muni,primary,secondary in seasonal_pairs:
+        a,b=by_id.get(keep),by_id.get(copy)
+        if (a and b and keep not in eliminated and
+            a.get("start")==b.get("start")==start and
+            a.get("municipality")==b.get("municipality")==muni and
+            a.get("source_url")==primary and b.get("source_url")==secondary):
+            eliminated.add(copy)
     return [e for e in events if e["id"] not in eliminated]
