@@ -172,3 +172,11 @@ class CuyasMigrationDedupTests(unittest.TestCase):
   result=de.reconcile([old,new,different],sync.norm)
   self.assertEqual({x["id"] for x in result},{900,901})
 
+
+class ReviewedSeasonalPairsTests(unittest.TestCase):
+ def test_exact_verified_pair_preserves_original_and_different_time(self):
+  a=dict(id=1031,title="GRAN RECEPCIÓN DE LOS REYES MAGOS · Navidad en Las Arenas",start="2027-01-02T17:00:00",municipality="Las Palmas de Gran Canaria",venue="Centro Comercial Las Arenas",source_url="https://cclasarenas.com/club-arenillo-programacion-navidad-2026/")
+  b=dict(a,id=1129,title="Visita de los Reyes Magos · Navidad en Las Arenas")
+  self.assertEqual([x["id"] for x in de.reconcile([a,b],sync.norm)],[1031])
+  self.assertEqual(len(de.reconcile([a,dict(b,start="2027-01-02T18:00:00")],sync.norm)),2)
+  self.assertEqual([x["id"] for x in de.reconcile([b],sync.norm)],[1129])
