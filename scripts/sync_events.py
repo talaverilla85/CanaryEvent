@@ -31,6 +31,7 @@ import ai_source_recovery
 import fimc_island_agenda
 import island_eventon_agendas
 import official_stage_agendas
+import alboroto_agenda
 import poster_venues
 import telde_hall_venues
 import cuyas_corroboration
@@ -487,6 +488,10 @@ def dedup_key(e):
         child="juventud-ingenio:individual:"+norm(e["title"])+"|"+e["start"][:10]+"|"+norm(e["municipality"])
         return hashlib.sha256(child.encode()).hexdigest()[:32]
     url=str(e.get("source_url") or "")
+    if e.get("source_name")==alboroto_agenda.NAME:
+        event_id=alboroto_agenda.event_id(url)
+        if event_id is not None:
+            return hashlib.sha256(("alboroto-nyxell:"+str(event_id)).encode()).hexdigest()[:32]
     # One official event ID can distinguish separate screenings/sessions even
     # when titles and day match. Stable under time or venue corrections.
     if url.startswith("https://www.eventosgrancanaria.com/event/"):
@@ -647,6 +652,11 @@ def run():
         seasonal_result=seasonal_celebrations_verified.synchronize(conn,NOW,TODAY,upsert=upsert,dedup_key=dedup_key)
         results.append(seasonal_result)
         print("Verified seasonal celebrations:",seasonal_result)
+        # Direct concert links from the official Alboroto programme.
+        alboroto_result=alboroto_agenda.synchronize(conn,NOW,TODAY,get_html=get_html,
+                                                    upsert=upsert,dedup_key=dedup_key)
+        results.append(alboroto_result)
+        print("Alboroto concerts:",alboroto_result)
         # Official Cuyás and SIT individual sessions; keep independent
         # pre-existing organizer entries instead of overwriting provenance.
         stage_entries,stage_sources=official_stage_agendas.collect(TODAY)
