@@ -148,6 +148,42 @@
       "destination": "/api/catalog?page=aguimes"
     },
     {
+      "source": "/eventos-en-santa-lucia-de-tirajana",
+      "destination": "/api/catalog?page=santa-lucia-de-tirajana"
+    },
+    {
+      "source": "/eventos-en-mogan",
+      "destination": "/api/catalog?page=mogan"
+    },
+    {
+      "source": "/eventos-en-san-bartolome-de-tirajana",
+      "destination": "/api/catalog?page=san-bartolome-de-tirajana"
+    },
+    {
+      "source": "/eventos-en-galdar",
+      "destination": "/api/catalog?page=galdar"
+    },
+    {
+      "source": "/eventos-en-santa-brigida",
+      "destination": "/api/catalog?page=santa-brigida"
+    },
+    {
+      "source": "/eventos-en-teror",
+      "destination": "/api/catalog?page=teror"
+    },
+    {
+      "source": "/eventos-en-santa-maria-de-guia",
+      "destination": "/api/catalog?page=santa-maria-de-guia"
+    },
+    {
+      "source": "/eventos-en-arucas",
+      "destination": "/api/catalog?page=arucas"
+    },
+    {
+      "source": "/eventos-en-vega-de-san-mateo",
+      "destination": "/api/catalog?page=vega-de-san-mateo"
+    },
+    {
       "source": "/que-hacer-este-fin-de-semana-gran-canaria",
       "destination": "/api/catalog?page=fin-de-semana"
     },
