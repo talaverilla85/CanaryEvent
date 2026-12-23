@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-22T21:24:43+00:00",
+  "checked_at": "2026-12-23T08:33:51+00:00",
   "quality_counts": {
-    "publicados": 522,
-    "recintos_sin_verificar": 128,
+    "publicados": 497,
+    "recintos_sin_verificar": 121,
     "programas_y_fichas_por_revisar": 6,
-    "precios_sin_confirmar": 411,
-    "distancia_a_centro_municipal": 390,
-    "fuentes_con_error": 8,
-    "duplicados_potenciales": 8
+    "precios_sin_confirmar": 387,
+    "distancia_a_centro_municipal": 368,
+    "fuentes_con_error": 10,
+    "duplicados_potenciales": 6
   },
   "sources": [
     {
@@ -47,17 +47,17 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 12,
       "distancia_al_centro_municipal": 11,
-      "fichas_leidas_en_esta_ejecucion": 18,
+      "fichas_leidas_en_esta_ejecucion": 17,
       "error": ""
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
       "estado": "operativa",
-      "publicados": 17,
+      "publicados": 15,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 17,
+      "precio_sin_confirmar": 15,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 17,
+      "fichas_leidas_en_esta_ejecucion": 15,
       "error": ""
     },
     {
@@ -73,11 +73,11 @@
     {
       "source": "El Corte Inglés Mesa y López · Espectáculos de Navidad",
       "estado": "operativa",
-      "publicados": 5,
+      "publicados": 4,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 5,
-      "fichas_leidas_en_esta_ejecucion": 5,
+      "distancia_al_centro_municipal": 4,
+      "fichas_leidas_en_esta_ejecucion": 4,
       "error": ""
     },
     {
@@ -93,11 +93,11 @@
     {
       "source": "Centro Comercial Mogán Mall · Agenda de Navidad 2026",
       "estado": "operativa",
-      "publicados": 15,
+      "publicados": 13,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 15,
-      "distancia_al_centro_municipal": 15,
-      "fichas_leidas_en_esta_ejecucion": 15,
+      "precio_sin_confirmar": 13,
+      "distancia_al_centro_municipal": 13,
+      "fichas_leidas_en_esta_ejecucion": 13,
       "error": ""
     },
     {
@@ -113,11 +113,11 @@
     {
       "source": "LPA Cultura · agenda municipal oficial",
       "estado": "operativa",
-      "publicados": 14,
+      "publicados": 13,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 14,
-      "distancia_al_centro_municipal": 14,
-      "fichas_leidas_en_esta_ejecucion": 9,
+      "precio_sin_confirmar": 13,
+      "distancia_al_centro_municipal": 13,
+      "fichas_leidas_en_esta_ejecucion": 8,
       "error": ""
     },
     {
@@ -133,11 +133,11 @@
     {
       "source": "Teatro Pérez Galdós · programación oficial",
       "estado": "operativa",
-      "publicados": 21,
+      "publicados": 20,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 21,
+      "precio_sin_confirmar": 20,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 21,
+      "fichas_leidas_en_esta_ejecucion": 20,
       "error": ""
     },
     {
@@ -147,7 +147,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 16,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 7,
+      "fichas_leidas_en_esta_ejecucion": 9,
       "error": ""
     },
     {
@@ -244,10 +244,10 @@
       "source": "Ayuntamiento de Arucas · agenda municipal",
       "estado": "operativa",
       "publicados": 0,
-      "recinto_sin_verificar": 8,
+      "recinto_sin_verificar": 6,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 10,
+      "fichas_leidas_en_esta_ejecucion": 7,
       "error": ""
     },
     {
@@ -334,10 +334,10 @@
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "estado": "operativa",
       "publicados": 14,
-      "recinto_sin_verificar": 4,
+      "recinto_sin_verificar": 3,
       "precio_sin_confirmar": 14,
       "distancia_al_centro_municipal": 14,
-      "fichas_leidas_en_esta_ejecucion": 15,
+      "fichas_leidas_en_esta_ejecucion": 14,
       "error": ""
     },
     {
@@ -462,13 +462,13 @@
     },
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "estado": "al_dia_sin_fichas_pendientes",
-      "publicados": 175,
-      "recinto_sin_verificar": 115,
-      "precio_sin_confirmar": 159,
-      "distancia_al_centro_municipal": 132,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": ""
+      "estado": "error",
+      "publicados": 162,
+      "recinto_sin_verificar": 111,
+      "precio_sin_confirmar": 146,
+      "distancia_al_centro_municipal": 119,
+      "fichas_leidas_en_esta_ejecucion": 2,
+      "error": "HTTPError; HTTPError; HTTPError"
     },
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
@@ -532,13 +532,13 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 10,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 2,
+      "error": "ValueError; ValueError; ValueError; ValueError; ValueError; ValueError; ValueError; ValueError"
     },
     {
       "source": "IA · recuperación de extractores oficiales",
@@ -557,7 +557,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 19,
+      "fichas_leidas_en_esta_ejecucion": 18,
       "error": ""
     },
     {
@@ -573,11 +573,11 @@
     {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
       "estado": "error",
-      "publicados": 23,
+      "publicados": 18,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 23,
-      "distancia_al_centro_municipal": 23,
-      "fichas_leidas_en_esta_ejecucion": 21,
+      "precio_sin_confirmar": 18,
+      "distancia_al_centro_municipal": 18,
+      "fichas_leidas_en_esta_ejecucion": 18,
       "error": "No se pudo comprobar el PDF oficial: RuntimeError"
     },
     {
@@ -587,7 +587,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 17,
+      "fichas_leidas_en_esta_ejecucion": 16,
       "error": ""
     }
   ],
@@ -621,6 +621,14 @@
       "error": "ValueError: EcoEntradas listing has wrong town or island"
     },
     {
+      "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "error": "HTTPError; HTTPError; HTTPError"
+    },
+    {
+      "source": "Recintos · carteles oficiales comprobados",
+      "error": "ValueError; ValueError; ValueError; ValueError; ValueError; ValueError; ValueError; ValueError"
+    },
+    {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
       "error": "No se pudo comprobar el PDF oficial: RuntimeError"
     }
@@ -628,15 +636,15 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 115
+      "count": 111
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
-      "count": 8
+      "count": 6
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "count": 4
+      "count": 3
     },
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
@@ -675,14 +683,6 @@
       "municipality": "Las Palmas de Gran Canaria",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261006-0005/cursos-de-formacion-especializada"
-    },
-    {
-      "id": 71,
-      "title": "Mi espacio, mi poder",
-      "start": "2026-10-20",
-      "municipality": "Firgas",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261020-0014/mi-espacio-mi-poder"
     },
     {
       "id": 1871,
@@ -843,6 +843,14 @@
       "municipality": "Gáldar",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261210-0039/belen-del-museo-agaldar"
+    },
+    {
+      "id": 1677,
+      "title": "Navidad en Artenara 2026-2027",
+      "start": "2026-12-11",
+      "municipality": "Artenara",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261211-0023/navidad-en-artenara-2026-2027"
     }
   ],
   "guidance": [

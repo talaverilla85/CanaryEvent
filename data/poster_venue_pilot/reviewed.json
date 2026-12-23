@@ -1285,7 +1285,7 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1a07b11f545e370d38a457",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-16"
+      "retry_on": "2026-12-25"
     },
     "https://www.eventosgrancanaria.com/event/E-20261211-0031/spider-man-brand-new-day-screen-x": {
       "sha256": "d15b8cb4d9e4165da232e814b583e27b2b56ccc754b08ba44ec2c02a596727ed",
@@ -2049,7 +2049,7 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b21f0bb1f545e370d38bf42",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-23"
+      "retry_on": "2026-12-25"
     },
     "https://www.eventosgrancanaria.com/event/E-20261218-0063/villancicos-navidenos-con-tajea-y-torna-y-af-arnao": {
       "sha256": "f5ca0e218ed5cdb5ce2bd4777f5a8c59c8a06e7995822b0957e9104f0a1ae86d",
@@ -2287,7 +2287,7 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0e85cb1f545e370d38640c",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-23"
+      "retry_on": "2026-12-25"
     },
     "https://www.eventosgrancanaria.com/event/E-20261223-0014/campus-junior-de-navidad-2026": {
       "sha256": "24e9ebfd1ed31c27bcfff03263bb0c6902e6390af86a2cdce617ea09faa97c01",
@@ -2323,7 +2323,7 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0d342d1f545e370d385d97",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-23"
+      "retry_on": "2026-12-25"
     },
     "https://www.eventosgrancanaria.com/event/E-20261223-0021/fiestas-de-la-navidad": {
       "sha256": "ea2e66a0879e91ad82c4c0280860057c7e3db808de0da546360091765c465749",
@@ -2377,7 +2377,7 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1fa9421f545e370d38b91b",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-23"
+      "retry_on": "2026-12-25"
     },
     "https://www.eventosgrancanaria.com/event/E-20261227-0010/excursion-navidena-al-mercadillo-de-jinamar-y-a-galdar": {
       "event_date": "2026-12-27",
@@ -2385,7 +2385,7 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1ff0ff1f545e370d38bde7",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-23"
+      "retry_on": "2026-12-25"
     },
     "https://www.eventosgrancanaria.com/event/E-20261222-0009/la-magia-de-la-navidad": {
       "sha256": "9e05db34228d8a0f810d5f9d23463a714a6d91ad60b97e6be4d98e19f3fe27ed",
@@ -2605,6 +2605,40 @@
       "event_date": "2027-01-01",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b2a3533d3fe453ed4894d50",
       "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261222-0011/el-teatrillo-en-navidades-del-mundo": {
+      "sha256": "15f42b282439dee18c30d53a93d8c3465e9f07e69f069a6b56822482d1099e2b",
+      "title": "El Teatrillo en Navidades del Mundo",
+      "event_date": "2026-12-22",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b2a352fd3fe453ed4894d3e",
+      "status": "reviewed_no_single_venue"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270102-0002/fiestas-de-la-navidad": {
+      "event_date": "2027-01-02",
+      "title": "Fiestas de la Navidad",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1fa9491f545e370d38b92d",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-25"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270102-0004/torneo-solidario-de-tenis-de-mesa": {
+      "sha256": "405603af5ae387eb1b5d97cb4f6af9f21579c66867ad6700c92a4e4219e5f29a",
+      "title": "TORNEO SOLIDARIO DE TENIS DE MESA",
+      "event_date": "2027-01-02",
+      "status": "verified",
+      "verified": true,
+      "venue": "IES Bañaderos Cipriano Acosta (Arucas)",
+      "method": "two_independent_visual_passes",
+      "confirmed_on": "2026-12-23",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b22095a1f545e370d38c142"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270103-0003/fiestas-de-la-navidad": {
+      "event_date": "2027-01-03",
+      "title": "Fiestas de la Navidad",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1fa9491f545e370d38b92d",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-25"
     }
   }
 }

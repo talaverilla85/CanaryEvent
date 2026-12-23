@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-22",
+  "checked_on": "2026-12-23",
   "scope": "Gran Canaria (official candidate links only)",
   "no_auto_publication": true,
   "inspected": [
@@ -50,35 +50,35 @@
   ],
   "scan_state": {
     "Agaete": {
-      "checked_on": "2026-12-22",
+      "checked_on": "2026-12-23",
       "outcome": "ok"
     },
     "Artenara": {
-      "checked_on": "2026-12-22",
+      "checked_on": "2026-12-23",
       "outcome": "ok"
     },
     "Firgas": {
-      "checked_on": "2026-12-22",
+      "checked_on": "2026-12-23",
       "outcome": "ok"
     },
     "Gáldar": {
-      "checked_on": "2026-12-22",
+      "checked_on": "2026-12-23",
       "outcome": "ok"
     },
     "La Aldea de San Nicolás": {
-      "checked_on": "2026-12-22",
+      "checked_on": "2026-12-23",
       "outcome": "needs_review"
     },
     "Las Palmas de Gran Canaria": {
-      "checked_on": "2026-12-22",
+      "checked_on": "2026-12-23",
       "outcome": "needs_review"
     },
     "Mogán": {
-      "checked_on": "2026-12-22",
+      "checked_on": "2026-12-23",
       "outcome": "needs_review"
     },
     "Moya": {
-      "checked_on": "2026-12-22",
+      "checked_on": "2026-12-23",
       "outcome": "needs_review"
     },
     "San Bartolomé de Tirajana": {
@@ -116,6 +116,87 @@
   },
   "candidate_count": 108,
   "leads": [
+    {
+      "url": "https://www.galdar.es/mercado/",
+      "label": "Mercado Municipal \"La Recova\"",
+      "kind": "unverified_official_link",
+      "municipality": "Gáldar",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-23",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.galdar.es/la-parranda-guanarteme-y-la-asociacion-cultural-7-orillas-llevan-la-musica-y-el-baile-a-la-residencia-genoveva-perez/",
+      "label": "Mayor 21 de diciembre de 2026 La Parranda Guanarteme y la Asociación Cultural 7 Orillas llevan la música y el baile a la Residencia Genoveva Pérez",
+      "kind": "unverified_official_link",
+      "municipality": "Gáldar",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.galdar.es/galdar-abre-su-puerta-santa-este-1-de-enero-para-inaugurar-el-ano-santo-jacobeo-2027/",
+      "label": "Cultura y Fiestas 21 de diciembre de 2026 Gáldar abre su Puerta Santa este 1 de enero para inaugurar el Año Santo Jacobeo 2027",
+      "kind": "unverified_official_link",
+      "municipality": "Gáldar",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.galdar.es/eventos/",
+      "label": "Agenda de Eventos",
+      "kind": "unverified_official_link",
+      "municipality": "Gáldar",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-23",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.galdar.es/culturayfiestas/#ert_pane1-1",
+      "label": "Festejos",
+      "kind": "unverified_official_link",
+      "municipality": "Gáldar",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-23",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.galdar.es/bandamunicipal/",
+      "label": "Banda Municipal de Música",
+      "kind": "unverified_official_link",
+      "municipality": "Gáldar",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-23",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.villadefirgas.es/events/taller-de-teatro/",
+      "label": "TALLER DE TEATRO",
+      "kind": "unverified_official_link",
+      "municipality": "Firgas",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-23",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.villadefirgas.es/events/categories/festival/",
+      "label": "Festival",
+      "kind": "unverified_official_link",
+      "municipality": "Firgas",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-23",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.villadefirgas.es/events/categories/casa-cultura/",
+      "label": "Casa Cultura",
+      "kind": "unverified_official_link",
+      "municipality": "Firgas",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-23",
+      "publication_status": "not_an_event"
+    },
     {
       "url": "https://vegadesanmateo.es/areas/patrimonio-cultural-e-historico",
       "label": "Patrimonio Cultural e Histórico",
@@ -274,87 +355,6 @@
       "label": "Agenda / eventos",
       "kind": "unverified_official_link",
       "municipality": "Santa Lucía de Tirajana",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-22",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.galdar.es/mercado/",
-      "label": "Mercado Municipal \"La Recova\"",
-      "kind": "unverified_official_link",
-      "municipality": "Gáldar",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-22",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.galdar.es/la-parranda-guanarteme-y-la-asociacion-cultural-7-orillas-llevan-la-musica-y-el-baile-a-la-residencia-genoveva-perez/",
-      "label": "Mayor 21 de diciembre de 2026 La Parranda Guanarteme y la Asociación Cultural 7 Orillas llevan la música y el baile a la Residencia Genoveva Pérez",
-      "kind": "unverified_official_link",
-      "municipality": "Gáldar",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.galdar.es/galdar-abre-su-puerta-santa-este-1-de-enero-para-inaugurar-el-ano-santo-jacobeo-2027/",
-      "label": "Cultura y Fiestas 21 de diciembre de 2026 Gáldar abre su Puerta Santa este 1 de enero para inaugurar el Año Santo Jacobeo 2027",
-      "kind": "unverified_official_link",
-      "municipality": "Gáldar",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.galdar.es/eventos/",
-      "label": "Agenda de Eventos",
-      "kind": "unverified_official_link",
-      "municipality": "Gáldar",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-22",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.galdar.es/culturayfiestas/#ert_pane1-1",
-      "label": "Festejos",
-      "kind": "unverified_official_link",
-      "municipality": "Gáldar",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-22",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.galdar.es/bandamunicipal/",
-      "label": "Banda Municipal de Música",
-      "kind": "unverified_official_link",
-      "municipality": "Gáldar",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-22",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.villadefirgas.es/events/taller-de-teatro/",
-      "label": "TALLER DE TEATRO",
-      "kind": "unverified_official_link",
-      "municipality": "Firgas",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-22",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.villadefirgas.es/events/categories/festival/",
-      "label": "Festival",
-      "kind": "unverified_official_link",
-      "municipality": "Firgas",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-22",
-      "publication_status": "not_an_event"
-    },
-    {
-      "url": "https://www.villadefirgas.es/events/categories/casa-cultura/",
-      "label": "Casa Cultura",
-      "kind": "unverified_official_link",
-      "municipality": "Firgas",
       "first_seen": "2026-10-27",
       "last_seen": "2026-12-22",
       "publication_status": "not_an_event"

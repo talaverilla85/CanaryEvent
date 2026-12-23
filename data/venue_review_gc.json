@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T21:24:43+00:00",
-  "not_published": 128,
+  "updated_at": "2026-12-23T08:33:51+00:00",
+  "not_published": 121,
   "note": "Actividades sin recinto verificado: guardadas en SQLite para revisar el organizador; no se publican como planes completos.",
   "events": [
     {
@@ -48,18 +48,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261006-0005/cursos-de-formacion-especializada",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 71,
-      "title": "Mi espacio, mi poder",
-      "start": "2026-10-20",
-      "end": "2026-12-22",
-      "municipality": "Firgas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261020-0014/mi-espacio-mi-poder",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -472,26 +460,14 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1956,
-      "title": "NAVIDADES ARTÍSTICAS",
+      "id": 2177,
+      "title": "El Teatrillo en Navidades del Mundo",
       "start": "2026-12-22",
-      "end": null,
-      "municipality": "Arucas",
+      "end": "2027-01-03",
+      "municipality": "San Bartolomé de Tirajana",
       "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Ayuntamiento de Arucas · agenda municipal",
-      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd09EYz0=",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1957,
-      "title": "RONDAS DE NAVIDAD",
-      "start": "2026-12-22",
-      "end": null,
-      "municipality": "Arucas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Ayuntamiento de Arucas · agenda municipal",
-      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd09EZz0=",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261222-0011/el-teatrillo-en-navidades-del-mundo",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -508,54 +484,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 2104,
-      "title": "Taller Creaciones navideñas",
-      "start": "2026-12-22T17:30:00",
-      "end": "2026-12-22T19:00:00",
-      "municipality": "Telde",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261222-0008/taller-creaciones-navidenas",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1170,
-      "title": "La Escuela de Música de Santa Brígida celebrará su Concierto de Navidad",
-      "start": "2026-12-22T18:30:00",
-      "end": "2026-12-22T19:30:00",
-      "municipality": "Santa Brígida",
-      "venue": "CENTRO CULTURAL",
-      "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "source_url": "https://eventos.santabrigida.es/eventos/la-escuela-de-musica-de-santa-brigida-celebrara-su-concierto-de-navidad/",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2140,
-      "title": "Villancicos Navideños 2026 con A.F. Cendro",
-      "start": "2026-12-22T19:30:00",
-      "end": null,
-      "municipality": "Telde",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261222-0012/villancicos-navidenos-2026-con-af-cendro",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2141,
-      "title": "Villancicos Navideños 2026 con Tajea y Torna",
-      "start": "2026-12-22T19:30:00",
-      "end": null,
-      "municipality": "Telde",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261222-0013/villancicos-navidenos-2026-con-tajea-y-torna",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1670,
       "title": "VISITAS DE PAPÁ NOEL",
       "start": "2026-12-23",
@@ -564,18 +492,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Ayuntamiento de Arucas · agenda municipal",
       "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd056QT0=",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1764,
-      "title": "Campus Junior de Navidad 2026",
-      "start": "2026-12-23",
-      "end": "2026-12-31",
-      "municipality": "Firgas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261223-0014/campus-junior-de-navidad-2026",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -660,6 +576,18 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261223-0027/campus-navideno-un-viaje-por-la-navidad",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1764,
+      "title": "Campus Junior de Navidad 2026",
+      "start": "2026-12-23T09:00:00",
+      "end": "2026-12-31",
+      "municipality": "Firgas",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261223-0014/campus-junior-de-navidad-2026",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -1069,18 +997,6 @@
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270102-0002/fiestas-de-la-navidad",
       "organizer_url": "https://agaete.es/evento/fiestas-de-la-navidad-12",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2068,
-      "title": "TORNEO SOLIDARIO DE TENIS DE MESA",
-      "start": "2027-01-02T10:00:00",
-      "end": null,
-      "municipality": "Arucas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270102-0004/torneo-solidario-de-tenis-de-mesa",
-      "organizer_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd09URT0=",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {

@@ -1,9 +1,9 @@
 {
-  "checked_on": "2026-12-22T21:29:50.763516+00:00",
-  "total_events": 522,
-  "known_price_or_free": 111,
+  "checked_on": "2026-12-23T08:37:32.945883+00:00",
+  "total_events": 497,
+  "known_price_or_free": 110,
   "classification": {
-    "contradictory_free": 7,
+    "contradictory_free": 6,
     "minimum_positive": 90,
     "minimum_zero_ambiguous": 7,
     "free": 2,
@@ -12,7 +12,7 @@
   "known_by_source": {
     "El Corte Inglés Mesa y López · Mercado de Navidad": 1,
     "TuReservaOnline · agenda de Gran Canaria": 79,
-    "El Corte Inglés Mesa y López · Espectáculos de Navidad": 5,
+    "El Corte Inglés Mesa y López · Espectáculos de Navidad": 4,
     "Portal oficial de Eventos Gran Canaria (Cabildo)": 16,
     "Circuito de Artes Escénicas GC": 1,
     "Ayuntamiento de Ingenio": 2,
@@ -31,15 +31,6 @@
       "free": 1,
       "category": "contradictory_free",
       "url": "https://www.centroscomerciales.elcorteingles.es/centroscomerciales/es/eci/centros/centro-comercial-jose-mesa-y-lopez/eventos/mercado-navideno-las-palmas"
-    },
-    {
-      "id": 1072,
-      "title": "Mago Aníbal · Navidad en Mesa y López",
-      "source": "El Corte Inglés Mesa y López · Espectáculos de Navidad",
-      "label": "Entrada libre",
-      "free": 1,
-      "category": "contradictory_free",
-      "url": "https://www.centroscomerciales.elcorteingles.es/centroscomerciales/es/eci/centros/centro-comercial-jose-mesa-y-lopez/eventos/una-navidad-llena-de-magia-risas-y-diversion-para-toda-la-familia"
     },
     {
       "id": 1073,

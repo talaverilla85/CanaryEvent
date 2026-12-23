@@ -1,12 +1,12 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-22T21:24:43+00:00",
+  "checked_at": "2026-12-23T08:33:51+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
   "error": "",
-  "api_calls": 1,
-  "estimated_cost_usd": 0.0005906,
+  "api_calls": 0,
+  "estimated_cost_usd": 0,
   "max_calls": 3,
   "max_cost_usd": 0.05,
   "fetches": 5,
@@ -64,7 +64,7 @@
     },
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "trigger": "Caída de 63 a 0 fichas",
+      "trigger": "HTTPError; HTTPError; HTTPError",
       "status": "checked",
       "recovered": 0,
       "added": 0,
@@ -72,7 +72,7 @@
       "rejected": 0,
       "url": "https://www.eventosgrancanaria.com",
       "official_pdf_links": [],
-      "cache": "new",
+      "cache": "hit",
       "diagnosis": "needs_detail",
       "explanation": "El contenido es una agenda, pero los listados no incluyen horas de inicio. Además, la mayoría no indica un recinto concreto; los pocos que sí lo hacen tampoco aportan la hora en la misma cita. No se puede extraer ningún acto con todos los datos requeridos."
     },
@@ -105,6 +105,15 @@
       "changed": 0,
       "rejected": 0,
       "url": "https://salainsulardeteatro.com/agenda.html"
+    },
+    {
+      "source": "Recintos · carteles oficiales comprobados",
+      "trigger": "ValueError; ValueError; ValueError; ValueError; ValueError; ValueError; ValueError; ValueError",
+      "status": "source_requires_configuration",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0
     }
   ]
 }
