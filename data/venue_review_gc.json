@@ -1,20 +1,8 @@
 {
-  "updated_at": "2026-12-23T08:33:51+00:00",
-  "not_published": 121,
+  "updated_at": "2026-12-23T12:38:01+00:00",
+  "not_published": 120,
   "note": "Actividades sin recinto verificado: guardadas en SQLite para revisar el organizador; no se publican como planes completos.",
   "events": [
-    {
-      "id": 253,
-      "title": "XVIII Curso de Lenguaje Silbado",
-      "start": "2026-10-01",
-      "end": "2027-05-31",
-      "municipality": "La Aldea de San Nicolás",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261001-0006/xviii-curso-de-lenguaje-silbado",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
     {
       "id": 255,
       "title": "La Relentada 2026",
@@ -36,6 +24,18 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261001-0035/costura-creativa",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 253,
+      "title": "XVIII Curso de Lenguaje Silbado",
+      "start": "2026-10-01T19:00:00",
+      "end": "2027-05-31",
+      "municipality": "La Aldea de San Nicolás",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261001-0006/xviii-curso-de-lenguaje-silbado",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -496,30 +496,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1765,
-      "title": "Campus de Navidad La Fábrica de los Sueños",
-      "start": "2026-12-23",
-      "end": "2027-01-08",
-      "municipality": "Moya",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261223-0015/campus-de-navidad-la-fabrica-de-los-suenos",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1774,
-      "title": "Campus de Navidad 2026-2027",
-      "start": "2026-12-23",
-      "end": "2027-01-05",
-      "municipality": "Mogán",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261223-0009/campus-de-navidad-2026-2027",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1775,
       "title": "Campus de Navidad 2026 - Plan Corresponsables",
       "start": "2026-12-23",
@@ -580,6 +556,18 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
+      "id": 1774,
+      "title": "Campus de Navidad 2026-2027",
+      "start": "2026-12-23T07:00:00",
+      "end": "2027-01-05",
+      "municipality": "Mogán",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261223-0009/campus-de-navidad-2026-2027",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
       "id": 1764,
       "title": "Campus Junior de Navidad 2026",
       "start": "2026-12-23T09:00:00",
@@ -588,6 +576,18 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261223-0014/campus-junior-de-navidad-2026",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1765,
+      "title": "Campus de Navidad La Fábrica de los Sueños",
+      "start": "2026-12-23T09:00:00",
+      "end": "2027-01-08",
+      "municipality": "Moya",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261223-0015/campus-de-navidad-la-fabrica-de-los-suenos",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -972,18 +972,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270101-0004/apertura-de-la-puerta-santa-del-templo-matriz-de-santiago-de-los-caballeros",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1960,
-      "title": "TORNEO SOLIDARIO DE TENIS DE MESA",
-      "start": "2027-01-02",
-      "end": null,
-      "municipality": "Arucas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Ayuntamiento de Arucas · agenda municipal",
-      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd09URT0=",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },

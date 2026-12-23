@@ -1,44 +1,52 @@
 {
-  "checked_at": "2026-12-23T08:33:51+00:00",
-  "checked": 2,
+  "checked_at": "2026-12-23T12:38:01+00:00",
+  "checked": 7,
   "manual_verified": 0,
-  "vision_verified": 1,
-  "rejected": 1,
-  "api_calls": 4,
-  "usage_usd": 0.0011709,
-  "deferred": 47,
+  "vision_verified": 0,
+  "rejected": 0,
+  "api_calls": 7,
+  "usage_usd": 0.0,
+  "deferred": 37,
   "errors": [
     {
-      "event_id": 1763,
+      "event_id": 2070,
       "error_type": "ValueError"
     },
     {
-      "event_id": 1776,
+      "event_id": 1834,
+      "error_type": "RuntimeError"
+    },
+    {
+      "event_id": 2071,
+      "error_type": "RuntimeError"
+    },
+    {
+      "event_id": 2072,
       "error_type": "ValueError"
     },
     {
-      "event_id": 2027,
+      "event_id": 1415,
+      "error_type": "RuntimeError"
+    },
+    {
+      "event_id": 1395,
       "error_type": "ValueError"
     },
     {
-      "event_id": 1788,
-      "error_type": "ValueError"
+      "event_id": 1510,
+      "error_type": "RuntimeError"
     },
     {
-      "event_id": 1985,
-      "error_type": "ValueError"
+      "event_id": 1845,
+      "error_type": "RuntimeError"
     },
     {
-      "event_id": 2066,
-      "error_type": "ValueError"
+      "event_id": 1387,
+      "error_type": "RuntimeError"
     },
     {
-      "event_id": 2069,
-      "error_type": "ValueError"
-    },
-    {
-      "event_id": 1681,
-      "error_type": "ValueError"
+      "event_id": 1847,
+      "error_type": "RuntimeError"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T08:32:52.293278+00:00",
+  "checked_at": "2026-12-23T12:37:09.735767+00:00",
   "mode": "api_fallback",
   "model": "gpt-6-luna",
   "api_key_configured": true,
@@ -18,7 +18,7 @@
           "native_text_chars": 0,
           "route": "ai_vision",
           "status": "retry_required",
-          "error_type": "ValueError"
+          "error_type": "RuntimeError"
         }
       ]
     }

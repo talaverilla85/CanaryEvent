@@ -71,6 +71,11 @@
         "attempts": 2,
         "last_error_type": "ValueError",
         "retry_after": "2026-12-25"
+      },
+      "11": {
+        "attempts": 1,
+        "last_error_type": "RuntimeError",
+        "retry_after": "2026-12-24"
       }
     },
     "complete": false,

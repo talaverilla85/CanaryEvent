@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-23T08:33:51+00:00",
+  "checked_at": "2026-12-23T12:38:01+00:00",
   "quality_counts": {
-    "publicados": 497,
-    "recintos_sin_verificar": 121,
+    "publicados": 501,
+    "recintos_sin_verificar": 120,
     "programas_y_fichas_por_revisar": 6,
     "precios_sin_confirmar": 387,
-    "distancia_a_centro_municipal": 368,
-    "fuentes_con_error": 10,
+    "distancia_a_centro_municipal": 371,
+    "fuentes_con_error": 11,
     "duplicados_potenciales": 6
   },
   "sources": [
@@ -142,13 +142,13 @@
     },
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 16,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 16,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 9,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "RuntimeError"
     },
     {
       "source": "Mercados navideños · programación documentada 2026–2027",
@@ -244,7 +244,7 @@
       "source": "Ayuntamiento de Arucas · agenda municipal",
       "estado": "operativa",
       "publicados": 0,
-      "recinto_sin_verificar": 6,
+      "recinto_sin_verificar": 5,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 7,
@@ -462,22 +462,22 @@
     },
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "estado": "error",
+      "estado": "al_dia_sin_fichas_pendientes",
       "publicados": 162,
       "recinto_sin_verificar": 111,
       "precio_sin_confirmar": 146,
-      "distancia_al_centro_municipal": 119,
-      "fichas_leidas_en_esta_ejecucion": 2,
-      "error": "HTTPError; HTTPError; HTTPError"
+      "distancia_al_centro_municipal": 118,
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": ""
     },
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
       "estado": "operativa",
-      "publicados": 79,
+      "publicados": 83,
       "recinto_sin_verificar": 1,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 79,
-      "fichas_leidas_en_esta_ejecucion": 95,
+      "distancia_al_centro_municipal": 83,
+      "fichas_leidas_en_esta_ejecucion": 99,
       "error": ""
     },
     {
@@ -537,18 +537,18 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 2,
-      "error": "ValueError; ValueError; ValueError; ValueError; ValueError; ValueError; ValueError; ValueError"
+      "fichas_leidas_en_esta_ejecucion": 7,
+      "error": "ValueError; RuntimeError; RuntimeError; ValueError; RuntimeError; ValueError; RuntimeError; RuntimeError; RuntimeError; RuntimeError"
     },
     {
       "source": "IA · recuperación de extractores oficiales",
-      "estado": "sin_resultados_en_esta_revision",
+      "estado": "error",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": ""
+      "error": "Una o más recuperaciones requieren revisión"
     },
     {
       "source": "Enriquecimiento de fuentes originales",
@@ -557,7 +557,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 18,
+      "fichas_leidas_en_esta_ejecucion": 13,
       "error": ""
     },
     {
@@ -587,7 +587,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 16,
+      "fichas_leidas_en_esta_ejecucion": 18,
       "error": ""
     }
   ],
@@ -599,6 +599,10 @@
     {
       "source": "Centro Comercial Alisios · Programación oficial",
       "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
+    },
+    {
+      "source": "Auditorio Alfredo Kraus · programación oficial",
+      "error": "RuntimeError"
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
@@ -621,12 +625,12 @@
       "error": "ValueError: EcoEntradas listing has wrong town or island"
     },
     {
-      "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "error": "HTTPError; HTTPError; HTTPError"
+      "source": "Recintos · carteles oficiales comprobados",
+      "error": "ValueError; RuntimeError; RuntimeError; ValueError; RuntimeError; ValueError; RuntimeError; RuntimeError; RuntimeError; RuntimeError"
     },
     {
-      "source": "Recintos · carteles oficiales comprobados",
-      "error": "ValueError; ValueError; ValueError; ValueError; ValueError; ValueError; ValueError; ValueError"
+      "source": "IA · recuperación de extractores oficiales",
+      "error": "Una o más recuperaciones requieren revisión"
     },
     {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
@@ -640,7 +644,7 @@
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
-      "count": 6
+      "count": 5
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
@@ -652,14 +656,6 @@
     }
   ],
   "upcoming_venue_review": [
-    {
-      "id": 253,
-      "title": "XVIII Curso de Lenguaje Silbado",
-      "start": "2026-10-01",
-      "municipality": "La Aldea de San Nicolás",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261001-0006/xviii-curso-de-lenguaje-silbado"
-    },
     {
       "id": 255,
       "title": "La Relentada 2026",
@@ -675,6 +671,14 @@
       "municipality": "Las Palmas de Gran Canaria",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261001-0035/costura-creativa"
+    },
+    {
+      "id": 253,
+      "title": "XVIII Curso de Lenguaje Silbado",
+      "start": "2026-10-01T19:00:00",
+      "municipality": "La Aldea de San Nicolás",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261001-0006/xviii-curso-de-lenguaje-silbado"
     },
     {
       "id": 193,

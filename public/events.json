@@ -1328,7 +1328,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-870-10-conexion.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_870-1.jpg?fp=6fb99f8807c3978e69975ffdc2097983",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_870-1.jpg?fp=05f10db94cf55f6cca6e20005569e4d0",
       "image_alt": "1.0 CONEXIÓN",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -1350,7 +1350,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-845-hipatia-y-el.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_845-1.jpg?fp=6fb99f8807c3978e69975ffdc2097983",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_845-1.jpg?fp=05f10db94cf55f6cca6e20005569e4d0",
       "image_alt": "HIPATIA y el Asteroide B-612",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -1372,7 +1372,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-874-en-busca-de-la.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_874-1.jpg?fp=6fb99f8807c3978e69975ffdc2097983",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_874-1.jpg?fp=05f10db94cf55f6cca6e20005569e4d0",
       "image_alt": "En Busca De La Magia - Un musical Fantastico",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -1472,7 +1472,7 @@
       "accuracy": "venue",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-821-navidad1-the.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_821-1.jpg?fp=6fb99f8807c3978e69975ffdc2097983",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_821-1.jpg?fp=05f10db94cf55f6cca6e20005569e4d0",
       "image_alt": "NAVIDAD1 - THE GREAT MAGO MANU & XULIO MERINO SHOW",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -1588,7 +1588,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-916-rafaelillo-clown.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_916-1.jpg?fp=6fb99f8807c3978e69975ffdc2097983",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_916-1.jpg?fp=05f10db94cf55f6cca6e20005569e4d0",
       "image_alt": "Rafaelillo Clown Viajando con la Imaginación",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -1627,9 +1627,9 @@
       "free": null,
       "price": "",
       "details": "Actividad en Las Palmas de Gran Canaria. Consulta el recinto, el programa y las condiciones con el organizador.",
-      "lat": 28.124,
-      "lng": -15.436,
-      "accuracy": "municipality",
+      "lat": 28.139907,
+      "lng": -15.428684,
+      "accuracy": "venue",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261225-0001/dj-santy-alonso-aseres",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b101b781f545e370d38716f",
@@ -2126,7 +2126,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-863-corazon-valiente.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_863-1.jpg?fp=6fb99f8807c3978e69975ffdc2097983",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_863-1.jpg?fp=05f10db94cf55f6cca6e20005569e4d0",
       "image_alt": "CORAZÓN VALIENTE",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -2170,7 +2170,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-907-las-travesuras-del.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_907-1.jpg?fp=6fb99f8807c3978e69975ffdc2097983",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_907-1.jpg?fp=05f10db94cf55f6cca6e20005569e4d0",
       "image_alt": "Las Travesuras del Payaso Zapitto",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -2346,7 +2346,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-915-los-coquillos-gira.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_915-1.jpg?fp=6fb99f8807c3978e69975ffdc2097983",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_915-1.jpg?fp=05f10db94cf55f6cca6e20005569e4d0",
       "image_alt": "LOS COQUILLOS GIRA 30 ANIVERSARIO",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -2708,7 +2708,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-871-hipatia-y-el.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_871-1.jpg?fp=6fb99f8807c3978e69975ffdc2097983",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_871-1.jpg?fp=05f10db94cf55f6cca6e20005569e4d0",
       "image_alt": "HIPATIA y el Asteroide B-612",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -2774,7 +2774,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-856-supersaurio.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_856-1.png?fp=6fb99f8807c3978e69975ffdc2097983",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_856-1.png?fp=05f10db94cf55f6cca6e20005569e4d0",
       "image_alt": "Supersaurio",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -3261,7 +3261,7 @@
       "accuracy": "venue",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-822-navidad2-los.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_822-1.jpg?fp=6fb99f8807c3978e69975ffdc2097983",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_822-1.jpg?fp=05f10db94cf55f6cca6e20005569e4d0",
       "image_alt": "NAVIDAD2- LOS VIAJES DE FLIP",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -3349,7 +3349,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-924-la-reina-de-las.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_924-1.jpg?fp=6fb99f8807c3978e69975ffdc2097983",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_924-1.jpg?fp=05f10db94cf55f6cca6e20005569e4d0",
       "image_alt": "La reina de las Nieves",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -3795,7 +3795,7 @@
       "accuracy": "municipality",
       "source_name": "Circuito de Artes Escénicas GC",
       "source_url": "https://artesescenicasgrancanaria.com/evento-922-ultima-llave-en.html",
-      "image_url": "https://artesescenicasgrancanaria.com/plot/event_922-1.jpg?fp=6fb99f8807c3978e69975ffdc2097983",
+      "image_url": "https://artesescenicasgrancanaria.com/plot/event_922-1.jpg?fp=05f10db94cf55f6cca6e20005569e4d0",
       "image_alt": "ÚLTIMA LLAVE EN CONCIERTO",
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
@@ -6662,6 +6662,28 @@
       "organizer_url": "https://www.tureservaonline.es/es/events/disparate-un-espectaculo-de-omayra-cazorla-maspalomas"
     },
     {
+      "id": 2179,
+      "title": "LA ROPA VIEJA DE CUCA",
+      "start": "2027-01-22T20:00:00",
+      "end": null,
+      "municipality": "Las Palmas de Gran Canaria",
+      "venue": "Paraninfo de la ULPGC",
+      "category": "ocio",
+      "free": 0,
+      "price": "Desde 25 €",
+      "details": "Información básica facilitada por la plataforma de entradas; consulta condiciones y posibles cambios en origen.",
+      "lat": 28.124,
+      "lng": -15.436,
+      "accuracy": "municipality",
+      "source_name": "TuReservaOnline · agenda de Gran Canaria",
+      "source_url": "https://www.tureservaonline.es/es/events/la-ropa-vieja-de-cuca-2",
+      "image_url": "https://www.tureservaonline.es/storage/7225/600x800-px---Antonia-San-Juan.jpg",
+      "image_alt": "LA ROPA VIEJA DE CUCA",
+      "image_origin": "TuReservaOnline",
+      "image_status": "official_remote",
+      "organizer_url": ""
+    },
+    {
       "id": 430,
       "title": "DULCINEA",
       "start": "2027-01-22T20:30:00",
@@ -8912,7 +8934,26 @@
       "image_alt": "",
       "image_origin": "",
       "image_status": "",
-      "organizer_url": ""
+      "organizer_url": "",
+      "schema_facts": {
+        "id": 828,
+        "title": "Poeta perdido en Nueva York",
+        "start": "2027-02-27T20:00:00",
+        "venue": "Teatro Pérez Galdós",
+        "source_url": "https://teatroperezgaldos.es/evento/poeta-perdido-en-nueva-york",
+        "evidence_url": "https://teatroperezgaldos.es/evento/poeta-perdido-en-nueva-york",
+        "organizer": {
+          "@type": "Organization",
+          "name": "Teatro Pérez Galdós",
+          "url": "https://teatroperezgaldos.es/"
+        },
+        "sessions": [
+          "20:00"
+        ],
+        "end": "2027-02-27T21:30:00",
+        "end_estimated": true,
+        "ticket_url": "https://teatroperezgaldos.es/evento/poeta-perdido-en-nueva-york"
+      }
     },
     {
       "id": 879,
@@ -8962,7 +9003,26 @@
       "image_alt": "",
       "image_origin": "",
       "image_status": "",
-      "organizer_url": ""
+      "organizer_url": "",
+      "schema_facts": {
+        "id": 922,
+        "title": "Panorama desde el puente",
+        "start": "2027-03-04T20:00:00",
+        "venue": "Teatro Pérez Galdós",
+        "source_url": "https://teatroperezgaldos.es/evento/panorama-desde-el-puente",
+        "evidence_url": "https://teatroperezgaldos.es/evento/panorama-desde-el-puente",
+        "organizer": {
+          "@type": "Organization",
+          "name": "Teatro Pérez Galdós",
+          "url": "https://teatroperezgaldos.es/"
+        },
+        "sessions": [
+          "20:00"
+        ],
+        "end": "2027-03-04T21:55:00",
+        "end_estimated": true,
+        "ticket_url": "https://teatroperezgaldos.es/evento/panorama-desde-el-puente"
+      }
     },
     {
       "id": 1899,
@@ -9034,7 +9094,26 @@
       "image_alt": "",
       "image_origin": "",
       "image_status": "",
-      "organizer_url": ""
+      "organizer_url": "",
+      "schema_facts": {
+        "id": 923,
+        "title": "Panorama desde el puente",
+        "start": "2027-03-05T20:00:00",
+        "venue": "Teatro Pérez Galdós",
+        "source_url": "https://teatroperezgaldos.es/evento/panorama-desde-el-puente",
+        "evidence_url": "https://teatroperezgaldos.es/evento/panorama-desde-el-puente",
+        "organizer": {
+          "@type": "Organization",
+          "name": "Teatro Pérez Galdós",
+          "url": "https://teatroperezgaldos.es/"
+        },
+        "sessions": [
+          "20:00"
+        ],
+        "end": "2027-03-05T21:55:00",
+        "end_estimated": true,
+        "ticket_url": "https://teatroperezgaldos.es/evento/panorama-desde-el-puente"
+      }
     },
     {
       "id": 1438,
@@ -10880,6 +10959,28 @@
       }
     },
     {
+      "id": 2180,
+      "title": "DAVID SUÁREZ – «HUMOR BLANCO POR ÚLTIMA VEZ»",
+      "start": "2027-04-30T20:00:00",
+      "end": null,
+      "municipality": "Gáldar",
+      "venue": "Centro Cultural Guaires",
+      "category": "ocio",
+      "free": 0,
+      "price": "Desde 18 €",
+      "details": "Información básica facilitada por la plataforma de entradas; consulta condiciones y posibles cambios en origen.",
+      "lat": 28.145,
+      "lng": -15.654,
+      "accuracy": "municipality",
+      "source_name": "TuReservaOnline · agenda de Gran Canaria",
+      "source_url": "https://www.tureservaonline.es/es/events/david-suarez-humor-blanco-por-ultima-vez",
+      "image_url": "https://www.tureservaonline.es/storage/7231/Cartel-A3---David-Suarez-2027.jpg",
+      "image_alt": "DAVID SUÁREZ – «HUMOR BLANCO POR ÚLTIMA VEZ»",
+      "image_origin": "TuReservaOnline",
+      "image_status": "official_remote",
+      "organizer_url": ""
+    },
+    {
       "id": 820,
       "title": "GOOL, UN ESPECTÁCULO DE YLLANA - INGENIO",
       "start": "2027-04-30T20:30:00",
@@ -11276,6 +11377,28 @@
       "organizer_url": ""
     },
     {
+      "id": 2181,
+      "title": "UNA MADRE",
+      "start": "2027-05-29T20:00:00",
+      "end": null,
+      "municipality": "Santa Lucía de Tirajana",
+      "venue": "Teatro Víctor Jara",
+      "category": "ocio",
+      "free": 0,
+      "price": "Desde 20 €",
+      "details": "Información básica facilitada por la plataforma de entradas; consulta condiciones y posibles cambios en origen.",
+      "lat": 27.914,
+      "lng": -15.542,
+      "accuracy": "municipality",
+      "source_name": "TuReservaOnline · agenda de Gran Canaria",
+      "source_url": "https://www.tureservaonline.es/es/events/una-madre",
+      "image_url": "https://www.tureservaonline.es/storage/7219/TRO-UNA-MADRE.jpg",
+      "image_alt": "UNA MADRE",
+      "image_origin": "TuReservaOnline",
+      "image_status": "official_remote",
+      "organizer_url": ""
+    },
+    {
       "id": 1601,
       "title": "TAO DANCE THEATRE",
       "start": "2027-06-04T19:30:00",
@@ -11338,6 +11461,28 @@
       "image_url": "https://teatrocuyas.com/wp-content/uploads/2026/11/16-10-HAI-YANG_web-768x432.jpg",
       "image_alt": "TAO DANCE THEATRE",
       "image_origin": "Teatro Cuyás · agenda oficial",
+      "image_status": "official_remote",
+      "organizer_url": ""
+    },
+    {
+      "id": 2182,
+      "title": "OPERACIÓN VIEJOVEN",
+      "start": "2027-06-05T20:00:00",
+      "end": null,
+      "municipality": "Santa Lucía de Tirajana",
+      "venue": "Teatro Víctor Jara.",
+      "category": "ocio",
+      "free": 0,
+      "price": "Desde 15 €",
+      "details": "Información básica facilitada por la plataforma de entradas; consulta condiciones y posibles cambios en origen.",
+      "lat": 27.914,
+      "lng": -15.542,
+      "accuracy": "municipality",
+      "source_name": "TuReservaOnline · agenda de Gran Canaria",
+      "source_url": "https://www.tureservaonline.es/es/events/operacion-viejoven",
+      "image_url": "https://www.tureservaonline.es/storage/7222/TRO-OPERACION-VIEJOVEN.jpg",
+      "image_alt": "OPERACIÓN VIEJOVEN",
+      "image_origin": "TuReservaOnline",
       "image_status": "official_remote",
       "organizer_url": ""
     },
@@ -11474,7 +11619,7 @@
       "organizer_url": "https://www.tureservaonline.es/es/events/fedra-en-los-infiernos"
     }
   ],
-  "generated_at": "2026-12-23T08:33:51+00:00",
+  "generated_at": "2026-12-23T12:38:01+00:00",
   "timezone": "Atlantic/Canary",
-  "verified_sources": 48
+  "verified_sources": 47
 }

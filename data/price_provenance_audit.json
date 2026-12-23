@@ -1,17 +1,17 @@
 {
-  "checked_on": "2026-12-23T08:37:32.945883+00:00",
-  "total_events": 497,
-  "known_price_or_free": 110,
+  "checked_on": "2026-12-23T12:42:26.820737+00:00",
+  "total_events": 501,
+  "known_price_or_free": 114,
   "classification": {
     "contradictory_free": 6,
-    "minimum_positive": 90,
+    "minimum_positive": 94,
     "minimum_zero_ambiguous": 7,
     "free": 2,
     "fixed_positive": 5
   },
   "known_by_source": {
     "El Corte Inglés Mesa y López · Mercado de Navidad": 1,
-    "TuReservaOnline · agenda de Gran Canaria": 79,
+    "TuReservaOnline · agenda de Gran Canaria": 83,
     "El Corte Inglés Mesa y López · Espectáculos de Navidad": 4,
     "Portal oficial de Eventos Gran Canaria (Cabildo)": 16,
     "Circuito de Artes Escénicas GC": 1,
