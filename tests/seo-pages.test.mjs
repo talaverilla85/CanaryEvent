@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {runInNewContext} from 'node:vm';
-import { SEO_PAGES, pageForKey, upcomingEvents, renderLanding, normalizePlace, officialPosterUrl } from '../lib/seo-pages.js';
+import { SEO_PAGES, pageForKey, upcomingEvents, renderLanding, normalizePlace, officialPosterUrl, renderIntentSitemap } from '../lib/seo-pages.js';
 
 const sample = [
   {id: 11, title:'Teatro de invierno', start:'2026-11-24T19:00:00', municipality:'Agüimes', venue:'Teatro Cruce de Culturas', category:'cultura', source_url:'https://example.org/11'},
@@ -14,8 +14,8 @@ const sample = [
 ];
 
 test('pilot routes have unique, readable paths', () => {
-  assert.equal(SEO_PAGES.length, 13);
-  assert.equal(new Set(SEO_PAGES.map(p => p.path)).size, 13);
+  assert.equal(SEO_PAGES.length, 22);
+  assert.equal(new Set(SEO_PAGES.map(p => p.path)).size, 22);
   assert.equal(pageForKey('unknown'), null);
   assert.equal(normalizePlace('Agüimes'), 'aguimes');
 });
@@ -148,4 +148,35 @@ test('island agenda fragments validate filters and open the existing PWA without
   assert.match(html,/state\.categories=new Set\(agendaLink\.category\?\[agendaLink\.category\]:\[\]\)/);
   assert.match(html,/state\.municipality=agendaLink\.municipality/);
   assert.match(html,/<link rel="canonical" href="https:\/\/dparranda.es\/">/);
+});
+
+test('new municipal routes have unique self-canonicals, quality-gated sitemap and complete agenda',()=>{
+  const newPages=SEO_PAGES.filter(p=>p.localExpansion);
+  assert.equal(newPages.length,9);
+  const routes=JSON.parse(readFileSync(new URL('../vercel.json',import.meta.url),'utf8')).rewrites;
+  const details='Concierto cultural con programa publicado por la organización. Consulte las condiciones de acceso y el horario para acudir a este recinto municipal.';
+  for(const p of newPages){
+    const events=Array.from({length:12},(_,i)=>({id:100+i,title:'Evento local número '+i,municipality:p.municipality,start:'2026-12-24T18:00:00',venue:'Auditorio municipal de '+p.municipality,source_url:'https://example.org/programa',details,category:'cultura',free:i===1?1:null}));
+    const others=[{...events[0],id:777,municipality:'Agaete',title:'Otro municipio'}];
+    assert.ok(routes.some(r=>r.source===p.path&&r.destination==='/api/catalog?page='+p.key));
+    const r=renderLanding(p,[...events,...others],{today:'2026-12-23'});
+    assert.equal(r.total,12);
+    assert.equal(r.displayed,12);
+    assert.ok(r.indexable);
+    assert.ok(r.html.includes('canonical" href="https://dparranda.es'+p.path+'"'));
+    assert.match(r.html,/"@type":"ItemList","numberOfItems":12/);
+    assert.match(r.html,/Más eventos en/);
+    for(const e of events)assert.ok(r.html.includes('href="/evento/'+e.id+'"'));
+    assert.doesNotMatch(r.html,/href="\/evento\/777"/);
+    assert.match(r.html,/Entrada gratuita confirmada/);
+    const xml=renderIntentSitemap(events,'2026-12-23');
+    assert.ok(xml.includes('https://dparranda.es'+p.path+'</loc>'));
+    const clones=events.map(e=>({...e,title:'Misma actividad'}));
+    assert.equal(renderLanding(p,clones,{today:'2026-12-23'}).indexable,false);
+    assert.ok(!renderIntentSitemap(clones,'2026-12-23').includes(p.path+'</loc>'));
+    const expired=renderLanding(p,events,{today:'2026-12-25'});
+    assert.equal(expired.indexable,false);
+    assert.ok(!renderIntentSitemap(events,'2026-12-25').includes(p.path+'</loc>'));
+    assert.ok(!renderIntentSitemap(events.map(e=>({...e,details:'Consulta la fuente oficial'})),'2026-12-23').includes(p.path+'</loc>'));
+  }
 });
