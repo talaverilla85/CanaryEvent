@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T12:38:01+00:00",
-  "not_published": 120,
+  "updated_at": "2026-12-23T23:32:42+00:00",
+  "not_published": 113,
   "note": "Actividades sin recinto verificado: guardadas en SQLite para revisar el organizador; no se publican como planes completos.",
   "events": [
     {
@@ -376,30 +376,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1985,
-      "title": "Los juegos del hambre: Amanecer en la cosecha",
-      "start": "2026-12-18",
-      "end": "2026-12-24",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261218-0061/los-juegos-del-hambre-amanecer-en-la-cosecha",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2013,
-      "title": "Vengadores: Doomsday",
-      "start": "2026-12-18",
-      "end": "2026-12-23",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261218-0065/vengadores-doomsday",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1745,
       "title": "VISITAS DE PAPÁ NOEL",
       "start": "2026-12-19",
@@ -448,18 +424,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 2102,
-      "title": "La Casita de la Navidad",
-      "start": "2026-12-21",
-      "end": "2026-12-24",
-      "municipality": "Moya",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261221-0011/la-casita-de-la-navidad",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 2177,
       "title": "El Teatrillo en Navidades del Mundo",
       "start": "2026-12-22",
@@ -492,18 +456,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Ayuntamiento de Arucas · agenda municipal",
       "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd056QT0=",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1775,
-      "title": "Campus de Navidad 2026 - Plan Corresponsables",
-      "start": "2026-12-23",
-      "end": "2026-12-31",
-      "municipality": "La Aldea de San Nicolás",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261223-0010/campus-de-navidad-2026-plan-corresponsables",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -552,6 +504,18 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261223-0027/campus-navideno-un-viaje-por-la-navidad",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1775,
+      "title": "Campus de Navidad 2026 - Plan Corresponsables",
+      "start": "2026-12-23T00:00:00",
+      "end": "2026-12-31",
+      "municipality": "La Aldea de San Nicolás",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261223-0010/campus-de-navidad-2026-plan-corresponsables",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -664,18 +628,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 2029,
-      "title": "Jumanji: Mundo abierto (ATMOS)",
-      "start": "2026-12-25",
-      "end": "2026-12-31",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261225-0003/jumanji-mundo-abierto-atmos",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 2109,
       "title": "39ª Edición del Belén Viviente de Veneguera",
       "start": "2026-12-25T17:30:00",
@@ -684,18 +636,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261225-0004/39-edicion-del-belen-viviente-de-veneguera",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1783,
-      "title": "Planeta Gran Canaria",
-      "start": "2026-12-26",
-      "end": "2027-01-04",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261226-0010/planeta-gran-canaria",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -721,18 +661,6 @@
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261226-0015/fiestas-de-la-navidad",
       "organizer_url": "https://agaete.es/evento/fiestas-de-la-navidad-9",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2031,
-      "title": "CAMPEONATO DE CANARIAS INDIVIDUAL FEDERADO DE TENIS DE MESA 2026",
-      "start": "2026-12-26",
-      "end": "2026-12-27",
-      "municipality": "Arucas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261226-0017/campeonato-de-canarias-individual-federado-de-tenis-de-mesa-2026",
-      "organizer_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd09UQT0=",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -804,18 +732,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261228-0005/talleres-ludico-educativos-de-prevencion-de-adicciones",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1796,
-      "title": "Programa de talleres navideños «En Navidad, tu Punto de Conexión»",
-      "start": "2026-12-28",
-      "end": "2026-12-30",
-      "municipality": "Teror",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261228-0006/programa-de-talleres-navidenos-en-navidad-tu-punto-de-conexion",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },

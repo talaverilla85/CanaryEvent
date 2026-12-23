@@ -4,47 +4,48 @@
   "no_auto_publication": true,
   "inspected": [
     {
-      "municipality": "San Bartolomé de Tirajana",
+      "municipality": "Agaete",
       "outcome": "ok",
       "links": 0
     },
     {
-      "municipality": "Santa Lucía de Tirajana",
+      "municipality": "Artenara",
+      "outcome": "ok",
+      "links": 0
+    },
+    {
+      "municipality": "Firgas",
       "outcome": "ok",
       "links": 3
     },
     {
-      "municipality": "Santa María de Guía",
-      "outcome": "needs_review",
-      "error_type": "RuntimeError",
-      "links": 0
-    },
-    {
-      "municipality": "Telde",
+      "municipality": "Gáldar",
       "outcome": "ok",
-      "links": 12
+      "links": 7
     },
     {
-      "municipality": "Teror",
-      "outcome": "needs_review",
-      "error_type": "RuntimeError",
-      "links": 0
-    },
-    {
-      "municipality": "Valleseco",
-      "outcome": "ok",
-      "links": 0
-    },
-    {
-      "municipality": "Valsequillo",
+      "municipality": "La Aldea de San Nicolás",
       "outcome": "needs_review",
       "error_type": "ConnectTimeout",
       "links": 0
     },
     {
-      "municipality": "Vega de San Mateo",
-      "outcome": "ok",
-      "links": 3
+      "municipality": "Las Palmas de Gran Canaria",
+      "outcome": "needs_review",
+      "error_type": "RuntimeError",
+      "links": 0
+    },
+    {
+      "municipality": "Mogán",
+      "outcome": "needs_review",
+      "error_type": "RuntimeError",
+      "links": 0
+    },
+    {
+      "municipality": "Moya",
+      "outcome": "needs_review",
+      "error_type": "PermissionError",
+      "links": 0
     }
   ],
   "scan_state": {
@@ -113,7 +114,7 @@
       "outcome": "ok"
     }
   },
-  "candidate_count": 108,
+  "candidate_count": 111,
   "leads": [
     {
       "url": "https://vegadesanmateo.es/areas/patrimonio-cultural-e-historico",
@@ -296,6 +297,15 @@
       "publication_status": "not_an_event"
     },
     {
+      "url": "https://www.galdar.es/galdar-celebra-una-nueva-edicion-del-mercado-agricola-este-domingo-27-de-diciembre/",
+      "label": "Desarrollo Socioeconómico 23 de diciembre de 2026 Gáldar celebra una nueva edición del Mercado Agrícola este domingo 27 de diciembre",
+      "kind": "unverified_official_link",
+      "municipality": "Gáldar",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "publication_status": "not_an_event"
+    },
+    {
       "url": "https://www.galdar.es/galdar-abre-su-puerta-santa-este-1-de-enero-para-inaugurar-el-ano-santo-jacobeo-2027/",
       "label": "Cultura y Fiestas 21 de diciembre de 2026 Gáldar abre su Puerta Santa este 1 de enero para inaugurar el Año Santo Jacobeo 2027",
       "kind": "unverified_official_link",
@@ -310,6 +320,24 @@
       "kind": "unverified_official_link",
       "municipality": "Gáldar",
       "first_seen": "2026-10-27",
+      "last_seen": "2026-12-23",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.galdar.es/el-trono-de-santiago-apostol-vuelve-a-lucir-tras-su-restauracion/",
+      "label": "Cultura y Fiestas 23 de diciembre de 2026 El Trono de Santiago Apóstol vuelve a lucir tras su restauración",
+      "kind": "unverified_official_link",
+      "municipality": "Gáldar",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "publication_status": "not_an_event"
+    },
+    {
+      "url": "https://www.galdar.es/el-mercado-navideno-y-el-tardeo-atractivos-de-galdar-ciudad-navidad/",
+      "label": "Cultura y Fiestas 23 de diciembre de 2026 El Mercado Navideño y el tardeo, atractivos de “Gáldar Ciudad Navidad”",
+      "kind": "unverified_official_link",
+      "municipality": "Gáldar",
+      "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "publication_status": "not_an_event"
     },

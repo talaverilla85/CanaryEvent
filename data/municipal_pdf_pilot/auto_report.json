@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-23T12:37:20.279015+00:00",
+  "checked_at": "2026-12-23T23:32:08.947806+00:00",
   "mode": "api",
   "model": "gpt-6-luna",
-  "api_calls": 1,
+  "api_calls": 0,
   "usage_usd": 0.0,
   "documents": [
     {
@@ -11,15 +11,7 @@
       "pdf_sha256": "4deb15454acc8796f93b6d4f4baea3d083b52fbe02a3a104e3cdc37092bb99e6",
       "pages": 12,
       "bytes": 7136634,
-      "inspected": [
-        {
-          "page": 12,
-          "native_text_chars": 186,
-          "page_priority": 0,
-          "error_type": "RuntimeError",
-          "retry_after": "2026-12-24"
-        }
-      ]
+      "inspected": []
     }
   ],
   "errors": [
@@ -32,12 +24,6 @@
       "municipality": "Santa Lucía de Tirajana",
       "pdf_url": "https://www.santaluciagc.com/wp-content/uploads/2026/11/20261123_PRG_SANTALUCIA_LABRADORES.pdf",
       "error_type": "PdfTooLargeError"
-    },
-    {
-      "municipality": "Santa Lucía de Tirajana",
-      "pdf_url": "https://www.santaluciagc.com/wp-content/uploads/2026/11/2026_PRG_Navidad_SantaLucia.pdf",
-      "pdf_page": 12,
-      "error_type": "RuntimeError"
     }
   ],
   "deferred": [],

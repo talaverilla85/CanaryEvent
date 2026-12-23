@@ -2711,6 +2711,86 @@
       "status": "model_error",
       "error_type": "RuntimeError",
       "retry_on": "2026-12-25"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270113-0001/salida-cultural-al-teatro-perez-galdos-el-fantasma-de-la-opera": {
+      "sha256": "5066e232839ae5e26c13ac9e8640346be652f3c8d9f296aa24307ee48f34609b",
+      "title": "Salida Cultural al Teatro Pérez Galdós: El Fantasma de la Ópera",
+      "event_date": "2027-01-13",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-25"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270114-0001/el-arte-de-edificarse-taller-de-desarrollo-personal": {
+      "sha256": "4c25c0226581374d0ce4f3a3752570155ffbf490cf62dbf63a25280ae7a8a9a6",
+      "title": "'El arte de edificarse': taller de desarrollo personal",
+      "event_date": "2027-01-14",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-25"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270114-0002/libroforum-punto-de-arana": {
+      "sha256": "ab0074d496d7e928f3eb8ba0fa49e82761fcc089eafdbe0c17756b540455c4a6",
+      "title": "Librofórum: «Punto de araña»",
+      "event_date": "2027-01-14",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-25"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270115-0007/fantasia-saul-romero": {
+      "sha256": "b8258690b47a6aa54c1b95c897deb3891693d850efede2602ed34648b82ddd46",
+      "title": "Fantasía - Saúl Romero",
+      "event_date": "2027-01-15",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-25"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270115-0004/largo-viaje-hacia-la-noche-de-eugene-oneill": {
+      "event_date": "2027-01-15",
+      "title": "LARGO VIAJE HACIA LA NOCHE de Eugene ONeill",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aa722c6013a6268e079a9b0",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-25"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270116-0002/largo-viaje-hacia-la-noche-de-eugene-oneill": {
+      "event_date": "2027-01-16",
+      "title": "LARGO VIAJE HACIA LA NOCHE de Eugene ONeill",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aa722c6013a6268e079a9b0",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-25"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261127-0034/ahora-los-suegros-son-ellos": {
+      "sha256": "30ed0fc598d9363fa11433167ab34ab87efb0f03363cdba316b4385bdc21faed",
+      "title": "Ahora los suegros son ellos",
+      "event_date": "2026-11-27",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-25"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261127-0057/llega-teldelandia-2026-donde-los-suenos-se-hacen-realidad": {
+      "sha256": "068b0d9f929bb879c6a21ffead9d01730511bacf58f317eda24b6342f1f0849d",
+      "title": "¡Llega TeldeLandia 2026, donde los sueños se hacen realidad!",
+      "event_date": "2026-11-27",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-25"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261126-0023/club-de-lectura-de-fantasia-y-ciencia-ficcion": {
+      "sha256": "77e056c32a9d8d627c892fbfacd18daa210cdbaa2d370fd712364656d4f32a1d",
+      "title": "Club de lectura de Fantasía y Ciencia Ficción",
+      "event_date": "2026-11-26",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-25"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261126-0041/belen-solidario-de-hiperdino": {
+      "sha256": "263d6cfe2194c494ac8abf406a8417d78cfa8c3e57678adce9eba349b2697797",
+      "title": "Belén Solidario de HiperDino",
+      "event_date": "2026-11-26",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-25"
     }
   }
 }

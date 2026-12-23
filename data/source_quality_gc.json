@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-23T12:38:01+00:00",
+  "checked_at": "2026-12-23T23:32:42+00:00",
   "quality_counts": {
-    "publicados": 501,
-    "recintos_sin_verificar": 120,
+    "publicados": 519,
+    "recintos_sin_verificar": 113,
     "programas_y_fichas_por_revisar": 6,
-    "precios_sin_confirmar": 387,
-    "distancia_a_centro_municipal": 371,
-    "fuentes_con_error": 11,
-    "duplicados_potenciales": 6
+    "precios_sin_confirmar": 401,
+    "distancia_a_centro_municipal": 392,
+    "fuentes_con_error": 9,
+    "duplicados_potenciales": 11
   },
   "sources": [
     {
@@ -17,7 +17,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 4,
       "distancia_al_centro_municipal": 6,
-      "fichas_leidas_en_esta_ejecucion": 6,
+      "fichas_leidas_en_esta_ejecucion": 4,
       "error": ""
     },
     {
@@ -43,10 +43,10 @@
     {
       "source": "Circuito de Artes Escénicas GC",
       "estado": "operativa",
-      "publicados": 13,
+      "publicados": 14,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 12,
-      "distancia_al_centro_municipal": 11,
+      "distancia_al_centro_municipal": 12,
       "fichas_leidas_en_esta_ejecucion": 17,
       "error": ""
     },
@@ -142,13 +142,13 @@
     },
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
-      "estado": "error",
+      "estado": "operativa",
       "publicados": 16,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 16,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "RuntimeError"
+      "fichas_leidas_en_esta_ejecucion": 7,
+      "error": ""
     },
     {
       "source": "Mercados navideños · programación documentada 2026–2027",
@@ -168,6 +168,16 @@
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 47,
+      "error": ""
+    },
+    {
+      "source": "Sala Alboroto · conciertos oficiales",
+      "estado": "operativa",
+      "publicados": 1,
+      "recinto_sin_verificar": 0,
+      "precio_sin_confirmar": 0,
+      "distancia_al_centro_municipal": 0,
+      "fichas_leidas_en_esta_ejecucion": 1,
       "error": ""
     },
     {
@@ -243,10 +253,10 @@
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
       "estado": "operativa",
-      "publicados": 0,
+      "publicados": 3,
       "recinto_sin_verificar": 5,
-      "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 0,
+      "precio_sin_confirmar": 3,
+      "distancia_al_centro_municipal": 3,
       "fichas_leidas_en_esta_ejecucion": 7,
       "error": ""
     },
@@ -462,22 +472,22 @@
     },
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "estado": "al_dia_sin_fichas_pendientes",
-      "publicados": 162,
-      "recinto_sin_verificar": 111,
-      "precio_sin_confirmar": 146,
-      "distancia_al_centro_municipal": 118,
-      "fichas_leidas_en_esta_ejecucion": 0,
+      "estado": "operativa",
+      "publicados": 172,
+      "recinto_sin_verificar": 104,
+      "precio_sin_confirmar": 156,
+      "distancia_al_centro_municipal": 132,
+      "fichas_leidas_en_esta_ejecucion": 72,
       "error": ""
     },
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
       "estado": "operativa",
-      "publicados": 83,
+      "publicados": 85,
       "recinto_sin_verificar": 1,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 83,
-      "fichas_leidas_en_esta_ejecucion": 99,
+      "distancia_al_centro_municipal": 85,
+      "fichas_leidas_en_esta_ejecucion": 97,
       "error": ""
     },
     {
@@ -537,18 +547,18 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 7,
-      "error": "ValueError; RuntimeError; RuntimeError; ValueError; RuntimeError; ValueError; RuntimeError; RuntimeError; RuntimeError; RuntimeError"
+      "fichas_leidas_en_esta_ejecucion": 8,
+      "error": "RuntimeError; RuntimeError; RuntimeError; RuntimeError; ValueError; ValueError; RuntimeError; RuntimeError; RuntimeError; RuntimeError"
     },
     {
       "source": "IA · recuperación de extractores oficiales",
-      "estado": "error",
+      "estado": "sin_resultados_en_esta_revision",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "Una o más recuperaciones requieren revisión"
+      "error": ""
     },
     {
       "source": "Enriquecimiento de fuentes originales",
@@ -557,7 +567,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 13,
+      "fichas_leidas_en_esta_ejecucion": 12,
       "error": ""
     },
     {
@@ -587,7 +597,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 18,
+      "fichas_leidas_en_esta_ejecucion": 16,
       "error": ""
     }
   ],
@@ -599,10 +609,6 @@
     {
       "source": "Centro Comercial Alisios · Programación oficial",
       "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
-    },
-    {
-      "source": "Auditorio Alfredo Kraus · programación oficial",
-      "error": "RuntimeError"
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
@@ -626,11 +632,7 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "error": "ValueError; RuntimeError; RuntimeError; ValueError; RuntimeError; ValueError; RuntimeError; RuntimeError; RuntimeError; RuntimeError"
-    },
-    {
-      "source": "IA · recuperación de extractores oficiales",
-      "error": "Una o más recuperaciones requieren revisión"
+      "error": "RuntimeError; RuntimeError; RuntimeError; RuntimeError; ValueError; ValueError; RuntimeError; RuntimeError; RuntimeError; RuntimeError"
     },
     {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
@@ -640,7 +642,7 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 111
+      "count": 104
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
