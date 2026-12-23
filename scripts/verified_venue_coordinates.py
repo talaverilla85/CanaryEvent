@@ -17,6 +17,11 @@ import unicodedata
 # In addition to name-matched OSM points, a small number of original
 # event-venue websites publish their exact map pin alongside the address.
 VENUES = (
+    # Official venue ticket page publishes its pin and address, verified 23 Dec 2026.
+    ("Las Palmas de Gran Canaria", "Sala Alboroto (Alboroto en Vivo)",
+     28.102706875857912, -15.415727575701869,
+     "https://iframe.nyxell.com/site/alboroto-en-vivo-las-palmas/event/31946-linkoln-park-tributo-a-linkin-park",
+     "https://alborotolaspalmas.com/"),
     ("San Bartolomé de Tirajana", "Campo n.º 1 de la Ciudad Deportiva Maspalomas",
      27.76478195, -15.59337616,
      "https://www.siguetuliga.com/campo/ciudad-deportiva-de-maspalomas-no-1/ruta",
