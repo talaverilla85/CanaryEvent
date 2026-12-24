@@ -1,10 +1,10 @@
 {
-  "checked_on": "2026-12-23T23:37:56.239880+00:00",
-  "total_events": 519,
-  "known_price_or_free": 118,
+  "checked_on": "2026-12-24T12:52:45.090218+00:00",
+  "total_events": 496,
+  "known_price_or_free": 114,
   "classification": {
-    "contradictory_free": 6,
-    "minimum_positive": 97,
+    "contradictory_free": 5,
+    "minimum_positive": 94,
     "minimum_zero_ambiguous": 7,
     "free": 2,
     "fixed_positive": 6
@@ -12,16 +12,16 @@
   "known_by_source": {
     "El Corte Inglés Mesa y López · Mercado de Navidad": 1,
     "TuReservaOnline · agenda de Gran Canaria": 85,
-    "El Corte Inglés Mesa y López · Espectáculos de Navidad": 4,
-    "Portal oficial de Eventos Gran Canaria (Cabildo)": 16,
-    "Circuito de Artes Escénicas GC": 2,
-    "Ayuntamiento de Ingenio": 2,
     "Ayuntamiento de Agüimes · programación de Navidad": 1,
     "Juventud Las Palmas de Gran Canaria": 1,
+    "Circuito de Artes Escénicas GC": 1,
+    "El Corte Inglés Mesa y López · Espectáculos de Navidad": 3,
+    "Portal oficial de Eventos Gran Canaria (Cabildo)": 15,
     "Ayuntamiento de Valsequillo · programación de Navidad": 1,
     "Ayuntamiento de Teror · programación del Auditorio": 3,
     "Sala Alboroto · conciertos oficiales": 1,
-    "Ayuntamiento de Agüimes · Teatro Cruce de Culturas": 1
+    "Ayuntamiento de Agüimes · Teatro Cruce de Culturas": 1,
+    "Ayuntamiento de Ingenio": 1
   },
   "issues": [
     {
@@ -32,15 +32,6 @@
       "free": 1,
       "category": "contradictory_free",
       "url": "https://www.centroscomerciales.elcorteingles.es/centroscomerciales/es/eci/centros/centro-comercial-jose-mesa-y-lopez/eventos/mercado-navideno-las-palmas"
-    },
-    {
-      "id": 1073,
-      "title": "Mago Abel · Navidad en Mesa y López",
-      "source": "El Corte Inglés Mesa y López · Espectáculos de Navidad",
-      "label": "Entrada libre",
-      "free": 1,
-      "category": "contradictory_free",
-      "url": "https://www.centroscomerciales.elcorteingles.es/centroscomerciales/es/eci/centros/centro-comercial-jose-mesa-y-lopez/eventos/una-navidad-llena-de-magia-risas-y-diversion-para-toda-la-familia"
     },
     {
       "id": 1126,

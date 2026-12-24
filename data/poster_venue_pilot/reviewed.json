@@ -2791,6 +2791,86 @@
       "status": "model_error",
       "error_type": "RuntimeError",
       "retry_on": "2026-12-25"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261223-0036/la-urbana-fest-2026-3-edicion": {
+      "sha256": "db80107110916ae8bc0e7490516b967426ea4de0ea0f9fe9bab4f8693e035fa0",
+      "title": "La Urbana Fest 2026 - 3.ª Edición",
+      "event_date": "2026-12-23",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-26"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261226-0023/de-moya-a-belen-en-coche-de-hora": {
+      "sha256": "4c309338ac3cc44b032f554c71bfc6bb3654048c9b4f18beaf79197d01543f91",
+      "title": "De Moya a Belén en coche de hora",
+      "event_date": "2026-12-26",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-26"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261228-0008/en-navidad-tu-punto-de-conexion-talleres-creativos": {
+      "sha256": "dc97b8d99af5d99f9bf4ad6dd9f44c37a71457dcedcbbb163bb3442069b0b1bd",
+      "title": "En Navidad, tu Punto de Conexión: Talleres creativos",
+      "event_date": "2026-12-28",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-26"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261229-0008/un-regalo-por-una-gorra": {
+      "sha256": "a9470e0ef1aab005173dd0cc03887f261e9c12a1b395f6fc5e8d14a6d932fb09",
+      "title": "Un regalo por una gorra",
+      "event_date": "2026-12-29",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-26"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261212-0050/fiestas-navidenas-del-puerto-de-sardina-2026-programa-de-actos": {
+      "sha256": "908021a6bc21c140cb77f13c34d0af2f85e3cac4eaf2580d0c7e741576d8f9f1",
+      "title": "Fiestas Navideñas del Puerto de Sardina 2026 - Programa de Actos",
+      "event_date": "2026-12-12",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-26"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270105-0004/concierto-noche-de-reyes-2027": {
+      "sha256": "396935b1ead8763ee7dbf3cba27b2bffc96cb109ab017559ecb493903d42c1f1",
+      "title": "Concierto Noche de Reyes 2027",
+      "event_date": "2027-01-05",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-26"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270120-0000/ciclo-de-cine-butaca-24-cinema-2027": {
+      "sha256": "4e9afd619a24cdbb12eeb3d4a540008145f6d7de384a9c4960bbbf3ea62c85e6",
+      "title": "Ciclo de cine 'Butaca 24 Cinema 2027'",
+      "event_date": "2027-01-20",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-26"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270122-0005/disparate-omayra-cazorla": {
+      "sha256": "7594b0ee652e205389fb8c5c469693de1798751a8016723780d893b6c1baaa65",
+      "title": "Disparate - Omayra Cazorla",
+      "event_date": "2027-01-22",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-26"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270122-0004/fronteras-de-henry-naylor": {
+      "event_date": "2027-01-22",
+      "title": "FRONTERAS de Henry Naylor",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aa722e3013a6268e079a9bf",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-26"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270123-0004/fronteras-de-henry-naylor": {
+      "event_date": "2027-01-23",
+      "title": "FRONTERAS de Henry Naylor",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aa722e3013a6268e079a9bf",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-26"
     }
   }
 }
