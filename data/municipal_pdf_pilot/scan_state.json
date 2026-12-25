@@ -60,6 +60,7 @@
       2,
       3,
       4,
+      5,
       6,
       7,
       8,
@@ -67,11 +68,6 @@
       10
     ],
     "page_failures": {
-      "5": {
-        "attempts": 2,
-        "last_error_type": "ValueError",
-        "retry_after": "2026-12-25"
-      },
       "11": {
         "attempts": 2,
         "last_error_type": "RuntimeError",
@@ -79,6 +75,6 @@
       }
     },
     "complete": false,
-    "checked_at": "2026-12-24"
+    "checked_at": "2026-12-25"
   }
 }

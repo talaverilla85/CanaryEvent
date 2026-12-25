@@ -2385,7 +2385,7 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1ff0ff1f545e370d38bde7",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-25"
+      "retry_on": "2026-12-27"
     },
     "https://www.eventosgrancanaria.com/event/E-20261222-0009/la-magia-de-la-navidad": {
       "sha256": "9e05db34228d8a0f810d5f9d23463a714a6d91ad60b97e6be4d98e19f3fe27ed",
@@ -2619,7 +2619,7 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1fa9491f545e370d38b92d",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-25"
+      "retry_on": "2026-12-27"
     },
     "https://www.eventosgrancanaria.com/event/E-20270102-0004/torneo-solidario-de-tenis-de-mesa": {
       "sha256": "405603af5ae387eb1b5d97cb4f6af9f21579c66867ad6700c92a4e4219e5f29a",
@@ -2638,7 +2638,7 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1fa9491f545e370d38b92d",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-25"
+      "retry_on": "2026-12-27"
     },
     "https://www.eventosgrancanaria.com/event/E-20270104-0004/fiestas-de-la-navidad": {
       "event_date": "2027-01-04",
@@ -2646,7 +2646,7 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1fa9491f545e370d38b92d",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-25"
+      "retry_on": "2026-12-27"
     },
     "https://www.eventosgrancanaria.com/event/E-20270105-0002/gran-verbena-navidena-de-vispera-de-reyes": {
       "sha256": "9299e20a5357a4be31ff7638401c441078b32507034eb6647b348d95e66e3d36",
@@ -2654,7 +2654,7 @@
       "event_date": "2027-01-05",
       "status": "model_error",
       "error_type": "RuntimeError",
-      "retry_on": "2026-12-25"
+      "retry_on": "2026-12-27"
     },
     "https://www.eventosgrancanaria.com/event/E-20270105-0003/fiestas-de-la-navidad": {
       "sha256": "4323a3d5578f955559789ce4bcf8d1919695a5178cdc7037b1185c58ead90090",
@@ -2662,7 +2662,7 @@
       "event_date": "2027-01-05",
       "status": "model_error",
       "error_type": "RuntimeError",
-      "retry_on": "2026-12-25"
+      "retry_on": "2026-12-27"
     },
     "https://www.eventosgrancanaria.com/event/E-20270106-0000/fiestas-de-la-navidad": {
       "event_date": "2027-01-06",
@@ -2670,7 +2670,7 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1fa9421f545e370d38b91b",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-25"
+      "retry_on": "2026-12-27"
     },
     "https://www.eventosgrancanaria.com/event/E-20261205-0043/inauguracion-del-belen-tradicional-y-participativo-vecinal": {
       "sha256": "d5f1ed28cbdac1c4c5c621a83e8b7dbf9e9b808d334dcba62ee99be2e6d0630d",
@@ -2694,7 +2694,7 @@
       "event_date": "2027-01-11",
       "status": "model_error",
       "error_type": "RuntimeError",
-      "retry_on": "2026-12-25"
+      "retry_on": "2026-12-27"
     },
     "https://www.eventosgrancanaria.com/event/E-20261202-0008/talleres-de-alimentacion-saludable-descubre-la-salud-en-tu-plato": {
       "sha256": "86646c760d6617daa86201858f30dc4c9afe57099e111cddceede9c644530e12",
@@ -2710,7 +2710,7 @@
       "event_date": "2027-01-13",
       "status": "model_error",
       "error_type": "RuntimeError",
-      "retry_on": "2026-12-25"
+      "retry_on": "2026-12-27"
     },
     "https://www.eventosgrancanaria.com/event/E-20270113-0001/salida-cultural-al-teatro-perez-galdos-el-fantasma-de-la-opera": {
       "sha256": "5066e232839ae5e26c13ac9e8640346be652f3c8d9f296aa24307ee48f34609b",
@@ -2718,7 +2718,7 @@
       "event_date": "2027-01-13",
       "status": "model_error",
       "error_type": "RuntimeError",
-      "retry_on": "2026-12-25"
+      "retry_on": "2026-12-27"
     },
     "https://www.eventosgrancanaria.com/event/E-20270114-0001/el-arte-de-edificarse-taller-de-desarrollo-personal": {
       "sha256": "4c25c0226581374d0ce4f3a3752570155ffbf490cf62dbf63a25280ae7a8a9a6",

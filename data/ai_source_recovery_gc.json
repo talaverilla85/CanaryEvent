@@ -1,29 +1,17 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-24T12:45:51+00:00",
+  "checked_at": "2026-12-25T12:33:22+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
-  "error": "Una o más recuperaciones requieren revisión",
-  "api_calls": 2,
-  "estimated_cost_usd": 0.0040583,
+  "error": "",
+  "api_calls": 0,
+  "estimated_cost_usd": 0,
   "max_calls": 3,
   "max_cost_usd": 0.05,
-  "fetches": 6,
+  "fetches": 5,
   "model": "gpt-6-luna",
   "sources": [
-    {
-      "source": "Auditorio Alfredo Kraus · programación oficial",
-      "trigger": "RuntimeError",
-      "status": "ai_or_validation_error",
-      "recovered": 0,
-      "added": 0,
-      "changed": 0,
-      "rejected": 0,
-      "url": "https://auditorioalfredokraus.es/",
-      "official_pdf_links": [],
-      "error_type": "RuntimeError"
-    },
     {
       "source": "Ayuntamiento de Agüimes",
       "trigger": "No verified entries; parser or page may have changed",
@@ -75,16 +63,18 @@
       "explanation": "La página del recinto indica explícitamente que ahora mismo no hay eventos disponibles."
     },
     {
-      "source": "Teatro Pérez Galdós · programación oficial",
-      "trigger": "RuntimeError",
-      "status": "ai_or_validation_error",
+      "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "trigger": "Too few events in official sitemap; source format may have changed",
+      "status": "checked",
       "recovered": 0,
       "added": 0,
       "changed": 0,
       "rejected": 0,
-      "url": "https://teatroperezgaldos.es/",
+      "url": "https://www.eventosgrancanaria.com",
       "official_pdf_links": [],
-      "error_type": "RuntimeError"
+      "cache": "hit",
+      "diagnosis": "needs_detail",
+      "explanation": "El contenido es una agenda, pero los listados no incluyen horas de inicio. Además, la mayoría no indica un recinto concreto; los pocos que sí lo hacen tampoco aportan la hora en la misma cita. No se puede extraer ningún acto con todos los datos requeridos."
     },
     {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
@@ -108,7 +98,7 @@
     },
     {
       "source": "Circuito de Artes Escénicas GC",
-      "trigger": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7f8cbaec70b0>, 'Connection to arteses",
+      "trigger": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7f5901abb200>, 'Connection to arteses",
       "status": "access_unavailable_no_bypass",
       "recovered": 0,
       "added": 0,
@@ -128,7 +118,7 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "trigger": "RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; ValueError; ValueError",
+      "trigger": "ValueError; ValueError; ValueError; ValueError; RuntimeError; RuntimeError; ValueError; RuntimeError; RuntimeError; RuntimeError",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,

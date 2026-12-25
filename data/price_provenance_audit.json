@@ -1,17 +1,17 @@
 {
-  "checked_on": "2026-12-24T12:52:45.090218+00:00",
-  "total_events": 496,
-  "known_price_or_free": 114,
+  "checked_on": "2026-12-25T12:38:25.076008+00:00",
+  "total_events": 486,
+  "known_price_or_free": 113,
   "classification": {
     "contradictory_free": 5,
-    "minimum_positive": 94,
+    "minimum_positive": 93,
     "minimum_zero_ambiguous": 7,
     "free": 2,
     "fixed_positive": 6
   },
   "known_by_source": {
     "El Corte Inglés Mesa y López · Mercado de Navidad": 1,
-    "TuReservaOnline · agenda de Gran Canaria": 85,
+    "TuReservaOnline · agenda de Gran Canaria": 84,
     "Ayuntamiento de Agüimes · programación de Navidad": 1,
     "Juventud Las Palmas de Gran Canaria": 1,
     "Circuito de Artes Escénicas GC": 1,
