@@ -58,6 +58,8 @@ on:
       - "scripts/municipal_pdf_sources.py"
       - "scripts/refresh_municipal_pdf_index.py"
       - "scripts/municipal_pdf_auto.py"
+      - "scripts/municipal_program_text.py"
+      - "scripts/telde_pdf_priority.py"
       - "scripts/gc_documented_events.py"
       - "scripts/official_municipal_posters.py"
       - "scripts/aldea_ecoentradas.py"
@@ -130,7 +132,7 @@ jobs:
       - name: Descubrir programas PDF de otros ayuntamientos
         continue-on-error: true
         run: python scripts/refresh_municipal_pdf_index.py
-      - name: Leer con IA programas PDF futuros de Santa Lucía, Agüimes y Gáldar
+      - name: Extraer sesiones de programas PDF municipales (texto y visión)
         continue-on-error: true
         env:
           OPENAI_API_KEY: "${{ secrets.OPENAI_API_KEY }}"
@@ -139,7 +141,7 @@ jobs:
           if [[ -n "$OPENAI_API_KEY" ]]; then
             python scripts/municipal_pdf_auto.py --api --max-docs 1 --max-pages 3 --max-api-calls 4 --max-cost-usd 0.05
           else
-            python scripts/municipal_pdf_auto.py --archive-only
+            python scripts/municipal_pdf_auto.py --max-docs 1 --max-pages 3 --max-api-calls 4 --max-cost-usd 0.05
           fi
       - name: Localizar fuentes y titulares nuevos de los municipios incompletos
         continue-on-error: true
