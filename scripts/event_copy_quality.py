@@ -86,4 +86,18 @@ def normalize_event(record):
             "su cabecera señala las 17:00. Confirma la hora con el club "
             "antes de acudir (928 644 242)."
         )
+    # Final municipal programme supersedes preliminary stall tender. Keep
+    # the original import key (calculated before normalization) and event ID.
+    if (item.get("source_url") == "https://www.maspalomas.com/images/stories/documents/TablonAnuncios/Anuncios/2026/20261105_ANUNCIO_DEFINITIVO_BASES_MERCADO_NAVIDE%C3%91O.PDF"
+            and item.get("title") == "Mercado navideño Navidades del Mundo · Parque Sur"
+            and item.get("start") in ("2026-12-06", "2026-12-19")
+            and item.get("municipality") == "San Bartolomé de Tirajana"):
+        item.update(
+            start="2026-12-19",
+            end="2027-01-03",
+            source_name="Ayuntamiento de San Bartolomé de Tirajana · programación de Navidad",
+            source_url="https://www.maspalomas.com/images/stories/documents/EventosFestejos/Navidad/20261217_Programa%20Navidades%20del%20Mundo%202026_ok.pdf#page=2",
+            organizer_url="https://www.maspalomas.com/images/stories/documents/EventosFestejos/Navidad/20261217_Programa%20Navidades%20del%20Mundo%202026_ok.pdf",
+            details="El mercado navideño forma parte de Navidades del Mundo, programa familiar municipal del Parque del Sur de Maspalomas, del 19 de diciembre al 3 de enero. El calendario definitivo indica apertura de las actividades de 17:00 a 21:00 los días 19, 21, 22, 23, 25, 26, 28, 29 y 30 de diciembre y 2 de enero; los días 20 y 27 de diciembre y 3 de enero, de 10:00 a 14:00 y de 17:00 a 21:00. Sin actividades los días 24 y 31 de diciembre y 1 de enero. Consulta las fichas individuales de cada actuación en la agenda; el programa no indica precio del mercado.",
+        )
     return item
