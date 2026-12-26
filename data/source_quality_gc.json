@@ -1,23 +1,23 @@
 {
-  "checked_at": "2026-12-25T12:33:22+00:00",
+  "checked_at": "2026-12-26T09:35:52+00:00",
   "quality_counts": {
-    "publicados": 486,
-    "recintos_sin_verificar": 99,
+    "publicados": 517,
+    "recintos_sin_verificar": 98,
     "programas_y_fichas_por_revisar": 5,
-    "precios_sin_confirmar": 373,
-    "distancia_a_centro_municipal": 368,
-    "fuentes_con_error": 11,
-    "duplicados_potenciales": 12
+    "precios_sin_confirmar": 404,
+    "distancia_a_centro_municipal": 398,
+    "fuentes_con_error": 13,
+    "duplicados_potenciales": 11
   },
   "sources": [
     {
       "source": "Ayuntamiento de Ingenio",
       "estado": "operativa",
-      "publicados": 4,
+      "publicados": 3,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 3,
-      "distancia_al_centro_municipal": 4,
-      "fichas_leidas_en_esta_ejecucion": 4,
+      "precio_sin_confirmar": 2,
+      "distancia_al_centro_municipal": 3,
+      "fichas_leidas_en_esta_ejecucion": 3,
       "error": ""
     },
     {
@@ -48,7 +48,7 @@
       "precio_sin_confirmar": 8,
       "distancia_al_centro_municipal": 8,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7f5901abb200>, 'Connection to arteses"
+      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7f1de7cd8320>, 'Connection to arteses"
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
@@ -93,11 +93,11 @@
     {
       "source": "Centro Comercial Mogán Mall · Agenda de Navidad 2026",
       "estado": "operativa",
-      "publicados": 12,
+      "publicados": 11,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 12,
-      "distancia_al_centro_municipal": 12,
-      "fichas_leidas_en_esta_ejecucion": 12,
+      "precio_sin_confirmar": 11,
+      "distancia_al_centro_municipal": 11,
+      "fichas_leidas_en_esta_ejecucion": 11,
       "error": ""
     },
     {
@@ -167,7 +167,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 46,
+      "fichas_leidas_en_esta_ejecucion": 82,
       "error": ""
     },
     {
@@ -232,13 +232,13 @@
     },
     {
       "source": "Ayuntamiento de Gáldar · Centro Cultural Guaires",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 1,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "ReadTimeout"
     },
     {
       "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
@@ -257,7 +257,7 @@
       "recinto_sin_verificar": 1,
       "precio_sin_confirmar": 4,
       "distancia_al_centro_municipal": 4,
-      "fichas_leidas_en_esta_ejecucion": 6,
+      "fichas_leidas_en_esta_ejecucion": 5,
       "error": ""
     },
     {
@@ -268,7 +268,7 @@
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "Galdar calendar returned no future structured events"
+      "error": "HTTPSConnectionPool(host='www.galdar.es', port=443): Read timed out. (read timeout=12)"
     },
     {
       "source": "Municipio · descubrimiento oficial · Firgas",
@@ -473,10 +473,10 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "error",
-      "publicados": 162,
-      "recinto_sin_verificar": 96,
-      "precio_sin_confirmar": 147,
-      "distancia_al_centro_municipal": 126,
+      "publicados": 159,
+      "recinto_sin_verificar": 95,
+      "precio_sin_confirmar": 144,
+      "distancia_al_centro_municipal": 122,
       "fichas_leidas_en_esta_ejecucion": 0,
       "error": "Too few events in official sitemap; source format may have changed"
     },
@@ -547,18 +547,18 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 5,
-      "error": "ValueError; ValueError; ValueError; ValueError; RuntimeError; RuntimeError; ValueError; RuntimeError; RuntimeError; RuntimeError"
+      "fichas_leidas_en_esta_ejecucion": 9,
+      "error": "RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; ValueError"
     },
     {
       "source": "IA · recuperación de extractores oficiales",
-      "estado": "sin_resultados_en_esta_revision",
+      "estado": "error",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": ""
+      "error": "Una o más recuperaciones requieren revisión"
     },
     {
       "source": "Enriquecimiento de fuentes originales",
@@ -567,7 +567,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 14,
+      "fichas_leidas_en_esta_ejecucion": 18,
       "error": ""
     },
     {
@@ -597,7 +597,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 19,
+      "fichas_leidas_en_esta_ejecucion": 16,
       "error": ""
     }
   ],
@@ -608,7 +608,7 @@
     },
     {
       "source": "Circuito de Artes Escénicas GC",
-      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7f5901abb200>, 'Connection to arteses"
+      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7f1de7cd8320>, 'Connection to arteses"
     },
     {
       "source": "Centro Comercial Alisios · Programación oficial",
@@ -623,8 +623,12 @@
       "error": "ValueError"
     },
     {
+      "source": "Ayuntamiento de Gáldar · Centro Cultural Guaires",
+      "error": "ReadTimeout"
+    },
+    {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",
-      "error": "Galdar calendar returned no future structured events"
+      "error": "HTTPSConnectionPool(host='www.galdar.es', port=443): Read timed out. (read timeout=12)"
     },
     {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
@@ -640,7 +644,11 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "error": "ValueError; ValueError; ValueError; ValueError; RuntimeError; RuntimeError; ValueError; RuntimeError; RuntimeError; RuntimeError"
+      "error": "RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; ValueError"
+    },
+    {
+      "source": "IA · recuperación de extractores oficiales",
+      "error": "Una o más recuperaciones requieren revisión"
     },
     {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
@@ -650,7 +658,7 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 96
+      "count": 95
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",

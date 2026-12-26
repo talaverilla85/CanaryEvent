@@ -69,12 +69,12 @@
     ],
     "page_failures": {
       "11": {
-        "attempts": 2,
+        "attempts": 3,
         "last_error_type": "RuntimeError",
-        "retry_after": "2026-12-26"
+        "retry_after": "2026-12-29"
       }
     },
     "complete": false,
-    "checked_at": "2026-12-25"
+    "checked_at": "2026-12-26"
   }
 }

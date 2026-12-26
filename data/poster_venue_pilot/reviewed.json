@@ -2726,7 +2726,7 @@
       "event_date": "2027-01-14",
       "status": "model_error",
       "error_type": "RuntimeError",
-      "retry_on": "2026-12-25"
+      "retry_on": "2026-12-28"
     },
     "https://www.eventosgrancanaria.com/event/E-20270114-0002/libroforum-punto-de-arana": {
       "sha256": "ab0074d496d7e928f3eb8ba0fa49e82761fcc089eafdbe0c17756b540455c4a6",
@@ -2734,7 +2734,7 @@
       "event_date": "2027-01-14",
       "status": "model_error",
       "error_type": "RuntimeError",
-      "retry_on": "2026-12-25"
+      "retry_on": "2026-12-28"
     },
     "https://www.eventosgrancanaria.com/event/E-20270115-0007/fantasia-saul-romero": {
       "sha256": "b8258690b47a6aa54c1b95c897deb3891693d850efede2602ed34648b82ddd46",
@@ -2742,7 +2742,7 @@
       "event_date": "2027-01-15",
       "status": "model_error",
       "error_type": "RuntimeError",
-      "retry_on": "2026-12-25"
+      "retry_on": "2026-12-28"
     },
     "https://www.eventosgrancanaria.com/event/E-20270115-0004/largo-viaje-hacia-la-noche-de-eugene-oneill": {
       "event_date": "2027-01-15",
@@ -2750,7 +2750,7 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aa722c6013a6268e079a9b0",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-25"
+      "retry_on": "2026-12-28"
     },
     "https://www.eventosgrancanaria.com/event/E-20270116-0002/largo-viaje-hacia-la-noche-de-eugene-oneill": {
       "event_date": "2027-01-16",
@@ -2798,7 +2798,7 @@
       "event_date": "2026-12-23",
       "status": "model_error",
       "error_type": "RuntimeError",
-      "retry_on": "2026-12-26"
+      "retry_on": "2026-12-28"
     },
     "https://www.eventosgrancanaria.com/event/E-20261226-0023/de-moya-a-belen-en-coche-de-hora": {
       "sha256": "4c309338ac3cc44b032f554c71bfc6bb3654048c9b4f18beaf79197d01543f91",
@@ -2806,7 +2806,7 @@
       "event_date": "2026-12-26",
       "status": "model_error",
       "error_type": "RuntimeError",
-      "retry_on": "2026-12-26"
+      "retry_on": "2026-12-28"
     },
     "https://www.eventosgrancanaria.com/event/E-20261228-0008/en-navidad-tu-punto-de-conexion-talleres-creativos": {
       "sha256": "dc97b8d99af5d99f9bf4ad6dd9f44c37a71457dcedcbbb163bb3442069b0b1bd",
@@ -2814,7 +2814,7 @@
       "event_date": "2026-12-28",
       "status": "model_error",
       "error_type": "RuntimeError",
-      "retry_on": "2026-12-26"
+      "retry_on": "2026-12-28"
     },
     "https://www.eventosgrancanaria.com/event/E-20261229-0008/un-regalo-por-una-gorra": {
       "sha256": "a9470e0ef1aab005173dd0cc03887f261e9c12a1b395f6fc5e8d14a6d932fb09",
@@ -2822,7 +2822,7 @@
       "event_date": "2026-12-29",
       "status": "model_error",
       "error_type": "RuntimeError",
-      "retry_on": "2026-12-26"
+      "retry_on": "2026-12-28"
     },
     "https://www.eventosgrancanaria.com/event/E-20261212-0050/fiestas-navidenas-del-puerto-de-sardina-2026-programa-de-actos": {
       "sha256": "908021a6bc21c140cb77f13c34d0af2f85e3cac4eaf2580d0c7e741576d8f9f1",
@@ -2830,7 +2830,7 @@
       "event_date": "2026-12-12",
       "status": "model_error",
       "error_type": "RuntimeError",
-      "retry_on": "2026-12-26"
+      "retry_on": "2026-12-28"
     },
     "https://www.eventosgrancanaria.com/event/E-20270105-0004/concierto-noche-de-reyes-2027": {
       "sha256": "396935b1ead8763ee7dbf3cba27b2bffc96cb109ab017559ecb493903d42c1f1",
@@ -2838,7 +2838,7 @@
       "event_date": "2027-01-05",
       "status": "model_error",
       "error_type": "RuntimeError",
-      "retry_on": "2026-12-26"
+      "retry_on": "2026-12-28"
     },
     "https://www.eventosgrancanaria.com/event/E-20270120-0000/ciclo-de-cine-butaca-24-cinema-2027": {
       "sha256": "4e9afd619a24cdbb12eeb3d4a540008145f6d7de384a9c4960bbbf3ea62c85e6",
