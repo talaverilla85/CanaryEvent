@@ -8,7 +8,7 @@ from __future__ import annotations
 import datetime as dt
 import hashlib
 import re
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 
 PAUSE_DAYS = 7
 PAST_ONLY_GRACE_DAYS = 7
@@ -30,8 +30,17 @@ def upload_age_months(url: str, today: dt.date):
     match = re.match(r"/wp-content/uploads/(20\d{2})/(\d{2})/",
                      urlsplit(url).path)
     if not match:
-        return None
-    year, month = map(int, match.groups())
+        # Joomla's official Maspalomas files use YYYYMMDD in the filename.
+        stamp=re.match(r'(20\d{2})(\d{2})(\d{2})[_ -]',unquote(urlsplit(url).path.rsplit('/',1)[-1]))
+        if not stamp:
+            return None
+        try:
+            uploaded=dt.date(*map(int,stamp.groups()))
+        except ValueError:
+            return None
+        year,month=uploaded.year,uploaded.month
+    else:
+        year, month = map(int, match.groups())
     if not 1 <= month <= 12:
         return None
     return (today.year - year) * 12 + today.month - month
