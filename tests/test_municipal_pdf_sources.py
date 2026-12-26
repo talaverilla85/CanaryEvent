@@ -229,6 +229,39 @@ class MultiMunicipalPdfTests(unittest.TestCase):
         self.assertGreater(program_text.parse(text+"\nTexto no interpretable",2026,rollover=True)[1]["ambiguous_lines"],0)
         self.assertEqual(program_text.parse("26 de diciembre\n17:00 h Taller de manualidades",2026)[0],[])
 
+    def test_offline_runner_publishes_all_explicit_native_sessions(self):
+        pdf="https://www.maspalomas.com/images/stories/documents/Cultura/Programacion/2026/20261201_Programa.pdf"
+        row={"municipality":sources.SBT,"year":2026,"pdf_url":pdf,"title":"Programa"}
+        class Page:
+            def extract_text(self):
+                return ("Lugar: Parque del Sur, Maspalomas\nSábado 26 de diciembre\n"
+                        "17:00 h Taller de manualidades\n18:00–20:00 h Photocall infantil\n"
+                        "19:00 h Taller de manualidades")
+        class Pdf:
+            pages=[Page()]
+        from contextlib import ExitStack
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            index=root/"index.json"
+            index.write_text(json.dumps({"programs":[row]}))
+            with ExitStack() as stack:
+                for attr,file in (("INDEX",index),("STATE",root/"state.json"),("WORK",root),
+                    ("REVIEW",root/"pending.json"),("VERIFIED",root/"verified.json"),
+                    ("ARCHIVE",root/"archive.json"),("CACHE",root/"cache.json"),("REPORT",root/"report.json")):
+                    stack.enter_context(patch.object(auto,attr,file))
+                stack.enter_context(patch.object(sources,"robots_for",return_value=None))
+                stack.enter_context(patch.object(vision,"download_pdf",return_value=(root/"file.pdf",SHA,120)))
+                stack.enter_context(patch.object(auto,"PdfReader",return_value=Pdf()))
+                stack.enter_context(patch.object(vision,"call_openai_vision",side_effect=AssertionError("unexpected paid API")))
+                report=auto.run([],today=dt.date(2026,12,26))
+            self.assertEqual(report["api_calls"],0)
+            self.assertEqual(report["auto_verified_count"],3)
+            state=json.loads((root/"state.json").read_text())
+            self.assertTrue(state[priority.doc_id(pdf)]["complete"])
+            cache=json.loads((root/"cache.json").read_text())
+            for rec in json.loads((root/"verified.json").read_text()):
+                self.assertTrue(auto.trusted_native(rec,row,state,cache,dt.date(2026,12,26)))
+
     def test_coverage_gap_does_not_count_page_as_fully_reviewed(self):
         pending={"a":{"id":"a","pdf_url":URL,"pdf_page":1,"date":"2026-10-30"}}
         result=auto.coverage_gap({"page_is_program":True},{"page_is_program":True},set(),pending,URL,0,DAY,"",3)
