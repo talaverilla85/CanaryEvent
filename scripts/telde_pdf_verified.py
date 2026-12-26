@@ -94,20 +94,23 @@ def approved_to_event(item):
            conditions if access=="paid" else
            (conditions if norm(conditions).startswith(("donativo","aportacion","voluntari"))
             else "Donativo: "+conditions) if access=="donation" and conditions else "")
+    native=item.get("verification")=="official_native_text_exact_layout"
     return {
         "title":item["title"],
         "start":item["date"]+"T"+item["time"]+":00",
-        "end":None,"municipality":item.get("municipality","Telde"),
+        "end":item["date"]+"T"+item["end_time"]+":00" if native and item.get("end_time") else None,"municipality":item.get("municipality","Telde"),
         "venue":item["venue"],
         "category":category,"free":is_free,"price":price,
-        "details":("Acto individual recogido en un programa oficial de fiestas de Telde. "
-                   "Fecha, hora y recinto contrastados mediante dos lecturas independientes "
-                   "de la página "+str(item["pdf_page"])+". Confirma posibles cambios en el PDF original."),
+        "details":("Acto individual recogido en un programa oficial de "+item.get("municipality","Telde")+". "+
+                   ("Fecha, hora y recinto extraídos del texto oficial de la página " if native else
+                    "Fecha, hora y recinto contrastados mediante dos lecturas independientes de la página ")
+                   +str(item["pdf_page"])+". Confirma posibles cambios en el PDF original."),
          "source_name":(SOURCE if item.get("municipality","Telde")=="Telde"
-                       else "Ayuntamiento de "+item["municipality"]+" · programas PDF verificados (doble lectura IA)"),
+                       else "Ayuntamiento de "+item["municipality"]+" · programas PDF verificados "+
+                       ("(texto oficial)" if native else "(doble lectura IA)")),
         "source_url":item["pdf_url"],
         "status":"approved",
-        "verification":"two_independent_visual_passes",
+        "verification":item.get("verification","two_independent_visual_passes"),
         "pdf_sha256":item["pdf_sha256"],
         "pdf_page":item["pdf_page"],
     }

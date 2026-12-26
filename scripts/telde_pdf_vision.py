@@ -224,14 +224,14 @@ def call_openai_text(page_text,year,title,model,key,session,*,municipality="Teld
     return parsed,reply.get("usage",{})
 
 
-def call_openai_vision(image_bytes,year,title,model,key,session,*,instructions=None,municipality="Telde"):
+def call_openai_vision(image_bytes,year,title,model,key,session,*,instructions=None,municipality="Telde",allow_january_rollover=False):
  payload={
   "model":model,
   "store":False,
   "instructions":(instructions or SYSTEM_PROMPT).replace("Telde, Gran Canaria",municipality+", Gran Canaria"),
   "input":[{
    "role":"user","content":[
-    {"type":"input_text","text":f"Fuente oficial municipal de {municipality}: {title}. Año {year}. Extrae cada actividad fechada que se lea EN ESTA página. JSON."},
+    {"type":"input_text","text":f"Fuente oficial municipal de {municipality}: {title}. Año {year}. Extrae cada actividad fechada que se lea EN ESTA página. JSON." + (f" El programa se publicó a finales de {year}; si la página indica enero tras diciembre, usa enero de {year+1}. Nunca inventes fechas." if allow_january_rollover else "")},
     {"type":"input_image","image_url":"data:image/jpeg;base64,"+base64.b64encode(image_bytes).decode("ascii"),
      "detail":"high"}]
   }],
@@ -257,13 +257,18 @@ def call_openai_vision(image_bytes,year,title,model,key,session,*,instructions=N
   raise ValueError("Model failed required JSON structure")
  return decoded,reply.get("usage",{})
 
-def validate_candidate(rec,year,title,url,sha,page,now,*,municipality="Telde"):
+def validate_candidate(rec,year,title,url,sha,page,now,*,municipality="Telde",allow_january_rollover=False):
  """Never publish from model output: create only a pending review record."""
  date=str(rec.get("date") or "").strip()
  if not re.fullmatch(r"\d{4}-\d{2}-\d{2}",date):return None,"missing_or_invalid_date"
  try:day=dt.date.fromisoformat(date)
  except ValueError:return None,"impossible_date"
- if day.year!=year:return None,"date_year_differs_from_official_index"
+ if day.year!=year:
+  # Only an explicitly evidenced January date in a late-year programme.
+  evidence_text=str(rec.get("evidence") or "")
+  if not (allow_january_rollover and day.year==year+1 and day.month==1 and
+          re.search(r"\benero\b|\b"+str(day.day).zfill(2)+r"[/.-]01[/.-]"+str(day.year)+r"\b",evidence_text,re.I)):
+   return None,"date_year_differs_from_official_index"
  name=" ".join(str(rec.get("title") or "").split())
  if len(name)<7 or len(name)>170:return None,"invalid_title"
  evidence=" ".join(str(rec.get("evidence") or "").split())
