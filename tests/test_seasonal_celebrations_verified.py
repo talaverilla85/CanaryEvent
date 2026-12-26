@@ -99,4 +99,34 @@ class SeasonalCelebrationsTests(unittest.TestCase):
         self.assertIsNone(later["free"])
         self.assertEqual(later["start"],"2027-12-30T17:00:00")
 
+    def test_sbt_parque_del_sur_full_remaining_programme(self):
+        rows=[r for r in seasonal.verified_rows(dt.date(2026,12,26))
+              if r["source_url"].startswith(seasonal.SBT_PARK_PROGRAMME)]
+        self.assertEqual(len(rows),37)
+        self.assertEqual(len({sync.dedup_key(r) for r in rows}),37)
+        self.assertEqual(len(venue_quality.split_verified(rows)[1]),0)
+        self.assertTrue(all(r["free"] is None and r["price"]=="" for r in rows))
+        counts={d:sum(r["start"].startswith(d) for r in rows) for d in
+                ("2026-12-26","2026-12-27","2026-12-28","2026-12-29","2026-12-30","2027-01-02","2027-01-03")}
+        self.assertEqual(list(counts.values()),[5,7,4,4,4,6,7])
+        today={r["title"]:r["start"] for r in rows if r["start"].startswith("2026-12-26")}
+        self.assertEqual(today["Aníbal el Mago: Regalos con Magia"],"2026-12-26T18:00:00")
+        self.assertEqual(today["Las Fantásticas Aventuras de los Hermanos Grimm"],"2026-12-26T19:00:00")
+        self.assertEqual(today["Pasacalles «Cascanueces»"],"2026-12-26T17:30:00")
+        self.assertTrue(all(r["start"][:10] not in ("2026-12-31","2027-01-01") for r in rows))
+        later=[r for r in seasonal.verified_rows(dt.date(2027,1,3)) if r["source_url"].startswith(seasonal.SBT_PARK_PROGRAMME)]
+        self.assertEqual(len(later),7)
+        self.assertTrue(all(r["start"].startswith("2027-01-03") for r in later))
+
+    def test_sbt_market_final_dates_preserve_import_identity(self):
+        old={"title":"Mercado navideño Navidades del Mundo · Parque Sur",
+             "municipality":"San Bartolomé de Tirajana","start":"2026-12-06","end":"2027-01-04",
+             "source_url":"https://www.maspalomas.com/images/stories/documents/TablonAnuncios/Anuncios/2026/20261105_ANUNCIO_DEFINITIVO_BASES_MERCADO_NAVIDE%C3%91O.PDF",
+             "details":"Calendario preliminar"}
+        corrected=event_copy_quality.normalize_event(old)
+        self.assertEqual((corrected["start"],corrected["end"]),("2026-12-19","2027-01-03"))
+        self.assertTrue(corrected["source_url"].startswith(seasonal.SBT_PARK_PROGRAMME))
+        self.assertEqual(event_copy_quality.normalize_event(corrected),corrected)
+        self.assertEqual(old["start"],"2026-12-06")
+
 if __name__=="__main__":unittest.main()
