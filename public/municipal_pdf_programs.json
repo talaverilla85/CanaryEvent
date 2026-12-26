@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T09:54:34.820423+00:00",
+  "checked_at": "2026-12-26T11:54:05.280123+00:00",
   "year": 2026,
   "scope": [
     "Santa Lucía de Tirajana",
@@ -8,7 +8,6 @@
     "San Bartolomé de Tirajana"
   ],
   "errors": {
-    "Gáldar": "ReadTimeout: HTTPSConnectionPool(host='www.galdar.es', port=443): Read timed out. (read timeout=15)",
     "San Bartolomé de Tirajana": "RuntimeError: Robots policy unavailable for www.maspalomas.com"
   },
   "program_count": 11,
@@ -71,7 +70,7 @@
     },
     {
       "municipality": "Gáldar",
-      "title": "Programa municipal de fiestas",
+      "title": "PROGRAMA-SANTIAGO-2026-paginas-web.pdf",
       "pdf_url": "https://www.galdar.es/wp-content/uploads/2026/06/PROGRAMA-SANTIAGO-2026-paginas-web.pdf",
       "year": 2026,
       "official_index_url": "https://www.galdar.es/fiestas/",

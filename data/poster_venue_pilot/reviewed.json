@@ -2782,7 +2782,7 @@
       "event_date": "2026-11-26",
       "status": "model_error",
       "error_type": "RuntimeError",
-      "retry_on": "2026-12-25"
+      "retry_on": "2026-12-28"
     },
     "https://www.eventosgrancanaria.com/event/E-20261126-0041/belen-solidario-de-hiperdino": {
       "sha256": "263d6cfe2194c494ac8abf406a8417d78cfa8c3e57678adce9eba349b2697797",
@@ -2790,7 +2790,7 @@
       "event_date": "2026-11-26",
       "status": "model_error",
       "error_type": "RuntimeError",
-      "retry_on": "2026-12-25"
+      "retry_on": "2026-12-28"
     },
     "https://www.eventosgrancanaria.com/event/E-20261223-0036/la-urbana-fest-2026-3-edicion": {
       "sha256": "db80107110916ae8bc0e7490516b967426ea4de0ea0f9fe9bab4f8693e035fa0",
@@ -2870,6 +2870,70 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aa722e3013a6268e079a9bf",
       "status": "image_error",
       "error_type": "ValueError",
+      "retry_on": "2026-12-28"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261123-0009/retazos-y-curiosidades-de-la-historia-del-sureste-ingenio-aguimes-1791-1942": {
+      "sha256": "d1292f5b03f3eeeb0ac685b702ad318075e9cd231487447999bff35a1bee8af2",
+      "title": "Retazos y curiosidades de la historia del sureste. Ingenio-Agüimes 1791-1942",
+      "event_date": "2026-11-23",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-28"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270128-0003/en-otra-clave": {
+      "sha256": "95694227f3d5fcb53af9e2e614571af73a9e101bcfe24a0799bdf2f1e283d7f1",
+      "title": "En Otra Clave",
+      "event_date": "2027-01-28",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-28"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270128-0000/el-arte-de-edificarse-taller-de-desarrollo-personal": {
+      "sha256": "4c25c0226581374d0ce4f3a3752570155ffbf490cf62dbf63a25280ae7a8a9a6",
+      "title": "'El arte de edificarse': taller de desarrollo personal",
+      "event_date": "2027-01-28",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-28"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270129-0003/invisible-basada-en-la-novela-de-eloy-moreno": {
+      "event_date": "2027-01-29",
+      "title": "INVISIBLE, basada en la novela de ELOY MORENO",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aa72300013a6268e079a9ce",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-28"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270129-0004/carnaval-de-galdar-el-bosque-encantado": {
+      "sha256": "f521786e499a3e053702d5ba4963669d95a1a4ae61313b65e46ebf66eb95a777",
+      "title": "Carnaval de Gáldar - El Bosque Encantado",
+      "event_date": "2027-01-29",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-28"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270130-0004/invisible-basada-en-la-novela-de-eloy-moreno": {
+      "event_date": "2027-01-30",
+      "title": "INVISIBLE, basada en la novela de ELOY MORENO",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aa72300013a6268e079a9ce",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-28"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261119-0013/el-arte-de-edificarse": {
+      "sha256": "a1d5d7ee3ee85ecbdf4d728851d01b0435a1b2bef1bad395a76011beb9ea6295",
+      "title": "El arte de edificarse",
+      "event_date": "2026-11-19",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-28"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270212-0001/alpipil": {
+      "sha256": "46e0216d7b0bfc56ee0219a9cd01cf4d8b422b5afe9d12b2ccca19bb7ca284f6",
+      "title": "Alpipil",
+      "event_date": "2027-02-12",
+      "status": "model_error",
+      "error_type": "RuntimeError",
       "retry_on": "2026-12-28"
     }
   }

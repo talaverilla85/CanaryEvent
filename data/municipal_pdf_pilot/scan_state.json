@@ -95,5 +95,32 @@
     "read_pages": [],
     "coverage_review": {},
     "scan_finished": false
+  },
+  "6623b214e0f5f221": {
+    "sha": "5b192553bb4d75d4b3630ec35dae0487e3bbee10182354b420eb2a25afd96289",
+    "done_pages": [],
+    "coverage_version": 2,
+    "read_pages": [],
+    "coverage_review": {},
+    "page_failures": {
+      "4": {
+        "attempts": 1,
+        "last_error_type": "RuntimeError",
+        "retry_after": "2026-12-27"
+      },
+      "13": {
+        "attempts": 1,
+        "last_error_type": "RuntimeError",
+        "retry_after": "2026-12-27"
+      },
+      "3": {
+        "attempts": 1,
+        "last_error_type": "RuntimeError",
+        "retry_after": "2026-12-27"
+      }
+    },
+    "scan_finished": false,
+    "complete": false,
+    "checked_at": "2026-12-26"
   }
 }

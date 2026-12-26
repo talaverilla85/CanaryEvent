@@ -937,34 +937,6 @@
       "organizer_url": ""
     },
     {
-      "id": 2031,
-      "title": "CAMPEONATO DE CANARIAS INDIVIDUAL FEDERADO DE TENIS DE MESA 2026",
-      "start": "2026-12-26",
-      "end": null,
-      "municipality": "Arucas",
-      "venue": "Barreto 20A",
-      "category": "deporte",
-      "free": null,
-      "price": "",
-      "details": "Periodo de actividad con varias fechas. Consulta sesiones, horarios y condiciones en la fuente original.",
-      "lat": 28.119,
-      "lng": -15.523,
-      "accuracy": "municipality",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261226-0017/campeonato-de-canarias-individual-federado-de-tenis-de-mesa-2026",
-      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b2209581f545e370d38c13b",
-      "image_alt": "CAMPEONATO DE CANARIAS INDIVIDUAL FEDERADO DE TENIS DE MESA 2026",
-      "image_origin": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "image_status": "official_remote",
-      "organizer_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd09UQT0=",
-      "series_id": 2031,
-      "series_start": "2026-12-26",
-      "series_end": "2026-12-27",
-      "occurrence_date": "2026-12-26",
-      "occurrence_day": 1,
-      "occurrence_count": 2
-    },
-    {
       "id": 2122,
       "title": "Guateque Familiar de Agüimes",
       "start": "2026-12-26",
@@ -1007,6 +979,28 @@
       "image_origin": "",
       "image_status": "not_available",
       "organizer_url": ""
+    },
+    {
+      "id": 2031,
+      "title": "CAMPEONATO DE CANARIAS INDIVIDUAL FEDERADO DE TENIS DE MESA 2026",
+      "start": "2026-12-26T10:00:00",
+      "end": "2026-12-27",
+      "municipality": "Arucas",
+      "venue": "Barreto 20A",
+      "category": "deporte",
+      "free": null,
+      "price": "",
+      "details": "Periodo de actividad con varias fechas. Consulta sesiones, horarios y condiciones en la fuente original.",
+      "lat": 28.113652,
+      "lng": -15.519289,
+      "accuracy": "venue",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261226-0017/campeonato-de-canarias-individual-federado-de-tenis-de-mesa-2026",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b2209581f545e370d38c13b",
+      "image_alt": "CAMPEONATO DE CANARIAS INDIVIDUAL FEDERADO DE TENIS DE MESA 2026",
+      "image_origin": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "image_status": "official_remote",
+      "organizer_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd09UQT0="
     },
     {
       "id": 2100,
@@ -1687,34 +1681,6 @@
       "image_origin": "Circuito de Artes Escénicas GC",
       "image_status": "official_remote",
       "organizer_url": ""
-    },
-    {
-      "id": -203120261227,
-      "title": "CAMPEONATO DE CANARIAS INDIVIDUAL FEDERADO DE TENIS DE MESA 2026",
-      "start": "2026-12-27",
-      "end": null,
-      "municipality": "Arucas",
-      "venue": "Barreto 20A",
-      "category": "deporte",
-      "free": null,
-      "price": "",
-      "details": "Periodo de actividad con varias fechas. Consulta sesiones, horarios y condiciones en la fuente original.",
-      "lat": 28.119,
-      "lng": -15.523,
-      "accuracy": "municipality",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261226-0017/campeonato-de-canarias-individual-federado-de-tenis-de-mesa-2026",
-      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b2209581f545e370d38c13b",
-      "image_alt": "CAMPEONATO DE CANARIAS INDIVIDUAL FEDERADO DE TENIS DE MESA 2026",
-      "image_origin": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "image_status": "official_remote",
-      "organizer_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd09UQT0=",
-      "series_id": 2031,
-      "series_start": "2026-12-26",
-      "series_end": "2026-12-27",
-      "occurrence_date": "2026-12-27",
-      "occurrence_day": 2,
-      "occurrence_count": 2
     },
     {
       "id": -159420261227,
@@ -6238,7 +6204,7 @@
     {
       "id": 423,
       "title": "EN OTRA CLAVE",
-      "start": "2027-01-14",
+      "start": "2027-01-14T20:00:00",
       "end": "2027-01-21",
       "municipality": "Agüimes",
       "venue": "Teatro Cruce de Cultura",
@@ -6246,16 +6212,25 @@
       "free": 0,
       "price": "Desde 10 €",
       "details": "EN OTRA CLAVE Cyrano Producciones ‘En Otra Clave’, el programa de comedia más visto de la Televisión Canaria, llega al Teatro Auditorio Agüimes para ofrecer una experiencia única. Su representación en directo ofrece la oportunidad de vivir las hilarantes historias de sus personajes, acompañadas por las risas del público, la complicidad con el elenco, la música en directo y el ambiente del escenario que hacen que cada función sea irrepetible. Los",
-      "lat": 27.906,
-      "lng": -15.445,
-      "accuracy": "municipality",
+      "lat": 27.876684,
+      "lng": -15.425525,
+      "accuracy": "venue",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270114-0000/en-otra-clave",
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6abcbac3013a6268e07a0f5d",
       "image_alt": "EN OTRA CLAVE",
       "image_origin": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "image_status": "official_remote",
-      "organizer_url": "https://www.tureservaonline.es/es/events/en-otra-clave-4"
+      "organizer_url": "https://www.tureservaonline.es/es/events/en-otra-clave-4",
+      "schema_facts": {
+        "id": 423,
+        "title": "EN OTRA CLAVE",
+        "start": "2027-01-14T20:00:00",
+        "venue": "Teatro Cruce de Cultura",
+        "source_url": "https://www.eventosgrancanaria.com/event/E-20270114-0000/en-otra-clave",
+        "evidence_url": "https://www.eventosgrancanaria.com/event/E-20270114-0000/en-otra-clave",
+        "end": "2027-01-21T20:00:00"
+      }
     },
     {
       "id": 672,
@@ -11958,7 +11933,7 @@
       "organizer_url": "https://www.tureservaonline.es/es/events/fedra-en-los-infiernos"
     }
   ],
-  "generated_at": "2026-12-26T09:55:06+00:00",
+  "generated_at": "2026-12-26T11:54:38+00:00",
   "timezone": "Atlantic/Canary",
-  "verified_sources": 46
+  "verified_sources": 47
 }

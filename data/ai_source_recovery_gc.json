@@ -1,17 +1,29 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-26T09:55:06+00:00",
+  "checked_at": "2026-12-26T11:54:38+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
   "error": "Una o más recuperaciones requieren revisión",
   "api_calls": 1,
-  "estimated_cost_usd": 0.0016394,
+  "estimated_cost_usd": 0.0017098,
   "max_calls": 3,
   "max_cost_usd": 0.05,
   "fetches": 6,
   "model": "gpt-6-luna",
   "sources": [
+    {
+      "source": "Auditorio Alfredo Kraus · programación oficial",
+      "trigger": "Caída de 13 a 3 fichas",
+      "status": "ai_or_validation_error",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0,
+      "url": "https://auditorioalfredokraus.es/evento/concierto-de-ano-nuevo-2027-carmina-burana-joven-orquesta-de-canarias",
+      "official_pdf_links": [],
+      "error_type": "RuntimeError"
+    },
     {
       "source": "Ayuntamiento de Agüimes",
       "trigger": "No verified entries; parser or page may have changed",
@@ -38,20 +50,8 @@
       "official_pdf_links": []
     },
     {
-      "source": "Ayuntamiento de Gáldar · Centro Cultural Guaires",
-      "trigger": "ReadTimeout",
-      "status": "ai_or_validation_error",
-      "recovered": 0,
-      "added": 0,
-      "changed": 0,
-      "rejected": 0,
-      "url": "https://www.galdar.es/event-location/centro-cultural-guaires/",
-      "official_pdf_links": [],
-      "error_type": "RuntimeError"
-    },
-    {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",
-      "trigger": "HTTPSConnectionPool(host='www.galdar.es', port=443): Read timed out. (read timeout=12)",
+      "trigger": "Galdar calendar returned no future structured events",
       "status": "no_readable_text",
       "recovered": 0,
       "added": 0,
@@ -110,7 +110,7 @@
     },
     {
       "source": "Circuito de Artes Escénicas GC",
-      "trigger": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7fd3b2bda510>, 'Connection to arteses",
+      "trigger": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7faa7ddd66f0>, 'Connection to arteses",
       "status": "access_unavailable_no_bypass",
       "recovered": 0,
       "added": 0,
@@ -130,7 +130,7 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "trigger": "RuntimeError; ValueError; ValueError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; ValueError; ValueError; RuntimeError",
+      "trigger": "RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; ValueError; RuntimeError; ValueError; RuntimeError; RuntimeError",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,

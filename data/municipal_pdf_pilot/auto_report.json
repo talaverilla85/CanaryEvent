@@ -1,55 +1,49 @@
 {
-  "checked_at": "2026-12-26T09:54:35.100621+00:00",
+  "checked_at": "2026-12-26T11:54:05.512639+00:00",
   "mode": "api",
   "model": "gpt-6-luna",
   "api_calls": 3,
   "usage_usd": 0.0,
   "documents": [
     {
-      "municipality": "Santa Lucía de Tirajana",
-      "pdf_url": "https://www.santaluciagc.com/wp-content/uploads/2026/11/2026_PRG_Navidad_SantaLucia.pdf",
-      "pdf_sha256": "4deb15454acc8796f93b6d4f4baea3d083b52fbe02a3a104e3cdc37092bb99e6",
-      "pages": 12,
-      "bytes": 7136634,
+      "municipality": "Gáldar",
+      "pdf_url": "https://www.galdar.es/wp-content/uploads/2026/11/Programa-Galdar-Ciudad-Navidad-26-27.pdf",
+      "pdf_sha256": "5b192553bb4d75d4b3630ec35dae0487e3bbee10182354b420eb2a25afd96289",
+      "pages": 16,
+      "bytes": 13214987,
       "inspected": [
         {
-          "page": 3,
-          "native_text_chars": 8251,
+          "page": 5,
+          "native_text_chars": 1521,
           "page_priority": 3,
           "native_coverage": {
-            "timed_lines": 55,
-            "ambiguous_lines": 289
+            "timed_lines": 9,
+            "ambiguous_lines": 9
           },
-          "first_read": "cached",
-          "candidates_for_review": 0,
+          "error_type": "RuntimeError",
+          "error_detail": "OpenAI API HTTP 429: insufficient_quota",
+          "retry_after": "2026-12-27"
+        },
+        {
+          "page": 14,
+          "native_text_chars": 3214,
+          "page_priority": 3,
+          "native_coverage": {
+            "timed_lines": 22,
+            "ambiguous_lines": 22
+          },
           "error_type": "RuntimeError",
           "error_detail": "OpenAI API HTTP 429: insufficient_quota",
           "retry_after": "2026-12-27"
         },
         {
           "page": 4,
-          "native_text_chars": 8251,
+          "native_text_chars": 1415,
           "page_priority": 3,
           "native_coverage": {
-            "timed_lines": 55,
-            "ambiguous_lines": 289
+            "timed_lines": 8,
+            "ambiguous_lines": 8
           },
-          "first_read": "cached",
-          "candidates_for_review": 0,
-          "error_type": "RuntimeError",
-          "error_detail": "OpenAI API HTTP 429: insufficient_quota",
-          "retry_after": "2026-12-27"
-        },
-        {
-          "page": 5,
-          "native_text_chars": 8251,
-          "page_priority": 3,
-          "native_coverage": {
-            "timed_lines": 55,
-            "ambiguous_lines": 289
-          },
-          "first_read": "cached",
-          "candidates_for_review": 0,
           "error_type": "RuntimeError",
           "error_detail": "OpenAI API HTTP 429: insufficient_quota",
           "retry_after": "2026-12-27"
@@ -61,33 +55,21 @@
     {
       "municipality": "Gáldar",
       "pdf_url": "https://www.galdar.es/wp-content/uploads/2026/11/Programa-Galdar-Ciudad-Navidad-26-27.pdf",
-      "error_type": "ReadTimeout",
-      "detail": "HTTPSConnectionPool(host='www.galdar.es', port=443): Read timed out. (read timeout=15)"
-    },
-    {
-      "municipality": "Santa Lucía de Tirajana",
-      "pdf_url": "https://www.santaluciagc.com/wp-content/uploads/2026/11/20261123_PRG_SANTALUCIA_LABRADORES.pdf",
-      "error_type": "PdfTooLargeError",
-      "detail": "PDF exceeds size limit"
-    },
-    {
-      "municipality": "Santa Lucía de Tirajana",
-      "pdf_url": "https://www.santaluciagc.com/wp-content/uploads/2026/11/2026_PRG_Navidad_SantaLucia.pdf",
-      "pdf_page": 3,
-      "error_type": "RuntimeError",
-      "detail": "OpenAI API HTTP 429: insufficient_quota"
-    },
-    {
-      "municipality": "Santa Lucía de Tirajana",
-      "pdf_url": "https://www.santaluciagc.com/wp-content/uploads/2026/11/2026_PRG_Navidad_SantaLucia.pdf",
-      "pdf_page": 4,
-      "error_type": "RuntimeError",
-      "detail": "OpenAI API HTTP 429: insufficient_quota"
-    },
-    {
-      "municipality": "Santa Lucía de Tirajana",
-      "pdf_url": "https://www.santaluciagc.com/wp-content/uploads/2026/11/2026_PRG_Navidad_SantaLucia.pdf",
       "pdf_page": 5,
+      "error_type": "RuntimeError",
+      "detail": "OpenAI API HTTP 429: insufficient_quota"
+    },
+    {
+      "municipality": "Gáldar",
+      "pdf_url": "https://www.galdar.es/wp-content/uploads/2026/11/Programa-Galdar-Ciudad-Navidad-26-27.pdf",
+      "pdf_page": 14,
+      "error_type": "RuntimeError",
+      "detail": "OpenAI API HTTP 429: insufficient_quota"
+    },
+    {
+      "municipality": "Gáldar",
+      "pdf_url": "https://www.galdar.es/wp-content/uploads/2026/11/Programa-Galdar-Ciudad-Navidad-26-27.pdf",
+      "pdf_page": 4,
       "error_type": "RuntimeError",
       "detail": "OpenAI API HTTP 429: insufficient_quota"
     }
