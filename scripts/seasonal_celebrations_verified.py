@@ -85,12 +85,95 @@ THIRD_EXPANSION=(
  ("Cabalgata de Reyes Magos en Tenteniguada","2027-01-05T19:30:00",None,"Valsequillo","Calles de Tenteniguada","familia",VALSEQUILLO_PDF,"Cabalgata por las calles de Tenteniguada a las 19:30 según el programa municipal. Consulta el punto exacto de salida en los avisos del Ayuntamiento."),
  ("Gran Fiesta de Fin de Año en Santa María de Guía","2026-12-31T12:00:00",None,"Santa María de Guía","Plaza Grande","musica",GUIA_PDF,"Despedida del año en Plaza Grande desde las 12:00, con campanadas a las 18:00 según el programa municipal. No consta precio en la información consultada.")
 )
+# Official municipal final programme, published 17 December. Reviewed on 26
+# December from pages 2 (permanent activities) and 3 (individual acts).
+# Publish the upcoming named acts, not a generic poster or fabricated sessions.
+# Morning and evening recurring activity/photocall slots have distinct titles
+# because the stable municipal deduplication key includes title and date.
+SBT_PARK_PROGRAMME="https://www.maspalomas.com/images/stories/documents/EventosFestejos/Navidad/20261217_Programa%20Navidades%20del%20Mundo%202026_ok.pdf"
+SBT_PARK_EVENTS=(
+ ("Navidades del Mundo: actividades familiares de tarde","2026-12-26T17:00:00","2026-12-26T21:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=2",
+  "Sesión de actividades familiares de Navidades del Mundo en el Parque del Sur de Maspalomas, sábado 26 de diciembre, de 17:00 a 21:00. Pintacaras, castillos hinchables, manualidades, Casa de la Navidad, patinaje, tren navideño, puestos del mercado, food trucks y exposición temática. El programa municipal no especifica precios de las actividades ni requisitos de acceso."),
+ ("Photocall infantil de Navidades del Mundo (tarde)","2026-12-26T18:00:00","2026-12-26T20:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=3",
+  "Sesión de fotografías con un personaje infantil en el Parque del Sur de Maspalomas el sábado 26 de diciembre, entre las 18:00 y las 20:00. El programa no identifica al personaje ni señala condiciones de reserva."),
+ ("Pasacalles «Cascanueces»","2026-12-26T17:30:00","2026-12-26T18:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=3",
+  "Desfile familiar «Cascanueces» integrado en las Navidades del Mundo de Maspalomas. Se celebra el sábado 26 de diciembre a partir de las 17:30, en el Parque del Sur; el programa indica que los pasacalles terminan a las 18:00."),
+ ("Aníbal el Mago: Regalos con Magia","2026-12-26T18:00:00",None,"San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=3",
+  "Actuación infantil de magia a cargo de Aníbal. Se celebra el sábado 26 de diciembre a las 18:00 en el Teatrillo de Navidades del Mundo, dentro del Parque del Sur de Maspalomas. La programación oficial no indica hora de finalización ni detalla precio o condiciones de acceso."),
+ ("Las Fantásticas Aventuras de los Hermanos Grimm","2026-12-26T19:00:00",None,"San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=3",
+  "Espectáculo familiar inspirado en los cuentos de los hermanos Grimm. Se celebra el sábado 26 de diciembre a las 19:00 en el Gran Teatro de Navidades del Mundo, dentro del Parque del Sur de Maspalomas. La programación oficial no indica hora de finalización ni detalla precio o condiciones de acceso."),
+ ("Navidades del Mundo: actividades familiares de mañana","2026-12-27T10:00:00","2026-12-27T14:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=2",
+  "Sesión de actividades familiares de Navidades del Mundo en el Parque del Sur de Maspalomas, domingo 27 de diciembre, de 10:00 a 14:00. Pintacaras, castillos hinchables, manualidades, Casa de la Navidad, patinaje, tren navideño, puestos del mercado, food trucks y exposición temática. El programa municipal no especifica precios de las actividades ni requisitos de acceso."),
+ ("Photocall infantil de Navidades del Mundo (mañana)","2026-12-27T12:00:00","2026-12-27T14:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=3",
+  "Sesión de fotografías con un personaje infantil en el Parque del Sur de Maspalomas el domingo 27 de diciembre. El horario oficial es de 12:00 a 14:00; el programa no identifica al personaje ni indica si se necesita reserva."),
+ ("Navidades del Mundo: actividades familiares de tarde","2026-12-27T17:00:00","2026-12-27T21:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=2",
+  "Sesión de actividades familiares de Navidades del Mundo en el Parque del Sur de Maspalomas, domingo 27 de diciembre, de 17:00 a 21:00. Pintacaras, castillos hinchables, manualidades, Casa de la Navidad, patinaje, tren navideño, puestos del mercado, food trucks y exposición temática. El programa municipal no especifica precios de las actividades ni requisitos de acceso."),
+ ("Photocall infantil de Navidades del Mundo (tarde)","2026-12-27T18:00:00","2026-12-27T20:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=3",
+  "Sesión de fotografías con un personaje infantil en el Parque del Sur de Maspalomas el domingo 27 de diciembre, entre las 18:00 y las 20:00. El programa no identifica al personaje ni señala condiciones de reserva."),
+ ("Pasacalles «Navidad de Cuento»","2026-12-27T17:30:00","2026-12-27T18:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=3",
+  "Desfile familiar «Navidad de Cuento» integrado en las Navidades del Mundo de Maspalomas. Se celebra el domingo 27 de diciembre a partir de las 17:30, en el Parque del Sur; el programa indica que los pasacalles terminan a las 18:00."),
+ ("La Urbana","2026-12-27T09:00:00","2026-12-27T18:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","ocio",SBT_PARK_PROGRAMME+"#page=3",
+  "Cita denominada La Urbana en el calendario municipal. Se celebra el domingo 27 de diciembre a las 09:00 en el Gran Teatro de Navidades del Mundo, dentro del Parque del Sur de Maspalomas. La programación oficial indica finalización a las 18:00 ni detalla precio o condiciones de acceso."),
+ ("DJ Tami en Navidad","2026-12-27T18:00:00",None,"San Bartolomé de Tirajana","Parque del Sur, Maspalomas","musica",SBT_PARK_PROGRAMME+"#page=3",
+  "Actuación de DJ Tami dentro de las Navidades del Mundo. Se celebra el domingo 27 de diciembre a las 18:00 en el Teatrillo de Navidades del Mundo, dentro del Parque del Sur de Maspalomas. La programación oficial no indica hora de finalización ni detalla precio o condiciones de acceso."),
+ ("Navidades del Mundo: actividades familiares de tarde","2026-12-28T17:00:00","2026-12-28T21:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=2",
+  "Sesión de actividades familiares de Navidades del Mundo en el Parque del Sur de Maspalomas, lunes 28 de diciembre, de 17:00 a 21:00. Pintacaras, castillos hinchables, manualidades, Casa de la Navidad, patinaje, tren navideño, puestos del mercado, food trucks y exposición temática. El programa municipal no especifica precios de las actividades ni requisitos de acceso."),
+ ("Photocall infantil de Navidades del Mundo (tarde)","2026-12-28T18:00:00","2026-12-28T20:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=3",
+  "Sesión de fotografías con un personaje infantil en el Parque del Sur de Maspalomas el lunes 28 de diciembre, entre las 18:00 y las 20:00. El programa no identifica al personaje ni señala condiciones de reserva."),
+ ("Dos locos por Navidad","2026-12-28T18:00:00",None,"San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=3",
+  "Espectáculo navideño programado en el Teatrillo. Se celebra el lunes 28 de diciembre a las 18:00 en el Teatrillo de Navidades del Mundo, dentro del Parque del Sur de Maspalomas. La programación oficial no indica hora de finalización ni detalla precio o condiciones de acceso."),
+ ("Cine en Navidades del Mundo","2026-12-28T19:00:00",None,"San Bartolomé de Tirajana","Parque del Sur, Maspalomas","cultura",SBT_PARK_PROGRAMME+"#page=3",
+  "Sesión de cine dentro de la programación navideña; el programa no indica la película. Se celebra el lunes 28 de diciembre a las 19:00 en el Gran Teatro de Navidades del Mundo, dentro del Parque del Sur de Maspalomas. La programación oficial no indica hora de finalización ni detalla precio o condiciones de acceso."),
+ ("Navidades del Mundo: actividades familiares de tarde","2026-12-29T17:00:00","2026-12-29T21:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=2",
+  "Sesión de actividades familiares de Navidades del Mundo en el Parque del Sur de Maspalomas, martes 29 de diciembre, de 17:00 a 21:00. Pintacaras, castillos hinchables, manualidades, Casa de la Navidad, patinaje, tren navideño, puestos del mercado, food trucks y exposición temática. El programa municipal no especifica precios de las actividades ni requisitos de acceso."),
+ ("Photocall infantil de Navidades del Mundo (tarde)","2026-12-29T18:00:00","2026-12-29T20:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=3",
+  "Sesión de fotografías con un personaje infantil en el Parque del Sur de Maspalomas el martes 29 de diciembre, entre las 18:00 y las 20:00. El programa no identifica al personaje ni señala condiciones de reserva."),
+ ("Payaso Zapitto","2026-12-29T18:00:00",None,"San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=3",
+  "Actuación del payaso Zapitto. Se celebra el martes 29 de diciembre a las 18:00 en el Teatrillo de Navidades del Mundo, dentro del Parque del Sur de Maspalomas. La programación oficial no indica hora de finalización ni detalla precio o condiciones de acceso."),
+ ("Talent Show III","2026-12-29T19:00:00",None,"San Bartolomé de Tirajana","Parque del Sur, Maspalomas","cultura",SBT_PARK_PROGRAMME+"#page=3",
+  "Tercera edición del Talent Show de la programación. Se celebra el martes 29 de diciembre a las 19:00 en el Gran Teatro de Navidades del Mundo, dentro del Parque del Sur de Maspalomas. La programación oficial no indica hora de finalización ni detalla precio o condiciones de acceso."),
+ ("Navidades del Mundo: actividades familiares de tarde","2026-12-30T17:00:00","2026-12-30T21:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=2",
+  "Sesión de actividades familiares de Navidades del Mundo en el Parque del Sur de Maspalomas, miércoles 30 de diciembre, de 17:00 a 21:00. Pintacaras, castillos hinchables, manualidades, Casa de la Navidad, patinaje, tren navideño, puestos del mercado, food trucks y exposición temática. El programa municipal no especifica precios de las actividades ni requisitos de acceso."),
+ ("Photocall infantil de Navidades del Mundo (tarde)","2026-12-30T18:00:00","2026-12-30T20:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=3",
+  "Sesión de fotografías con un personaje infantil en el Parque del Sur de Maspalomas el miércoles 30 de diciembre, entre las 18:00 y las 20:00. El programa no identifica al personaje ni señala condiciones de reserva."),
+ ("Salagadula Show","2026-12-30T18:00:00",None,"San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=3",
+  "Musical infantil anunciado en la programación. Se celebra el miércoles 30 de diciembre a las 18:00 en el Teatrillo de Navidades del Mundo, dentro del Parque del Sur de Maspalomas. La programación oficial no indica hora de finalización ni detalla precio o condiciones de acceso."),
+ ("Cantilandia Musical","2026-12-30T19:00:00",None,"San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=3",
+  "Espectáculo musical anunciado por la organización. Se celebra el miércoles 30 de diciembre a las 19:00 en el Gran Teatro de Navidades del Mundo, dentro del Parque del Sur de Maspalomas. La programación oficial no indica hora de finalización ni detalla precio o condiciones de acceso."),
+ ("Navidades del Mundo: actividades familiares de tarde","2027-01-02T17:00:00","2027-01-02T21:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=2",
+  "Sesión de actividades familiares de Navidades del Mundo en el Parque del Sur de Maspalomas, sábado 2 de enero, de 17:00 a 21:00. Pintacaras, castillos hinchables, manualidades, Casa de la Navidad, patinaje, tren navideño, puestos del mercado, food trucks y exposición temática. El programa municipal no especifica precios de las actividades ni requisitos de acceso."),
+ ("Photocall infantil de Navidades del Mundo (tarde)","2027-01-02T18:00:00","2027-01-02T20:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=3",
+  "Sesión de fotografías con un personaje infantil en el Parque del Sur de Maspalomas el sábado 2 de enero, entre las 18:00 y las 20:00. El programa no identifica al personaje ni señala condiciones de reserva."),
+ ("Pasacalles «Siguiendo la Estrella de Oriente»","2027-01-02T17:30:00","2027-01-02T18:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=3",
+  "Desfile familiar «Siguiendo la Estrella de Oriente» integrado en las Navidades del Mundo de Maspalomas. Se celebra el sábado 2 de enero a partir de las 17:30, en el Parque del Sur; el programa indica que los pasacalles terminan a las 18:00."),
+ ("Sésamo Street Boys: La Carta de Reyes de Elmo","2027-01-02T18:00:00",None,"San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=3",
+  "Espectáculo infantil con temática de Reyes Magos. Se celebra el sábado 2 de enero a las 18:00 en el Teatrillo de Navidades del Mundo, dentro del Parque del Sur de Maspalomas. La programación oficial no indica hora de finalización ni detalla precio o condiciones de acceso."),
+ ("Tributo a Héroes del Silencio","2027-01-02T20:00:00",None,"San Bartolomé de Tirajana","Parque del Sur, Maspalomas","musica",SBT_PARK_PROGRAMME+"#page=3",
+  "Concierto homenaje al grupo Héroes del Silencio. Se celebra el sábado 2 de enero a las 20:00 en el Gran Teatro de Navidades del Mundo, dentro del Parque del Sur de Maspalomas. La programación oficial no indica hora de finalización ni detalla precio o condiciones de acceso."),
+ ("Tributo a Hombres G","2027-01-02T21:30:00",None,"San Bartolomé de Tirajana","Parque del Sur, Maspalomas","musica",SBT_PARK_PROGRAMME+"#page=3",
+  "Concierto homenaje a Hombres G. Se celebra el sábado 2 de enero a las 21:30 en el Gran Teatro de Navidades del Mundo, dentro del Parque del Sur de Maspalomas. La programación oficial no indica hora de finalización ni detalla precio o condiciones de acceso."),
+ ("Navidades del Mundo: actividades familiares de mañana","2027-01-03T10:00:00","2027-01-03T14:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=2",
+  "Sesión de actividades familiares de Navidades del Mundo en el Parque del Sur de Maspalomas, domingo 3 de enero, de 10:00 a 14:00. Pintacaras, castillos hinchables, manualidades, Casa de la Navidad, patinaje, tren navideño, puestos del mercado, food trucks y exposición temática. El programa municipal no especifica precios de las actividades ni requisitos de acceso."),
+ ("Photocall infantil de Navidades del Mundo (mañana)","2027-01-03T12:00:00","2027-01-03T14:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=3",
+  "Sesión de fotografías con un personaje infantil en el Parque del Sur de Maspalomas el domingo 3 de enero. El horario oficial es de 12:00 a 14:00; el programa no identifica al personaje ni indica si se necesita reserva."),
+ ("Navidades del Mundo: actividades familiares de tarde","2027-01-03T17:00:00","2027-01-03T21:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=2",
+  "Sesión de actividades familiares de Navidades del Mundo en el Parque del Sur de Maspalomas, domingo 3 de enero, de 17:00 a 21:00. Pintacaras, castillos hinchables, manualidades, Casa de la Navidad, patinaje, tren navideño, puestos del mercado, food trucks y exposición temática. El programa municipal no especifica precios de las actividades ni requisitos de acceso."),
+ ("Photocall infantil de Navidades del Mundo (tarde)","2027-01-03T18:00:00","2027-01-03T20:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=3",
+  "Sesión de fotografías con un personaje infantil en el Parque del Sur de Maspalomas el domingo 3 de enero, entre las 18:00 y las 20:00. El programa no identifica al personaje ni señala condiciones de reserva."),
+ ("Pasacalles «Ya llegan los Reyes»","2027-01-03T17:30:00","2027-01-03T18:00:00","San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=3",
+  "Desfile familiar «Ya llegan los Reyes» integrado en las Navidades del Mundo de Maspalomas. Se celebra el domingo 3 de enero a partir de las 17:30, en el Parque del Sur; el programa indica que los pasacalles terminan a las 18:00."),
+ ("El Mundo Mágico de Miriam Santana","2027-01-03T18:00:00",None,"San Bartolomé de Tirajana","Parque del Sur, Maspalomas","familia",SBT_PARK_PROGRAMME+"#page=3",
+  "Espectáculo de Miriam Santana. Se celebra el domingo 3 de enero a las 18:00 en el Teatrillo de Navidades del Mundo, dentro del Parque del Sur de Maspalomas. La programación oficial no indica hora de finalización ni detalla precio o condiciones de acceso."),
+ ("Banda Infantil","2027-01-03T19:00:00",None,"San Bartolomé de Tirajana","Parque del Sur, Maspalomas","musica",SBT_PARK_PROGRAMME+"#page=3",
+  "Actuación de banda infantil que consta en el programa del último día. Se celebra el domingo 3 de enero a las 19:00 en el Gran Teatro de Navidades del Mundo, dentro del Parque del Sur de Maspalomas. La programación oficial no indica hora de finalización ni detalla precio o condiciones de acceso."),
+)
+
 FREE_TITLES={"Guateque Familiar de Agüimes","Nochevieja anticipada en Valsequillo"}
 
 def verified_rows(today):
     if not dt.date(2026,12,12)<=today<=dt.date(2027,1,6):
         return []
-    entries=EVENTS+(EXPANSION_EVENTS if today>=dt.date(2026,12,21) else ())+(SECOND_EXPANSION+THIRD_EXPANSION if today>=dt.date(2026,12,22) else ())
+    entries=EVENTS+(EXPANSION_EVENTS if today>=dt.date(2026,12,21) else ())+(SECOND_EXPANSION+THIRD_EXPANSION if today>=dt.date(2026,12,22) else ())+(SBT_PARK_EVENTS if today>=dt.date(2026,12,26) else ())
     return [dict(title=title,start=start,end=end,municipality=muni,venue=venue,
                  category=cat,source_name=("Nublo TV · programación municipal reproducida" if url==SAN_MATEO_MEDIA else "Ayuntamiento de "+muni+" · programación de Navidad"),
                  source_url=url,organizer_url=("" if url==SAN_MATEO_MEDIA else url),details=details,
