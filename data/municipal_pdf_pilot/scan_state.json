@@ -72,9 +72,28 @@
         "attempts": 3,
         "last_error_type": "RuntimeError",
         "retry_after": "2026-12-29"
+      },
+      "2": {
+        "attempts": 1,
+        "last_error_type": "RuntimeError",
+        "retry_after": "2026-12-27"
+      },
+      "3": {
+        "attempts": 1,
+        "last_error_type": "RuntimeError",
+        "retry_after": "2026-12-27"
+      },
+      "4": {
+        "attempts": 1,
+        "last_error_type": "RuntimeError",
+        "retry_after": "2026-12-27"
       }
     },
     "complete": false,
-    "checked_at": "2026-12-26"
+    "checked_at": "2026-12-26",
+    "coverage_version": 2,
+    "read_pages": [],
+    "coverage_review": {},
+    "scan_finished": false
   }
 }

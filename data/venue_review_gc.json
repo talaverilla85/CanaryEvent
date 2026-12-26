@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T09:35:52+00:00",
+  "updated_at": "2026-12-26T09:55:06+00:00",
   "not_published": 98,
   "note": "Actividades sin recinto verificado: guardadas en SQLite para revisar el organizador; no se publican como planes completos.",
   "events": [
@@ -448,18 +448,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1784,
-      "title": "Visita al Parque Sur de Maspalomas · San Bartolomé de Tirajana",
-      "start": "2026-12-26",
-      "end": null,
-      "municipality": "Ingenio",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261226-0012/visita-al-parque-sur-de-maspalomas-san-bartolome-de-tirajana",
-      "organizer_url": "https://ingenio.es/events/visita-al-parque-sur-de-maspalomas-%c2%b7-san-bartolome-de-tirajana/",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 2030,
       "title": "Fiestas de la Navidad",
       "start": "2026-12-26",
@@ -469,6 +457,18 @@
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261226-0015/fiestas-de-la-navidad",
       "organizer_url": "https://agaete.es/evento/fiestas-de-la-navidad-9",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 1784,
+      "title": "Visita al Parque Sur de Maspalomas · San Bartolomé de Tirajana",
+      "start": "2026-12-26T00:00:00",
+      "end": null,
+      "municipality": "Ingenio",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261226-0012/visita-al-parque-sur-de-maspalomas-san-bartolome-de-tirajana",
+      "organizer_url": "https://ingenio.es/events/visita-al-parque-sur-de-maspalomas-%c2%b7-san-bartolome-de-tirajana/",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {

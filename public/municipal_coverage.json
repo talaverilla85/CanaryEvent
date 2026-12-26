@@ -248,8 +248,8 @@
       "original_connector_state": "conector_parcial_articulos_verificados",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial_articulos_contrastados",
-      "catalog_cards_total": 54,
-      "municipal_cards_total": 45,
+      "catalog_cards_total": 55,
+      "municipal_cards_total": 46,
       "other_sources_cards_total": 9,
       "source_health": [],
       "full_coverage_claim": false

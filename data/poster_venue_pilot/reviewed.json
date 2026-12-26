@@ -781,7 +781,7 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b0f944b1f545e370d386b36",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-25"
+      "retry_on": "2026-12-28"
     },
     "https://www.eventosgrancanaria.com/event/E-20261204-0042/concierto-versiones": {
       "sha256": "f77b1566fc8e2058ca9ab7b7a324005821efac18b7921e9cddf991addf337dc4",
@@ -2678,7 +2678,7 @@
       "event_date": "2026-12-05",
       "status": "model_error",
       "error_type": "RuntimeError",
-      "retry_on": "2026-12-25"
+      "retry_on": "2026-12-28"
     },
     "https://www.eventosgrancanaria.com/event/E-20261204-0081/la-plaza-de-navidad-de-los-barrios-de-teror": {
       "sha256": "0bb63f94166cce3d2c062b8b07b09b919143a408b8959d0c90d328c1bf8de274",
@@ -2686,7 +2686,7 @@
       "event_date": "2026-12-04",
       "status": "model_error",
       "error_type": "RuntimeError",
-      "retry_on": "2026-12-25"
+      "retry_on": "2026-12-28"
     },
     "https://www.eventosgrancanaria.com/event/E-20270111-0000/microcredencial-en-navegando-entre-datos-noticias-falsas-desinformacion-e-ia": {
       "sha256": "c6aa11870b70f47692acbfca66aad271248185e8e72269eb71a39eaffff7fe99",
@@ -2702,7 +2702,7 @@
       "event_date": "2026-12-02",
       "status": "model_error",
       "error_type": "RuntimeError",
-      "retry_on": "2026-12-25"
+      "retry_on": "2026-12-28"
     },
     "https://www.eventosgrancanaria.com/event/E-20270113-0003/la-pantalla-inversa-un-poeta": {
       "sha256": "87eb327ead80e355e07edde7972e157b0ce85d9a33071dafe60c86432f83bc11",
@@ -2758,7 +2758,7 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aa722c6013a6268e079a9b0",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-25"
+      "retry_on": "2026-12-28"
     },
     "https://www.eventosgrancanaria.com/event/E-20261127-0034/ahora-los-suegros-son-ellos": {
       "sha256": "30ed0fc598d9363fa11433167ab34ab87efb0f03363cdba316b4385bdc21faed",
@@ -2774,7 +2774,7 @@
       "event_date": "2026-11-27",
       "status": "model_error",
       "error_type": "RuntimeError",
-      "retry_on": "2026-12-25"
+      "retry_on": "2026-12-28"
     },
     "https://www.eventosgrancanaria.com/event/E-20261126-0023/club-de-lectura-de-fantasia-y-ciencia-ficcion": {
       "sha256": "77e056c32a9d8d627c892fbfacd18daa210cdbaa2d370fd712364656d4f32a1d",
@@ -2846,7 +2846,7 @@
       "event_date": "2027-01-20",
       "status": "model_error",
       "error_type": "RuntimeError",
-      "retry_on": "2026-12-26"
+      "retry_on": "2026-12-28"
     },
     "https://www.eventosgrancanaria.com/event/E-20270122-0005/disparate-omayra-cazorla": {
       "sha256": "7594b0ee652e205389fb8c5c469693de1798751a8016723780d893b6c1baaa65",
@@ -2854,7 +2854,7 @@
       "event_date": "2027-01-22",
       "status": "model_error",
       "error_type": "RuntimeError",
-      "retry_on": "2026-12-26"
+      "retry_on": "2026-12-28"
     },
     "https://www.eventosgrancanaria.com/event/E-20270122-0004/fronteras-de-henry-naylor": {
       "event_date": "2027-01-22",
@@ -2862,7 +2862,7 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aa722e3013a6268e079a9bf",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-26"
+      "retry_on": "2026-12-28"
     },
     "https://www.eventosgrancanaria.com/event/E-20270123-0004/fronteras-de-henry-naylor": {
       "event_date": "2027-01-23",
@@ -2870,7 +2870,7 @@
       "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aa722e3013a6268e079a9bf",
       "status": "image_error",
       "error_type": "ValueError",
-      "retry_on": "2026-12-26"
+      "retry_on": "2026-12-28"
     }
   }
 }

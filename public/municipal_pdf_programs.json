@@ -1,19 +1,23 @@
 {
-  "checked_at": "2026-12-26T09:34:56.904664+00:00",
+  "checked_at": "2026-12-26T09:54:34.820423+00:00",
   "year": 2026,
   "scope": [
     "Santa Lucía de Tirajana",
     "Agüimes",
-    "Gáldar"
+    "Gáldar",
+    "San Bartolomé de Tirajana"
   ],
-  "errors": {},
-  "program_count": 10,
+  "errors": {
+    "Gáldar": "ReadTimeout: HTTPSConnectionPool(host='www.galdar.es', port=443): Read timed out. (read timeout=15)",
+    "San Bartolomé de Tirajana": "RuntimeError: Robots policy unavailable for www.maspalomas.com"
+  },
+  "program_count": 11,
   "events_imported": 0,
   "note": "Official PDF inventory only. Unverified acts never enter the public calendar.",
   "programs": [
     {
       "municipality": "Agüimes",
-      "title": "Programa municipal de fiestas",
+      "title": "AF_PROGRAMA-A5_-FIESTAS-DE-SAN-JOSE-OBRERO-2026_DIGITAL.pdf",
       "pdf_url": "https://aguimes.es/wp-content/uploads/2026/04/AF_PROGRAMA-A5_-FIESTAS-DE-SAN-JOSE-OBRERO-2026_DIGITAL.pdf",
       "year": 2026,
       "official_index_url": "https://aguimes.es/festejos/",
@@ -23,7 +27,7 @@
     },
     {
       "municipality": "Agüimes",
-      "title": "Programa municipal de fiestas",
+      "title": "AF_PROGRAMA-FIESTAS-DEL-PINO-2026.pdf",
       "pdf_url": "https://aguimes.es/wp-content/uploads/2026/08/AF_PROGRAMA-FIESTAS-DEL-PINO-2026.pdf",
       "year": 2026,
       "official_index_url": "https://aguimes.es/festejos/",
@@ -45,7 +49,7 @@
     },
     {
       "municipality": "Agüimes",
-      "title": "Programa municipal de fiestas",
+      "title": "AF_PROGRAMA-FIESTAS-DE-LA-MILAGROSA-2026_DIGITAL.pdf",
       "pdf_url": "https://aguimes.es/wp-content/uploads/2026/11/AF_PROGRAMA-FIESTAS-DE-LA-MILAGROSA-2026_DIGITAL.pdf",
       "year": 2026,
       "official_index_url": "https://aguimes.es/festejos/",
@@ -84,6 +88,18 @@
       "discovery": "official_christmas_pdf_link_2026",
       "event_date_verified": false,
       "first_seen_at": "2026-12-12T22:45:33.355947+00:00"
+    },
+    {
+      "municipality": "San Bartolomé de Tirajana",
+      "title": "Navidades del Mundo 2026–2027",
+      "pdf_url": "https://www.maspalomas.com/images/stories/documents/EventosFestejos/Navidad/20261217_Programa%20Navidades%20del%20Mundo%202026_ok.pdf",
+      "year": 2026,
+      "official_index_url": "https://www.maspalomas.com/navidad",
+      "discovery": "official_christmas_pdf_link_2026",
+      "event_date_verified": false,
+      "first_seen_at": "2026-12-26T09:54:34.820423+00:00",
+      "program_end_hint": "2027-01-03",
+      "program_end_evidence_url": "https://www.maspalomas.com/images/stories/documents/EventosFestejos/Navidad/20261217_Programa%20Navidades%20del%20Mundo%202026_ok.pdf"
     },
     {
       "municipality": "Santa Lucía de Tirajana",

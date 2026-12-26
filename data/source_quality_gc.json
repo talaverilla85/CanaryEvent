@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-26T09:35:52+00:00",
+  "checked_at": "2026-12-26T09:55:06+00:00",
   "quality_counts": {
-    "publicados": 517,
+    "publicados": 518,
     "recintos_sin_verificar": 98,
     "programas_y_fichas_por_revisar": 5,
-    "precios_sin_confirmar": 404,
-    "distancia_a_centro_municipal": 398,
+    "precios_sin_confirmar": 405,
+    "distancia_a_centro_municipal": 397,
     "fuentes_con_error": 13,
-    "duplicados_potenciales": 11
+    "duplicados_potenciales": 12
   },
   "sources": [
     {
@@ -48,7 +48,7 @@
       "precio_sin_confirmar": 8,
       "distancia_al_centro_municipal": 8,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7f1de7cd8320>, 'Connection to arteses"
+      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7fd3b2bda510>, 'Connection to arteses"
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
@@ -476,7 +476,7 @@
       "publicados": 159,
       "recinto_sin_verificar": 95,
       "precio_sin_confirmar": 144,
-      "distancia_al_centro_municipal": 122,
+      "distancia_al_centro_municipal": 120,
       "fichas_leidas_en_esta_ejecucion": 0,
       "error": "Too few events in official sitemap; source format may have changed"
     },
@@ -547,8 +547,8 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 9,
-      "error": "RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; ValueError"
+      "fichas_leidas_en_esta_ejecucion": 6,
+      "error": "RuntimeError; ValueError; ValueError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; ValueError; ValueError; RuntimeError"
     },
     {
       "source": "IA · recuperación de extractores oficiales",
@@ -567,7 +567,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 18,
+      "fichas_leidas_en_esta_ejecucion": 23,
       "error": ""
     },
     {
@@ -597,7 +597,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 16,
+      "fichas_leidas_en_esta_ejecucion": 21,
       "error": ""
     }
   ],
@@ -608,7 +608,7 @@
     },
     {
       "source": "Circuito de Artes Escénicas GC",
-      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7f1de7cd8320>, 'Connection to arteses"
+      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7fd3b2bda510>, 'Connection to arteses"
     },
     {
       "source": "Centro Comercial Alisios · Programación oficial",
@@ -644,7 +644,7 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "error": "RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; ValueError"
+      "error": "RuntimeError; ValueError; ValueError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; ValueError; ValueError; RuntimeError"
     },
     {
       "source": "IA · recuperación de extractores oficiales",

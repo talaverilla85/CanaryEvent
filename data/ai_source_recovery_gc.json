@@ -1,6 +1,6 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-26T09:35:52+00:00",
+  "checked_at": "2026-12-26T09:55:06+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
@@ -110,7 +110,7 @@
     },
     {
       "source": "Circuito de Artes Escénicas GC",
-      "trigger": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7f1de7cd8320>, 'Connection to arteses",
+      "trigger": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7fd3b2bda510>, 'Connection to arteses",
       "status": "access_unavailable_no_bypass",
       "recovered": 0,
       "added": 0,
@@ -130,7 +130,7 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "trigger": "RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; ValueError",
+      "trigger": "RuntimeError; ValueError; ValueError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; ValueError; ValueError; RuntimeError",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,
