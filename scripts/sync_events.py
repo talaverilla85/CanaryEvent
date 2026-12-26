@@ -503,7 +503,10 @@ def dedup_key(e):
         if norm(title).startswith(prefix+"-"):
             title=title[len(prefix):].lstrip(" :-")
             break
-    return hashlib.sha256((norm(title)+"|"+e["start"][:10]+"|"+norm(e["municipality"])).encode()).hexdigest()[:32]
+    identity=norm(title)+"|"+e["start"][:10]+"|"+norm(e["municipality"])
+    if e.get("_verified_pdf_distinct_session"):
+        identity+="|"+e["start"][11:16]+"|"+norm(e.get("venue") or "")
+    return hashlib.sha256(identity.encode()).hexdigest()[:32]
 
 def upsert(conn,e):
     key=dedup_key(e)
@@ -961,10 +964,8 @@ def run():
                 indexed=json.loads(multi_index.read_text(encoding="utf8"))
                 programs={(d["pdf_url"],d["municipality"]):d
                           for d in indexed.get("programs",[])
-                          if d.get("municipality") in municipal_pdf_sources.SOURCES
-                          and d.get("year")==TODAY.year
-                          and municipal_pdf_sources.verified_pdf(
-                              d.get("pdf_url",""),d["municipality"],TODAY.year)}
+                          if municipal_pdf_sources.active_program(d,TODAY)
+                          and not municipal_pdf_sources.already_reviewed(d.get("pdf_url",""),TODAY)}
                 approved_path=multi_dir/"verified_events.json"
                 verified_rows=json.loads(approved_path.read_text(encoding="utf8")) if approved_path.exists() else []
                 if not isinstance(verified_rows,list):
@@ -975,23 +976,42 @@ def run():
                 cache=json.loads(cache_path.read_text(encoding="utf8")) if cache_path.exists() else {}
                 verified_keys=set()
                 seen=set()
-                for item in verified_rows:
+                for item in sorted(verified_rows,key=lambda r:(r.get("date",""),r.get("time") or "",r.get("id",""))):
                     municipality=item.get("municipality")
                     url=item.get("pdf_url")
                     if (url,municipality) not in programs or municipality not in PLACES:
                         continue
-                    if not telde_pdf_integrity.trusted(
+                    if not (telde_pdf_integrity.trusted(
                             item,{url},scan_state,cache,TODAY,
-                            municipal_pdf_auto.vision.MODEL,municipal_pdf_auto.VERSION):
+                            municipal_pdf_auto.vision.MODEL,municipal_pdf_auto.VERSION)
+                            or municipal_pdf_auto.trusted_native(item,programs[(url,municipality)],scan_state,cache,TODAY)):
                         continue
                     entry=telde_pdf_verified.approved_to_event(item)
                     dedup=dedup_key(entry)
+                    # Respect existing IDs and exact duplicates, but preserve a
+                    # second verified performance at a genuinely different hour.
+                    primary=conn.execute("SELECT start,venue FROM events WHERE dedup_key=?",(dedup,)).fetchone()
+                    # Only split if this same official PDF verifies both slots;
+                    # conflicting hours from different sources are not proof.
+                    if (primary and primary["start"][:16]!=entry["start"][:16] and any(
+                        other.get("pdf_url")==url and other.get("date")==item.get("date")
+                        and norm(other.get("title",""))==norm(item.get("title",""))
+                        and norm(other.get("venue",""))==norm(item.get("venue",""))
+                        and other.get("time")==primary["start"][11:16]
+                        and (telde_pdf_integrity.trusted(other,{url},scan_state,cache,TODAY,
+                            municipal_pdf_auto.vision.MODEL,municipal_pdf_auto.VERSION)
+                            or municipal_pdf_auto.trusted_native(other,programs[(url,municipality)],scan_state,cache,TODAY))
+                        for other in verified_rows)):
+                        entry["_verified_pdf_distinct_session"]=True
+                        dedup=dedup_key(entry)
                     if dedup in seen:
                         continue
                     seen.add(dedup)
-                    existing=conn.execute("SELECT source_name FROM events WHERE dedup_key=?",
+                    existing=conn.execute("SELECT source_name,source_url FROM events WHERE dedup_key=?",
                                           (dedup,)).fetchone()
-                    if existing and existing["source_name"]!=entry["source_name"]:
+                    own_prefix="Ayuntamiento de "+municipality+" · programas PDF verificados "
+                    if (existing and existing["source_name"]!=entry["source_name"] and not (
+                            existing["source_name"].startswith(own_prefix) and existing["source_url"]==url)):
                         multi_duplicates+=1
                         continue
                     verified_keys.add((entry["title"],entry["start"],entry["source_url"]))
@@ -1000,9 +1020,9 @@ def run():
                     multi_added+=int(action=="added")
                     multi_changed+=int(action=="changed")
                 for municipality in municipal_pdf_sources.SOURCES:
-                    src="Ayuntamiento de "+municipality+" · programas PDF verificados (doble lectura IA)"
-                    rows=conn.execute("SELECT id,title,start,source_url FROM events WHERE source_name=?",
-                                      (src,)).fetchall()
+                    src="Ayuntamiento de "+municipality+" · programas PDF verificados "
+                    rows=conn.execute("SELECT id,title,start,source_url FROM events WHERE source_name IN (?,?)",
+                                      (src+"(doble lectura IA)",src+"(texto oficial)")).fetchall()
                     stale=[(r["id"],) for r in rows
                            if (r["title"],r["start"],r["source_url"]) not in verified_keys]
                     if stale:
