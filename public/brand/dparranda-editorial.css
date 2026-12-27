@@ -896,6 +896,7 @@ body::before{height:5px;position:fixed;z-index:40}
 .event-card-open{position:absolute;inset:0;z-index:2;display:block;width:100%;height:100%;
  border:0;padding:0;margin:0;background:transparent;cursor:pointer}
 .event-card-open:focus-visible{outline:3px solid #067B91;outline-offset:-3px;border-radius:12px}
+.event-card:has(.event-card-open:focus-visible){outline:3px solid #067B91;outline-offset:2px}
 .event-card .card-share-btn,.event-card .fav-btn{z-index:5}
 
 /* Accessibility audit, mobile 2026-11-09: match the actual computed selectors.
