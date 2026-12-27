@@ -4,48 +4,49 @@
   "no_auto_publication": true,
   "inspected": [
     {
-      "municipality": "Agaete",
+      "municipality": "San Bartolomé de Tirajana",
+      "outcome": "ok",
+      "links": 0
+    },
+    {
+      "municipality": "Santa Lucía de Tirajana",
       "outcome": "needs_review",
       "error_type": "ConnectTimeout",
       "links": 0
     },
     {
-      "municipality": "Artenara",
-      "outcome": "ok",
-      "links": 0
-    },
-    {
-      "municipality": "Firgas",
-      "outcome": "ok",
-      "links": 0
-    },
-    {
-      "municipality": "Gáldar",
-      "outcome": "ok",
-      "links": 7
-    },
-    {
-      "municipality": "La Aldea de San Nicolás",
+      "municipality": "Santa María de Guía",
       "outcome": "needs_review",
       "error_type": "ConnectTimeout",
       "links": 0
     },
     {
-      "municipality": "Las Palmas de Gran Canaria",
+      "municipality": "Telde",
       "outcome": "needs_review",
-      "error_type": "RuntimeError",
+      "error_type": "ConnectTimeout",
       "links": 0
     },
     {
-      "municipality": "Mogán",
+      "municipality": "Teror",
       "outcome": "needs_review",
-      "error_type": "RuntimeError",
+      "error_type": "ConnectTimeout",
       "links": 0
     },
     {
-      "municipality": "Moya",
+      "municipality": "Valleseco",
       "outcome": "needs_review",
-      "error_type": "PermissionError",
+      "error_type": "ConnectTimeout",
+      "links": 0
+    },
+    {
+      "municipality": "Valsequillo",
+      "outcome": "ok",
+      "links": 0
+    },
+    {
+      "municipality": "Vega de San Mateo",
+      "outcome": "needs_review",
+      "error_type": "ConnectTimeout",
       "links": 0
     }
   ],
@@ -83,36 +84,36 @@
       "outcome": "needs_review"
     },
     "San Bartolomé de Tirajana": {
-      "checked_on": "2026-12-26",
+      "checked_on": "2026-12-27",
       "outcome": "ok"
     },
     "Santa Lucía de Tirajana": {
-      "checked_on": "2026-12-26",
-      "outcome": "ok"
+      "checked_on": "2026-12-27",
+      "outcome": "needs_review"
     },
     "Santa María de Guía": {
-      "checked_on": "2026-12-26",
+      "checked_on": "2026-12-27",
       "outcome": "needs_review"
     },
     "Telde": {
-      "checked_on": "2026-12-26",
-      "outcome": "ok"
+      "checked_on": "2026-12-27",
+      "outcome": "needs_review"
     },
     "Teror": {
-      "checked_on": "2026-12-26",
+      "checked_on": "2026-12-27",
       "outcome": "needs_review"
     },
     "Valleseco": {
-      "checked_on": "2026-12-26",
-      "outcome": "ok"
-    },
-    "Valsequillo": {
-      "checked_on": "2026-12-26",
+      "checked_on": "2026-12-27",
       "outcome": "needs_review"
     },
-    "Vega de San Mateo": {
-      "checked_on": "2026-12-26",
+    "Valsequillo": {
+      "checked_on": "2026-12-27",
       "outcome": "ok"
+    },
+    "Vega de San Mateo": {
+      "checked_on": "2026-12-27",
+      "outcome": "needs_review"
     }
   },
   "candidate_count": 111,

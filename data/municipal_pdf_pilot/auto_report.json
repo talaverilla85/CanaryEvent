@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T12:00:57.369678+00:00",
+  "checked_at": "2026-12-27T16:38:51.422082+00:00",
   "mode": "api",
   "model": "gpt-6-luna",
   "api_calls": 3,
@@ -13,40 +13,40 @@
       "bytes": 13214987,
       "inspected": [
         {
-          "page": 5,
-          "native_text_chars": 1521,
-          "page_priority": 3,
+          "page": 3,
+          "native_text_chars": 3088,
+          "page_priority": 2,
+          "native_coverage": {
+            "timed_lines": 0,
+            "ambiguous_lines": 0
+          },
+          "error_type": "RuntimeError",
+          "error_detail": "OpenAI API HTTP 429: insufficient_quota",
+          "retry_after": "2026-12-28"
+        },
+        {
+          "page": 7,
+          "native_text_chars": 1544,
+          "page_priority": 1,
           "native_coverage": {
             "timed_lines": 9,
             "ambiguous_lines": 9
           },
           "error_type": "RuntimeError",
           "error_detail": "OpenAI API HTTP 429: insufficient_quota",
-          "retry_after": "2026-12-29"
+          "retry_after": "2026-12-28"
         },
         {
-          "page": 14,
-          "native_text_chars": 3214,
-          "page_priority": 3,
+          "page": 8,
+          "native_text_chars": 839,
+          "page_priority": 1,
           "native_coverage": {
-            "timed_lines": 22,
-            "ambiguous_lines": 22
+            "timed_lines": 6,
+            "ambiguous_lines": 6
           },
           "error_type": "RuntimeError",
           "error_detail": "OpenAI API HTTP 429: insufficient_quota",
-          "retry_after": "2026-12-29"
-        },
-        {
-          "page": 4,
-          "native_text_chars": 1415,
-          "page_priority": 3,
-          "native_coverage": {
-            "timed_lines": 8,
-            "ambiguous_lines": 8
-          },
-          "error_type": "RuntimeError",
-          "error_detail": "OpenAI API HTTP 429: insufficient_quota",
-          "retry_after": "2026-12-29"
+          "retry_after": "2026-12-28"
         }
       ]
     }
@@ -55,21 +55,21 @@
     {
       "municipality": "Gáldar",
       "pdf_url": "https://www.galdar.es/wp-content/uploads/2026/11/Programa-Galdar-Ciudad-Navidad-26-27.pdf",
-      "pdf_page": 5,
+      "pdf_page": 3,
       "error_type": "RuntimeError",
       "detail": "OpenAI API HTTP 429: insufficient_quota"
     },
     {
       "municipality": "Gáldar",
       "pdf_url": "https://www.galdar.es/wp-content/uploads/2026/11/Programa-Galdar-Ciudad-Navidad-26-27.pdf",
-      "pdf_page": 14,
+      "pdf_page": 7,
       "error_type": "RuntimeError",
       "detail": "OpenAI API HTTP 429: insufficient_quota"
     },
     {
       "municipality": "Gáldar",
       "pdf_url": "https://www.galdar.es/wp-content/uploads/2026/11/Programa-Galdar-Ciudad-Navidad-26-27.pdf",
-      "pdf_page": 4,
+      "pdf_page": 8,
       "error_type": "RuntimeError",
       "detail": "OpenAI API HTTP 429: insufficient_quota"
     }

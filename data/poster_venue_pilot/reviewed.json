@@ -2935,6 +2935,86 @@
       "status": "model_error",
       "error_type": "RuntimeError",
       "retry_on": "2026-12-28"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270213-0001/festival-garbeo-a-lo-cubano": {
+      "sha256": "607d53cab2c014c69b8f05795e9576f0f31d521cfab12fca147764fa54b341b7",
+      "title": "Festival Garbeo a lo Cubano",
+      "event_date": "2027-02-13",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-29"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20261029-0022/en-bici-sin-edad": {
+      "sha256": "f562d4353ac509fbe5615677c6ab805b3c334491e947cd2ac148e39a2f1e8035",
+      "title": "En Bici sin Edad",
+      "event_date": "2026-10-29",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-29"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270306-0001/feria-europea-del-queso": {
+      "event_date": "2027-03-06",
+      "title": "Feria Europea del Queso",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6984732609e3917fd2aca433",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-29"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270312-0002/residencias-sit6-masdanza-richard-mascherin": {
+      "sha256": "a58e760aaf316397ccbac3bac530ecfc5b1a217217dddda4782b3ad92d3f19fe",
+      "title": "RESIDENCIAS SIT6 - MASDANZA: RICHARD MASCHERIN",
+      "event_date": "2027-03-12",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-29"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270313-0001/residencias-sit6-masdanza-richard-mascherin": {
+      "sha256": "a58e760aaf316397ccbac3bac530ecfc5b1a217217dddda4782b3ad92d3f19fe",
+      "title": "RESIDENCIAS SIT6 - MASDANZA: RICHARD MASCHERIN",
+      "event_date": "2027-03-13",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-29"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270319-0001/grupo-antigona-de-la-once-aqui-seguimos": {
+      "sha256": "aefe4bf7320d7a15b7ad4bdb7f4a38be183554be6ad1ae4a4cc05f91ce5da4f7",
+      "title": "Grupo ANTÍGONA de la ONCE - AQUÍ SEGUIMOS",
+      "event_date": "2027-03-19",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-29"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270320-0000/grupo-antigona-de-la-once-aqui-seguimos": {
+      "sha256": "aefe4bf7320d7a15b7ad4bdb7f4a38be183554be6ad1ae4a4cc05f91ce5da4f7",
+      "title": "Grupo ANTÍGONA de la ONCE - AQUÍ SEGUIMOS",
+      "event_date": "2027-03-20",
+      "status": "model_error",
+      "error_type": "RuntimeError",
+      "retry_on": "2026-12-29"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270327-0001/semana-santa-2027": {
+      "event_date": "2027-03-27",
+      "title": "Semana Santa 2027",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1bda1c1f545e370d38b34a",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-29"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270327-0002/bresh-maspalomas-vive-fest": {
+      "event_date": "2027-03-27",
+      "title": "BRESH - Maspalomas Vive Fest",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b1bda1c1f545e370d38b34a",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-29"
+    },
+    "https://www.eventosgrancanaria.com/event/E-20270402-0002/monopol-music-culture-festival": {
+      "event_date": "2027-04-02",
+      "title": "MONOPOL — Music & Culture Festival",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6b12d5ca1f545e370d388184",
+      "status": "image_error",
+      "error_type": "ValueError",
+      "retry_on": "2026-12-29"
     }
   }
 }

@@ -22,7 +22,7 @@
         {
           "source": "Municipio · descubrimiento oficial · Agaete",
           "found": 0,
-          "error": "HTTPSConnectionPool(host='www.agaete.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agaete.es', port=443) at 0x7fe43c083a70>, 'Connection to www.agaete.es timed out. (connect timeo"
+          "error": "HTTPSConnectionPool(host='www.agaete.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agaete.es', port=443) at 0x7f39ccd930b0>, 'Connection to www.agaete.es timed out. (connect timeo"
         }
       ],
       "full_coverage_claim": false
@@ -41,7 +41,7 @@
         {
           "source": "Ayuntamiento de Agüimes",
           "found": 0,
-          "error": "HTTPSConnectionPool(host='eventos.aguimes.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='eventos.aguimes.es', port=443) at 0x7fe43ccf5c40>, 'Connection to eventos.aguimes.es timed out. (connect timeout=12)'))"
+          "error": "HTTPSConnectionPool(host='eventos.aguimes.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='eventos.aguimes.es', port=443) at 0x7f39cd6fd9d0>, 'Connection to eventos.aguimes.es timed out. (connect timeout=12)'))"
         },
         {
           "source": "Ayuntamiento de Agüimes · programación de teatros",
@@ -156,7 +156,7 @@
         {
           "source": "Ayuntamiento de Ingenio",
           "found": 0,
-          "error": "HTTPSConnectionPool(host='ingenio.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ingenio.es', port=443) at 0x7fe43cccdbb0>, 'Connection to ingenio.es timed out. (connect timeout=12)'))"
+          "error": "HTTPSConnectionPool(host='ingenio.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ingenio.es', port=443) at 0x7f39cd6d7fe0>, 'Connection to ingenio.es timed out. (connect timeout=12)'))"
         },
         {
           "source": "Juventud de Ingenio · programa de otoño desglosado",
@@ -300,7 +300,7 @@
         {
           "source": "Municipio · descubrimiento oficial · Santa María de Guía",
           "found": 0,
-          "error": "HTTPSConnectionPool(host='santamariadeguia.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='santamariadeguia.es', port=443) at 0x7fe43bf4c110>, 'Connection to santamariadeguia.es timed o"
+          "error": "HTTPSConnectionPool(host='santamariadeguia.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='santamariadeguia.es', port=443) at 0x7f39ccd92000>, 'Connection to santamariadeguia.es timed o"
         }
       ],
       "full_coverage_claim": false
@@ -319,7 +319,7 @@
         {
           "source": "Ayuntamiento de Tejeda · agenda oficial",
           "found": 0,
-          "error": "HTTPSConnectionPool(host='tejeda.eu', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='tejeda.eu', port=443) at 0x7fe43c082660>, 'Connection to tejeda.eu timed out. (connect timeout=12)'))"
+          "error": "HTTPSConnectionPool(host='tejeda.eu', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='tejeda.eu', port=443) at 0x7f39cc8c7860>, 'Connection to tejeda.eu timed out. (connect timeout=12)'))"
         }
       ],
       "full_coverage_claim": false
@@ -343,7 +343,7 @@
         {
           "source": "Ayuntamiento de Telde · índice de programas PDF",
           "found": 0,
-          "error": "HTTPSConnectionPool(host='www.telde.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.telde.es', port=443) at 0x7fe43b912900>, 'Connection to www.telde.es timed out. (connect timeout="
+          "error": "HTTPSConnectionPool(host='www.telde.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.telde.es', port=443) at 0x7f39ccb99d60>, 'Connection to www.telde.es timed out. (connect timeout="
         },
         {
           "source": "Ayuntamiento de Telde · programas PDF verificados (doble lectura IA)",
@@ -377,7 +377,7 @@
         {
           "source": "Ayuntamiento de Teror · programación del Auditorio",
           "found": 0,
-          "error": "HTTPSConnectionPool(host='teror.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='teror.es', port=443) at 0x7fe43c0823c0>, 'Connection to teror.es timed out. (connect timeout=12)'))"
+          "error": "HTTPSConnectionPool(host='teror.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='teror.es', port=443) at 0x7f39ccd93620>, 'Connection to teror.es timed out. (connect timeout=12)'))"
         }
       ],
       "full_coverage_claim": false
@@ -433,7 +433,7 @@
         {
           "source": "Municipio · descubrimiento oficial · Vega de San Mateo",
           "found": 0,
-          "error": "HTTPSConnectionPool(host='www.vegadesanmateo.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.vegadesanmateo.es', port=443) at 0x7fe43c0830b0>, 'Connection to www.vegadesanmateo.es t"
+          "error": "HTTPSConnectionPool(host='www.vegadesanmateo.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.vegadesanmateo.es', port=443) at 0x7f39ccd93830>, 'Connection to www.vegadesanmateo.es t"
         }
       ],
       "full_coverage_claim": false

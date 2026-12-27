@@ -1062,7 +1062,7 @@
       "image_alt": "PLANETA GRAN CANARIA 2026",
       "image_origin": "TuReservaOnline",
       "image_status": "official_remote",
-      "organizer_url": "",
+      "organizer_url": "https://www.tureservaonline.es/es/events/planetagc26",
       "series_id": 2230,
       "series_start": "2026-12-27",
       "series_end": "2026-12-29",
@@ -1682,7 +1682,7 @@
       "image_alt": "PLANETA GRAN CANARIA 2026",
       "image_origin": "TuReservaOnline",
       "image_status": "official_remote",
-      "organizer_url": "",
+      "organizer_url": "https://www.tureservaonline.es/es/events/planetagc26",
       "series_id": 2230,
       "series_start": "2026-12-27",
       "series_end": "2026-12-29",
@@ -2093,7 +2093,7 @@
       "image_alt": "PLANETA GRAN CANARIA 2026",
       "image_origin": "TuReservaOnline",
       "image_status": "official_remote",
-      "organizer_url": "",
+      "organizer_url": "https://www.tureservaonline.es/es/events/planetagc26",
       "series_id": 2230,
       "series_start": "2026-12-27",
       "series_end": "2026-12-29",
@@ -5599,28 +5599,6 @@
       "organizer_url": ""
     },
     {
-      "id": 425,
-      "title": "GISELA SHOW KIDS",
-      "start": "2027-01-15",
-      "end": null,
-      "municipality": "Santa Lucía de Tirajana",
-      "venue": "Teatro Víctor Jara",
-      "category": "ocio",
-      "free": null,
-      "price": "",
-      "details": "Un espectáculo infantil de Gisela. Gisela Concert Kids es un espectáculo musical para toda la familia, para divertirse, reírse, cantar y bailar todos juntos. El público se identificará con sus canciones populares. Llega ‘Concert Kids’, un espectáculo musical para toda la familia donde Gisela, un hada mágica, carismática y con voz angelical, introduce al público en un viaje de aventuras. Un recorrido musical ambientado en un mundo mágico. Edad",
-      "lat": 27.914,
-      "lng": -15.542,
-      "accuracy": "municipality",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270115-0001/gisela-show-kids",
-      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6a7a04b59dcad74cbac373ec",
-      "image_alt": "GISELA SHOW KIDS",
-      "image_origin": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "image_status": "official_remote",
-      "organizer_url": "https://www.tureservaonline.es/es/events/gisela-show-kids"
-    },
-    {
       "id": 426,
       "title": "LARGO VIAJE HACIA LA NOCHE de Eugene ONeill",
       "start": "2027-01-15",
@@ -5669,6 +5647,37 @@
       "image_origin": "Teatro Pérez Galdós · programación oficial",
       "image_status": "official_remote",
       "organizer_url": ""
+    },
+    {
+      "id": 425,
+      "title": "GISELA SHOW KIDS",
+      "start": "2027-01-15T18:30:00",
+      "end": null,
+      "municipality": "Santa Lucía de Tirajana",
+      "venue": "Teatro Víctor Jara",
+      "category": "ocio",
+      "free": null,
+      "price": "",
+      "details": "Un espectáculo infantil de Gisela. Gisela Concert Kids es un espectáculo musical para toda la familia, para divertirse, reírse, cantar y bailar todos juntos. El público se identificará con sus canciones populares. Llega ‘Concert Kids’, un espectáculo musical para toda la familia donde Gisela, un hada mágica, carismática y con voz angelical, introduce al público en un viaje de aventuras. Un recorrido musical ambientado en un mundo mágico. Edad",
+      "lat": 27.844799,
+      "lng": -15.443972,
+      "accuracy": "venue",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270115-0001/gisela-show-kids",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6a7a04b59dcad74cbac373ec",
+      "image_alt": "GISELA SHOW KIDS",
+      "image_origin": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "image_status": "official_remote",
+      "organizer_url": "https://www.tureservaonline.es/es/events/gisela-show-kids",
+      "schema_facts": {
+        "id": 425,
+        "title": "GISELA SHOW KIDS",
+        "start": "2027-01-15T18:30:00",
+        "venue": "Teatro Víctor Jara",
+        "source_url": "https://www.eventosgrancanaria.com/event/E-20270115-0001/gisela-show-kids",
+        "evidence_url": "https://www.eventosgrancanaria.com/event/E-20270115-0001/gisela-show-kids",
+        "end": "2027-01-15"
+      }
     },
     {
       "id": 788,
@@ -8045,7 +8054,26 @@
       "image_alt": "",
       "image_origin": "",
       "image_status": "",
-      "organizer_url": ""
+      "organizer_url": "",
+      "schema_facts": {
+        "id": 1493,
+        "title": "Marta Sánchez",
+        "start": "2027-02-13T20:00:00",
+        "venue": "Auditorio Alfredo Kraus",
+        "source_url": "https://auditorioalfredokraus.es/evento/marta-sanchez",
+        "evidence_url": "https://auditorioalfredokraus.es/evento/marta-sanchez",
+        "organizer": {
+          "@type": "Organization",
+          "name": "Auditorio Alfredo Kraus",
+          "url": "https://auditorioalfredokraus.es/"
+        },
+        "sessions": [
+          "20:00"
+        ],
+        "end": "2027-02-13T21:30:00",
+        "end_estimated": true,
+        "ticket_url": "https://auditorioalfredokraus.es/evento/marta-sanchez"
+      }
     },
     {
       "id": -188620270214,
@@ -8403,7 +8431,26 @@
       "image_alt": "",
       "image_origin": "",
       "image_status": "",
-      "organizer_url": ""
+      "organizer_url": "",
+      "schema_facts": {
+        "id": 785,
+        "title": "Esencia de los Elementos",
+        "start": "2027-02-23T20:00:00",
+        "venue": "Teatro Pérez Galdós",
+        "source_url": "https://teatroperezgaldos.es/evento/esencia-de-los-elementos",
+        "evidence_url": "https://teatroperezgaldos.es/evento/esencia-de-los-elementos",
+        "organizer": {
+          "@type": "Organization",
+          "name": "Teatro Pérez Galdós",
+          "url": "https://teatroperezgaldos.es/"
+        },
+        "sessions": [
+          "20:00"
+        ],
+        "end": "2027-02-23T21:00:00",
+        "end_estimated": true,
+        "ticket_url": "https://teatroperezgaldos.es/evento/esencia-de-los-elementos"
+      }
     },
     {
       "id": 1898,
@@ -11330,7 +11377,7 @@
       "organizer_url": "https://www.tureservaonline.es/es/events/fedra-en-los-infiernos"
     }
   ],
-  "generated_at": "2026-12-27T12:01:43+00:00",
+  "generated_at": "2026-12-27T16:40:14+00:00",
   "timezone": "Atlantic/Canary",
-  "verified_sources": 33
+  "verified_sources": 36
 }

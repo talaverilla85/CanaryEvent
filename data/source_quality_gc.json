@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-27T12:01:43+00:00",
+  "checked_at": "2026-12-27T16:40:14+00:00",
   "quality_counts": {
     "publicados": 487,
     "recintos_sin_verificar": 92,
     "programas_y_fichas_por_revisar": 5,
     "precios_sin_confirmar": 379,
-    "distancia_a_centro_municipal": 368,
-    "fuentes_con_error": 26,
+    "distancia_a_centro_municipal": 367,
+    "fuentes_con_error": 23,
     "duplicados_potenciales": 10
   },
   "sources": [
@@ -18,7 +18,7 @@
       "precio_sin_confirmar": 2,
       "distancia_al_centro_municipal": 3,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='ingenio.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ingenio.es', port=443) at 0x7fe43cccdbb0>, 'Connection to ingenio.es timed out. (connect timeout=12)'))"
+      "error": "HTTPSConnectionPool(host='ingenio.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ingenio.es', port=443) at 0x7f39cd6d7fe0>, 'Connection to ingenio.es timed out. (connect timeout=12)'))"
     },
     {
       "source": "Ayuntamiento de Agüimes",
@@ -28,7 +28,7 @@
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='eventos.aguimes.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='eventos.aguimes.es', port=443) at 0x7fe43ccf5c40>, 'Connection to eventos.aguimes.es timed out."
+      "error": "HTTPSConnectionPool(host='eventos.aguimes.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='eventos.aguimes.es', port=443) at 0x7f39cd6fd9d0>, 'Connection to eventos.aguimes.es timed out."
     },
     {
       "source": "Juventud Las Palmas de Gran Canaria",
@@ -48,7 +48,7 @@
       "precio_sin_confirmar": 5,
       "distancia_al_centro_municipal": 4,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7fe43cb9a5a0>, 'Connection to arteses"
+      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7f39cd5a24b0>, 'Connection to arteses"
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
@@ -132,23 +132,23 @@
     },
     {
       "source": "Teatro Pérez Galdós · programación oficial",
-      "estado": "error",
+      "estado": "operativa",
       "publicados": 19,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 19,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "RuntimeError"
+      "fichas_leidas_en_esta_ejecucion": 19,
+      "error": ""
     },
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
-      "estado": "error",
+      "estado": "operativa",
       "publicados": 13,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 13,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "RuntimeError"
+      "fichas_leidas_en_esta_ejecucion": 11,
+      "error": ""
     },
     {
       "source": "Mercados navideños · programación documentada 2026–2027",
@@ -182,13 +182,13 @@
     },
     {
       "source": "Teatro Cuyás · agenda oficial",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 31,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 31,
       "distancia_al_centro_municipal": 31,
-      "fichas_leidas_en_esta_ejecucion": 31,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "RuntimeError: Official venue robots.txt is unavailable"
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
@@ -198,7 +198,7 @@
       "precio_sin_confirmar": 7,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "RuntimeError: Official venue agenda unavailable: HTTP 301"
+      "error": "RuntimeError: Official venue robots.txt is unavailable"
     },
     {
       "source": "Festival Internacional de Música de Canarias · agenda oficial",
@@ -248,7 +248,7 @@
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.santaluciagc.com', port=443) at 0x7fe43c125700>, 'Connection to www.santaluciagc.com time"
+      "error": "HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.santaluciagc.com', port=443) at 0x7f39ccb1c6e0>, 'Connection to www.santaluciagc.com time"
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
@@ -288,7 +288,7 @@
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='santamariadeguia.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='santamariadeguia.es', port=443) at 0x7fe43bf4c110>, 'Connection to santamariadeguia.es timed o"
+      "error": "HTTPSConnectionPool(host='santamariadeguia.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='santamariadeguia.es', port=443) at 0x7f39ccd92000>, 'Connection to santamariadeguia.es timed o"
     },
     {
       "source": "Municipio · descubrimiento oficial · Agaete",
@@ -298,7 +298,7 @@
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='www.agaete.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agaete.es', port=443) at 0x7fe43c083a70>, 'Connection to www.agaete.es timed out. (connect timeo"
+      "error": "HTTPSConnectionPool(host='www.agaete.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agaete.es', port=443) at 0x7f39ccd930b0>, 'Connection to www.agaete.es timed out. (connect timeo"
     },
     {
       "source": "Municipio · descubrimiento oficial · Vega de San Mateo",
@@ -308,7 +308,7 @@
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='www.vegadesanmateo.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.vegadesanmateo.es', port=443) at 0x7fe43c0830b0>, 'Connection to www.vegadesanmateo.es t"
+      "error": "HTTPSConnectionPool(host='www.vegadesanmateo.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.vegadesanmateo.es', port=443) at 0x7f39ccd93830>, 'Connection to www.vegadesanmateo.es t"
     },
     {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
@@ -318,7 +318,7 @@
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='tejeda.eu', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='tejeda.eu', port=443) at 0x7fe43c082660>, 'Connection to tejeda.eu timed out. (connect timeout=12)'))"
+      "error": "HTTPSConnectionPool(host='tejeda.eu', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='tejeda.eu', port=443) at 0x7f39cc8c7860>, 'Connection to tejeda.eu timed out. (connect timeout=12)'))"
     },
     {
       "source": "Mancomunidad de Medianías · Alma de Medianías en Valsequillo",
@@ -358,7 +358,7 @@
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 3,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='teror.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='teror.es', port=443) at 0x7fe43c0823c0>, 'Connection to teror.es timed out. (connect timeout=12)'))"
+      "error": "HTTPSConnectionPool(host='teror.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='teror.es', port=443) at 0x7f39ccd93620>, 'Connection to teror.es timed out. (connect timeout=12)'))"
     },
     {
       "source": "Ayuntamiento de Telde · fiestas y cultura 2026",
@@ -378,7 +378,7 @@
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='www.telde.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.telde.es', port=443) at 0x7fe43b912900>, 'Connection to www.telde.es timed out. (connect timeout="
+      "error": "HTTPSConnectionPool(host='www.telde.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.telde.es', port=443) at 0x7f39ccb99d60>, 'Connection to www.telde.es timed out. (connect timeout="
     },
     {
       "source": "Ayuntamiento de Telde · programas PDF verificados (doble lectura IA)",
@@ -476,7 +476,7 @@
       "publicados": 155,
       "recinto_sin_verificar": 89,
       "precio_sin_confirmar": 141,
-      "distancia_al_centro_municipal": 114,
+      "distancia_al_centro_municipal": 113,
       "fichas_leidas_en_esta_ejecucion": 0,
       "error": "Too few events in official sitemap; source format may have changed"
     },
@@ -487,18 +487,18 @@
       "recinto_sin_verificar": 1,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 85,
-      "fichas_leidas_en_esta_ejecucion": 94,
+      "fichas_leidas_en_esta_ejecucion": 93,
       "error": ""
     },
     {
       "source": "Recintos · fichas oficiales de organizadores",
-      "estado": "error",
+      "estado": "operativa",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 3,
-      "error": "HTTPSConnectionPool(host='teldecultura.org', port=443): Max retries exceeded with url: /ro"
+      "fichas_leidas_en_esta_ejecucion": 1,
+      "error": ""
     },
     {
       "source": "Recintos · confirmaciones de noticias oficiales",
@@ -547,18 +547,18 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 5,
-      "error": "ValueError; ValueError; ValueError; ValueError; RuntimeError; RuntimeError; ValueError; RuntimeError; RuntimeError; RuntimeError"
+      "fichas_leidas_en_esta_ejecucion": 6,
+      "error": "RuntimeError; RuntimeError; ValueError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; ValueError; ValueError; ValueError"
     },
     {
       "source": "IA · recuperación de extractores oficiales",
-      "estado": "error",
+      "estado": "sin_resultados_en_esta_revision",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "Una o más recuperaciones requieren revisión"
+      "error": ""
     },
     {
       "source": "Enriquecimiento de fuentes originales",
@@ -567,7 +567,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 22,
+      "fichas_leidas_en_esta_ejecucion": 18,
       "error": ""
     },
     {
@@ -604,15 +604,15 @@
   "reported_errors": [
     {
       "source": "Ayuntamiento de Ingenio",
-      "error": "HTTPSConnectionPool(host='ingenio.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ingenio.es', port=443) at 0x7fe43cccdbb0>, 'Connection to ingenio.es timed out. (connect timeout=12)'))"
+      "error": "HTTPSConnectionPool(host='ingenio.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ingenio.es', port=443) at 0x7f39cd6d7fe0>, 'Connection to ingenio.es timed out. (connect timeout=12)'))"
     },
     {
       "source": "Ayuntamiento de Agüimes",
-      "error": "HTTPSConnectionPool(host='eventos.aguimes.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='eventos.aguimes.es', port=443) at 0x7fe43ccf5c40>, 'Connection to eventos.aguimes.es timed out."
+      "error": "HTTPSConnectionPool(host='eventos.aguimes.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='eventos.aguimes.es', port=443) at 0x7f39cd6fd9d0>, 'Connection to eventos.aguimes.es timed out."
     },
     {
       "source": "Circuito de Artes Escénicas GC",
-      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7fe43cb9a5a0>, 'Connection to arteses"
+      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7f39cd5a24b0>, 'Connection to arteses"
     },
     {
       "source": "Centro Comercial Alisios · Programación oficial",
@@ -623,16 +623,12 @@
       "error": "ConnectTimeout: HTTPSConnectionPool(host='lpacultura.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host="
     },
     {
-      "source": "Teatro Pérez Galdós · programación oficial",
-      "error": "RuntimeError"
-    },
-    {
-      "source": "Auditorio Alfredo Kraus · programación oficial",
-      "error": "RuntimeError"
+      "source": "Teatro Cuyás · agenda oficial",
+      "error": "RuntimeError: Official venue robots.txt is unavailable"
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
-      "error": "RuntimeError: Official venue agenda unavailable: HTTP 301"
+      "error": "RuntimeError: Official venue robots.txt is unavailable"
     },
     {
       "source": "Ayuntamiento de Agüimes · programación de teatros",
@@ -644,7 +640,7 @@
     },
     {
       "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
-      "error": "HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.santaluciagc.com', port=443) at 0x7fe43c125700>, 'Connection to www.santaluciagc.com time"
+      "error": "HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.santaluciagc.com', port=443) at 0x7f39ccb1c6e0>, 'Connection to www.santaluciagc.com time"
     },
     {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",
@@ -656,27 +652,27 @@
     },
     {
       "source": "Municipio · descubrimiento oficial · Santa María de Guía",
-      "error": "HTTPSConnectionPool(host='santamariadeguia.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='santamariadeguia.es', port=443) at 0x7fe43bf4c110>, 'Connection to santamariadeguia.es timed o"
+      "error": "HTTPSConnectionPool(host='santamariadeguia.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='santamariadeguia.es', port=443) at 0x7f39ccd92000>, 'Connection to santamariadeguia.es timed o"
     },
     {
       "source": "Municipio · descubrimiento oficial · Agaete",
-      "error": "HTTPSConnectionPool(host='www.agaete.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agaete.es', port=443) at 0x7fe43c083a70>, 'Connection to www.agaete.es timed out. (connect timeo"
+      "error": "HTTPSConnectionPool(host='www.agaete.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agaete.es', port=443) at 0x7f39ccd930b0>, 'Connection to www.agaete.es timed out. (connect timeo"
     },
     {
       "source": "Municipio · descubrimiento oficial · Vega de San Mateo",
-      "error": "HTTPSConnectionPool(host='www.vegadesanmateo.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.vegadesanmateo.es', port=443) at 0x7fe43c0830b0>, 'Connection to www.vegadesanmateo.es t"
+      "error": "HTTPSConnectionPool(host='www.vegadesanmateo.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.vegadesanmateo.es', port=443) at 0x7f39ccd93830>, 'Connection to www.vegadesanmateo.es t"
     },
     {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
-      "error": "HTTPSConnectionPool(host='tejeda.eu', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='tejeda.eu', port=443) at 0x7fe43c082660>, 'Connection to tejeda.eu timed out. (connect timeout=12)'))"
+      "error": "HTTPSConnectionPool(host='tejeda.eu', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='tejeda.eu', port=443) at 0x7f39cc8c7860>, 'Connection to tejeda.eu timed out. (connect timeout=12)'))"
     },
     {
       "source": "Ayuntamiento de Teror · programación del Auditorio",
-      "error": "HTTPSConnectionPool(host='teror.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='teror.es', port=443) at 0x7fe43c0823c0>, 'Connection to teror.es timed out. (connect timeout=12)'))"
+      "error": "HTTPSConnectionPool(host='teror.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='teror.es', port=443) at 0x7f39ccd93620>, 'Connection to teror.es timed out. (connect timeout=12)'))"
     },
     {
       "source": "Ayuntamiento de Telde · índice de programas PDF",
-      "error": "HTTPSConnectionPool(host='www.telde.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.telde.es', port=443) at 0x7fe43b912900>, 'Connection to www.telde.es timed out. (connect timeout="
+      "error": "HTTPSConnectionPool(host='www.telde.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.telde.es', port=443) at 0x7f39ccb99d60>, 'Connection to www.telde.es timed out. (connect timeout="
     },
     {
       "source": "EcoEntradas · Centro Municipal de Cultura de La Aldea",
@@ -687,20 +683,12 @@
       "error": "Too few events in official sitemap; source format may have changed"
     },
     {
-      "source": "Recintos · fichas oficiales de organizadores",
-      "error": "HTTPSConnectionPool(host='teldecultura.org', port=443): Max retries exceeded with url: /ro"
-    },
-    {
       "source": "Telde Cultura · funciones vinculadas a recintos oficiales",
       "error": "ConnectTimeout"
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "error": "ValueError; ValueError; ValueError; ValueError; RuntimeError; RuntimeError; ValueError; RuntimeError; RuntimeError; RuntimeError"
-    },
-    {
-      "source": "IA · recuperación de extractores oficiales",
-      "error": "Una o más recuperaciones requieren revisión"
+      "error": "RuntimeError; RuntimeError; ValueError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; ValueError; ValueError; ValueError"
     },
     {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
