@@ -1,20 +1,8 @@
 {
-  "updated_at": "2026-12-26T11:54:38+00:00",
-  "not_published": 98,
+  "updated_at": "2026-12-27T12:01:43+00:00",
+  "not_published": 92,
   "note": "Actividades sin recinto verificado: guardadas en SQLite para revisar el organizador; no se publican como planes completos.",
   "events": [
-    {
-      "id": 255,
-      "title": "La Relentada 2026",
-      "start": "2026-10-01",
-      "end": "2026-12-31",
-      "municipality": "Agüimes",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261001-0015/la-relentada-2026",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
     {
       "id": 257,
       "title": "Costura Creativa",
@@ -24,6 +12,18 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261001-0035/costura-creativa",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 255,
+      "title": "La Relentada 2026",
+      "start": "2026-10-01T00:00:00",
+      "end": "2026-12-31",
+      "municipality": "Agüimes",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261001-0015/la-relentada-2026",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -97,18 +97,6 @@
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0005/casa-africa-en-los-encuentros-de-bamako-202627",
       "organizer_url": "https://www.casafrica.es/es/evento/casa-africa-en-los-encuentros-de-bamako-202627",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1565,
-      "title": "Club de lectura de Fantasía y Ciencia Ficción",
-      "start": "2026-11-26",
-      "end": "2026-12-26",
-      "municipality": "Telde",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0023/club-de-lectura-de-fantasia-y-ciencia-ficcion",
-      "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -252,18 +240,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261211-0027/xxviii-semana-de-las-flores",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1685,
-      "title": "Navidad en Santa María de Guía: Nuevos actos y modificaciones",
-      "start": "2026-12-12",
-      "end": "2026-12-26",
-      "municipality": "Santa María de Guía",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261212-0040/navidad-en-santa-maria-de-guia-nuevos-actos-y-modificaciones",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -444,54 +420,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261223-0015/campus-de-navidad-la-fabrica-de-los-suenos",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1784,
-      "title": "Visita al Parque Sur de Maspalomas · San Bartolomé de Tirajana",
-      "start": "2026-12-26T00:00:00",
-      "end": null,
-      "municipality": "Ingenio",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261226-0012/visita-al-parque-sur-de-maspalomas-san-bartolome-de-tirajana",
-      "organizer_url": "https://ingenio.es/events/visita-al-parque-sur-de-maspalomas-%c2%b7-san-bartolome-de-tirajana/",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2030,
-      "title": "Fiestas de la Navidad",
-      "start": "2026-12-26T00:00:00",
-      "end": null,
-      "municipality": "Agaete",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261226-0015/fiestas-de-la-navidad",
-      "organizer_url": "https://agaete.es/evento/fiestas-de-la-navidad-9",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2188,
-      "title": "De Moya a Belén en coche de hora",
-      "start": "2026-12-26T17:00:00",
-      "end": null,
-      "municipality": "Moya",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261226-0023/de-moya-a-belen-en-coche-de-hora",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2142,
-      "title": "Precampanadas 2026",
-      "start": "2026-12-26T21:00:00",
-      "end": null,
-      "municipality": "San Bartolomé de Tirajana",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261226-0020/precampanadas-2026",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },

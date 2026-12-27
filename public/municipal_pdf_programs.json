@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T11:54:05.280123+00:00",
+  "checked_at": "2026-12-27T12:00:57.167003+00:00",
   "year": 2026,
   "scope": [
     "Santa Lucía de Tirajana",
@@ -8,6 +8,8 @@
     "San Bartolomé de Tirajana"
   ],
   "errors": {
+    "Santa Lucía de Tirajana": "ConnectTimeout: HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPS",
+    "Agüimes": "ConnectTimeout: HTTPSConnectionPool(host='aguimes.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection",
     "San Bartolomé de Tirajana": "RuntimeError: Robots policy unavailable for www.maspalomas.com"
   },
   "program_count": 11,
@@ -102,15 +104,15 @@
     },
     {
       "municipality": "Santa Lucía de Tirajana",
-      "title": "Descargar programa de Fiestas San Rafael 2026",
+      "title": "Programa oficial 2026 de Santa Lucía de Tirajana",
       "pdf_url": "https://www.santaluciagc.com/wp-content/uploads/2026/10/Programa_Fiestas-SanRafael_2026_web-1.pdf",
       "year": 2026,
       "official_index_url": "https://www.santaluciagc.com/fiestas-san-rafael-2026/",
-      "discovery": "official_html",
+      "discovery": "official_pdf_confirmed_2026",
       "event_date_verified": false,
-      "first_seen_at": "2026-10-27T23:00:48.804859+00:00",
       "program_end_hint": "2026-11-01",
-      "program_end_evidence_url": "https://www.santaluciagc.com/wp-content/uploads/2026/10/Programa_Fiestas-SanRafael_2026_web-1.pdf"
+      "program_end_evidence_url": "https://www.santaluciagc.com/wp-content/uploads/2026/10/Programa_Fiestas-SanRafael_2026_web-1.pdf",
+      "first_seen_at": "2026-10-27T23:00:48.804859+00:00"
     },
     {
       "municipality": "Santa Lucía de Tirajana",

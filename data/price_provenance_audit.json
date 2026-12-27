@@ -1,24 +1,19 @@
 {
-  "checked_on": "2026-12-26T11:59:18.395430+00:00",
-  "total_events": 517,
-  "known_price_or_free": 113,
+  "checked_on": "2026-12-27T12:08:55.000862+00:00",
+  "total_events": 487,
+  "known_price_or_free": 108,
   "classification": {
-    "contradictory_free": 5,
-    "minimum_positive": 93,
-    "minimum_zero_ambiguous": 7,
-    "free": 2,
-    "fixed_positive": 6
+    "contradictory_free": 3,
+    "minimum_positive": 90,
+    "minimum_zero_ambiguous": 10,
+    "fixed_positive": 5
   },
   "known_by_source": {
     "El Corte Inglés Mesa y López · Mercado de Navidad": 1,
-    "TuReservaOnline · agenda de Gran Canaria": 84,
-    "Ayuntamiento de Agüimes · programación de Navidad": 1,
-    "Juventud Las Palmas de Gran Canaria": 1,
-    "Circuito de Artes Escénicas GC": 1,
-    "El Corte Inglés Mesa y López · Espectáculos de Navidad": 3,
-    "Portal oficial de Eventos Gran Canaria (Cabildo)": 15,
-    "Ayuntamiento de Valsequillo · programación de Navidad": 1,
+    "TuReservaOnline · agenda de Gran Canaria": 85,
+    "Portal oficial de Eventos Gran Canaria (Cabildo)": 14,
     "Ayuntamiento de Teror · programación del Auditorio": 3,
+    "El Corte Inglés Mesa y López · Espectáculos de Navidad": 2,
     "Sala Alboroto · conciertos oficiales": 1,
     "Ayuntamiento de Agüimes · Teatro Cruce de Culturas": 1,
     "Ayuntamiento de Ingenio": 1
@@ -43,22 +38,31 @@
       "url": "https://www.tureservaonline.es/es/events/planetagc26"
     },
     {
-      "id": 2122,
-      "title": "Guateque Familiar de Agüimes",
-      "source": "Ayuntamiento de Agüimes · programación de Navidad",
-      "label": "Gratis hasta completar aforo",
-      "free": 1,
-      "category": "contradictory_free",
-      "url": "https://aguimes.es/aguimes-celebra-la-navidad-con-mas-de-40-actividades-en-todos-los-barrios/"
+      "id": 2230,
+      "title": "PLANETA GRAN CANARIA 2026",
+      "source": "TuReservaOnline · agenda de Gran Canaria",
+      "label": "Desde 0 €",
+      "free": 0,
+      "category": "minimum_zero_ambiguous",
+      "url": "https://www.tureservaonline.es/es/events/planetagc26"
     },
     {
-      "id": 1074,
-      "title": "Cuentacuentos · Navidad en Mesa y López",
-      "source": "El Corte Inglés Mesa y López · Espectáculos de Navidad",
-      "label": "Entrada libre",
-      "free": 1,
-      "category": "contradictory_free",
-      "url": "https://www.centroscomerciales.elcorteingles.es/centroscomerciales/es/eci/centros/centro-comercial-jose-mesa-y-lopez/eventos/una-navidad-llena-de-magia-risas-y-diversion-para-toda-la-familia"
+      "id": -223020261228,
+      "title": "PLANETA GRAN CANARIA 2026",
+      "source": "TuReservaOnline · agenda de Gran Canaria",
+      "label": "Desde 0 €",
+      "free": 0,
+      "category": "minimum_zero_ambiguous",
+      "url": "https://www.tureservaonline.es/es/events/planetagc26"
+    },
+    {
+      "id": -223020261229,
+      "title": "PLANETA GRAN CANARIA 2026",
+      "source": "TuReservaOnline · agenda de Gran Canaria",
+      "label": "Desde 0 €",
+      "free": 0,
+      "category": "minimum_zero_ambiguous",
+      "url": "https://www.tureservaonline.es/es/events/planetagc26"
     },
     {
       "id": 1075,

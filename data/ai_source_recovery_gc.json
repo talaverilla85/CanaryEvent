@@ -1,12 +1,12 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2026-12-26T11:54:38+00:00",
+  "checked_at": "2026-12-27T12:01:43+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
   "error": "Una o más recuperaciones requieren revisión",
   "api_calls": 1,
-  "estimated_cost_usd": 0.0017098,
+  "estimated_cost_usd": 0.002066,
   "max_calls": 3,
   "max_cost_usd": 0.05,
   "fetches": 6,
@@ -14,40 +14,37 @@
   "sources": [
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
-      "trigger": "Caída de 13 a 3 fichas",
+      "trigger": "RuntimeError",
       "status": "ai_or_validation_error",
       "recovered": 0,
       "added": 0,
       "changed": 0,
       "rejected": 0,
-      "url": "https://auditorioalfredokraus.es/evento/concierto-de-ano-nuevo-2027-carmina-burana-joven-orquesta-de-canarias",
+      "url": "https://auditorioalfredokraus.es/",
       "official_pdf_links": [],
       "error_type": "RuntimeError"
     },
     {
-      "source": "Ayuntamiento de Agüimes",
-      "trigger": "No verified entries; parser or page may have changed",
-      "status": "checked",
+      "source": "Ayuntamiento de Agüimes · Teatro Cruce de Culturas",
+      "trigger": "ConnectTimeout",
+      "status": "access_unavailable",
       "recovered": 0,
       "added": 0,
       "changed": 0,
       "rejected": 0,
-      "url": "https://eventos.aguimes.es/",
-      "official_pdf_links": [],
-      "cache": "hit",
-      "diagnosis": "no_events",
-      "explanation": "El portal indica «No se han encontrado eventos» y no presenta actos individuales."
+      "url": "https://aguimes.es/event-location/teatro-cruce-de-culturas-cruce-de-arinaga/",
+      "error_type": "ConnectTimeout"
     },
     {
       "source": "Ayuntamiento de Agüimes · programación de teatros",
-      "trigger": "ValueError",
-      "status": "no_readable_text",
+      "trigger": "ConnectTimeout",
+      "status": "access_unavailable",
       "recovered": 0,
       "added": 0,
       "changed": 0,
       "rejected": 0,
       "url": "https://aguimes.es/event-location/teatro-auditorio-aguimes/",
-      "official_pdf_links": []
+      "error_type": "ConnectTimeout"
     },
     {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",
@@ -89,14 +86,54 @@
       "explanation": "El contenido es una agenda, pero los listados no incluyen horas de inicio. Además, la mayoría no indica un recinto concreto; los pocos que sí lo hacen tampoco aportan la hora en la misma cita. No se puede extraer ningún acto con todos los datos requeridos."
     },
     {
+      "source": "Teatro Pérez Galdós · programación oficial",
+      "trigger": "RuntimeError",
+      "status": "fetch_budget",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0,
+      "url": "https://teatroperezgaldos.es/"
+    },
+    {
+      "source": "Ayuntamiento de Agüimes",
+      "trigger": "HTTPSConnectionPool(host='eventos.aguimes.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='eventos.aguimes.es', port=443) at 0x7fe43ccf5c40>, 'Connection to eventos.aguimes.es timed out.",
+      "status": "access_unavailable_no_bypass",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0,
+      "url": "https://eventos.aguimes.es/"
+    },
+    {
+      "source": "Ayuntamiento de Ingenio",
+      "trigger": "HTTPSConnectionPool(host='ingenio.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ingenio.es', port=443) at 0x7fe43cccdbb0>, 'Connection to ingenio.es timed out. (connect timeout=12)'))",
+      "status": "access_unavailable_no_bypass",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0,
+      "url": "https://ingenio.es/events/"
+    },
+    {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
-      "trigger": "Tejeda: web oficial no disponible; HTTP 301 sin destino de redirección al consultar robots.txt",
+      "trigger": "HTTPSConnectionPool(host='tejeda.eu', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='tejeda.eu', port=443) at 0x7fe43c082660>, 'Connection to tejeda.eu timed out. (connect timeout=12)'))",
       "status": "access_unavailable_no_bypass",
       "recovered": 0,
       "added": 0,
       "changed": 0,
       "rejected": 0,
       "url": "https://tejeda.eu/agenda-eventos/"
+    },
+    {
+      "source": "Ayuntamiento de Teror · programación del Auditorio",
+      "trigger": "HTTPSConnectionPool(host='teror.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='teror.es', port=443) at 0x7fe43c0823c0>, 'Connection to teror.es timed out. (connect timeout=12)'))",
+      "status": "access_unavailable_no_bypass",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0,
+      "url": "https://teror.es/el-auditorio-de-teror-presenta-la-programacion-para-el-proximo-cuatrimestre/"
     },
     {
       "source": "Centro Comercial Alisios · Programación oficial",
@@ -110,13 +147,23 @@
     },
     {
       "source": "Circuito de Artes Escénicas GC",
-      "trigger": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7faa7ddd66f0>, 'Connection to arteses",
+      "trigger": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7fe43cb9a5a0>, 'Connection to arteses",
       "status": "access_unavailable_no_bypass",
       "recovered": 0,
       "added": 0,
       "changed": 0,
       "rejected": 0,
       "url": "https://artesescenicasgrancanaria.com/agenda.html"
+    },
+    {
+      "source": "LPA Cultura · agenda municipal oficial",
+      "trigger": "ConnectTimeout: HTTPSConnectionPool(host='lpacultura.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host=",
+      "status": "access_unavailable_no_bypass",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0,
+      "url": "https://lpacultura.com/programs"
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
@@ -129,8 +176,80 @@
       "url": "https://salainsulardeteatro.com/agenda.html"
     },
     {
+      "source": "Municipio · descubrimiento oficial · Firgas",
+      "trigger": "No event links found in official listing; check layout",
+      "status": "source_requires_configuration",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0
+    },
+    {
       "source": "Recintos · carteles oficiales comprobados",
-      "trigger": "RuntimeError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; ValueError; RuntimeError; ValueError; RuntimeError; RuntimeError",
+      "trigger": "ValueError; ValueError; ValueError; ValueError; RuntimeError; RuntimeError; ValueError; RuntimeError; RuntimeError; RuntimeError",
+      "status": "source_requires_configuration",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0
+    },
+    {
+      "source": "Recintos · fichas oficiales de organizadores",
+      "trigger": "HTTPSConnectionPool(host='teldecultura.org', port=443): Max retries exceeded with url: /ro",
+      "status": "source_requires_configuration",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0
+    },
+    {
+      "source": "Telde Cultura · funciones vinculadas a recintos oficiales",
+      "trigger": "ConnectTimeout",
+      "status": "source_requires_configuration",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0
+    },
+    {
+      "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
+      "trigger": "HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.santaluciagc.com', port=443) at 0x7fe43c125700>, 'Connection to www.santaluciagc.com time",
+      "status": "source_requires_configuration",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0
+    },
+    {
+      "source": "Ayuntamiento de Telde · índice de programas PDF",
+      "trigger": "HTTPSConnectionPool(host='www.telde.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.telde.es', port=443) at 0x7fe43b912900>, 'Connection to www.telde.es timed out. (connect timeout=",
+      "status": "source_requires_configuration",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0
+    },
+    {
+      "source": "Municipio · descubrimiento oficial · Agaete",
+      "trigger": "HTTPSConnectionPool(host='www.agaete.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agaete.es', port=443) at 0x7fe43c083a70>, 'Connection to www.agaete.es timed out. (connect timeo",
+      "status": "source_requires_configuration",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0
+    },
+    {
+      "source": "Municipio · descubrimiento oficial · Santa María de Guía",
+      "trigger": "HTTPSConnectionPool(host='santamariadeguia.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='santamariadeguia.es', port=443) at 0x7fe43bf4c110>, 'Connection to santamariadeguia.es timed o",
+      "status": "source_requires_configuration",
+      "recovered": 0,
+      "added": 0,
+      "changed": 0,
+      "rejected": 0
+    },
+    {
+      "source": "Municipio · descubrimiento oficial · Vega de San Mateo",
+      "trigger": "HTTPSConnectionPool(host='www.vegadesanmateo.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.vegadesanmateo.es', port=443) at 0x7fe43c0830b0>, 'Connection to www.vegadesanmateo.es t",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,
