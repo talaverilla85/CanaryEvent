@@ -78,6 +78,19 @@ class DParrandaHomepageContract(unittest.TestCase):
         self.assertIn(".dp-shortcut.active", css)
         self.assertIn(".event-card .card-share-btn", css)
 
+    def test_card_actions_are_above_the_card_open_overlay(self):
+        """The photo's own stacking context must outrank the card-wide button."""
+        css = (PUBLIC / "brand/dparranda-theme.css").read_text(encoding="utf-8")
+        for source in (self.html, css):
+            self.assertIn(".event-card .photo{isolation:isolate;z-index:3;pointer-events:none}", source)
+            self.assertIn(".event-card .fav-btn{z-index:5;pointer-events:auto}", source)
+            share = re.search(r"\.event-card \.card-share-btn\{([^}]+)\}", source).group(1)
+            self.assertIn("pointer-events:auto", share)
+        self.assertRegex(self.html, r"\.event-card-open\{[^}]*z-index:2;")
+        self.assertIn('data-fav="${e.id}" aria-pressed="${liked}"', self.html)
+        self.assertIn("if(share){e.stopPropagation();shareEvent(share.dataset.share);return}", self.html)
+        self.assertIn("if(fav){e.stopPropagation();toggleFav(fav.dataset.fav);return}", self.html)
+
     def test_weekend_discovery_only_uses_confirmed_session_dates(self):
         """A broad programme interval must never invent an event this weekend."""
         self.assertIn("function nextWeekendDates(today)", self.html)
