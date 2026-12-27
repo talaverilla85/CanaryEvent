@@ -782,8 +782,16 @@ export default async function handler(req,res){
         COALESCE(SUM(clicks) FILTER (WHERE day>=(now() AT TIME ZONE 'Atlantic/Canary')::date-6),0) AS last_7_days,
         COALESCE(SUM(clicks) FILTER (WHERE day>=(now() AT TIME ZONE 'Atlantic/Canary')::date-29),0) AS last_30_days,
         COALESCE(SUM(clicks),0) AS total
-       FROM ad_daily_stats WHERE campaign_id='arimar-fundador'`;
-      return json(res,200,{today:Number(counts.today||0),
+       FROM ad_daily_stats WHERE campaign_id IN ('arimar-fundador','arimar-pata-asada','arimar-celebraciones')`;
+      const breakdown=await sql`SELECT campaign_id,
+        COALESCE(SUM(clicks) FILTER (WHERE day>=(now() AT TIME ZONE 'Atlantic/Canary')::date-29),0) AS last_30_days,
+        COALESCE(SUM(clicks),0) AS total FROM ad_daily_stats
+        WHERE campaign_id IN ('arimar-fundador','arimar-pata-asada','arimar-celebraciones') GROUP BY campaign_id`;
+      const by_campaign=Object.fromEntries(['arimar-fundador','arimar-pata-asada','arimar-celebraciones'].map(id=>{
+        const row=breakdown.find(r=>r.campaign_id===id);
+        return [id,{last_30_days:Number(row?.last_30_days||0),total:Number(row?.total||0)}];
+      }));
+      return json(res,200,{by_campaign,today:Number(counts.today||0),
        last_7_days:Number(counts.last_7_days||0),
        last_30_days:Number(counts.last_30_days||0),
        total:Number(counts.total||0),units:'clicks',time_zone:'Atlantic/Canary'});

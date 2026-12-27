@@ -47,6 +47,11 @@ async function loadArimarClicks(){
   $('arimarClicksWeek').textContent=number(r.last_7_days);
   $('arimarClicksMonth').textContent=number(r.last_30_days);
   $('arimarClicksAll').textContent=number(r.total);
+  const breakdown=$('arimarClickBreakdown');
+  if(breakdown&&r.by_campaign){
+   const names=[['arimar-fundador','Comida casera'],['arimar-pata-asada','Pata asada'],['arimar-celebraciones','Celebraciones']];
+   breakdown.textContent='Últimos 30 días por anuncio: '+names.map(([id,label])=>label+': '+number(r.by_campaign[id]?.last_30_days||0)).join(' · ');
+  }
   status.textContent='Clics registrados en D’Parranda (horario de Canarias). No incluye visitas anteriores a la activación.';
  }catch(e){
   status.textContent='No se han podido leer los clics. Comprueba la conexión con la base de datos.';

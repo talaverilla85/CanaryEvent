@@ -2402,27 +2402,36 @@ function filtered(){
 function sponsorUrl(value){
  try{const x=new URL(String(value||''));return x.protocol==='https:'?x.href:null}catch{return null}
 }
+const ARIMAR_CAMPAIGNS=Object.freeze({
+ 'arimar-fundador':'arimar',
+ 'arimar-pata-asada':'arimar-pata-asada',
+ 'arimar-celebraciones':'arimar-celebraciones'
+});
+const arimarRotationStart=Math.floor(Math.random()*Object.keys(ARIMAR_CAMPAIGNS).length);
+function isArimarAd(id){return Object.prototype.hasOwnProperty.call(ARIMAR_CAMPAIGNS,id)}
 function sponsorCardHtml(ad){
  const href=sponsorUrl(ad.button_url);
  if(!href)return '';
  // Preserve the configured AriMar destination and add useful campaign attribution.
  let trackedHref=href;
- const arimar=ad.id==='arimar-fundador';
+ const arimar=isArimarAd(ad.id);
  if(arimar){
   const u=new URL(href);
   u.searchParams.set('utm_source','dparranda');
   u.searchParams.set('utm_medium','banner');
-  u.searchParams.set('utm_campaign','arimar');
+  u.searchParams.set('utm_campaign',ARIMAR_CAMPAIGNS[ad.id]);
   trackedHref=u.href;
  }
  const path=typeof ad.image==='string'&&(/^(\/sponsors\/[a-z0-9._/-]+\.(webp|png|jpeg|jpg))$/i.test(ad.image)||/^\/api\/(media|paid-banner-image|ad-image)\?id=[a-zA-Z0-9_-]+$/.test(ad.image))?ad.image:'';
- const img=path?'<img src="'+escapeHTML(path)+'" alt="'+escapeHTML(ad.image_alt||'Imagen del anunciante')+'" loading="lazy" decoding="async">':'';
+ const mobilePath=arimar&&/^\/sponsors\/arimar-(comida-casera|pata-asada|celebraciones)\.webp$/.test(path)?path.replace('.webp','-movil.webp'):'';
+ const imageTag=path?'<img src="'+escapeHTML(path)+'" alt="'+escapeHTML(ad.image_alt||'Imagen del anunciante')+'" loading="lazy" decoding="async">':'';
+ const img=mobilePath?'<picture><source media="(max-width: 649px)" srcset="'+escapeHTML(mobilePath)+'">'+imageTag+'</picture>':imageTag;
  return '<section class="sponsor-slot" aria-label="Espacio patrocinado">'+
    '<div class="sponsor-slot-caption"><span class="sponsor-slot-heading">'+
    '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4c0 .8.7 1.5 1.5 1.5H7L9 20h3l-2-4.5 9-4.5V7L10 3.5 7 8.5H4.5C3.7 8.5 3 9.2 3 10z"/><path d="M22 9v4"/></svg>'+
    ' ESPACIO PATROCINADO</span><span class="sponsor-slot-kind">PUBLICIDAD</span></div>'+
    '<aside class="sponsor-card" aria-label="Publicidad de '+escapeHTML(ad.advertiser)+'">'+
-   '<a class="sponsor-hit" href="'+escapeHTML(trackedHref)+'"'+(arimar?' data-sponsored-click="arimar-fundador"':'')+' target="_blank" rel="sponsored noopener noreferrer">'+
+   '<a class="sponsor-hit" href="'+escapeHTML(trackedHref)+'"'+(arimar?' data-sponsored-click="'+escapeHTML(ad.id)+'"':'')+' target="_blank" rel="sponsored noopener noreferrer">'+
    '<div class="sponsor-media">'+img+'</div><div class="sponsor-content">'+
    '<span class="sponsor-label">'+escapeHTML(ad.advertiser)+' <span class="sponsor-label-divider" aria-hidden="true">·</span> COMERCIO LOCAL</span>'+
    '<h3 class="sponsor-heading">'+escapeHTML(ad.headline)+'</h3>'+
@@ -2456,8 +2465,20 @@ function sponsorForSlot(slot){
  // Lanzamiento orgánico: solo publicidad existente (incluida AriMar), sin captación comercial.
  const active=state.sponsorAds.filter(sponsorVisible);
  if(!active.length)return '';
- if(active.length===1)return slot%2===0?sponsorCardHtml(active[0]):'';
- return sponsorCardHtml(active[slot%active.length]);
+ // Treat the three creatives as one advertiser: do not increase AriMar's frequency.
+ const groups=[];
+ const arimarAds=active.filter(ad=>isArimarAd(ad.id));
+ for(const ad of active){
+  if(isArimarAd(ad.id)){
+   if(!groups.some(group=>group===arimarAds))groups.push(arimarAds);
+  }else groups.push([ad]);
+ }
+ const single=groups.length===1;
+ if(single&&slot%2!==0)return '';
+ const group=groups[slot%groups.length];
+ const round=single?Math.floor(slot/2):Math.floor(slot/groups.length);
+ const rotation=group===arimarAds?arimarRotationStart:0;
+ return sponsorCardHtml(group[(round+rotation)%group.length]);
 }
 function houseEventHtml(){
  return '<a class="event-card promo-callout" href="/anunciate/" aria-label="Publicidad: anuncia tu evento o negocio">'+
@@ -3204,7 +3225,7 @@ $('customDateCancel').onclick=closeCustomDatePanel;
   if(sponsored){
    // A beacon does not delay navigation to AriMar. Only aggregate click totals.
    const id=sponsored.dataset.sponsoredClick;
-   if(id==='arimar-fundador'){
+   if(isArimarAd(id)){
     try{
      const body=new Blob([JSON.stringify({id})],{type:'application/json'});
      if(!navigator.sendBeacon||!navigator.sendBeacon('/api/ads?op=click',body))
