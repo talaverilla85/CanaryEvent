@@ -581,19 +581,20 @@ body.dp-install-guide-open{overflow:hidden}
 .dp-shortcut:focus-visible{outline:3px solid #21B7C5;outline-offset:2px}
 
 /* Share lives on each event card, independent of the detail modal. */
-.event-card .photo{isolation:isolate}
+/* The isolated photo must outrank the card-wide open button; only its actions receive taps. */
+.event-card .photo{isolation:isolate;z-index:3;pointer-events:none}
 .event-card .card-share-btn{
  position:absolute;z-index:5;right:58px;top:10px;
  display:grid;place-items:center;width:39px;height:39px;
  border:1px solid rgba(215,231,233,.85);border-radius:50%;
  background:rgba(255,255,255,.96);color:#16455C;
  box-shadow:0 4px 12px rgba(5,37,52,.13);
- cursor:pointer;transition:background .18s,color .18s,transform .18s
+ cursor:pointer;pointer-events:auto;transition:background .18s,color .18s,transform .18s
 }
 .event-card .card-share-btn svg{width:18px;height:18px}
 .event-card .card-share-btn:hover{background:#10364D;color:#FFFFFF;transform:translateY(-1px)}
 .event-card .card-share-btn:focus-visible{outline:3px solid #21B7C5;outline-offset:2px}
-.event-card .fav-btn{z-index:5}
+.event-card .fav-btn{z-index:5;pointer-events:auto}
 .event-card .photo-tag{max-width:calc(100% - 110px)}
 
 @media(max-width:720px){
