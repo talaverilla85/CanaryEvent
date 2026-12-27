@@ -1032,19 +1032,20 @@ body.dp-install-guide-open{overflow:hidden}
 .dp-shortcut:focus-visible{outline:3px solid #21B7C5;outline-offset:2px}
 
 /* Share lives on each event card, independent of the detail modal. */
-.event-card .photo{isolation:isolate}
+/* The isolated photo must outrank the card-wide open button; only its actions receive taps. */
+.event-card .photo{isolation:isolate;z-index:3;pointer-events:none}
 .event-card .card-share-btn{
  position:absolute;z-index:5;right:58px;top:10px;
  display:grid;place-items:center;width:39px;height:39px;
  border:1px solid rgba(215,231,233,.85);border-radius:50%;
  background:rgba(255,255,255,.96);color:#16455C;
  box-shadow:0 4px 12px rgba(5,37,52,.13);
- cursor:pointer;transition:background .18s,color .18s,transform .18s
+ cursor:pointer;pointer-events:auto;transition:background .18s,color .18s,transform .18s
 }
 .event-card .card-share-btn svg{width:18px;height:18px}
 .event-card .card-share-btn:hover{background:#10364D;color:#FFFFFF;transform:translateY(-1px)}
 .event-card .card-share-btn:focus-visible{outline:3px solid #21B7C5;outline-offset:2px}
-.event-card .fav-btn{z-index:5}
+.event-card .fav-btn{z-index:5;pointer-events:auto}
 .event-card .photo-tag{max-width:calc(100% - 110px)}
 
 @media(max-width:720px){
@@ -1988,6 +1989,7 @@ body::before{height:5px;position:fixed;z-index:40}
 .event-card-open{position:absolute;inset:0;z-index:2;display:block;width:100%;height:100%;
  border:0;padding:0;margin:0;background:transparent;cursor:pointer}
 .event-card-open:focus-visible{outline:3px solid #067B91;outline-offset:-3px;border-radius:12px}
+.event-card:has(.event-card-open:focus-visible){outline:3px solid #067B91;outline-offset:2px}
 .event-card .card-share-btn,.event-card .fav-btn{z-index:5}
 
 /* Accessibility audit, mobile 2026-11-09: match the actual computed selectors.
@@ -2701,7 +2703,7 @@ function render(){const renderNow=localTimeKey();renderCategories();renderIsland
  const nextGridMarkup=shown.map((e,i)=>{
   const approx=eventApprox(e);const liked=state.favorites.has(e.id);
   return `<article class="event-card ${verifiedImage(e)?'':'fallback-event'}" data-id="${e.id}"><button type="button" class="event-card-open" aria-label="Ver ${escapeHTML(e.title)}"></button>
-  <div class="photo ${CLASSES[e.category]||'p-other'} ${verifiedImage(e)?'':'no-official-cover'}">${coverHtml(e)}<span class="photo-tag">${e.paid_promotion===true?'Patrocinado · ':''}${escapeHTML(textForCat(e.category))}</span><button type="button" class="card-share-btn" data-share="${e.id}" aria-label="Compartir ${escapeHTML(e.title)}" title="Compartir este plan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.3 10.8 7.5-4.4m-7.5 6.8 7.5 4.3"/></svg></button><button type="button" class="fav-btn ${liked?'liked':''}" data-fav="${e.id}" aria-label="${liked?'Quitar de':'Guardar en'} favoritos">${liked?'♥':'♡'}</button></div>
+  <div class="photo ${CLASSES[e.category]||'p-other'} ${verifiedImage(e)?'':'no-official-cover'}">${coverHtml(e)}<span class="photo-tag">${e.paid_promotion===true?'Patrocinado · ':''}${escapeHTML(textForCat(e.category))}</span><button type="button" class="card-share-btn" data-share="${e.id}" aria-label="Compartir ${escapeHTML(e.title)}" title="Compartir este plan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.3 10.8 7.5-4.4m-7.5 6.8 7.5 4.3"/></svg></button><button type="button" class="fav-btn ${liked?'liked':''}" data-fav="${e.id}" aria-pressed="${liked}" aria-label="${liked?'Quitar de':'Guardar en'} favoritos">${liked?'♥':'♡'}</button></div>
   <div class="event-info"><span class="event-date-chip">${escapeHTML(cardDateLabel(e,renderNow))}</span><h3 class="event-title">${escapeHTML(e.title)}</h3><div class="event-meta"><span class="place-icon">⌖</span><span class="event-place"><strong class="place-venue">${escapeHTML(venueName(e))}</strong><small class="place-municipality">${escapeHTML(e.municipality)}</small></span></div><div class="event-bottom">${price(e)?`<span class="price">${escapeHTML(price(e))}</span>`:''}<span class="distance" title="${eventUsesMunicipality(e)?'Distancia aproximada en línea recta al centro del municipio':'Distancia aproximada en línea recta al recinto'}">${approx!==null?'⌖ ≈ '+approx+' km'+(eventUsesMunicipality(e)?' · municipio':''):'Distancia no disponible'}</span></div></div></article>`+(showPromotions&&(i+1)%sponsorAt===0?sponsorForSlot(Math.floor((i+1)/sponsorAt)-1):'')});
  commitGridRows(nextGridMarkup);
  $('emptyState').classList.toggle('hidden',events.length>0);$('eventsGrid').classList.toggle('hidden',events.length===0);
