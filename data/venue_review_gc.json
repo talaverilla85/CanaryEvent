@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T13:52:38+00:00",
-  "not_published": 74,
+  "updated_at": "2027-01-02T14:04:45+00:00",
+  "not_published": 71,
   "note": "Actividades sin recinto verificado: guardadas en SQLite para revisar el organizador; no se publican como planes completos.",
   "events": [
     {
@@ -52,18 +52,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1333,
-      "title": "Retazos y curiosidades de la historia del sureste. Ingenio-Agüimes 1791-1942",
-      "start": "2026-11-23",
-      "end": "2027-01-02",
-      "municipality": "Agüimes",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261123-0009/retazos-y-curiosidades-de-la-historia-del-sureste-ingenio-aguimes-1791-1942",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 319,
       "title": "Casa África en los Encuentros de Bamako 2026/27",
       "start": "2026-11-26",
@@ -76,18 +64,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1566,
-      "title": "Belén Solidario de HiperDino",
-      "start": "2026-11-26",
-      "end": "2027-01-08",
-      "municipality": "Arucas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0041/belen-solidario-de-hiperdino",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1558,
       "title": "¡Llega TeldeLandia 2026, donde los sueños se hacen realidad!",
       "start": "2026-11-27",
@@ -97,18 +73,6 @@
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0057/llega-teldelandia-2026-donde-los-suenos-se-hacen-realidad",
       "organizer_url": "https://teldecultura.org/events/llega-teldelandia-2026-donde-los-suenos-se-hacen-realidad/",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1387,
-      "title": "Talleres de alimentación saludable 'Descubre la salud en tu plato'",
-      "start": "2026-12-02",
-      "end": "2027-01-27",
-      "municipality": "Teror",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261202-0008/talleres-de-alimentacion-saludable-descubre-la-salud-en-tu-plato",
-      "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -376,18 +340,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 2069,
-      "title": "Fiestas de la Navidad",
-      "start": "2027-01-03",
-      "end": null,
-      "municipality": "Agaete",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270103-0003/fiestas-de-la-navidad",
-      "organizer_url": "https://agaete.es/evento/fiestas-de-la-navidad-13",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 2235,
       "title": "MERCADILLO DE REYES",
       "start": "2027-01-03",
@@ -397,6 +349,18 @@
       "source_name": "Ayuntamiento de Arucas · agenda municipal",
       "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBeE1UST0=",
       "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 2069,
+      "title": "Fiestas de la Navidad",
+      "start": "2027-01-03T00:00:00",
+      "end": null,
+      "municipality": "Agaete",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270103-0003/fiestas-de-la-navidad",
+      "organizer_url": "https://agaete.es/evento/fiestas-de-la-navidad-13",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {

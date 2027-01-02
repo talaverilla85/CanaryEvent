@@ -1,13 +1,13 @@
 {
-  "checked_at": "2027-01-02T13:52:38+00:00",
+  "checked_at": "2027-01-02T14:04:45+00:00",
   "quality_counts": {
-    "publicados": 429,
-    "recintos_sin_verificar": 74,
+    "publicados": 447,
+    "recintos_sin_verificar": 71,
     "programas_y_fichas_por_revisar": 4,
-    "precios_sin_confirmar": 325,
-    "distancia_a_centro_municipal": 327,
-    "fuentes_con_error": 10,
-    "duplicados_potenciales": 12
+    "precios_sin_confirmar": 343,
+    "distancia_a_centro_municipal": 339,
+    "fuentes_con_error": 12,
+    "duplicados_potenciales": 15
   },
   "sources": [
     {
@@ -48,7 +48,7 @@
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7f7970b4cc20>, 'Connection to arteses"
+      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7f6b20d54c20>, 'Connection to arteses"
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
@@ -132,23 +132,23 @@
     },
     {
       "source": "Teatro Pérez Galdós · programación oficial",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 17,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 17,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 17,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "RuntimeError"
     },
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
-      "estado": "operativa",
+      "estado": "error",
       "publicados": 11,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 11,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 10,
-      "error": ""
+      "fichas_leidas_en_esta_ejecucion": 0,
+      "error": "RuntimeError"
     },
     {
       "source": "Mercados navideños · programación documentada 2026–2027",
@@ -473,11 +473,11 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
-      "publicados": 172,
-      "recinto_sin_verificar": 70,
-      "precio_sin_confirmar": 158,
-      "distancia_al_centro_municipal": 137,
-      "fichas_leidas_en_esta_ejecucion": 71,
+      "publicados": 190,
+      "recinto_sin_verificar": 67,
+      "precio_sin_confirmar": 176,
+      "distancia_al_centro_municipal": 149,
+      "fichas_leidas_en_esta_ejecucion": 67,
       "error": ""
     },
     {
@@ -567,7 +567,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 18,
+      "fichas_leidas_en_esta_ejecucion": 23,
       "error": ""
     },
     {
@@ -597,7 +597,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 11,
+      "fichas_leidas_en_esta_ejecucion": 14,
       "error": ""
     }
   ],
@@ -608,11 +608,19 @@
     },
     {
       "source": "Circuito de Artes Escénicas GC",
-      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7f7970b4cc20>, 'Connection to arteses"
+      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7f6b20d54c20>, 'Connection to arteses"
     },
     {
       "source": "Centro Comercial Alisios · Programación oficial",
       "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
+    },
+    {
+      "source": "Teatro Pérez Galdós · programación oficial",
+      "error": "RuntimeError"
+    },
+    {
+      "source": "Auditorio Alfredo Kraus · programación oficial",
+      "error": "RuntimeError"
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
@@ -646,7 +654,7 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 70
+      "count": 67
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
@@ -695,14 +703,6 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261119-0013/el-arte-de-edificarse"
     },
     {
-      "id": 1333,
-      "title": "Retazos y curiosidades de la historia del sureste. Ingenio-Agüimes 1791-1942",
-      "start": "2026-11-23",
-      "municipality": "Agüimes",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261123-0009/retazos-y-curiosidades-de-la-historia-del-sureste-ingenio-aguimes-1791-1942"
-    },
-    {
       "id": 319,
       "title": "Casa África en los Encuentros de Bamako 2026/27",
       "start": "2026-11-26",
@@ -711,28 +711,12 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0005/casa-africa-en-los-encuentros-de-bamako-202627"
     },
     {
-      "id": 1566,
-      "title": "Belén Solidario de HiperDino",
-      "start": "2026-11-26",
-      "municipality": "Arucas",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261126-0041/belen-solidario-de-hiperdino"
-    },
-    {
       "id": 1558,
       "title": "¡Llega TeldeLandia 2026, donde los sueños se hacen realidad!",
       "start": "2026-11-27",
       "municipality": "Telde",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261127-0057/llega-teldelandia-2026-donde-los-suenos-se-hacen-realidad"
-    },
-    {
-      "id": 1387,
-      "title": "Talleres de alimentación saludable 'Descubre la salud en tu plato'",
-      "start": "2026-12-02",
-      "municipality": "Teror",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261202-0008/talleres-de-alimentacion-saludable-descubre-la-salud-en-tu-plato"
     },
     {
       "id": 1322,
@@ -861,6 +845,30 @@
       "municipality": "San Bartolomé de Tirajana",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261222-0011/el-teatrillo-en-navidades-del-mundo"
+    },
+    {
+      "id": 2139,
+      "title": "La Magia de la Navidad",
+      "start": "2026-12-22T00:00:00",
+      "municipality": "San Bartolomé de Tirajana",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261222-0009/la-magia-de-la-navidad"
+    },
+    {
+      "id": 1774,
+      "title": "Campus de Navidad 2026-2027",
+      "start": "2026-12-23T07:00:00",
+      "municipality": "Mogán",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261223-0009/campus-de-navidad-2026-2027"
+    },
+    {
+      "id": 1765,
+      "title": "Campus de Navidad La Fábrica de los Sueños",
+      "start": "2026-12-23T09:00:00",
+      "municipality": "Moya",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261223-0015/campus-de-navidad-la-fabrica-de-los-suenos"
     }
   ],
   "guidance": [
