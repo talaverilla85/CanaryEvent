@@ -335,4 +335,14 @@ def reconcile(events,norm):
             a.get("municipality")==b.get("municipality")==muni and
             a.get("source_url")==primary and b.get("source_url")==secondary):
             eliminated.add(copy)
+    # The 5 January 2027 Arucas agenda card lacks the clock, but its source
+    # is the exact individual poster linked by the timed municipal card.
+    a,b=by_id.get(2121),by_id.get(2237)
+    if (a and b and a["id"] not in eliminated and
+        a.get("start")=="2027-01-05T19:00:00" and b.get("start")=="2027-01-05" and
+        a.get("municipality")==b.get("municipality")=="Arucas" and
+        a.get("source_url")=="https://www.arucas.org/modules.php?file=ver_gen&id=TVRBd05EQT0%3D&mod=portal" and
+        b.get("source_url")=="https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBeE1UVT0=" and
+        a.get("title")=="Cabalgata de Reyes en Arucas" and b.get("title")=="CABALGATA DE REYES"):
+        eliminated.add(2237)
     return [e for e in events if e["id"] not in eliminated]

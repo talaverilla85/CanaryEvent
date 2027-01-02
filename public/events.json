@@ -2593,28 +2593,6 @@
       "organizer_url": "https://www.santaluciagc.com/mas-de-medio-centenar-de-actividades-para-celebrar-que-santa-lucia-de-tirajana-es-el-hogar-de-la-navidad/"
     },
     {
-      "id": 2237,
-      "title": "CABALGATA DE REYES",
-      "start": "2027-01-05",
-      "end": null,
-      "municipality": "Arucas",
-      "venue": "plaza de la Constitución",
-      "category": "ocio",
-      "free": null,
-      "price": "",
-      "details": "Actividad publicada por el Ayuntamiento de Arucas. Consulta el programa y el recinto en su ficha original.",
-      "lat": 28.119,
-      "lng": -15.523,
-      "accuracy": "municipality",
-      "source_name": "Ayuntamiento de Arucas · agenda municipal",
-      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBeE1UVT0=",
-      "image_url": "",
-      "image_alt": "",
-      "image_origin": "",
-      "image_status": "",
-      "organizer_url": ""
-    },
-    {
       "id": 2155,
       "title": "Recepción de los Reyes Magos en Ingenio",
       "start": "2027-01-05T10:00:00",
