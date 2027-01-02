@@ -1,6 +1,6 @@
 {
   "source": "IA · recuperación de extractores oficiales",
-  "checked_at": "2027-01-02T13:33:35+00:00",
+  "checked_at": "2027-01-02T13:52:38+00:00",
   "found": 0,
   "added": 0,
   "changed": 0,
@@ -81,7 +81,7 @@
     },
     {
       "source": "Circuito de Artes Escénicas GC",
-      "trigger": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7fb5b51892b0>, 'Connection to arteses",
+      "trigger": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7f7970b4cc20>, 'Connection to arteses",
       "status": "access_unavailable_no_bypass",
       "recovered": 0,
       "added": 0,
@@ -102,15 +102,6 @@
     {
       "source": "Ayuntamiento de Telde · índice de programas PDF",
       "trigger": "Telde festival index HTTP 404",
-      "status": "source_requires_configuration",
-      "recovered": 0,
-      "added": 0,
-      "changed": 0,
-      "rejected": 0
-    },
-    {
-      "source": "Recintos · carteles oficiales comprobados",
-      "trigger": "ValueError; ValueError; ValueError; ValueError",
       "status": "source_requires_configuration",
       "recovered": 0,
       "added": 0,

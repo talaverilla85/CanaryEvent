@@ -1,10 +1,10 @@
 {
-  "checked_on": "2027-01-02T13:38:59.973518+00:00",
-  "total_events": 418,
-  "known_price_or_free": 103,
+  "checked_on": "2027-01-02T13:58:14.167434+00:00",
+  "total_events": 429,
+  "known_price_or_free": 104,
   "classification": {
     "contradictory_free": 1,
-    "minimum_positive": 89,
+    "minimum_positive": 90,
     "fixed_positive": 4,
     "minimum_zero_ambiguous": 6,
     "free": 3
@@ -13,7 +13,7 @@
     "El Corte Inglés Mesa y López · Mercado de Navidad": 1,
     "TuReservaOnline · agenda de Gran Canaria": 80,
     "Ayuntamiento de Teror · programación del Auditorio": 2,
-    "Portal oficial de Eventos Gran Canaria (Cabildo)": 13,
+    "Portal oficial de Eventos Gran Canaria (Cabildo)": 14,
     "Ayuntamiento de Agüimes": 3,
     "Sala Alboroto · conciertos oficiales": 2,
     "Ayuntamiento de Agüimes · Teatro Cruce de Culturas": 1,

@@ -1,28 +1,11 @@
 {
-  "checked_at": "2027-01-02T13:33:35+00:00",
-  "checked": 6,
+  "checked_at": "2027-01-02T13:52:38+00:00",
+  "checked": 10,
   "manual_verified": 0,
   "vision_verified": 0,
   "rejected": 0,
   "api_calls": 0,
   "usage_usd": 0.0,
-  "deferred": 46,
-  "errors": [
-    {
-      "event_id": 2066,
-      "error_type": "ValueError"
-    },
-    {
-      "event_id": 2069,
-      "error_type": "ValueError"
-    },
-    {
-      "event_id": 2070,
-      "error_type": "ValueError"
-    },
-    {
-      "event_id": 2072,
-      "error_type": "ValueError"
-    }
-  ]
+  "deferred": 47,
+  "errors": []
 }

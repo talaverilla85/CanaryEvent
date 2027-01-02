@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T13:33:35+00:00",
-  "not_published": 73,
+  "updated_at": "2027-01-02T13:52:38+00:00",
+  "not_published": 74,
   "note": "Actividades sin recinto verificado: guardadas en SQLite para revisar el organizador; no se publican como planes completos.",
   "events": [
     {
@@ -276,6 +276,18 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0064/belen-municipal",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 2284,
+      "title": "Mercado Navideño \"Gáldar, Ciudad Navidad\"",
+      "start": "2026-12-19",
+      "end": "2027-01-05",
+      "municipality": "Gáldar",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0067/mercado-navideno-galdar-ciudad-navidad",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -592,6 +604,18 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
+      "id": 2288,
+      "title": "Parranda Songwriting Camp Vol. 1",
+      "start": "2027-01-22",
+      "end": "2027-01-24",
+      "municipality": "San Bartolomé de Tirajana",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270122-0010/parranda-songwriting-camp-vol-1",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
       "id": 1860,
       "title": "FRONTERAS de Henry Naylor",
       "start": "2027-01-22T19:30:00",
@@ -625,18 +649,6 @@
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270123-0004/fronteras-de-henry-naylor",
       "organizer_url": "https://artesescenicasgrancanaria.com/evento-777-fronteras-de-henry.html?f=2027-01-23",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1875,
-      "title": "'El arte de edificarse': taller de desarrollo personal",
-      "start": "2027-01-28T10:30:00",
-      "end": "2027-01-28T12:00:00",
-      "municipality": "Teror",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270128-0000/el-arte-de-edificarse-taller-de-desarrollo-personal",
-      "organizer_url": "https://teror.es/events/el-arte-de-edificarse-taller-de-desarrollo-personal-4/var/ri-.l-L1",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {

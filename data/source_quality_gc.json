@@ -1,13 +1,13 @@
 {
-  "checked_at": "2027-01-02T13:33:35+00:00",
+  "checked_at": "2027-01-02T13:52:38+00:00",
   "quality_counts": {
-    "publicados": 418,
-    "recintos_sin_verificar": 73,
+    "publicados": 429,
+    "recintos_sin_verificar": 74,
     "programas_y_fichas_por_revisar": 4,
-    "precios_sin_confirmar": 315,
-    "distancia_a_centro_municipal": 315,
-    "fuentes_con_error": 11,
-    "duplicados_potenciales": 11
+    "precios_sin_confirmar": 325,
+    "distancia_a_centro_municipal": 327,
+    "fuentes_con_error": 10,
+    "duplicados_potenciales": 12
   },
   "sources": [
     {
@@ -48,7 +48,7 @@
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7fb5b51892b0>, 'Connection to arteses"
+      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7f7970b4cc20>, 'Connection to arteses"
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
@@ -147,7 +147,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 11,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 7,
+      "fichas_leidas_en_esta_ejecucion": 10,
       "error": ""
     },
     {
@@ -203,9 +203,9 @@
     {
       "source": "Festival Internacional de Música de Canarias · agenda oficial",
       "estado": "operativa",
-      "publicados": 14,
+      "publicados": 13,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 14,
+      "precio_sin_confirmar": 13,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 14,
       "error": ""
@@ -253,10 +253,10 @@
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
       "estado": "operativa",
-      "publicados": 2,
+      "publicados": 1,
       "recinto_sin_verificar": 1,
-      "precio_sin_confirmar": 2,
-      "distancia_al_centro_municipal": 2,
+      "precio_sin_confirmar": 1,
+      "distancia_al_centro_municipal": 1,
       "fichas_leidas_en_esta_ejecucion": 3,
       "error": ""
     },
@@ -473,11 +473,11 @@
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "estado": "operativa",
-      "publicados": 158,
-      "recinto_sin_verificar": 69,
-      "precio_sin_confirmar": 145,
-      "distancia_al_centro_municipal": 123,
-      "fichas_leidas_en_esta_ejecucion": 73,
+      "publicados": 172,
+      "recinto_sin_verificar": 70,
+      "precio_sin_confirmar": 158,
+      "distancia_al_centro_municipal": 137,
+      "fichas_leidas_en_esta_ejecucion": 71,
       "error": ""
     },
     {
@@ -497,7 +497,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 3,
+      "fichas_leidas_en_esta_ejecucion": 1,
       "error": ""
     },
     {
@@ -542,13 +542,13 @@
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
-      "estado": "error",
+      "estado": "operativa",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 6,
-      "error": "ValueError; ValueError; ValueError; ValueError"
+      "fichas_leidas_en_esta_ejecucion": 10,
+      "error": ""
     },
     {
       "source": "IA · recuperación de extractores oficiales",
@@ -597,7 +597,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 13,
+      "fichas_leidas_en_esta_ejecucion": 11,
       "error": ""
     }
   ],
@@ -608,7 +608,7 @@
     },
     {
       "source": "Circuito de Artes Escénicas GC",
-      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7fb5b51892b0>, 'Connection to arteses"
+      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7f7970b4cc20>, 'Connection to arteses"
     },
     {
       "source": "Centro Comercial Alisios · Programación oficial",
@@ -639,10 +639,6 @@
       "error": "ValueError: EcoEntradas listing has wrong town or island"
     },
     {
-      "source": "Recintos · carteles oficiales comprobados",
-      "error": "ValueError; ValueError; ValueError; ValueError"
-    },
-    {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
       "error": "No se pudo comprobar el PDF oficial: RuntimeError"
     }
@@ -650,7 +646,7 @@
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 69
+      "count": 70
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
@@ -851,20 +847,20 @@
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0064/belen-municipal"
     },
     {
+      "id": 2284,
+      "title": "Mercado Navideño \"Gáldar, Ciudad Navidad\"",
+      "start": "2026-12-19",
+      "municipality": "Gáldar",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0067/mercado-navideno-galdar-ciudad-navidad"
+    },
+    {
       "id": 2177,
       "title": "El Teatrillo en Navidades del Mundo",
       "start": "2026-12-22",
       "municipality": "San Bartolomé de Tirajana",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261222-0011/el-teatrillo-en-navidades-del-mundo"
-    },
-    {
-      "id": 2139,
-      "title": "La Magia de la Navidad",
-      "start": "2026-12-22T00:00:00",
-      "municipality": "San Bartolomé de Tirajana",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261222-0009/la-magia-de-la-navidad"
     }
   ],
   "guidance": [
