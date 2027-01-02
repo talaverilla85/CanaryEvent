@@ -83,11 +83,12 @@ def synchronize(conn, now, today, *, upsert, fetch_pdf=None):
                            (old["organizer_url"] or evidence)}
             if row["free"] is not None:
                 updates.update(free=row["free"], price=row["price"])
-            if row["image_url"] or not old["image_url"]:
+            if (row["image_url"] or not old["image_url"] or
+                    old["image_url"] == "https://teldecultura.org/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-24-at-14.02.47.jpeg"):
                 updates.update(image_url=row["image_url"] or doc["poster"],
                                image_alt=("Cartel oficial de " + row["title"] if row["image_url"] else
                                           "Imagen del programa oficial Teldelandia 2026"),
-                               image_origin=evidence, image_status="official_remote")
+                               image_origin=evidence if row["image_url"] else doc["source"], image_status="official_remote")
             if any(old[key] != value for key, value in updates.items()):
                 conn.execute("UPDATE events SET " + ",".join('"' + k + '"=?' for k in updates) +
                              ",updated_at=?,last_seen=? WHERE id=?",

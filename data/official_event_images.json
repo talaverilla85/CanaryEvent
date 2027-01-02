@@ -1562,6 +1562,36 @@
       "image_origin": "Auditorio Alfredo Kraus · programación oficial",
       "image_status": "official_remote",
       "method": "venue-event-api"
+    },
+    {
+      "id": 1960,
+      "title": "TORNEO SOLIDARIO DE TENIS DE MESA",
+      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd09URT0=",
+      "image_url": "https://www.arucas.org/documentos/934330041_1922081528779816_2508483128267001478_n.jfif",
+      "image_alt": "Cartel oficial de TORNEO SOLIDARIO DE TENIS DE MESA",
+      "image_origin": "Ayuntamiento de Arucas · agenda municipal",
+      "image_status": "official_remote",
+      "method": "exact-event-image-link-visual-verification"
+    },
+    {
+      "id": 2118,
+      "title": "Mercadillo de Reyes de Arucas",
+      "source_url": "https://www.arucas.org/modules.php?file=ver_gen&id=TVRBd05EQT0%3D&mod=portal",
+      "image_url": "https://www.arucas.org/documentos/981470980_4860201240881831_3610169380785742635_n.jfif",
+      "image_alt": "Cartel oficial de Mercadillo de Reyes de Arucas",
+      "image_origin": "Ayuntamiento de Arucas · programación de Navidad",
+      "image_status": "official_remote",
+      "method": "exact-event-image-link-visual-verification"
+    },
+    {
+      "id": 2119,
+      "title": "Mercadillo de Reyes de Arucas",
+      "source_url": "https://www.arucas.org/modules.php?file=ver_gen&id=TVRBd05EQT0%3D&mod=portal",
+      "image_url": "https://www.arucas.org/documentos/981470980_4860201240881831_3610169380785742635_n.jfif",
+      "image_alt": "Cartel oficial de Mercadillo de Reyes de Arucas",
+      "image_origin": "Ayuntamiento de Arucas · programación de Navidad",
+      "image_status": "official_remote",
+      "method": "exact-event-image-link-visual-verification"
     }
   ]
 }
