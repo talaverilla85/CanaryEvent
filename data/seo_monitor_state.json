@@ -1,5 +1,5 @@
 {
-  "enrichment_alerted": true,
+  "enrichment_alerted": false,
   "sitemap_alerted": false,
   "sitemap_failures": 0
 }
