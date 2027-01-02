@@ -1,8 +1,8 @@
 {
-  "updated_on": "2026-12-27",
+  "updated_on": "2027-01-02",
   "scope": "21 municipios de Gran Canaria",
   "municipalities_total": 21,
-  "municipalities_with_any_catalog_cards": 21,
+  "municipalities_with_any_catalog_cards": 18,
   "municipalities_with_official_municipal_cards": 13,
   "municipalities_without_municipal_cards": 8,
   "full_coverage_confirmed": false,
@@ -15,14 +15,14 @@
       "original_connector_state": "conector_parcial_articulos_verificados",
       "coverage_level": "sin_extraccion_municipal_automatizada",
       "data_status": "fuente_oficial_contrastada_sin_actos_futuros",
-      "catalog_cards_total": 1,
+      "catalog_cards_total": 0,
       "municipal_cards_total": 0,
-      "other_sources_cards_total": 1,
+      "other_sources_cards_total": 0,
       "source_health": [
         {
           "source": "Municipio · descubrimiento oficial · Agaete",
           "found": 0,
-          "error": "HTTPSConnectionPool(host='www.agaete.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agaete.es', port=443) at 0x7f39ccd930b0>, 'Connection to www.agaete.es timed out. (connect timeo"
+          "error": ""
         }
       ],
       "full_coverage_claim": false
@@ -34,24 +34,24 @@
       "original_connector_state": "conector_activo",
       "coverage_level": "conector_automatico_parcial",
       "data_status": "conector_activo",
-      "catalog_cards_total": 12,
-      "municipal_cards_total": 6,
-      "other_sources_cards_total": 6,
+      "catalog_cards_total": 15,
+      "municipal_cards_total": 7,
+      "other_sources_cards_total": 8,
       "source_health": [
         {
           "source": "Ayuntamiento de Agüimes",
-          "found": 0,
-          "error": "HTTPSConnectionPool(host='eventos.aguimes.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='eventos.aguimes.es', port=443) at 0x7f39cd6fd9d0>, 'Connection to eventos.aguimes.es timed out. (connect timeout=12)'))"
+          "found": 3,
+          "error": ""
         },
         {
           "source": "Ayuntamiento de Agüimes · programación de teatros",
           "found": 0,
-          "error": "ConnectTimeout"
+          "error": "ValueError"
         },
         {
           "source": "Ayuntamiento de Agüimes · Teatro Cruce de Culturas",
-          "found": 0,
-          "error": "ConnectTimeout"
+          "found": 1,
+          "error": ""
         }
       ],
       "full_coverage_claim": false
@@ -63,9 +63,9 @@
       "original_connector_state": "conector_parcial_articulo_corrobora_plaza",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial_articulo_corrobora_plaza",
-      "catalog_cards_total": 1,
+      "catalog_cards_total": 0,
       "municipal_cards_total": 0,
-      "other_sources_cards_total": 1,
+      "other_sources_cards_total": 0,
       "source_health": [
         {
           "source": "Ayuntamiento de Artenara · ferias tradicionales 2026",
@@ -82,9 +82,9 @@
       "original_connector_state": "conector_activo",
       "coverage_level": "conector_automatico_parcial",
       "data_status": "conector_activo",
-      "catalog_cards_total": 15,
-      "municipal_cards_total": 7,
-      "other_sources_cards_total": 8,
+      "catalog_cards_total": 12,
+      "municipal_cards_total": 6,
+      "other_sources_cards_total": 6,
       "source_health": [
         {
           "source": "Ayuntamiento de Arucas · agenda municipal",
@@ -108,7 +108,7 @@
         {
           "source": "Municipio · descubrimiento oficial · Firgas",
           "found": 0,
-          "error": "No event links found in official listing; check layout"
+          "error": ""
         },
         {
           "source": "Firgas · Finaos 2026 contrastados con fuentes locales",
@@ -125,9 +125,9 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 17,
-      "municipal_cards_total": 5,
-      "other_sources_cards_total": 12,
+      "catalog_cards_total": 15,
+      "municipal_cards_total": 4,
+      "other_sources_cards_total": 11,
       "source_health": [
         {
           "source": "Ayuntamiento de Gáldar · Centro Cultural Guaires",
@@ -149,14 +149,14 @@
       "original_connector_state": "conector_activo",
       "coverage_level": "conector_automatico_parcial",
       "data_status": "conector_activo",
-      "catalog_cards_total": 22,
-      "municipal_cards_total": 6,
-      "other_sources_cards_total": 16,
+      "catalog_cards_total": 19,
+      "municipal_cards_total": 4,
+      "other_sources_cards_total": 15,
       "source_health": [
         {
           "source": "Ayuntamiento de Ingenio",
-          "found": 0,
-          "error": "HTTPSConnectionPool(host='ingenio.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ingenio.es', port=443) at 0x7f39cd6d7fe0>, 'Connection to ingenio.es timed out. (connect timeout=12)'))"
+          "found": 2,
+          "error": ""
         },
         {
           "source": "Juventud de Ingenio · programa de otoño desglosado",
@@ -186,14 +186,14 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 243,
-      "municipal_cards_total": 5,
-      "other_sources_cards_total": 238,
+      "catalog_cards_total": 223,
+      "municipal_cards_total": 3,
+      "other_sources_cards_total": 220,
       "source_health": [
         {
           "source": "Juventud Las Palmas de Gran Canaria",
-          "found": 1,
-          "error": ""
+          "found": 0,
+          "error": "No verified entries; parser or page may have changed"
         }
       ],
       "full_coverage_claim": false
@@ -205,13 +205,13 @@
       "original_connector_state": "conector_parcial_noticia_2026_revisada",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial_noticia_2026_revisada",
-      "catalog_cards_total": 15,
-      "municipal_cards_total": 6,
-      "other_sources_cards_total": 9,
+      "catalog_cards_total": 6,
+      "municipal_cards_total": 2,
+      "other_sources_cards_total": 4,
       "source_health": [
         {
           "source": "Centro Comercial Mogán Mall · Agenda de Navidad 2026",
-          "found": 8,
+          "found": 4,
           "error": ""
         },
         {
@@ -229,9 +229,9 @@
       "original_connector_state": "conector_parcial_folleto_2026_revisado",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial_folleto_2026_revisado",
-      "catalog_cards_total": 3,
+      "catalog_cards_total": 1,
       "municipal_cards_total": 0,
-      "other_sources_cards_total": 3,
+      "other_sources_cards_total": 1,
       "source_health": [
         {
           "source": "Ayuntamiento de Moya · Otoño es Cultura 2026",
@@ -248,9 +248,9 @@
       "original_connector_state": "conector_parcial_articulos_verificados",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial_articulos_contrastados",
-      "catalog_cards_total": 50,
-      "municipal_cards_total": 41,
-      "other_sources_cards_total": 9,
+      "catalog_cards_total": 23,
+      "municipal_cards_total": 16,
+      "other_sources_cards_total": 7,
       "source_health": [],
       "full_coverage_claim": false
     },
@@ -261,8 +261,8 @@
       "original_connector_state": "conector_activo",
       "coverage_level": "conector_automatico_parcial",
       "data_status": "conector_activo",
-      "catalog_cards_total": 12,
-      "municipal_cards_total": 11,
+      "catalog_cards_total": 13,
+      "municipal_cards_total": 12,
       "other_sources_cards_total": 1,
       "source_health": [
         {
@@ -280,9 +280,9 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 38,
-      "municipal_cards_total": 2,
-      "other_sources_cards_total": 36,
+      "catalog_cards_total": 47,
+      "municipal_cards_total": 1,
+      "other_sources_cards_total": 46,
       "source_health": [],
       "full_coverage_claim": false
     },
@@ -293,14 +293,14 @@
       "original_connector_state": "conector_parcial_articulos_verificados",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial_articulos_contrastados",
-      "catalog_cards_total": 8,
-      "municipal_cards_total": 2,
+      "catalog_cards_total": 7,
+      "municipal_cards_total": 1,
       "other_sources_cards_total": 6,
       "source_health": [
         {
           "source": "Municipio · descubrimiento oficial · Santa María de Guía",
           "found": 0,
-          "error": "HTTPSConnectionPool(host='santamariadeguia.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='santamariadeguia.es', port=443) at 0x7f39ccd92000>, 'Connection to santamariadeguia.es timed o"
+          "error": ""
         }
       ],
       "full_coverage_claim": false
@@ -312,14 +312,14 @@
       "original_connector_state": "conector_activo",
       "coverage_level": "conector_automatico_parcial",
       "data_status": "conector_activo",
-      "catalog_cards_total": 1,
+      "catalog_cards_total": 0,
       "municipal_cards_total": 0,
-      "other_sources_cards_total": 1,
+      "other_sources_cards_total": 0,
       "source_health": [
         {
           "source": "Ayuntamiento de Tejeda · agenda oficial",
           "found": 0,
-          "error": "HTTPSConnectionPool(host='tejeda.eu', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='tejeda.eu', port=443) at 0x7f39cc8c7860>, 'Connection to tejeda.eu timed out. (connect timeout=12)'))"
+          "error": "Tejeda: web oficial no disponible; HTTP 301 sin destino de redirección al consultar robots.txt"
         }
       ],
       "full_coverage_claim": false
@@ -331,9 +331,9 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 21,
-      "municipal_cards_total": 11,
-      "other_sources_cards_total": 10,
+      "catalog_cards_total": 16,
+      "municipal_cards_total": 8,
+      "other_sources_cards_total": 8,
       "source_health": [
         {
           "source": "Ayuntamiento de Telde · fiestas y cultura 2026",
@@ -343,7 +343,7 @@
         {
           "source": "Ayuntamiento de Telde · índice de programas PDF",
           "found": 0,
-          "error": "HTTPSConnectionPool(host='www.telde.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.telde.es', port=443) at 0x7f39ccb99d60>, 'Connection to www.telde.es timed out. (connect timeout="
+          "error": "Telde festival index HTTP 404"
         },
         {
           "source": "Ayuntamiento de Telde · programas PDF verificados (doble lectura IA)",
@@ -352,13 +352,13 @@
         },
         {
           "source": "Telde Cultura · funciones vinculadas a recintos oficiales",
-          "found": 0,
-          "error": "ConnectTimeout"
+          "found": 5,
+          "error": ""
         },
         {
           "source": "Ayuntamiento de Telde · Teldelandia 2026",
-          "found": 11,
-          "error": "No se pudo comprobar el PDF oficial: ConnectTimeout"
+          "found": 7,
+          "error": "No se pudo comprobar el PDF oficial: RuntimeError"
         }
       ],
       "full_coverage_claim": false
@@ -370,14 +370,14 @@
       "original_connector_state": "conector_parcial",
       "coverage_level": "cobertura_parcial_o_en_revision",
       "data_status": "conector_parcial",
-      "catalog_cards_total": 17,
-      "municipal_cards_total": 5,
-      "other_sources_cards_total": 12,
+      "catalog_cards_total": 13,
+      "municipal_cards_total": 3,
+      "other_sources_cards_total": 10,
       "source_health": [
         {
           "source": "Ayuntamiento de Teror · programación del Auditorio",
-          "found": 0,
-          "error": "HTTPSConnectionPool(host='teror.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='teror.es', port=443) at 0x7f39ccd93620>, 'Connection to teror.es timed out. (connect timeout=12)'))"
+          "found": 2,
+          "error": ""
         }
       ],
       "full_coverage_claim": false
@@ -426,14 +426,14 @@
       "original_connector_state": "conector_parcial_articulos_verificados",
       "coverage_level": "sin_extraccion_municipal_automatizada",
       "data_status": "fuente_oficial_contrastada_sin_actos_futuros",
-      "catalog_cards_total": 4,
+      "catalog_cards_total": 1,
       "municipal_cards_total": 0,
-      "other_sources_cards_total": 4,
+      "other_sources_cards_total": 1,
       "source_health": [
         {
           "source": "Municipio · descubrimiento oficial · Vega de San Mateo",
           "found": 0,
-          "error": "HTTPSConnectionPool(host='www.vegadesanmateo.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.vegadesanmateo.es', port=443) at 0x7f39ccd93830>, 'Connection to www.vegadesanmateo.es t"
+          "error": ""
         }
       ],
       "full_coverage_claim": false

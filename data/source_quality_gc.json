@@ -1,63 +1,63 @@
 {
-  "checked_at": "2026-12-27T16:40:14+00:00",
+  "checked_at": "2027-01-02T13:33:35+00:00",
   "quality_counts": {
-    "publicados": 487,
-    "recintos_sin_verificar": 92,
-    "programas_y_fichas_por_revisar": 5,
-    "precios_sin_confirmar": 379,
-    "distancia_a_centro_municipal": 367,
-    "fuentes_con_error": 23,
-    "duplicados_potenciales": 10
+    "publicados": 418,
+    "recintos_sin_verificar": 73,
+    "programas_y_fichas_por_revisar": 4,
+    "precios_sin_confirmar": 315,
+    "distancia_a_centro_municipal": 315,
+    "fuentes_con_error": 11,
+    "duplicados_potenciales": 11
   },
   "sources": [
     {
       "source": "Ayuntamiento de Ingenio",
-      "estado": "error",
-      "publicados": 3,
+      "estado": "operativa",
+      "publicados": 2,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 2,
-      "distancia_al_centro_municipal": 3,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='ingenio.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ingenio.es', port=443) at 0x7f39cd6d7fe0>, 'Connection to ingenio.es timed out. (connect timeout=12)'))"
+      "precio_sin_confirmar": 1,
+      "distancia_al_centro_municipal": 2,
+      "fichas_leidas_en_esta_ejecucion": 2,
+      "error": ""
     },
     {
       "source": "Ayuntamiento de Agüimes",
+      "estado": "operativa",
+      "publicados": 3,
+      "recinto_sin_verificar": 0,
+      "precio_sin_confirmar": 0,
+      "distancia_al_centro_municipal": 3,
+      "fichas_leidas_en_esta_ejecucion": 3,
+      "error": ""
+    },
+    {
+      "source": "Juventud Las Palmas de Gran Canaria",
       "estado": "error",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='eventos.aguimes.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='eventos.aguimes.es', port=443) at 0x7f39cd6fd9d0>, 'Connection to eventos.aguimes.es timed out."
-    },
-    {
-      "source": "Juventud Las Palmas de Gran Canaria",
-      "estado": "operativa",
-      "publicados": 1,
-      "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 1,
-      "distancia_al_centro_municipal": 1,
-      "fichas_leidas_en_esta_ejecucion": 1,
-      "error": ""
+      "error": "No verified entries; parser or page may have changed"
     },
     {
       "source": "Circuito de Artes Escénicas GC",
       "estado": "error",
-      "publicados": 5,
+      "publicados": 0,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 5,
-      "distancia_al_centro_municipal": 4,
+      "precio_sin_confirmar": 0,
+      "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7f39cd5a24b0>, 'Connection to arteses"
+      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7fb5b51892b0>, 'Connection to arteses"
     },
     {
       "source": "Centro Comercial Las Arenas · Club Arenillo",
       "estado": "operativa",
-      "publicados": 11,
+      "publicados": 6,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 11,
+      "precio_sin_confirmar": 6,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 11,
+      "fichas_leidas_en_esta_ejecucion": 6,
       "error": ""
     },
     {
@@ -72,12 +72,12 @@
     },
     {
       "source": "El Corte Inglés Mesa y López · Espectáculos de Navidad",
-      "estado": "operativa",
-      "publicados": 2,
+      "estado": "sin_resultados_en_esta_revision",
+      "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 2,
-      "fichas_leidas_en_esta_ejecucion": 2,
+      "distancia_al_centro_municipal": 0,
+      "fichas_leidas_en_esta_ejecucion": 0,
       "error": ""
     },
     {
@@ -93,32 +93,32 @@
     {
       "source": "Centro Comercial Mogán Mall · Agenda de Navidad 2026",
       "estado": "operativa",
-      "publicados": 8,
+      "publicados": 4,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 8,
-      "distancia_al_centro_municipal": 8,
-      "fichas_leidas_en_esta_ejecucion": 8,
+      "precio_sin_confirmar": 4,
+      "distancia_al_centro_municipal": 4,
+      "fichas_leidas_en_esta_ejecucion": 4,
       "error": ""
     },
     {
       "source": "Centro Comercial Alisios · Programación oficial",
       "estado": "error",
-      "publicados": 5,
+      "publicados": 4,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 5,
+      "precio_sin_confirmar": 4,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 5,
+      "fichas_leidas_en_esta_ejecucion": 4,
       "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
     },
     {
       "source": "LPA Cultura · agenda municipal oficial",
-      "estado": "error",
-      "publicados": 10,
+      "estado": "operativa",
+      "publicados": 7,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 10,
-      "distancia_al_centro_municipal": 10,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='lpacultura.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host="
+      "precio_sin_confirmar": 7,
+      "distancia_al_centro_municipal": 7,
+      "fichas_leidas_en_esta_ejecucion": 4,
+      "error": ""
     },
     {
       "source": "Sociedad Filarmónica de Las Palmas · conciertos",
@@ -133,21 +133,21 @@
     {
       "source": "Teatro Pérez Galdós · programación oficial",
       "estado": "operativa",
-      "publicados": 19,
+      "publicados": 17,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 19,
+      "precio_sin_confirmar": 17,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 19,
+      "fichas_leidas_en_esta_ejecucion": 17,
       "error": ""
     },
     {
       "source": "Auditorio Alfredo Kraus · programación oficial",
       "estado": "operativa",
-      "publicados": 13,
+      "publicados": 11,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 13,
+      "precio_sin_confirmar": 11,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 11,
+      "fichas_leidas_en_esta_ejecucion": 7,
       "error": ""
     },
     {
@@ -167,28 +167,28 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 75,
+      "fichas_leidas_en_esta_ejecucion": 35,
       "error": ""
     },
     {
       "source": "Sala Alboroto · conciertos oficiales",
       "estado": "operativa",
-      "publicados": 1,
+      "publicados": 2,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 1,
+      "fichas_leidas_en_esta_ejecucion": 2,
       "error": ""
     },
     {
       "source": "Teatro Cuyás · agenda oficial",
-      "estado": "error",
-      "publicados": 31,
+      "estado": "operativa",
+      "publicados": 30,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 31,
-      "distancia_al_centro_municipal": 31,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "RuntimeError: Official venue robots.txt is unavailable"
+      "precio_sin_confirmar": 30,
+      "distancia_al_centro_municipal": 30,
+      "fichas_leidas_en_esta_ejecucion": 30,
+      "error": ""
     },
     {
       "source": "Sala Insular de Teatro · agenda oficial",
@@ -198,7 +198,7 @@
       "precio_sin_confirmar": 7,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "RuntimeError: Official venue robots.txt is unavailable"
+      "error": "RuntimeError: Official venue agenda unavailable: HTTP 301"
     },
     {
       "source": "Festival Internacional de Música de Canarias · agenda oficial",
@@ -218,17 +218,17 @@
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "ConnectTimeout"
+      "error": "ValueError"
     },
     {
       "source": "Ayuntamiento de Agüimes · Teatro Cruce de Culturas",
-      "estado": "error",
+      "estado": "operativa",
       "publicados": 1,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 1,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "ConnectTimeout"
+      "fichas_leidas_en_esta_ejecucion": 1,
+      "error": ""
     },
     {
       "source": "Ayuntamiento de Gáldar · Centro Cultural Guaires",
@@ -242,21 +242,21 @@
     },
     {
       "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
-      "estado": "error",
+      "estado": "sin_resultados_en_esta_revision",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.santaluciagc.com', port=443) at 0x7f39ccb1c6e0>, 'Connection to www.santaluciagc.com time"
+      "error": ""
     },
     {
       "source": "Ayuntamiento de Arucas · agenda municipal",
       "estado": "operativa",
-      "publicados": 3,
+      "publicados": 2,
       "recinto_sin_verificar": 1,
-      "precio_sin_confirmar": 3,
-      "distancia_al_centro_municipal": 3,
+      "precio_sin_confirmar": 2,
+      "distancia_al_centro_municipal": 2,
       "fichas_leidas_en_esta_ejecucion": 3,
       "error": ""
     },
@@ -272,43 +272,43 @@
     },
     {
       "source": "Municipio · descubrimiento oficial · Firgas",
-      "estado": "error",
+      "estado": "sin_resultados_en_esta_revision",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "No event links found in official listing; check layout"
+      "error": ""
     },
     {
       "source": "Municipio · descubrimiento oficial · Santa María de Guía",
-      "estado": "error",
+      "estado": "sin_resultados_en_esta_revision",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='santamariadeguia.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='santamariadeguia.es', port=443) at 0x7f39ccd92000>, 'Connection to santamariadeguia.es timed o"
+      "error": ""
     },
     {
       "source": "Municipio · descubrimiento oficial · Agaete",
-      "estado": "error",
+      "estado": "sin_resultados_en_esta_revision",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='www.agaete.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agaete.es', port=443) at 0x7f39ccd930b0>, 'Connection to www.agaete.es timed out. (connect timeo"
+      "error": ""
     },
     {
       "source": "Municipio · descubrimiento oficial · Vega de San Mateo",
-      "estado": "error",
+      "estado": "sin_resultados_en_esta_revision",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='www.vegadesanmateo.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.vegadesanmateo.es', port=443) at 0x7f39ccd93830>, 'Connection to www.vegadesanmateo.es t"
+      "error": ""
     },
     {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
@@ -318,7 +318,7 @@
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='tejeda.eu', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='tejeda.eu', port=443) at 0x7f39cc8c7860>, 'Connection to tejeda.eu timed out. (connect timeout=12)'))"
+      "error": "Tejeda: web oficial no disponible; HTTP 301 sin destino de redirección al consultar robots.txt"
     },
     {
       "source": "Mancomunidad de Medianías · Alma de Medianías en Valsequillo",
@@ -343,22 +343,22 @@
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
       "estado": "operativa",
-      "publicados": 11,
-      "recinto_sin_verificar": 1,
-      "precio_sin_confirmar": 11,
-      "distancia_al_centro_municipal": 11,
+      "publicados": 12,
+      "recinto_sin_verificar": 2,
+      "precio_sin_confirmar": 12,
+      "distancia_al_centro_municipal": 12,
       "fichas_leidas_en_esta_ejecucion": 11,
       "error": ""
     },
     {
       "source": "Ayuntamiento de Teror · programación del Auditorio",
-      "estado": "error",
-      "publicados": 3,
+      "estado": "operativa",
+      "publicados": 2,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 3,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='teror.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='teror.es', port=443) at 0x7f39ccd93620>, 'Connection to teror.es timed out. (connect timeout=12)'))"
+      "distancia_al_centro_municipal": 2,
+      "fichas_leidas_en_esta_ejecucion": 2,
+      "error": ""
     },
     {
       "source": "Ayuntamiento de Telde · fiestas y cultura 2026",
@@ -378,7 +378,7 @@
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "HTTPSConnectionPool(host='www.telde.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.telde.es', port=443) at 0x7f39ccb99d60>, 'Connection to www.telde.es timed out. (connect timeout="
+      "error": "Telde festival index HTTP 404"
     },
     {
       "source": "Ayuntamiento de Telde · programas PDF verificados (doble lectura IA)",
@@ -472,22 +472,22 @@
     },
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "estado": "error",
-      "publicados": 155,
-      "recinto_sin_verificar": 89,
-      "precio_sin_confirmar": 141,
-      "distancia_al_centro_municipal": 113,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "Too few events in official sitemap; source format may have changed"
+      "estado": "operativa",
+      "publicados": 158,
+      "recinto_sin_verificar": 69,
+      "precio_sin_confirmar": 145,
+      "distancia_al_centro_municipal": 123,
+      "fichas_leidas_en_esta_ejecucion": 73,
+      "error": ""
     },
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
       "estado": "operativa",
-      "publicados": 85,
+      "publicados": 80,
       "recinto_sin_verificar": 1,
       "precio_sin_confirmar": 0,
-      "distancia_al_centro_municipal": 85,
-      "fichas_leidas_en_esta_ejecucion": 93,
+      "distancia_al_centro_municipal": 80,
+      "fichas_leidas_en_esta_ejecucion": 89,
       "error": ""
     },
     {
@@ -497,7 +497,7 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 1,
+      "fichas_leidas_en_esta_ejecucion": 3,
       "error": ""
     },
     {
@@ -532,13 +532,13 @@
     },
     {
       "source": "Telde Cultura · funciones vinculadas a recintos oficiales",
-      "estado": "error",
+      "estado": "operativa",
       "publicados": 0,
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 0,
-      "error": "ConnectTimeout"
+      "fichas_leidas_en_esta_ejecucion": 5,
+      "error": ""
     },
     {
       "source": "Recintos · carteles oficiales comprobados",
@@ -548,7 +548,7 @@
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
       "fichas_leidas_en_esta_ejecucion": 6,
-      "error": "RuntimeError; RuntimeError; ValueError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; ValueError; ValueError; ValueError"
+      "error": "ValueError; ValueError; ValueError; ValueError"
     },
     {
       "source": "IA · recuperación de extractores oficiales",
@@ -583,12 +583,12 @@
     {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
       "estado": "error",
-      "publicados": 11,
+      "publicados": 8,
       "recinto_sin_verificar": 0,
-      "precio_sin_confirmar": 11,
-      "distancia_al_centro_municipal": 11,
-      "fichas_leidas_en_esta_ejecucion": 11,
-      "error": "No se pudo comprobar el PDF oficial: ConnectTimeout"
+      "precio_sin_confirmar": 8,
+      "distancia_al_centro_municipal": 8,
+      "fichas_leidas_en_esta_ejecucion": 7,
+      "error": "No se pudo comprobar el PDF oficial: RuntimeError"
     },
     {
       "source": "SEO · datos estructurados de eventos",
@@ -597,112 +597,64 @@
       "recinto_sin_verificar": 0,
       "precio_sin_confirmar": 0,
       "distancia_al_centro_municipal": 0,
-      "fichas_leidas_en_esta_ejecucion": 18,
+      "fichas_leidas_en_esta_ejecucion": 13,
       "error": ""
     }
   ],
   "reported_errors": [
     {
-      "source": "Ayuntamiento de Ingenio",
-      "error": "HTTPSConnectionPool(host='ingenio.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ingenio.es', port=443) at 0x7f39cd6d7fe0>, 'Connection to ingenio.es timed out. (connect timeout=12)'))"
-    },
-    {
-      "source": "Ayuntamiento de Agüimes",
-      "error": "HTTPSConnectionPool(host='eventos.aguimes.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='eventos.aguimes.es', port=443) at 0x7f39cd6fd9d0>, 'Connection to eventos.aguimes.es timed out."
+      "source": "Juventud Las Palmas de Gran Canaria",
+      "error": "No verified entries; parser or page may have changed"
     },
     {
       "source": "Circuito de Artes Escénicas GC",
-      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7f39cd5a24b0>, 'Connection to arteses"
+      "error": "HTTPSConnectionPool(host='artesescenicasgrancanaria.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='artesescenicasgrancanaria.com', port=443) at 0x7fb5b51892b0>, 'Connection to arteses"
     },
     {
       "source": "Centro Comercial Alisios · Programación oficial",
       "error": "HTTP 403 on official REST feed; fixed 2026–27 programme used, not live extraction"
     },
     {
-      "source": "LPA Cultura · agenda municipal oficial",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='lpacultura.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host="
-    },
-    {
-      "source": "Teatro Cuyás · agenda oficial",
-      "error": "RuntimeError: Official venue robots.txt is unavailable"
-    },
-    {
       "source": "Sala Insular de Teatro · agenda oficial",
-      "error": "RuntimeError: Official venue robots.txt is unavailable"
+      "error": "RuntimeError: Official venue agenda unavailable: HTTP 301"
     },
     {
       "source": "Ayuntamiento de Agüimes · programación de teatros",
-      "error": "ConnectTimeout"
-    },
-    {
-      "source": "Ayuntamiento de Agüimes · Teatro Cruce de Culturas",
-      "error": "ConnectTimeout"
-    },
-    {
-      "source": "Ayuntamiento de Santa Lucía · Fiestas de San Rafael",
-      "error": "HTTPSConnectionPool(host='www.santaluciagc.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.santaluciagc.com', port=443) at 0x7f39ccb1c6e0>, 'Connection to www.santaluciagc.com time"
+      "error": "ValueError"
     },
     {
       "source": "Ayuntamiento de Gáldar · agenda de Cultura",
       "error": "Galdar calendar returned no future structured events"
     },
     {
-      "source": "Municipio · descubrimiento oficial · Firgas",
-      "error": "No event links found in official listing; check layout"
-    },
-    {
-      "source": "Municipio · descubrimiento oficial · Santa María de Guía",
-      "error": "HTTPSConnectionPool(host='santamariadeguia.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='santamariadeguia.es', port=443) at 0x7f39ccd92000>, 'Connection to santamariadeguia.es timed o"
-    },
-    {
-      "source": "Municipio · descubrimiento oficial · Agaete",
-      "error": "HTTPSConnectionPool(host='www.agaete.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agaete.es', port=443) at 0x7f39ccd930b0>, 'Connection to www.agaete.es timed out. (connect timeo"
-    },
-    {
-      "source": "Municipio · descubrimiento oficial · Vega de San Mateo",
-      "error": "HTTPSConnectionPool(host='www.vegadesanmateo.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.vegadesanmateo.es', port=443) at 0x7f39ccd93830>, 'Connection to www.vegadesanmateo.es t"
-    },
-    {
       "source": "Ayuntamiento de Tejeda · agenda oficial",
-      "error": "HTTPSConnectionPool(host='tejeda.eu', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='tejeda.eu', port=443) at 0x7f39cc8c7860>, 'Connection to tejeda.eu timed out. (connect timeout=12)'))"
-    },
-    {
-      "source": "Ayuntamiento de Teror · programación del Auditorio",
-      "error": "HTTPSConnectionPool(host='teror.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='teror.es', port=443) at 0x7f39ccd93620>, 'Connection to teror.es timed out. (connect timeout=12)'))"
+      "error": "Tejeda: web oficial no disponible; HTTP 301 sin destino de redirección al consultar robots.txt"
     },
     {
       "source": "Ayuntamiento de Telde · índice de programas PDF",
-      "error": "HTTPSConnectionPool(host='www.telde.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.telde.es', port=443) at 0x7f39ccb99d60>, 'Connection to www.telde.es timed out. (connect timeout="
+      "error": "Telde festival index HTTP 404"
     },
     {
       "source": "EcoEntradas · Centro Municipal de Cultura de La Aldea",
       "error": "ValueError: EcoEntradas listing has wrong town or island"
     },
     {
-      "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "error": "Too few events in official sitemap; source format may have changed"
-    },
-    {
-      "source": "Telde Cultura · funciones vinculadas a recintos oficiales",
-      "error": "ConnectTimeout"
-    },
-    {
       "source": "Recintos · carteles oficiales comprobados",
-      "error": "RuntimeError; RuntimeError; ValueError; RuntimeError; RuntimeError; RuntimeError; RuntimeError; ValueError; ValueError; ValueError"
+      "error": "ValueError; ValueError; ValueError; ValueError"
     },
     {
       "source": "Ayuntamiento de Telde · Teldelandia 2026",
-      "error": "No se pudo comprobar el PDF oficial: ConnectTimeout"
+      "error": "No se pudo comprobar el PDF oficial: RuntimeError"
     }
   ],
   "missing_venue_by_source": [
     {
       "source": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "count": 89
+      "count": 69
     },
     {
       "source": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "count": 1
+      "count": 2
     },
     {
       "source": "TuReservaOnline · agenda de Gran Canaria",
@@ -714,22 +666,6 @@
     }
   ],
   "upcoming_venue_review": [
-    {
-      "id": 257,
-      "title": "Costura Creativa",
-      "start": "2026-10-01",
-      "municipality": "Las Palmas de Gran Canaria",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261001-0035/costura-creativa"
-    },
-    {
-      "id": 255,
-      "title": "La Relentada 2026",
-      "start": "2026-10-01T00:00:00",
-      "municipality": "Agüimes",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261001-0015/la-relentada-2026"
-    },
     {
       "id": 253,
       "title": "XVIII Curso de Lenguaje Silbado",
@@ -913,6 +849,22 @@
       "municipality": "Valleseco",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0064/belen-municipal"
+    },
+    {
+      "id": 2177,
+      "title": "El Teatrillo en Navidades del Mundo",
+      "start": "2026-12-22",
+      "municipality": "San Bartolomé de Tirajana",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261222-0011/el-teatrillo-en-navidades-del-mundo"
+    },
+    {
+      "id": 2139,
+      "title": "La Magia de la Navidad",
+      "start": "2026-12-22T00:00:00",
+      "municipality": "San Bartolomé de Tirajana",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20261222-0009/la-magia-de-la-navidad"
     }
   ],
   "guidance": [

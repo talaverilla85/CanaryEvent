@@ -1,20 +1,21 @@
 {
-  "checked_on": "2026-12-27T16:46:34.875199+00:00",
-  "total_events": 487,
-  "known_price_or_free": 108,
+  "checked_on": "2027-01-02T13:38:59.973518+00:00",
+  "total_events": 418,
+  "known_price_or_free": 103,
   "classification": {
-    "contradictory_free": 3,
-    "minimum_positive": 90,
-    "minimum_zero_ambiguous": 10,
-    "fixed_positive": 5
+    "contradictory_free": 1,
+    "minimum_positive": 89,
+    "fixed_positive": 4,
+    "minimum_zero_ambiguous": 6,
+    "free": 3
   },
   "known_by_source": {
     "El Corte Inglés Mesa y López · Mercado de Navidad": 1,
-    "TuReservaOnline · agenda de Gran Canaria": 85,
-    "Portal oficial de Eventos Gran Canaria (Cabildo)": 14,
-    "Ayuntamiento de Teror · programación del Auditorio": 3,
-    "El Corte Inglés Mesa y López · Espectáculos de Navidad": 2,
-    "Sala Alboroto · conciertos oficiales": 1,
+    "TuReservaOnline · agenda de Gran Canaria": 80,
+    "Ayuntamiento de Teror · programación del Auditorio": 2,
+    "Portal oficial de Eventos Gran Canaria (Cabildo)": 13,
+    "Ayuntamiento de Agüimes": 3,
+    "Sala Alboroto · conciertos oficiales": 2,
     "Ayuntamiento de Agüimes · Teatro Cruce de Culturas": 1,
     "Ayuntamiento de Ingenio": 1
   },
@@ -27,60 +28,6 @@
       "free": 1,
       "category": "contradictory_free",
       "url": "https://www.centroscomerciales.elcorteingles.es/centroscomerciales/es/eci/centros/centro-comercial-jose-mesa-y-lopez/eventos/mercado-navideno-las-palmas"
-    },
-    {
-      "id": 1126,
-      "title": "PLANETA GRAN CANARIA 2026",
-      "source": "TuReservaOnline · agenda de Gran Canaria",
-      "label": "Desde 0 €",
-      "free": 0,
-      "category": "minimum_zero_ambiguous",
-      "url": "https://www.tureservaonline.es/es/events/planetagc26"
-    },
-    {
-      "id": 2230,
-      "title": "PLANETA GRAN CANARIA 2026",
-      "source": "TuReservaOnline · agenda de Gran Canaria",
-      "label": "Desde 0 €",
-      "free": 0,
-      "category": "minimum_zero_ambiguous",
-      "url": "https://www.tureservaonline.es/es/events/planetagc26"
-    },
-    {
-      "id": -223020261228,
-      "title": "PLANETA GRAN CANARIA 2026",
-      "source": "TuReservaOnline · agenda de Gran Canaria",
-      "label": "Desde 0 €",
-      "free": 0,
-      "category": "minimum_zero_ambiguous",
-      "url": "https://www.tureservaonline.es/es/events/planetagc26"
-    },
-    {
-      "id": -223020261229,
-      "title": "PLANETA GRAN CANARIA 2026",
-      "source": "TuReservaOnline · agenda de Gran Canaria",
-      "label": "Desde 0 €",
-      "free": 0,
-      "category": "minimum_zero_ambiguous",
-      "url": "https://www.tureservaonline.es/es/events/planetagc26"
-    },
-    {
-      "id": 1075,
-      "title": "Giuseppe Salchichone · Navidad en Mesa y López",
-      "source": "El Corte Inglés Mesa y López · Espectáculos de Navidad",
-      "label": "Entrada libre",
-      "free": 1,
-      "category": "contradictory_free",
-      "url": "https://www.centroscomerciales.elcorteingles.es/centroscomerciales/es/eci/centros/centro-comercial-jose-mesa-y-lopez/eventos/una-navidad-llena-de-magia-risas-y-diversion-para-toda-la-familia"
-    },
-    {
-      "id": 1076,
-      "title": "Maga Miriam · Navidad en Mesa y López",
-      "source": "El Corte Inglés Mesa y López · Espectáculos de Navidad",
-      "label": "Entrada libre",
-      "free": 1,
-      "category": "contradictory_free",
-      "url": "https://www.centroscomerciales.elcorteingles.es/centroscomerciales/es/eci/centros/centro-comercial-jose-mesa-y-lopez/eventos/una-navidad-llena-de-magia-risas-y-diversion-para-toda-la-familia"
     },
     {
       "id": 508,

@@ -1,32 +1,8 @@
 {
-  "updated_at": "2026-12-27T16:40:14+00:00",
-  "not_published": 92,
+  "updated_at": "2027-01-02T13:33:35+00:00",
+  "not_published": 73,
   "note": "Actividades sin recinto verificado: guardadas en SQLite para revisar el organizador; no se publican como planes completos.",
   "events": [
-    {
-      "id": 257,
-      "title": "Costura Creativa",
-      "start": "2026-10-01",
-      "end": "2027-01-01",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261001-0035/costura-creativa",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 255,
-      "title": "La Relentada 2026",
-      "start": "2026-10-01T00:00:00",
-      "end": "2026-12-31",
-      "municipality": "Agüimes",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261001-0015/la-relentada-2026",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
     {
       "id": 253,
       "title": "XVIII Curso de Lenguaje Silbado",
@@ -304,18 +280,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 2106,
-      "title": "Semana de la Navidad",
-      "start": "2026-12-19",
-      "end": "2026-12-27",
-      "municipality": "La Aldea de San Nicolás",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261219-0066/semana-de-la-navidad",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 2177,
       "title": "El Teatrillo en Navidades del Mundo",
       "start": "2026-12-22",
@@ -340,54 +304,6 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 2023,
-      "title": "Campus de Navidad",
-      "start": "2026-12-23",
-      "end": "2026-12-31",
-      "municipality": "Gáldar",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261223-0022/campus-de-navidad",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2107,
-      "title": "Campus Navideño \"Un viaje por la Navidad\"",
-      "start": "2026-12-23",
-      "end": "2026-12-31",
-      "municipality": "Teror",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261223-0027/campus-navideno-un-viaje-por-la-navidad",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2186,
-      "title": "La Urbana Fest 2026 - 3.ª Edición",
-      "start": "2026-12-23",
-      "end": "2026-12-27",
-      "municipality": "San Bartolomé de Tirajana",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261223-0036/la-urbana-fest-2026-3-edicion",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1775,
-      "title": "Campus de Navidad 2026 - Plan Corresponsables",
-      "start": "2026-12-23T00:00:00",
-      "end": "2026-12-31",
-      "municipality": "La Aldea de San Nicolás",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261223-0010/campus-de-navidad-2026-plan-corresponsables",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
       "id": 1774,
       "title": "Campus de Navidad 2026-2027",
       "start": "2026-12-23T07:00:00",
@@ -396,18 +312,6 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20261223-0009/campus-de-navidad-2026-2027",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1764,
-      "title": "Campus Junior de Navidad 2026",
-      "start": "2026-12-23T09:00:00",
-      "end": "2026-12-31",
-      "municipality": "Firgas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261223-0014/campus-junior-de-navidad-2026",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
@@ -424,219 +328,39 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1959,
-      "title": "CAMPEONATO DE CANARIAS INDIVIDUAL FEDERADO DE TENIS DE MESA 2026",
-      "start": "2026-12-27",
-      "end": null,
-      "municipality": "Arucas",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Ayuntamiento de Arucas · agenda municipal",
-      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBd09UQT0=",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1788,
-      "title": "Excursión Navideña al Mercadillo de Jinámar y a Gáldar",
-      "start": "2026-12-27T08:00:00",
-      "end": "2026-12-27T17:00:00",
-      "municipality": "Mogán",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261227-0010/excursion-navidena-al-mercadillo-de-jinamar-y-a-galdar",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1173,
-      "title": "Concierto de Navidad de la Banda de Música de Santa Brígida",
-      "start": "2026-12-27T18:00:00",
-      "end": "2026-12-27T19:00:00",
-      "municipality": "Santa Brígida",
-      "venue": "CENTRO CULTURAL",
-      "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
-      "source_url": "https://eventos.santabrigida.es/eventos/concierto-de-navidad-de-la-banda-de-musica-de-santa-brigida/",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1787,
-      "title": "XII Gala Lírica de Fin de Año",
-      "start": "2026-12-27T19:00:00",
-      "end": null,
-      "municipality": "San Bartolomé de Tirajana",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261227-0009/xii-gala-lirica-de-fin-de-ano",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1795,
-      "title": "Talleres lúdico-educativos de Prevención de Adicciones",
-      "start": "2026-12-28",
-      "end": "2026-12-30",
-      "municipality": "Artenara",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261228-0005/talleres-ludico-educativos-de-prevencion-de-adicciones",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2189,
-      "title": "En Navidad, tu Punto de Conexión: Talleres creativos",
-      "start": "2026-12-28",
-      "end": "2026-12-30",
-      "municipality": "Teror",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261228-0008/en-navidad-tu-punto-de-conexion-talleres-creativos",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2190,
-      "title": "Un regalo por una gorra",
-      "start": "2026-12-29",
-      "end": "2026-12-30",
-      "municipality": "Mogán",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261229-0008/un-regalo-por-una-gorra",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2111,
-      "title": "III Maspalomas Talent Show",
-      "start": "2026-12-29T19:00:00",
-      "end": null,
-      "municipality": "San Bartolomé de Tirajana",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261229-0007/iii-maspalomas-talent-show",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2143,
-      "title": "Cerebritos en Juego con Abraham Curbelo",
-      "start": "2026-12-30T19:00:00",
-      "end": "2026-12-30T23:00:00",
-      "municipality": "Las Palmas de Gran Canaria",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261230-0004/cerebritos-en-juego-con-abraham-curbelo",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2039,
-      "title": "Fiestas de la Navidad",
-      "start": "2026-12-31",
-      "end": null,
-      "municipality": "Agaete",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261231-0007/fiestas-de-la-navidad",
-      "organizer_url": "https://agaete.es/evento/fiestas-de-la-navidad-10",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1811,
-      "title": "XI SwimSilvestre",
-      "start": "2026-12-31T11:00:00",
-      "end": null,
-      "municipality": "Gáldar",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261231-0004/xi-swimsilvestre",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2112,
-      "title": "Adiós, Hello!",
-      "start": "2026-12-31T11:00:00",
-      "end": "2026-12-31T16:00:00",
-      "municipality": "Mogán",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261231-0011/adios-hello",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1813,
-      "title": "Fiesta de Fin de Año 2026",
-      "start": "2026-12-31T12:00:00",
-      "end": null,
-      "municipality": "Telde",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261231-0006/fiesta-de-fin-de-ano-2026",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2113,
-      "title": "Concierto de Última Llave",
-      "start": "2026-12-31T12:00:00",
-      "end": null,
-      "municipality": "Artenara",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261231-0013/concierto-de-ultima-llave",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 1816,
-      "title": "VI Carrera Solidaria San Silvestre Aldeana",
-      "start": "2026-12-31T17:00:00",
-      "end": null,
-      "municipality": "La Aldea de San Nicolás",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20261231-0002/vi-carrera-solidaria-san-silvestre-aldeana",
-      "organizer_url": "",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2041,
-      "title": "Fiestas de la Navidad",
+      "id": 2252,
+      "title": "La luz del camino",
       "start": "2027-01-01",
-      "end": null,
-      "municipality": "Agaete",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270101-0003/fiestas-de-la-navidad",
-      "organizer_url": "https://agaete.es/evento/fiestas-de-la-navidad-11",
-      "reason": "Falta confirmar recinto concreto, no solo municipio"
-    },
-    {
-      "id": 2144,
-      "title": "Apertura de la Puerta Santa del Templo Matriz de Santiago de los Caballeros",
-      "start": "2027-01-01T19:30:00",
-      "end": null,
+      "end": "2027-01-03",
       "municipality": "Gáldar",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270101-0004/apertura-de-la-puerta-santa-del-templo-matriz-de-santiago-de-los-caballeros",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270101-0011/la-luz-del-camino",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
       "id": 2066,
       "title": "Fiestas de la Navidad",
-      "start": "2027-01-02",
+      "start": "2027-01-02T00:00:00",
       "end": null,
       "municipality": "Agaete",
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270102-0002/fiestas-de-la-navidad",
       "organizer_url": "https://agaete.es/evento/fiestas-de-la-navidad-12",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 2247,
+      "title": "Apertura Puerta Santa - Jacobeo 2027",
+      "start": "2027-01-02T11:30:00",
+      "end": null,
+      "municipality": "San Bartolomé de Tirajana",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270102-0009/apertura-puerta-santa-jacobeo-2027",
+      "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -649,6 +373,18 @@
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270103-0003/fiestas-de-la-navidad",
       "organizer_url": "https://agaete.es/evento/fiestas-de-la-navidad-13",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 2235,
+      "title": "MERCADILLO DE REYES",
+      "start": "2027-01-03",
+      "end": null,
+      "municipality": "Arucas",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Ayuntamiento de Arucas · agenda municipal",
+      "source_url": "https://www.arucas.org/modules.php?mod=portal&file=ver_gen&id=TVRBeE1UST0=",
+      "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -673,6 +409,18 @@
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270105-0003/fiestas-de-la-navidad",
       "organizer_url": "https://agaete.es/evento/fiestas-de-la-navidad-15",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 2264,
+      "title": "Gran Cabalgata de Reyes",
+      "start": "2027-01-05T11:00:00",
+      "end": null,
+      "municipality": "Firgas",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270105-0006/gran-cabalgata-de-reyes",
+      "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -724,6 +472,18 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
+      "id": 2270,
+      "title": "Clases de Música en Artenara",
+      "start": "2027-01-09",
+      "end": "2027-05-22",
+      "municipality": "Artenara",
+      "venue": "Consultar el recinto en la ficha oficial",
+      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
+      "source_url": "https://www.eventosgrancanaria.com/event/E-20270109-0004/clases-de-musica-en-artenara",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
       "id": 1845,
       "title": "Microcredencial en Navegando entre datos, noticias falsas, desinformación e IA",
       "start": "2027-01-11",
@@ -772,15 +532,15 @@
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
-      "id": 1851,
-      "title": "'El arte de edificarse': taller de desarrollo personal",
-      "start": "2027-01-14T10:30:00",
-      "end": "2027-01-14T12:00:00",
-      "municipality": "Teror",
-      "venue": "Consultar el recinto en la ficha oficial",
-      "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
-      "source_url": "https://www.eventosgrancanaria.com/event/E-20270114-0001/el-arte-de-edificarse-taller-de-desarrollo-personal",
-      "organizer_url": "https://teror.es/events/el-arte-de-edificarse-taller-de-desarrollo-personal-3/var/ri-.l-L1",
+      "id": 2242,
+      "title": "Nuevas voces literarias que emergen en Santa Brígida",
+      "start": "2027-01-15",
+      "end": null,
+      "municipality": "Santa Brígida",
+      "venue": "Biblioteca Municipal",
+      "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
+      "source_url": "https://eventos.santabrigida.es/eventos/nuevas-voces-literarias-que-emergen-en-santa-brigida/",
+      "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
     {
@@ -960,6 +720,18 @@
       "venue": "Consultar el recinto en la ficha oficial",
       "source_name": "Portal oficial de Eventos Gran Canaria (Cabildo)",
       "source_url": "https://www.eventosgrancanaria.com/event/E-20270213-0001/festival-garbeo-a-lo-cubano",
+      "organizer_url": "",
+      "reason": "Falta confirmar recinto concreto, no solo municipio"
+    },
+    {
+      "id": 2243,
+      "title": "Festejos impulsa la creación de una murga en Santa Brígida",
+      "start": "2027-02-15",
+      "end": "2027-08-25",
+      "municipality": "Santa Brígida",
+      "venue": "Santa Brígida",
+      "source_name": "Ayuntamiento de Santa Brígida · agenda de eventos",
+      "source_url": "https://eventos.santabrigida.es/eventos/festejos-impulsa-la-creacion-de-una-murga-en-santa-brigida/",
       "organizer_url": "",
       "reason": "Falta confirmar recinto concreto, no solo municipio"
     },
