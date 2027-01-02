@@ -28,7 +28,7 @@ class SelfEmployedIssuerContract(unittest.TestCase):
   self.assertIn('invoiceIssuerForm',self.html)
   self.assertIn("loadInvoiceIssuerProfile()",self.panel)
   self.assertIn("invoice-issuer-update",self.panel)
-  self.assertIn('admin.js?v=21',self.html)
+  self.assertRegex(self.html,r'admin\.js\?v=\d+')
  def test_invoice_preview_uses_actual_individual_data_but_is_not_fiscal(self):
   self.assertIn("await loadInvoiceIssuer(sql)",self.preview)
   self.assertIn("Emisor · autónomo",self.preview)

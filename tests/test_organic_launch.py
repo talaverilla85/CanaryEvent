@@ -32,7 +32,9 @@ class OrganicLaunchContract(unittest.TestCase):
  def test_organic_feed_keeps_real_house_campaigns_not_sales_placeholder(self):
   self.assertIn("function sponsorForSlot(slot)",self.home)
   self.assertIn("if(!active.length)return ''",self.home)
-  self.assertIn("return sponsorCardHtml(active[slot%active.length])",self.home)
+  self.assertIn("return sponsorCardHtml(group[(round+rotation)%group.length])",self.home)
+  self.assertIn("const arimarAds=active.filter(ad=>isArimarAd(ad.id))",self.home)
+  self.assertIn("if(single&&slot%2!==0)return",self.home)
   self.assertNotIn("i===11?houseEventHtml()",self.home)
   self.assertIn("FROM ad_campaigns WHERE enabled=TRUE",self.ads)
   fallback=json.loads((ROOT/"public/ads.json").read_text(encoding="utf-8"))
