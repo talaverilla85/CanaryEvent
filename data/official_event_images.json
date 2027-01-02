@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "checked_at": "2027-01-02",
-  "notes": "Only event-specific visuals retrieved from the corresponding public event pages; never use generic site branding or search-result thumbnails.",
+  "notes": "Only verified artwork from the corresponding official event, production or documented municipal programme; programme covers are labelled as such. Never use generic branding, unrelated events or search-result thumbnails.",
   "items": [
     {
       "id": 679,
@@ -1592,6 +1592,236 @@
       "image_origin": "Ayuntamiento de Arucas · programación de Navidad",
       "image_status": "official_remote",
       "method": "exact-event-image-link-visual-verification"
+    },
+    {
+      "id": 788,
+      "title": "RESIDENCIAS SIT4 - UNOPORUNO de Gregorio Viera",
+      "source_url": "https://salainsulardeteatro.com/evento-823-residencias-sit4.html",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aa722d4013a6268e079a9ba",
+      "image_alt": "Imagen oficial de RESIDENCIAS SIT4 - UNOPORUNO de Gregorio Viera",
+      "image_origin": "https://www.eventosgrancanaria.com/event/E-20270115-0003/residencias-sit4-unoporuno-de-gregorio-viera",
+      "image_status": "official_remote",
+      "method": "verified-historical-cabildo-match"
+    },
+    {
+      "id": 789,
+      "title": "RESIDENCIAS SIT4 - UNOPORUNO de Gregorio Viera",
+      "source_url": "https://salainsulardeteatro.com/evento-823-residencias-sit4.html",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aa722d4013a6268e079a9ba",
+      "image_alt": "Imagen oficial de RESIDENCIAS SIT4 - UNOPORUNO de Gregorio Viera",
+      "image_origin": "https://www.eventosgrancanaria.com/event/E-20270115-0003/residencias-sit4-unoporuno-de-gregorio-viera",
+      "image_status": "official_remote",
+      "method": "verified-historical-cabildo-match"
+    },
+    {
+      "id": 790,
+      "title": "CICLO NOSOLOAUTOR - CRISTINA MAHELO",
+      "source_url": "https://salainsulardeteatro.com/evento-824-ciclo-nosoloautor.html",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aa722f1013a6268e079a9ca",
+      "image_alt": "Imagen oficial de CICLO NOSOLOAUTOR - CRISTINA MAHELO",
+      "image_origin": "https://www.eventosgrancanaria.com/event/E-20270123-0001/ciclo-nosoloautor-cristina-mahelo",
+      "image_status": "official_remote",
+      "method": "verified-historical-cabildo-match"
+    },
+    {
+      "id": 791,
+      "title": "CICLO NOSOLOAUTOR - RODRIGO FENIX",
+      "source_url": "https://salainsulardeteatro.com/evento-825-ciclo-nosoloautor.html",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aa7230e013a6268e079a9db",
+      "image_alt": "Imagen oficial de CICLO NOSOLOAUTOR - RODRIGO FENIX",
+      "image_origin": "https://www.eventosgrancanaria.com/event/E-20270130-0000/ciclo-nosoloautor-rodrigo-fenix",
+      "image_status": "official_remote",
+      "method": "verified-historical-cabildo-match"
+    },
+    {
+      "id": 1312,
+      "title": "CICLO NOSOLOAUTOR - VILA",
+      "source_url": "https://salainsulardeteatro.com/evento-826-ciclo-nosoloautor.html",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aa7231c013a6268e079a9df",
+      "image_alt": "Imagen oficial de CICLO NOSOLOAUTOR - VILA",
+      "image_origin": "https://www.eventosgrancanaria.com/event/E-20270206-0001/ciclo-nosoloautor-vila",
+      "image_status": "official_remote",
+      "method": "verified-historical-cabildo-match"
+    },
+    {
+      "id": 1313,
+      "title": "RESIDENCIAS SIT5 - CANARIAS ESCRIBE TEATRO: QUE NO TE ESCUCHE LA SOMBRA",
+      "source_url": "https://salainsulardeteatro.com/evento-827-residencias-sit5.html",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aa7232a013a6268e079a9e1",
+      "image_alt": "Imagen oficial de RESIDENCIAS SIT5 - CANARIAS ESCRIBE TEATRO: QUE NO TE ESCUCHE LA SOMBRA",
+      "image_origin": "https://www.eventosgrancanaria.com/event/E-20270226-0002/residencias-sit5-canarias-escribe-teatro-que-no-te-escuche-la-sombra",
+      "image_status": "official_remote",
+      "method": "verified-historical-cabildo-match"
+    },
+    {
+      "id": 1314,
+      "title": "RESIDENCIAS SIT5 - CANARIAS ESCRIBE TEATRO: QUE NO TE ESCUCHE LA SOMBRA",
+      "source_url": "https://salainsulardeteatro.com/evento-827-residencias-sit5.html",
+      "image_url": "https://www.eventosgrancanaria.com/controlpanel/files/gridfs/6aa7232a013a6268e079a9e1",
+      "image_alt": "Imagen oficial de RESIDENCIAS SIT5 - CANARIAS ESCRIBE TEATRO: QUE NO TE ESCUCHE LA SOMBRA",
+      "image_origin": "https://www.eventosgrancanaria.com/event/E-20270226-0002/residencias-sit5-canarias-escribe-teatro-que-no-te-escuche-la-sombra",
+      "image_status": "official_remote",
+      "method": "verified-historical-cabildo-match"
+    },
+    {
+      "id": 1298,
+      "title": "Mercado de Navidad · Plaza de Canarias (Santa Catalina)",
+      "source_url": "https://lpacultura.com/pages/downloads",
+      "image_url": "https://lpacultura.com/storage/events/5338ca44d267e6b0f7f5375ebd200a83.jpg",
+      "image_alt": "Cartel oficial de la Ciudad de la Navidad · Mercado navideño",
+      "image_origin": "https://lpacultura.com/events/mercado-navideno-ciudad-de-la-navidad",
+      "image_status": "official_remote",
+      "method": "official-event-page"
+    },
+    {
+      "id": 1309,
+      "title": "Mercado navideño de Gáldar",
+      "source_url": "https://www.galdar.es/galdar-ya-brilla-como-ciudad-navidad/",
+      "image_url": "https://www.galdar.es/wp-content/uploads/2026/11/Cartel-Galdar-Ciudad-Navidad-26-27.jpg",
+      "image_alt": "Cartel del programa Gáldar Ciudad Navidad 2026–2027",
+      "image_origin": "https://www.galdar.es/navidad/",
+      "image_status": "official_remote",
+      "method": "official-municipal-programme-cover"
+    },
+    {
+      "id": 2151,
+      "title": "Llegada de Reyes Magos a Gáldar",
+      "source_url": "https://www.galdar.es/wp-content/uploads/2026/11/Programa-Galdar-Ciudad-Navidad-26-27.pdf#page=13",
+      "image_url": "https://www.galdar.es/wp-content/uploads/2026/11/Cartel-Galdar-Ciudad-Navidad-26-27.jpg",
+      "image_alt": "Cartel del programa Gáldar Ciudad Navidad 2026–2027",
+      "image_origin": "https://www.galdar.es/navidad/",
+      "image_status": "official_remote",
+      "method": "official-municipal-programme-cover"
+    },
+    {
+      "id": 2152,
+      "title": "Cabalgata de Reyes en Gáldar",
+      "source_url": "https://www.galdar.es/wp-content/uploads/2026/11/Programa-Galdar-Ciudad-Navidad-26-27.pdf#page=13",
+      "image_url": "https://www.galdar.es/wp-content/uploads/2026/11/Cartel-Galdar-Ciudad-Navidad-26-27.jpg",
+      "image_alt": "Cartel del programa Gáldar Ciudad Navidad 2026–2027",
+      "image_origin": "https://www.galdar.es/navidad/",
+      "image_status": "official_remote",
+      "method": "official-municipal-programme-cover"
+    },
+    {
+      "id": 2153,
+      "title": "Auto de Reyes Magos en Gáldar",
+      "source_url": "https://www.galdar.es/wp-content/uploads/2026/11/Programa-Galdar-Ciudad-Navidad-26-27.pdf#page=13",
+      "image_url": "https://www.galdar.es/wp-content/uploads/2026/11/Cartel-Galdar-Ciudad-Navidad-26-27.jpg",
+      "image_alt": "Cartel del programa Gáldar Ciudad Navidad 2026–2027",
+      "image_origin": "https://www.galdar.es/navidad/",
+      "image_status": "official_remote",
+      "method": "official-municipal-programme-cover"
+    },
+    {
+      "id": 2117,
+      "title": "Cabalgata y recepción de Reyes Magos en Teror",
+      "source_url": "https://teror.es/navidad-2026/",
+      "image_url": "https://teror.es/wp-content/uploads/2026/11/25_navidad.jpg",
+      "image_alt": "Cartel del programa Teror es Navidad 2026–2027",
+      "image_origin": "https://teror.es/navidad-2026/",
+      "image_status": "official_remote",
+      "method": "official-municipal-programme-cover"
+    },
+    {
+      "id": 2164,
+      "title": "Cabalgata de Reyes Magos en Santa María de Guía",
+      "source_url": "https://santamariadeguia.es/wp-content/uploads/2026/11/Programa-Navidad-Guia-26-27.pdf#page=9",
+      "image_url": "https://santamariadeguia.es/wp-content/uploads/2026/11/Slide-Navidad-2026-2027-scaled.jpg",
+      "image_alt": "Cartel del programa Guía en Navidad 2026–2027",
+      "image_origin": "https://santamariadeguia.es/guia-celebra-una-navidad-historica-con-mas-de-50-actos-para-todos-los-publicos/",
+      "image_status": "official_remote",
+      "method": "official-municipal-programme-cover"
+    },
+    {
+      "id": 2175,
+      "title": "Cabalgata de Reyes Magos en Tenteniguada",
+      "source_url": "https://www.valsequillogc.es/ayto3/wp-content/uploads/2026/12/Programa-Navidad-Valsequillo-2026.pdf#page=25",
+      "image_url": "https://www.valsequillogc.es/ayto3/wp-content/uploads/2026/12/Portada-Programa-Navidad-Valsequillo-2026.jpg",
+      "image_alt": "Cartel del programa Valsequillo Navidad con Ilusión 2026",
+      "image_origin": "https://www.valsequillogc.es/ayto3/2026/12/04/valsequillo-presenta-navidad-con-ilusion-su-programa-de-navidad-2026/",
+      "image_status": "official_remote",
+      "method": "official-municipal-programme-cover"
+    },
+    {
+      "id": 1803,
+      "title": "Entrega de llaves a los Reyes Magos en Vecindario",
+      "source_url": "https://www.santaluciagc.com/mas-de-medio-centenar-de-actividades-para-celebrar-que-santa-lucia-de-tirajana-es-el-hogar-de-la-navidad/",
+      "image_url": "https://www.santaluciagc.com/wp-content/uploads/2026/11/1920x474_BANNER_AYSLT_NAVIDAD-26.jpg",
+      "image_alt": "Cartel del programa El hogar de la Navidad de Santa Lucía 2026",
+      "image_origin": "https://www.santaluciagc.com/mas-de-medio-centenar-de-actividades-para-celebrar-que-santa-lucia-de-tirajana-es-el-hogar-de-la-navidad/",
+      "image_status": "official_remote",
+      "method": "official-municipal-programme-cover"
+    },
+    {
+      "id": 2120,
+      "title": "Llegada de los Reyes Magos a Arucas",
+      "source_url": "https://www.arucas.org/modules.php?file=ver_gen&id=TVRBd05EQT0%3D&mod=portal",
+      "image_url": "https://www.arucas.org/documentos/2026_banner_1080_x_1920_-_Copia.jpg",
+      "image_alt": "Cartel del programa Arucas Navidad para compartir 2026–2027",
+      "image_origin": "https://www.arucas.org/modules.php?file=ver_gen&id=TVRBd05EQT0%3D&mod=portal",
+      "image_status": "official_remote",
+      "method": "official-municipal-programme-cover"
+    },
+    {
+      "id": 2121,
+      "title": "Cabalgata de Reyes en Arucas",
+      "source_url": "https://www.arucas.org/modules.php?file=ver_gen&id=TVRBd05EQT0%3D&mod=portal",
+      "image_url": "https://www.arucas.org/documentos/989328498_1912514969766786_936120349627883002_n.jfif",
+      "image_alt": "Cartel oficial de la Cabalgata de Reyes en Arucas",
+      "image_origin": "https://www.arucas.org/modules.php?file=ver_gen&id=TVRBeE1UVT0%3D&mod=portal",
+      "image_status": "official_remote",
+      "method": "official-event-page"
+    },
+    {
+      "id": 2155,
+      "title": "Recepción de los Reyes Magos en Ingenio",
+      "source_url": "https://ingenio.es/wp-content/uploads/2026/11/Revista_Navidad_web.pdf",
+      "image_url": "https://ingenio.es/wp-content/uploads/2026/11/portada-navidad.jpg",
+      "image_alt": "Cartel del programa Navidad 2026 de Ingenio",
+      "image_origin": "https://ingenio.es/wp-content/uploads/2026/11/Revista_Navidad_web.pdf",
+      "image_status": "official_remote",
+      "method": "official-municipal-programme-cover"
+    },
+    {
+      "id": 2156,
+      "title": "Cabalgata de Reyes Magos en Ingenio",
+      "source_url": "https://ingenio.es/wp-content/uploads/2026/11/Revista_Navidad_web.pdf",
+      "image_url": "https://ingenio.es/wp-content/uploads/2026/11/portada-navidad.jpg",
+      "image_alt": "Cartel del programa Navidad 2026 de Ingenio",
+      "image_origin": "https://ingenio.es/wp-content/uploads/2026/11/Revista_Navidad_web.pdf",
+      "image_status": "official_remote",
+      "method": "official-municipal-programme-cover"
+    },
+    {
+      "id": 1132,
+      "title": "CALENTAMIENTO",
+      "source_url": "https://teatrocuyas.com/espectaculo/calentamiento/",
+      "image_url": "https://rociomolina.net/wp-content/uploads/2026/01/5-Calentamiento-RTNimes-%C2%A9Simonefratini-1.jpg",
+      "image_alt": "Fotografía oficial de Calentamiento de Rocío Molina · Simone Fratini",
+      "image_origin": "https://rociomolina.net/calentamiento/",
+      "image_status": "official_remote",
+      "method": "official-production-media"
+    },
+    {
+      "id": 1133,
+      "title": "FANTASMAS DE GUERRA",
+      "source_url": "https://teatrocuyas.com/espectaculo/fantasmas-de-guerra/",
+      "image_url": "https://www.labaldufateatre.com/es/wp-content/uploads/sites/2/baldufa-fantasmes-guerra-daviddelval-017-baixa-1.jpg",
+      "image_alt": "Fotografía oficial de Fantasmas de Guerra de La Baldufa · David del Val",
+      "image_origin": "https://www.labaldufateatre.com/es/espectacles/fantasmas-de-guerra/",
+      "image_status": "official_remote",
+      "method": "official-production-media"
+    },
+    {
+      "id": 1134,
+      "title": "TENTATIVO",
+      "source_url": "https://teatrocuyas.com/espectaculo/tentativo/",
+      "image_url": "https://jesuscarmona.com/wp-content/uploads/2026/06/e4f9a04e5dc132d85464a36418bdee49421df900-scaled.jpg",
+      "image_alt": "Fotografía oficial del espectáculo Tentativo de Jesús Carmona",
+      "image_origin": "https://jesuscarmona.com/tentativo/",
+      "image_status": "official_remote",
+      "method": "official-production-media"
     }
   ]
 }

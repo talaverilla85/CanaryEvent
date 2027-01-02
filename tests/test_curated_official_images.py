@@ -96,6 +96,17 @@ class OfficialEventImageTests(unittest.TestCase):
         self.assertEqual(media.apply([mock3]),1)
         self.assertEqual(mock3["image_url"],original["image_url"])
 
+    def test_cross_source_cabildo_media_requires_gridfs_and_event_evidence(self):
+        item = next(i for i in self.dataset["items"] if i["id"] == 788)
+        self.assertTrue(media.validated(item))
+        self.assertFalse(media.validated(dict(item,image_url="https://www.eventosgrancanaria.com/logo.jpg")))
+        self.assertFalse(media.validated(dict(item,image_origin="https://www.eventosgrancanaria.com/")))
+
+    def test_production_media_requires_corresponding_evidence(self):
+        item = next(i for i in self.dataset["items"] if i["id"] == 1133)
+        self.assertTrue(media.validated(item))
+        self.assertFalse(media.validated(dict(item,image_origin="https://www.labaldufateatre.com/")))
+
     def test_no_generic_site_social_image_appears_as_cover(self):
         for item in self.dataset["items"]:
             self.assertNotIn("/og-image.jpg",item["image_url"])

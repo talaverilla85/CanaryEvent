@@ -6,6 +6,7 @@ only an organizer or news index. Do not create stock images.
 """
 from __future__ import annotations
 import json
+import re
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -20,7 +21,9 @@ ALLOWED_IMAGE_HOSTS = frozenset({
     "santamariadeguia.es", "api.sociedadfilarmonicalpgc.com",
     "www.centroscomerciales.elcorteingles.es",
     "teror.es", "www.galdar.es", "www.maspalomas.com",
-    "www.santaluciagc.com", "www.telde.es", "www.arucas.org", "lpabibliotecas.com"
+    "www.santaluciagc.com", "www.telde.es", "www.arucas.org", "lpabibliotecas.com",
+    "www.eventosgrancanaria.com", "www.valsequillogc.es", "ingenio.es",
+    "rociomolina.net", "www.labaldufateatre.com", "jesuscarmona.com"
 })
 DISALLOWED = ("og-image.jpg", "cache_favicon", "favicon",
               "placeholder", "sin-imagen", "img-share", "/logos/", "/icons/")
@@ -37,6 +40,24 @@ def validated(record):
             record.get("image_origin") != record.get("source_url") or
             not record["source_url"].startswith("https://www.centroscomerciales.elcorteingles.es/centroscomerciales/")):
             return False
+        # Cross-source recoveries and municipal cover assets require a matching
+        # first-party evidence page, not merely a trusted host.
+        if uri.hostname == "www.eventosgrancanaria.com" and (
+            not re.fullmatch(r"/controlpanel/files/gridfs/[0-9a-f]{24}", uri.path) or
+            not str(record.get("image_origin", "")).startswith("https://www.eventosgrancanaria.com/event/")):
+            return False
+        reviewed_media = {
+            "www.valsequillogc.es": ("/ayto3/wp-content/uploads/2026/12/", "https://www.valsequillogc.es/ayto3/"),
+            "ingenio.es": ("/wp-content/uploads/2026/11/", "https://ingenio.es/wp-content/uploads/2026/11/"),
+            "rociomolina.net": ("/wp-content/uploads/", "https://rociomolina.net/calentamiento/"),
+            "www.labaldufateatre.com": ("/es/wp-content/uploads/sites/2/", "https://www.labaldufateatre.com/es/espectacles/fantasmas-de-guerra/"),
+            "jesuscarmona.com": ("/wp-content/uploads/", "https://jesuscarmona.com/tentativo/"),
+        }
+        if uri.hostname in reviewed_media:
+            prefix, origin = reviewed_media[uri.hostname]
+            evidence = str(record.get("image_origin", ""))
+            if not uri.path.startswith(prefix) or not evidence.startswith(origin) or uri.query or uri.fragment:
+                return False
         if any(term in uri.path.lower() for term in DISALLOWED):
             return False
         if not str(record["source_url"]).startswith("https://"):

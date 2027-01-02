@@ -2184,7 +2184,7 @@ const IMAGE_HOSTS=new Set(['ingenio.es','www.ingenio.es','eventos.aguimes.es',
  'auditorioalfredokraus.es','teatroperezgaldos.es','salainsulardeteatro.com','teatrocuyas.com',
  'eventos.santabrigida.es','lpacultura.com','cdn.prod.website-files.com',
  'tejeda.eu','valleseco.es','santamariadeguia.es','www.vegadesanmateo.es','vegadesanmateo.es','api.sociedadfilarmonicalpgc.com','teror.es',
- 'www.galdar.es','www.arucas.org','lpabibliotecas.com','www.maspalomas.com','www.santaluciagc.com','www.telde.es','teldecultura.org',
+ 'www.galdar.es','www.arucas.org','lpabibliotecas.com','www.maspalomas.com','www.santaluciagc.com','www.telde.es','teldecultura.org','www.valsequillogc.es','rociomolina.net','www.labaldufateatre.com','jesuscarmona.com',
   'cclasarenas.com','www.centroscomerciales.elcorteingles.es','sietepalmascc.com','www.vivealisios.com']);
 const CLASSES={musica:'p-music',gastronomia:'p-food',familia:'p-family',cultura:'p-culture',deporte:'p-sports',naturaleza:'p-nature',ocio:'p-leisure',otros:'p-other'};
 const escapeHTML=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -2255,7 +2255,7 @@ function coverHtml(e,large=false){
  const variants=posterVariants(e);
  // Most list posters are 120-180 CSS pixels wide; don't request 480px art for them.
  const srcset=variants&&!large?' srcset="'+escapeHTML(variants.thumb)+' 320w" sizes="(max-width: 720px) 145px, 220px"':'';
- const poster=src&&(e.source_name==='Centro Comercial Mogán Mall · Agenda de Navidad 2026'||/\/plot\/event_/.test(src)||/https:\/\/(?:eventos\.santabrigida\.es|lpacultura\.com|teror\.es|tejeda\.eu|www\.galdar\.es|www\.arucas\.org|santamariadeguia\.es)\//.test(src));
+ const poster=src&&(/^Cartel del programa\b/i.test(e.image_alt||'')||e.source_name==='Centro Comercial Mogán Mall · Agenda de Navidad 2026'||/\/plot\/event_/.test(src)||/https:\/\/(?:eventos\.santabrigida\.es|lpacultura\.com|teror\.es|tejeda\.eu|www\.galdar\.es|www\.arucas\.org|santamariadeguia\.es)\//.test(src));
  const fallback='<div class="cover-fallback" aria-hidden="true">'+
    '<div class="fallback-top"><span>PORTADA EDITORIAL</span><span>'+escapeHTML(textForCat(e.category))+' · '+(COVER_SYMBOLS[e.category]||'✳')+'</span></div>'+
    '<div class="fallback-main"><span class="fallback-symbol">'+(COVER_SYMBOLS[e.category]||'✳')+'</span>'+
@@ -2791,7 +2791,7 @@ function showEvent(id){const e=state.events.find(x=>x.id===+id);if(!e)return;
  <div class="event-dateblock"><span class="ico">⌖</span><div><strong>${escapeHTML(venueName(e))}</strong><small>${escapeHTML(e.municipality)} · ${approx!==null?'aprox. '+approx+' km · ':''}${escapeHTML(extra)}</small></div></div>
  ${price(e)?`<div class="event-dateblock"><span class="ico">€</span><div><strong>${escapeHTML(price(e))}</strong><small>Comprueba las condiciones de acceso con la organización.</small></div></div>`:''}
  <p>${escapeHTML(plainEventDescription(e.details)||'Información disponible en la fuente original del evento.')}</p>${srcInfo.note?'<p class="source-context-note">ⓘ '+escapeHTML(srcInfo.note)+'</p>':''}<div class="modal-actions"><a class="primary-action" href="${safeUrl(e.source_url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(srcInfo.label)}</a><a href="https://www.google.com/maps/search/?api=1&query=${mapQuery}" target="_blank" rel="noopener noreferrer" class="${eventUsesMunicipality(e)||venueName(e)==='Recinto por confirmar'?'hidden':''}">Cómo llegar ↗</a>${organizerAction(e)}</div>
- <div class="modal-actions"><button type="button" id="saveDetailBtn">${state.favorites.has(e.id)?'♥ Guardado':'♡ Guardar evento'}</button><button type="button" id="reminderDetailBtn">🔔 Recordarme</button><button type="button" id="shareDetailBtn">↗ Compartir</button></div><p class="footnote">Fuente: ${escapeHTML(e.source_name)}. ${verifiedImage(e)?'Portada publicada por '+escapeHTML(e.image_origin||e.source_name)+'; derechos de su autor/editor.':'Este evento no dispone de una portada oficial verificable.'} Datos sujetos a cambios.</p></div>`);
+ <div class="modal-actions"><button type="button" id="saveDetailBtn">${state.favorites.has(e.id)?'♥ Guardado':'♡ Guardar evento'}</button><button type="button" id="reminderDetailBtn">🔔 Recordarme</button><button type="button" id="shareDetailBtn">↗ Compartir</button></div><p class="footnote">Fuente: ${escapeHTML(e.source_name)}. ${verifiedImage(e)?(/^Cartel del programa\b/i.test(e.image_alt||'')?'Portada del programa oficial (no cartel individual). Publicada por ':'Portada publicada por ')+escapeHTML(e.image_origin||e.source_name)+'; derechos de su autor/editor.':'Este evento no dispone de una portada oficial verificable.'} Datos sujetos a cambios.</p></div>`);
  $('saveDetailBtn').onclick=()=>{toggleFav(e.id);$('saveDetailBtn').textContent=state.favorites.has(e.id)?'♥ Guardado':'♡ Guardar evento'};
  $('reminderDetailBtn').onclick=()=>openReminderDialog(e);
  $('shareDetailBtn').onclick=()=>shareEvent(e.id);

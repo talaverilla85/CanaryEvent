@@ -306,7 +306,17 @@ def reconcile(events,norm):
     # Verified one-off duplicates, matched by exact IDs, source, municipality,
     # date and clock. Keep primary-source records; never delete SQLite rows.
     # These three pairs were checked against the public catalogue 2026-12-22.
+    # Three additional pairs checked in the catalogue of 2027-01-02.
     seasonal_pairs=(
+        (1303,2229,"2026-12-19","San Bartolomé de Tirajana",
+         "https://www.maspalomas.com/images/stories/documents/EventosFestejos/Navidad/20261217_Programa%20Navidades%20del%20Mundo%202026_ok.pdf#page=2",
+         "https://www.maspalomas.com/images/stories/documents/EventosFestejos/Navidad/20261217_Programa%20Navidades%20del%20Mundo%202026_ok.pdf#page=2"),
+        (2078,717,"2027-01-22T19:30:00","Las Palmas de Gran Canaria",
+         "https://www.eventosgrancanaria.com/event/E-20270122-0006/mariposas-negras-en-concierto-43-fimc-enparalelo",
+         "https://www.icdcultural.org/espectaculos-fimc-2026/mariposas-negras"),
+        (1298,1389,"2026-12-04","Las Palmas de Gran Canaria",
+         "https://lpacultura.com/pages/downloads",
+         "https://www.eventosgrancanaria.com/event/E-20261204-0032/mercado-navideno-ciudad-de-la-navidad"),
         (1802,1833,"2027-01-05T16:30:00","Las Palmas de Gran Canaria",
          "https://www.lpacultura.com/events/2422-gran-cabalgata-ssmm-reyes-magos-de-oriente",
          "https://www.eventosgrancanaria.com/event/E-20270105-0001/gran-cabalgata-ssmm-reyes-magos-de-oriente"),

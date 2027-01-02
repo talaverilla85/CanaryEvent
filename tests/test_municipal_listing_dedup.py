@@ -180,3 +180,11 @@ class ReviewedSeasonalPairsTests(unittest.TestCase):
   self.assertEqual([x["id"] for x in de.reconcile([a,b],sync.norm)],[1031])
   self.assertEqual(len(de.reconcile([a,dict(b,start="2027-01-02T18:00:00")],sync.norm)),2)
   self.assertEqual([x["id"] for x in de.reconcile([b],sync.norm)],[1129])
+
+
+class ReviewedJanuaryImagePairsTests(unittest.TestCase):
+ def test_exact_parque_sur_market_duplicate(self):
+  a=dict(id=1303,title="Mercado navideño Navidades del Mundo · Parque Sur",start="2026-12-19",municipality="San Bartolomé de Tirajana",venue="Parque del Sur, Maspalomas",source_name="Ayuntamiento de San Bartolomé de Tirajana · programación de Navidad",source_url="https://www.maspalomas.com/images/stories/documents/EventosFestejos/Navidad/20261217_Programa%20Navidades%20del%20Mundo%202026_ok.pdf#page=2")
+  b=dict(a,id=2229)
+  self.assertEqual([x["id"] for x in de.reconcile([a,b],sync.norm)],[1303])
+  self.assertEqual(len(de.reconcile([a,dict(b,start="2026-12-20")],sync.norm)),2)
