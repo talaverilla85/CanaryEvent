@@ -34,3 +34,16 @@ class OfficialImageRecoveryTests(unittest.TestCase):
         self.assertEqual(report["checked_pages"],1)
         self.assertEqual(events[2]["image_url"],"original")
         self.assertEqual(events[0]["image_status"],"official_remote")
+
+    def test_existing_link_audit_repairs_only_confirmed_missing(self):
+        base={"source_url":"https://eventos.santabrigida.es/eventos/actividad/",
+              "source_name":"Ayuntamiento","title":"Actividad","start":"2027-01-03",
+              "image_status":"official_remote"}
+        broken={**base,"image_url":"https://eventos.santabrigida.es/wp-content/uploads/2027/01/old.jpg"}
+        temporary={**base,"image_url":"https://eventos.santabrigida.es/wp-content/uploads/2027/01/temporary.jpg"}
+        report=media.audit_existing([broken,temporary],check=lambda u:"not_found" if "old.jpg" in u else "deferred",
+                fetch=lambda e:"https://eventos.santabrigida.es/wp-content/uploads/2027/01/new.jpg")
+        self.assertEqual(report["repaired"],1)
+        self.assertEqual(report["not_found"],1)
+        self.assertTrue(broken["image_url"].endswith("new.jpg"))
+        self.assertTrue(temporary["image_url"].endswith("temporary.jpg"))

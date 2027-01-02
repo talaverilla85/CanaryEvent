@@ -1393,6 +1393,7 @@ def run():
     media_filled=curated_official_images.apply(events)
     print(f"Audited event-specific original images restored: {media_filled}")
     image_report=official_image_recovery.apply(events)
+    image_report['remote_link_sample']=official_image_recovery.audit_existing(events)
     print("Official image coverage:",image_report)
     # Optional Search Console Event properties: reuse reviewed season facts
     # and bounded exact-source evidence, without changing original catalogue rows.

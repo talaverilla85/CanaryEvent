@@ -6,6 +6,8 @@ a reason to drop a valid event.
 """
 from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
+from datetime import date
+import random
 import re
 import unicodedata
 from urllib.parse import urlsplit, urljoin
@@ -176,6 +178,90 @@ def recover_one(event):
         return image if image and reachable_image(image) else ""
     except (requests.RequestException, ValueError, TypeError, KeyError, AttributeError):
         return ""
+
+
+# Known original publisher/CDN hosts only. Never request arbitrary catalogue URLs.
+AUDIT_HOSTS = frozenset({
+    "auditorioalfredokraus.es", "teatroperezgaldos.es", "salainsulardeteatro.com",
+    "teatrocuyas.com", "eventos.santabrigida.es", "lpacultura.com",
+    "api.sociedadfilarmonicalpgc.com", "www.arucas.org", "www.telde.es",
+    "teldecultura.org", "ingenio.es", "www.ingenio.es", "eventos.aguimes.es",
+    "www.eventosgrancanaria.com", "www.tureservaonline.es", "cdn.prod.website-files.com",
+    "www.centroscomerciales.elcorteingles.es", "cclasarenas.com", "www.vivealisios.com",
+    "nyxellpro.s3.amazonaws.com", "teror.es", "tejeda.eu", "www.galdar.es"
+})
+
+
+def image_status(url):
+    try:
+        p = urlsplit(url)
+        if p.scheme != "https" or p.hostname not in AUDIT_HOSTS or p.username or p.password or p.port not in (None, 443):
+            return "not_checked"
+        policy = robots(p.hostname)
+        if not policy or not policy.can_fetch(AGENT, url):
+            return "not_checked"
+        with requests.get(url, headers={"User-Agent": AGENT, "Accept": "image/*"},
+                          timeout=(4, 6), allow_redirects=False, stream=True) as r:
+            if r.status_code in (404, 410):
+                return "not_found"
+            if r.status_code != 200:
+                return "deferred"
+            mime = r.headers.get("content-type", "").lower()
+            if mime.startswith("image/"):
+                return "ok"
+            # Cabildo and Arucas sometimes omit the image MIME type; inspect
+            # only the first bytes to distinguish a real raster from HTML.
+            if not mime or "octet-stream" in mime:
+                chunk = next(r.iter_content(64), b"")
+                if chunk.startswith((b"\\xff\\xd8\\xff", b"\\x89PNG\\r\\n\\x1a\\n", b"GIF87a", b"GIF89a")) or (chunk[:4]==b"RIFF" and chunk[8:12]==b"WEBP"):
+                    return "ok"
+            return "deferred"
+    except (requests.RequestException, ValueError, TypeError):
+        return "deferred"
+
+
+def audit_existing(events, max_urls=32, check=image_status, fetch=recover_one):
+    """Rotate a bounded sample; repair only confirmed 404/410 with exact new art."""
+    hosts = {}
+    groups = {}
+    for e in events:
+        u = e.get("image_url") or ""
+        if e.get("image_status") != "official_remote" or not u:
+            continue
+        try:
+            host = urlsplit(u).hostname
+        except ValueError:
+            continue
+        if host not in AUDIT_HOSTS:
+            continue
+        if u not in groups:
+            hosts.setdefault(host, []).append(u)
+        groups.setdefault(u, []).append(e)
+    rng = random.Random(date.today().isoformat())
+    for urls in hosts.values():
+        rng.shuffle(urls)
+    # First cover each publisher, then round-robin remaining sample slots.
+    sample = []
+    while len(sample) < max_urls and any(hosts.values()):
+        for urls in hosts.values():
+            if urls and len(sample) < max_urls:
+                sample.append(urls.pop())
+    report = {"sampled": len(sample), "ok": 0, "not_found": 0, "deferred": 0,
+              "not_checked": 0, "repaired": 0, "missing_by_source": {}}
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for url, status in zip(sample, pool.map(check, sample)):
+            report[status] = report.get(status, 0) + 1
+            if status != "not_found":
+                continue
+            for event in groups[url]:
+                name = event["source_name"]
+                report["missing_by_source"][name] = report["missing_by_source"].get(name, 0) + 1
+                if source_kind(event.get("source_url", "")):
+                    image = fetch(event)
+                    if image and image != url:
+                        event.update(image_fields(image, event["title"], name))
+                        report["repaired"] += 1
+    return report
 
 
 def apply(events, max_pages=36, fetch=recover_one):
