@@ -18,6 +18,7 @@ ALLOWED_IMAGE_HOSTS = frozenset({
     "eventos.santabrigida.es", "lpacultura.com",
     "cdn.prod.website-files.com", "tejeda.eu", "valleseco.es",
     "santamariadeguia.es", "api.sociedadfilarmonicalpgc.com",
+    "www.centroscomerciales.elcorteingles.es",
     "teror.es", "www.galdar.es", "www.maspalomas.com",
     "www.santaluciagc.com", "www.telde.es", "www.arucas.org", "lpabibliotecas.com"
 })
@@ -30,6 +31,11 @@ def validated(record):
         uri = urlsplit(str(record["image_url"]))
         if (uri.scheme != "https" or uri.hostname not in ALLOWED_IMAGE_HOSTS
                 or uri.username or uri.password or len(record["image_url"]) > 700):
+            return False
+        if uri.hostname == "www.centroscomerciales.elcorteingles.es" and (
+            not uri.path.startswith("/centroscomerciales/uploads/events/") or
+            record.get("image_origin") != record.get("source_url") or
+            not record["source_url"].startswith("https://www.centroscomerciales.elcorteingles.es/centroscomerciales/")):
             return False
         if any(term in uri.path.lower() for term in DISALLOWED):
             return False

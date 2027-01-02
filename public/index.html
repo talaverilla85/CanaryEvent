@@ -625,11 +625,11 @@ body::before{content:"";height:4px;position:absolute;inset:0 0 auto;background:l
 /* Final editorial fallback: event names live in the accessible card body,
    and poster-free events receive a legible brand motif instead of fake images. */
 .event-card .photo .cover-fallback{position:absolute;inset:0!important;width:100%;height:100%!important;max-height:none!important;display:flex;background:#10364D;color:#fff!important}
-.event-card .photo .cover-fallback .fallback-event-title{display:none!important}
+.event-card .photo .cover-fallback .fallback-event-title{display:-webkit-box!important;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;font-size:clamp(14px,2.1vw,22px);line-height:1.13;color:#fff;position:relative;z-index:1}
 .event-card.fallback-event .event-title{display:-webkit-box!important}
 .event-card .photo .cover-fallback .fallback-top,
 .event-card .photo .cover-fallback .fallback-bottom{color:#E6F6F6!important;opacity:1!important}
-.event-card .photo .cover-fallback .fallback-symbol{font-size:clamp(44px,7vw,82px);color:#B6E8EB!important;opacity:.96}
+.event-card .photo .cover-fallback .fallback-symbol{font-size:clamp(24px,4vw,48px);color:#B6E8EB!important;opacity:.96}
 .event-card:not(:first-child) .photo .cover-fallback .fallback-symbol{font-size:44px}
 .modal-photo .cover-fallback{color:#fff!important}
 .modal-photo .cover-fallback .fallback-event-title,
@@ -2226,9 +2226,11 @@ function verifiedImage(e,large=false){
   // Its thumbnail is a remote official programme image, not a Drive archive.
   const moganPdf='https://drive.google.com/file/d/1VxOoS5Y20SZCoFPqLlxEgPCHIkk9YT3v/view';
   const moganImage='https://drive.google.com/thumbnail?id=1VxOoS5Y20SZCoFPqLlxEgPCHIkk9YT3v&sz=w640';
+  const alborotoAllowed=e.source_name==='Sala Alboroto · conciertos oficiales'&&
+    url.hostname==='nyxellpro.s3.amazonaws.com'&&/^\/eventFull\/[0-9]+-[a-zA-Z0-9_-]+\.(?:jpg|jpeg|png|webp)$/i.test(url.pathname)&&!url.search;
   const moganAllowed=e.source_name==='Centro Comercial Mogán Mall · Agenda de Navidad 2026'&&
     e.source_url===moganPdf&&e.image_origin===moganPdf&&url.href===moganImage;
-  if(url.protocol!=='https:'||(!IMAGE_HOSTS.has(url.hostname)&&!moganAllowed))return '';
+  if(url.protocol!=='https:'||(!IMAGE_HOSTS.has(url.hostname)&&!moganAllowed&&!alborotoAllowed))return '';
   const variants=posterVariants(e);
   if(variants)return large?variants.detail:variants.thumb;
   const existing=window.DParrandaPosterThumbs?.[url.href]||window.DParrandaExtraPosterThumbs?.[url.href];
@@ -2255,10 +2257,10 @@ function coverHtml(e,large=false){
  const srcset=variants&&!large?' srcset="'+escapeHTML(variants.thumb)+' 320w" sizes="(max-width: 720px) 145px, 220px"':'';
  const poster=src&&(e.source_name==='Centro Comercial Mogán Mall · Agenda de Navidad 2026'||/\/plot\/event_/.test(src)||/https:\/\/(?:eventos\.santabrigida\.es|lpacultura\.com|teror\.es|tejeda\.eu|www\.galdar\.es|www\.arucas\.org|santamariadeguia\.es)\//.test(src));
  const fallback='<div class="cover-fallback" aria-hidden="true">'+
-   '<div class="fallback-top"><span>D’PARRANDA</span><span>'+escapeHTML(textForCat(e.category))+' · '+(COVER_SYMBOLS[e.category]||'✳')+'</span></div>'+
+   '<div class="fallback-top"><span>PORTADA EDITORIAL</span><span>'+escapeHTML(textForCat(e.category))+' · '+(COVER_SYMBOLS[e.category]||'✳')+'</span></div>'+
    '<div class="fallback-main"><span class="fallback-symbol">'+(COVER_SYMBOLS[e.category]||'✳')+'</span>'+
    '<strong class="fallback-event-title">'+escapeHTML(e.title)+'</strong></div>'+
-   '<div class="fallback-bottom">'+escapeHTML(textForCat(e.category))+' · '+escapeHTML(e.municipality)+'</div></div>';
+   '<div class="fallback-bottom">'+escapeHTML(e.municipality)+'</div></div>';
  return fallback+(src?'<img class="official-cover'+(poster?' poster-art':'')+'" src="'+escapeHTML(src)+'"'+srcset+' alt="'+
     escapeHTML(e.image_alt||('Cartel del evento: '+e.title))+'" loading="'+(large?'eager':'lazy')+
     '" decoding="async"'+(large?' fetchpriority="high"':'')+' referrerpolicy="strict-origin-when-cross-origin">':'');

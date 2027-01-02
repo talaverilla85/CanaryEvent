@@ -67,6 +67,7 @@ import municipal_live_discovery
 import cinema_policy
 import event_occurrences
 import curated_official_images
+import official_image_recovery
 import curated_official_links
 import program_quality
 import venue_quality
@@ -1391,6 +1392,8 @@ def run():
     print(f"Verified direct event source links restored: {link_fixed}")
     media_filled=curated_official_images.apply(events)
     print(f"Audited event-specific original images restored: {media_filled}")
+    image_report=official_image_recovery.apply(events)
+    print("Official image coverage:",image_report)
     # Optional Search Console Event properties: reuse reviewed season facts
     # and bounded exact-source evidence, without changing original catalogue rows.
     try:
@@ -1411,6 +1414,7 @@ def run():
         "changes":public_changes,
         "municipal_connector_health":municipal_connector_health.report(events,results,TODAY),
         "occurrences":occurrence_stats,
+        "image_coverage":image_report,
         "counts":{"approved":len(events),"candidate_events":valid_candidates,
                   "verified_source_events_before_daily_projection":source_events,
                   "excluded_missing_venue":len(venue_pending),
